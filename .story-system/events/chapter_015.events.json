@@ -1,0 +1,77 @@
+[
+  {
+    "event_id": "ch0015_e001",
+    "chapter": 15,
+    "event_type": "promise_paid_off",
+    "subject": "shen_guanlan",
+    "payload": {
+      "promise_id": "ch0014_e006",
+      "content": "沈观澜利用第14章观察所得的对手弱点图，在小比第一轮中精准打击沈峰功法破绽（第三转半拍停顿），以弱胜强获胜",
+      "payoff_chapter": 15,
+      "result": "success"
+    }
+  },
+  {
+    "event_id": "ch0015_e002",
+    "chapter": 15,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.照缺使用状态",
+      "old": "连续高强度使用后停用，代价累积中",
+      "new": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）",
+      "details": "小比实战中开启照缺分析沈峰气路，短暂使用后关闭。代价：视野边缘闪了一下，后脑像被指节弹了一下闷疼一息，鼻腔铁锈味涌上来（咽回去了）。与前两天长时间分析的累积代价叠加"
+    }
+  },
+  {
+    "event_id": "ch0015_e003",
+    "chapter": 15,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "小比战绩",
+      "old": "尚未参赛",
+      "new": "小比第一轮胜（击败沈峰，启息境四层正式弟子排名前十）",
+      "details": "以启息境一层杂役弟子身份，通过照缺看穿沈峰功法第三转曲池穴处半息停顿的破绽，精准一击截断气路获胜。全场震惊"
+    }
+  },
+  {
+    "event_id": "ch0015_e004",
+    "chapter": 15,
+    "event_type": "open_loop_created",
+    "subject": "shen_chongyue",
+    "payload": {
+      "content": "族中高层沈崇岳目睹沈观澜以弱胜强后站起身审视，眼神像在看一块需要仔细端详的棋局。一个废脉子弟精准得像提前算好的一拳——沈崇岳开始关注沈观澜",
+      "loop_type": "势力关注悬念",
+      "unanswered_question": "沈崇岳对沈观澜的关注会导向什么？是拉拢、试探、还是敌意？沈家高层对废脉子弟的态度将如何变化？",
+      "urgency": "中",
+      "planted_chapter": 15,
+      "expected_payoff": "小比后续轮次或赛后"
+    }
+  },
+  {
+    "event_id": "ch0015_e005",
+    "chapter": 15,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "照缺的实战运用方式：开启后世界变成气路的网，可看到对手每条经脉、每处窍穴。但使用后有代价——视野闪动、后脑闷疼、鼻腔铁锈味。短时间使用代价较轻但仍存在，与累积代价叠加",
+      "rule_category": "金手指实战机制",
+      "scope": "照缺天赋"
+    }
+  },
+  {
+    "event_id": "ch0015_e006",
+    "chapter": 15,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜小比第一轮获胜引起看台震动，但无人知道他如何做到——沈峰自己也不知道输在哪里。一个废脉子弟精准打在气路节点上的一拳，这个秘密暂时无人看穿",
+      "loop_type": "能力暴露悬念",
+      "unanswered_question": "沈观澜的能力会不会被人发现？下一轮对手会更强，他还能隐藏照缺的秘密吗？",
+      "urgency": "高",
+      "planted_chapter": 15,
+      "expected_payoff": "第16章小比第二轮"
+    }
+  }
+]

@@ -1,79 +1,56 @@
 {
-  "chapter": 14,
-  "status": "resolved",
-  "entities": [
+  "chapter": 15,
+  "disambiguations": [
     {
-      "entity_id": "shen_guanlan",
       "mention": "沈观澜",
-      "type": "角色",
+      "resolved_to": "shen_guanlan",
       "confidence": 1.0,
-      "is_new": false,
-      "notes": "主角，启息境第一层，以杂役身份为掩护在演武场观察参赛者"
+      "method": "alias_match",
+      "note": "主角，已有实体"
     },
     {
-      "entity_id": "shen_qingyuan",
-      "mention": "沈清源",
-      "type": "角色",
-      "confidence": 1.0,
-      "is_new": false,
-      "notes": "仅被间接提及——沈观澜没有去找沈清源"
-    },
-    {
-      "entity_id": "yan_wu_chang",
-      "mention": "演武场",
-      "type": "地点",
-      "confidence": 1.0,
-      "is_new": false,
-      "notes": "沈家东院，青石铺地，四角灵纹石柱"
-    },
-    {
-      "entity_id": "za_yi_fang",
-      "mention": "杂役房",
-      "type": "地点",
-      "confidence": 1.0,
-      "is_new": false,
-      "notes": "沈观澜夜间休息和整理信息的地方"
-    },
-    {
-      "entity_id": "zhaoque",
-      "mention": "照缺",
-      "type": "天赋",
-      "confidence": 1.0,
-      "is_new": false,
-      "notes": "本章核心工具——看穿他人气路/功法缺陷的能力，代价递增（太阳穴跳→鼻血→手指迟钝）"
-    },
-    {
-      "entity_id": "gaogezi_huiyi",
-      "mention": "高个子",
-      "type": "角色",
-      "confidence": 0.85,
-      "is_new": true,
-      "notes": "灰衣，启息境四层，第三窍穴有裂纹，气路第三转有半拍停顿。破绽可利用：抓半拍停顿打穿连击节奏"
-    },
-    {
-      "entity_id": "qingshan_shaonian",
-      "mention": "青衫少年",
-      "type": "角色",
-      "confidence": 0.85,
-      "is_new": true,
-      "notes": "十七八岁，洗得发白的青衫，启息境五层，独自练剑。窍穴变形，丹田玄息浓如雾但横冲直撞。破绽：前二十息不被爆发压住，等窍穴隐伤积累到临界剑法自乱"
-    },
-    {
-      "entity_id": "qilu_ganjing_de_putongren",
-      "mention": "气路干净的普通人",
-      "type": "角色",
-      "confidence": 0.85,
-      "is_new": true,
-      "notes": "启息境三层，衣着普通长相普通，闭眼打坐。气路干净不正常——清澈流畅无杂质，窍穴无变形，行气节奏如节拍器。暂无破绽，留待小比中进一步观察。身份悬念已记录为open_loop_created事件"
-    },
-    {
-      "entity_id": "bing_san_shi_qi_tong_pai",
-      "mention": "丙三十七号铜牌",
-      "type": "物品",
+      "mention": "沈峰",
+      "resolved_to": "shen_feng",
       "confidence": 0.95,
-      "is_new": false,
-      "notes": "小比参赛令牌，沈观澜贴身携带藏在腰带最里层"
+      "method": "new_entity_with_context_merge",
+      "note": "新角色，但与第14章提取的'高个子（灰衣参赛者）'为同一人：灰衣、启息境四层、第三转半拍停顿破绽完全吻合。合并为shen_feng"
+    },
+    {
+      "mention": "高个子灰衣参赛者（ch14提取）",
+      "resolved_to": "shen_feng",
+      "confidence": 0.95,
+      "method": "cross_chapter_identity_merge",
+      "note": "第14章观察时提取的'高个子灰衣参赛者'破绽描述（第三窍穴裂纹+第三转半拍停顿）与第15章沈峰完全一致，确认为同一人"
+    },
+    {
+      "mention": "沈崇岳",
+      "resolved_to": "shen_chongyue",
+      "confidence": 0.95,
+      "method": "new_entity",
+      "note": "新角色，族中高层，坐在看台最高处太师椅上，对沈观澜的胜利表现出审视兴趣"
+    },
+    {
+      "mention": "三房长老",
+      "resolved_to": "unnamed_sanfang_elder",
+      "confidence": 0.8,
+      "method": "unnamed_npc",
+      "note": "坐在沈崇岳旁边的三房长老，低声问话，未给出姓名，暂不建实体"
+    },
+    {
+      "mention": "执事弟子",
+      "resolved_to": "unnamed_zhishi_disciple",
+      "confidence": 0.8,
+      "method": "unnamed_npc",
+      "note": "主持比试的执事弟子，功能性角色，暂不建实体"
+    },
+    {
+      "mention": "沈清源",
+      "resolved_to": "shen_qingyuan",
+      "confidence": 1.0,
+      "method": "existing_entity_no_direct_mention",
+      "note": "本章未直接出场，但沈观澜的参赛资格来源于其附荐名额"
     }
   ],
-  "pending": []
+  "ambiguous_mentions": [],
+  "all_resolved": true
 }

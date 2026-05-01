@@ -30,3 +30,13 @@
 {"timestamp": "2026-05-02T02:55:30.712909", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-02T02:55:31.212931", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-02T02:55:31.707197", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 照缺"}
+{"timestamp": "2026-05-02T03:08:16.273635", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T03:11:06.328549", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T03:16:47.648496", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T03:16:48.162180", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T03:17:01.656638", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T03:17:02.182676", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈峰"}
+{"timestamp": "2026-05-02T03:17:02.682606", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈崇岳"}
+{"timestamp": "2026-05-02T03:17:03.172866", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 照缺"}
+{"timestamp": "2026-05-02T03:17:18.617089", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈峰"}
+{"timestamp": "2026-05-02T03:17:19.014992", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: shen_feng"}

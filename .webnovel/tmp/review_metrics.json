@@ -1,14 +1,14 @@
 {
-  "chapter": 14,
-  "start_chapter": 14,
-  "end_chapter": 14,
-  "overall_score": 92.0,
+  "chapter": 15,
+  "start_chapter": 15,
+  "end_chapter": 15,
+  "overall_score": 90.0,
   "dimension_scores": {
-    "continuity": 100.0,
+    "continuity": 94.0,
     "setting": 100.0,
-    "character": 98.0,
+    "character": 100.0,
     "timeline": 100.0,
-    "ai_flavor": 94.0,
+    "ai_flavor": 96.0,
     "logic": 100.0,
     "pacing": 100.0,
     "other": 100.0
@@ -17,16 +17,16 @@
     "critical": 0,
     "high": 0,
     "medium": 1,
-    "low": 1
+    "low": 2
   },
   "critical_issues": [],
-  "report_file": "审查报告/第14章审查报告.md",
-  "notes": "2个问题：0个阻断，0个高优，1个中优，1个低优。上一轮8个修复项均已验证通过：第十三章重复文本已清除；情绪标签化已改为行为展示；三个观察段落结构各异无同构；'微微/缓缓/淡淡'等AI味副词已消除；'看不透'的参赛者已补充（第85行）；启息境三层已正确使用；辰时到午时时间范围正确；'接下来两天'时间过渡标记已添加。 | issues=2 | blocking=0 | categories=ai_flavor,character",
-  "issues_count": 2,
+  "report_file": "审查报告/第15章审查报告.md",
+  "notes": "3个问题：0个阻断，0个高优，1个中优，2个低优 | issues=3 | blocking=0 | categories=ai_flavor,continuity",
+  "issues_count": 3,
   "blocking_count": 0,
   "categories": [
     "ai_flavor",
-    "character"
+    "continuity"
   ],
-  "timestamp": "2026-05-02T02:52:25"
+  "timestamp": "2026-05-02T03:15:48"
 }

@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 15,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_015.json",
+    "review": "chapter_015.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "issues": [
+      {
+        "severity": "medium",
+        "category": "continuity",
+        "location": "章节标题",
+        "description": "章节标题'小比第一轮'与第十三章建立的小比赛制结构矛盾。第十三章明确说明'前三轮由各房自行推选，从第四轮开始，便进入自荐阶段'，沈观澜通过沈清源的附荐名额进入自荐轮次，其首场比赛应为第四轮或之后，标题称'第一轮'会造成赛制理解上的混乱。",
+        "evidence": "第十三章：'前三轮由各房自行推选，从第四轮开始，便进入自荐阶段。'沈清源使用附荐名额将沈观澜送入自荐轮次。/ 第十五章标题：'第十五章 小比第一轮'",
+        "fix_hint": "将标题改为'小比第四轮'或'小比·自荐首轮'，或在正文开头补充说明这是沈观澜个人参加的第一场比赛而非小比的第一轮。",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "ai_flavor",
+        "location": "第81段：'沈观澜的瞳孔缩了一下。'",
+        "description": "'瞳孔缩/微缩'是高频AI写作模板，本章出现一次。虽未构成密集模式，但属于可替换的模板化表达。",
+        "evidence": "原文：'沈观澜的瞳孔缩了一下。'",
+        "fix_hint": "替换为更具体的身体反应，如'他的视线钉住了'或'他的呼吸浅了一瞬'，避免瞳孔+动作的固定搭配。",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "ai_flavor",
+        "location": "第151段：'他的眼神不是惊讶。是审视。'",
+        "description": "'不是X。是Y。'的情绪否定-确认结构在本章出现两次（第25段'不是蔑视。是那种不值得认真的惯性。'和第151段），构成轻微的句式重复。单次使用无问题，但同章两次使用同一修辞结构略显模式化。",
+        "evidence": "第25段：'不是蔑视。是那种不值得认真的惯性。' / 第151段：'他的眼神不是惊讶。是审视。'",
+        "fix_hint": "保留其中一处，另一处改用直接描写。例如第151段可改为'他的目光沉了下去，像在丈量什么东西的分量。'",
+        "blocking": false
+      }
+    ],
+    "summary": "3个问题：0个阻断，0个高优，1个中优，2个低优"
+  },
+  "fulfillment_result": {
+    "chapter": 15,
+    "outline_coverage": {
+      "CBN": {
+        "node": "沈观澜登上小比擂台，对手是沈峰",
+        "status": "covered",
+        "evidence": "沈观澜持丙三十七号铜牌登上青石擂台，对手沈峰已站在对面"
+      },
+      "CPN1": {
+        "node": "沈峰出手，实力远超沈观澜",
+        "status": "covered",
+        "evidence": "沈峰启息境四层连续出拳，拳风能影响沈观澜身体，连续十拳将沈观澜逼至擂台边角"
+      },
+      "CPN2": {
+        "node": "沈观澜用照缺看到沈峰功法的致命破绽",
+        "status": "covered",
+        "evidence": "照缺开启后看到沈峰拳法第三转在右肘内侧曲池穴处有半息停顿，气路拐了一个不必要的弯"
+      },
+      "CPN3": {
+        "node": "沈观澜抓住破绽，一击制胜",
+        "status": "covered",
+        "evidence": "沈观澜等沈峰第十拳惯性前倾时，精准一拳打在右肘内侧曲池穴，截断第三转气路，沈峰右臂僵住无法续接"
+      },
+      "CEN": {
+        "node": "全场震惊，沈崇岳站起身",
+        "status": "covered",
+        "evidence": "看台上无人说话，长老茶杯停在嘴边。沈崇岳从太师椅上站起，目光追随沈观澜离去背影"
+      }
+    },
+    "prohibitions_check": {
+      "沈观澜不能靠蛮力获胜": {
+        "status": "not_violated",
+        "evidence": "以启息境一层之力精准打击气路节点曲池穴，靠的是照缺看穿破绽的精度而非蛮力"
+      }
+    },
+    "uncovered_nodes": [],
+    "fulfillment_score": 100
+  },
+  "disambiguation_result": {
+    "chapter": 15,
+    "disambiguations": [
+      {
+        "mention": "沈观澜",
+        "resolved_to": "shen_guanlan",
+        "confidence": 1.0,
+        "method": "alias_match",
+        "note": "主角，已有实体"
+      },
+      {
+        "mention": "沈峰",
+        "resolved_to": "shen_feng",
+        "confidence": 0.95,
+        "method": "new_entity_with_context_merge",
+        "note": "新角色，但与第14章提取的'高个子（灰衣参赛者）'为同一人：灰衣、启息境四层、第三转半拍停顿破绽完全吻合。合并为shen_feng"
+      },
+      {
+        "mention": "高个子灰衣参赛者（ch14提取）",
+        "resolved_to": "shen_feng",
+        "confidence": 0.95,
+        "method": "cross_chapter_identity_merge",
+        "note": "第14章观察时提取的'高个子灰衣参赛者'破绽描述（第三窍穴裂纹+第三转半拍停顿）与第15章沈峰完全一致，确认为同一人"
+      },
+      {
+        "mention": "沈崇岳",
+        "resolved_to": "shen_chongyue",
+        "confidence": 0.95,
+        "method": "new_entity",
+        "note": "新角色，族中高层，坐在看台最高处太师椅上，对沈观澜的胜利表现出审视兴趣"
+      },
+      {
+        "mention": "三房长老",
+        "resolved_to": "unnamed_sanfang_elder",
+        "confidence": 0.8,
+        "method": "unnamed_npc",
+        "note": "坐在沈崇岳旁边的三房长老，低声问话，未给出姓名，暂不建实体"
+      },
+      {
+        "mention": "执事弟子",
+        "resolved_to": "unnamed_zhishi_disciple",
+        "confidence": 0.8,
+        "method": "unnamed_npc",
+        "note": "主持比试的执事弟子，功能性角色，暂不建实体"
+      },
+      {
+        "mention": "沈清源",
+        "resolved_to": "shen_qingyuan",
+        "confidence": 1.0,
+        "method": "existing_entity_no_direct_mention",
+        "note": "本章未直接出场，但沈观澜的参赛资格来源于其附荐名额"
+      }
+    ],
+    "ambiguous_mentions": [],
+    "all_resolved": true
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0015_e001",
+      "chapter": 15,
+      "event_type": "promise_paid_off",
+      "subject": "shen_guanlan",
+      "payload": {
+        "promise_id": "ch0014_e006",
+        "content": "沈观澜利用第14章观察所得的对手弱点图，在小比第一轮中精准打击沈峰功法破绽（第三转半拍停顿），以弱胜强获胜",
+        "payoff_chapter": 15,
+        "result": "success"
+      }
+    },
+    {
+      "event_id": "ch0015_e002",
+      "chapter": 15,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "field": "ability.照缺使用状态",
+        "old": "连续高强度使用后停用，代价累积中",
+        "new": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）",
+        "details": "小比实战中开启照缺分析沈峰气路，短暂使用后关闭。代价：视野边缘闪了一下，后脑像被指节弹了一下闷疼一息，鼻腔铁锈味涌上来（咽回去了）。与前两天长时间分析的累积代价叠加"
+      }
+    },
+    {
+      "event_id": "ch0015_e003",
+      "chapter": 15,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "field": "小比战绩",
+        "old": "尚未参赛",
+        "new": "小比第一轮胜（击败沈峰，启息境四层正式弟子排名前十）",
+        "details": "以启息境一层杂役弟子身份，通过照缺看穿沈峰功法第三转曲池穴处半息停顿的破绽，精准一击截断气路获胜。全场震惊"
+      }
+    },
+    {
+      "event_id": "ch0015_e004",
+      "chapter": 15,
+      "event_type": "open_loop_created",
+      "subject": "shen_chongyue",
+      "payload": {
+        "content": "族中高层沈崇岳目睹沈观澜以弱胜强后站起身审视，眼神像在看一块需要仔细端详的棋局。一个废脉子弟精准得像提前算好的一拳——沈崇岳开始关注沈观澜",
+        "loop_type": "势力关注悬念",
+        "unanswered_question": "沈崇岳对沈观澜的关注会导向什么？是拉拢、试探、还是敌意？沈家高层对废脉子弟的态度将如何变化？",
+        "urgency": "中",
+        "planted_chapter": 15,
+        "expected_payoff": "小比后续轮次或赛后"
+      }
+    },
+    {
+      "event_id": "ch0015_e005",
+      "chapter": 15,
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "rule_content": "照缺的实战运用方式：开启后世界变成气路的网，可看到对手每条经脉、每处窍穴。但使用后有代价——视野闪动、后脑闷疼、鼻腔铁锈味。短时间使用代价较轻但仍存在，与累积代价叠加",
+        "rule_category": "金手指实战机制",
+        "scope": "照缺天赋"
+      }
+    },
+    {
+      "event_id": "ch0015_e006",
+      "chapter": 15,
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "payload": {
+        "content": "沈观澜小比第一轮获胜引起看台震动，但无人知道他如何做到——沈峰自己也不知道输在哪里。一个废脉子弟精准打在气路节点上的一拳，这个秘密暂时无人看穿",
+        "loop_type": "能力暴露悬念",
+        "unanswered_question": "沈观澜的能力会不会被人发现？下一轮对手会更强，他还能隐藏照缺的秘密吗？",
+        "urgency": "高",
+        "planted_chapter": 15,
+        "expected_payoff": "第16章小比第二轮"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "old": "连续高强度使用后停用，代价累积中",
+      "new": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "小比战绩",
+      "old": "尚未参赛",
+      "new": "小比第一轮胜（击败沈峰）"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "location.current",
+      "old": "杂役房",
+      "new": "演武场青石擂台"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "status",
+      "old": "崭露头角/小有名气",
+      "new": "小比一战成名——看台震动，族中高层沈崇岳开始关注"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_feng",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "is_protagonist": false,
+      "payload": {
+        "name": "沈峰",
+        "aliases": [
+          "高个子灰衣参赛者"
+        ],
+        "realm": "启息境四层",
+        "identity": "正式弟子排名前十",
+        "appearance": "灰衣，高个子，双手负在身后，比沈观澜高出大半个头，肩膀宽一圈，站如铁桩",
+        "fighting_style": "连击型拳法，三转气路：丹田→手太阴经→肩井穴→曲池穴→拳面",
+        "defect": "第三转在右肘内侧曲池穴处拐了不必要的弯，导致半拍停顿",
+        "combat_result": "败于沈观澜——气路第三转被精准截断，右臂僵住无法续接",
+        "first_appearance": 15,
+        "note": "第14章沈观澜观察时已识别其破绽（高个子灰衣参赛者），本章确认姓名为沈峰"
+      }
+    },
+    {
+      "entity_id": "shen_chongyue",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "配角",
+      "is_protagonist": false,
+      "payload": {
+        "name": "沈崇岳",
+        "identity": "族中高层",
+        "appearance": "坐在看台最高处太师椅上",
+        "personality": "沉稳、善于观察、将人视为棋局中的棋子",
+        "relationship_to_protagonist": "开始关注沈观澜，眼神像在看一块需要仔细端详的棋局",
+        "first_appearance": 15,
+        "note": "对沈观澜以弱胜强的胜利感到意外，起身审视后沉默坐回，未当场表态"
+      }
+    },
+    {
+      "entity_id": "gaogezi_huiyi",
+      "action": "archive",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "高个子（灰衣参赛者）",
+        "archive_reason": "已确认为沈峰（shen_feng），合并实体",
+        "merged_into": "shen_feng"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0015\ntime: \"春初·第19日\"\nlocation: \"演武场青石擂台\"\ncharacters: [\"沈观澜\", \"沈峰\", \"沈崇岳\"]\nstate_changes: [\"沈观澜: 小比第一轮胜，照缺实战首用，沈崇岳开始关注\"]\nhook_type: \"悬念钩+能力暴露钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n小比公开轮，沈观澜对上正式弟子排名前十的沈峰。沈峰启息境四层连击拳法将沈观澜逼至擂台边角，十拳压制。沈观澜开启照缺，看到沈峰拳法第三转在曲池穴处有半息停顿。他等沈峰第十拳惯性前倾时精准一击打在右肘内侧，截断气路，沈峰右臂僵住无法续接。全场震惊，无人看懂发生了什么。看台最高处，族中高层沈崇岳站起身审视这个废脉子弟，眼神沉如棋局。照缺代价：后脑闷疼、鼻腔铁锈味。\n## 伏笔\n- [埋设] 沈崇岳对沈观澜产生兴趣，态度未明——拉拢还是敌意？\n- [埋设] 沈峰自己也不知道输在哪里，沈观澜的能力秘密暂时安全\n- [推进] 照缺实战代价与累积代价叠加，后续战斗消耗将更大\n## 承接点\n小比第一轮胜出，下一轮对手更强，照缺秘密还能隐藏多久",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}

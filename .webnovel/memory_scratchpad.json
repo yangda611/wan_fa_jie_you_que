@@ -323,12 +323,12 @@
       "payload": {
         "old_value": "暂无名气"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 11,
       "evidence": [
         "state_change:shen_guanlan:status:11"
       ],
-      "updated_at": "2026-05-01T14:06:55"
+      "updated_at": "2026-05-02T03:20:03"
     },
     {
       "id": "mem-character_state-7a551ba03b1a4ee4",
@@ -494,12 +494,12 @@
       "payload": {
         "old_value": "间歇使用"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 14,
       "evidence": [
         "state_change:shen_guanlan:ability.照缺使用状态:14"
       ],
-      "updated_at": "2026-05-02T03:02:13"
+      "updated_at": "2026-05-02T03:20:03"
     },
     {
       "id": "mem-character_state-cd9e12e818a68762",
@@ -545,12 +545,12 @@
       "payload": {
         "old_value": "杂役房/演武场"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 14,
       "evidence": [
         "state_change:shen_guanlan:location.current:14"
       ],
-      "updated_at": "2026-05-02T03:02:13"
+      "updated_at": "2026-05-02T03:20:03"
     },
     {
       "id": "mem-character_state-d73288c3e409914e",
@@ -563,12 +563,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 14,
       "evidence": [
         "entity_new:gaogezi_huiyi:14"
       ],
-      "updated_at": "2026-05-02T03:02:13"
+      "updated_at": "2026-05-02T03:20:03"
     },
     {
       "id": "mem-character_state-420fa2071c3238cd",
@@ -605,6 +605,128 @@
         "entity_new:qilu_ganjing_de_putongren:14"
       ],
       "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-character_state-d6ba5d6ab6177fa8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）",
+      "payload": {
+        "old_value": "连续高强度使用后停用，代价累积中"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-character_state-ae693671f80483e7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "小比战绩",
+      "value": "小比第一轮胜（击败沈峰）",
+      "payload": {
+        "old_value": "尚未参赛"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "state_change:shen_guanlan:小比战绩:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-character_state-7bced0d7e10da26c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "演武场青石擂台",
+      "payload": {
+        "old_value": "杂役房"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-character_state-35ba338e129bc160",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "status",
+      "value": "小比一战成名——看台震动，族中高层沈崇岳开始关注",
+      "payload": {
+        "old_value": "崭露头角/小有名气"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "state_change:shen_guanlan:status:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-character_state-e8f21dddd1ae9de9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_feng",
+      "field": "first_seen",
+      "value": "沈峰",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "entity_new:shen_feng:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-character_state-92f7a969df4498ab",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "entity_new:shen_chongyue:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-character_state-86e0e48ac68afc9f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gaogezi_huiyi",
+      "field": "first_seen",
+      "value": "高个子（灰衣参赛者）",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "entity_new:gaogezi_huiyi:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
     }
   ],
   "story_facts": [],
@@ -770,6 +892,24 @@
         "memory_facts:world_rule:14"
       ],
       "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-world_rule-a3ed7ce1fd9ef3f4",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "金手指实战机制",
+      "field": "world_rule_revealed",
+      "value": "照缺的实战运用方式：开启后世界变成气路的网，可看到对手每条经脉、每处窍穴。但使用后有代价——视野闪动、后脑闷疼、鼻腔铁锈味。短时间使用代价较轻但仍存在，与累积代价叠加",
+      "payload": {
+        "scope": "照缺天赋",
+        "rule_text": "照缺的实战运用方式：开启后世界变成气路的网，可看到对手每条经脉、每处窍穴。但使用后有代价——视野闪动、后脑闷疼、鼻腔铁锈味。短时间使用代价较轻但仍存在，与累积代价叠加"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "memory_facts:world_rule:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
     }
   ],
   "timeline": [
@@ -932,6 +1072,46 @@
         "memory_facts:open_loop:14"
       ],
       "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-open_loop-db019072f183a754",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "族中高层沈崇岳目睹沈观澜以弱胜强后站起身审视，眼神像在看一块需要仔细端详的棋局。一个废脉子弟精准得像提前算好的一拳——沈崇岳开始关注沈观澜",
+      "field": "status",
+      "value": "族中高层沈崇岳目睹沈观澜以弱胜强后站起身审视，眼神像在看一块需要仔细端详的棋局。一个废脉子弟精准得像提前算好的一拳——沈崇岳开始关注沈观澜",
+      "payload": {
+        "urgency": "中",
+        "planted_chapter": 15,
+        "expected_payoff": "小比后续轮次或赛后",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "memory_facts:open_loop:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-open_loop-704cf6cc5908b216",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜小比第一轮获胜引起看台震动，但无人知道他如何做到——沈峰自己也不知道输在哪里。一个废脉子弟精准打在气路节点上的一拳，这个秘密暂时无人看穿",
+      "field": "status",
+      "value": "沈观澜小比第一轮获胜引起看台震动，但无人知道他如何做到——沈峰自己也不知道输在哪里。一个废脉子弟精准打在气路节点上的一拳，这个秘密暂时无人看穿",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 15,
+        "expected_payoff": "第16章小比第二轮",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "memory_facts:open_loop:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
     }
   ],
   "reader_promises": [
@@ -952,6 +1132,24 @@
         "memory_facts:reader_promise:14"
       ],
       "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-reader_promise-fc32ebb736762f54",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "沈观澜利用第14章观察所得的对手弱点图，在小比第一轮中精准打击沈峰功法破绽（第三转半拍停顿），以弱胜强获胜",
+      "field": "promise",
+      "value": "沈观澜利用第14章观察所得的对手弱点图，在小比第一轮中精准打击沈峰功法破绽（第三转半拍停顿），以弱胜强获胜",
+      "payload": {
+        "promise_type": "promise_paid_off",
+        "target": "shen_guanlan"
+      },
+      "status": "active",
+      "source_chapter": 15,
+      "evidence": [
+        "memory_facts:reader_promise:15"
+      ],
+      "updated_at": "2026-05-02T03:20:26"
     }
   ],
   "relationships": [
@@ -976,7 +1174,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T03:02:13",
-    "total_items": 54
+    "last_updated": "2026-05-02T03:20:26",
+    "total_items": 65
   }
 }
