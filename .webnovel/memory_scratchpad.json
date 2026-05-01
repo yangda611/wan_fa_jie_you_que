@@ -329,6 +329,74 @@
         "state_change:shen_guanlan:status:11"
       ],
       "updated_at": "2026-05-01T14:06:55"
+    },
+    {
+      "id": "mem-character_state-7a551ba03b1a4ee4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "修为境界",
+      "value": "启息境第一层",
+      "payload": {
+        "old_value": "无修为（废脉杂役）"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "state_change:shen_guanlan:修为境界:12"
+      ],
+      "updated_at": "2026-05-01T22:52:07"
+    },
+    {
+      "id": "mem-character_state-fa2ded0c71d91f64",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "沉渊诀缺陷已修正数",
+      "value": "12",
+      "payload": {
+        "old_value": "7"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "state_change:shen_guanlan:沉渊诀缺陷已修正数:12"
+      ],
+      "updated_at": "2026-05-01T22:52:07"
+    },
+    {
+      "id": "mem-character_state-a10aa2b38d176985",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "左手状态",
+      "value": "依旧毫无知觉，垂在身侧像一截枯木",
+      "payload": {
+        "old_value": "完全失去知觉（第11章'照缺'全开代价）"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "state_change:shen_guanlan:左手状态:12"
+      ],
+      "updated_at": "2026-05-01T22:52:07"
+    },
+    {
+      "id": "mem-character_state-a184adc36e3f8152",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "右手状态",
+      "value": "右手最外侧三根手指经脉末端出现极淡灰败色泽，留有若有若无的迟钝感",
+      "payload": {
+        "old_value": "正常"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "state_change:shen_guanlan:右手状态:12"
+      ],
+      "updated_at": "2026-05-01T22:52:07"
     }
   ],
   "story_facts": [],
@@ -440,6 +508,24 @@
         "memory_facts:world_rule:11"
       ],
       "updated_at": "2026-05-01T14:06:55"
+    },
+    {
+      "id": "mem-world_rule-0d65a2a538f76458",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈观澜",
+      "field": "world_rule_revealed",
+      "value": "修正《沉渊诀》缺陷的过程伴随'缺债'代价——每次使用'照缺'修正经脉缺陷，身体某处经脉末端会出现灰败色泽并伴随麻木或迟钝",
+      "payload": {
+        "scope": "global",
+        "rule_text": "修正《沉渊诀》缺陷的过程伴随'缺债'代价——每次使用'照缺'修正经脉缺陷，身体某处经脉末端会出现灰败色泽并伴随麻木或迟钝"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "memory_facts:world_rule:12"
+      ],
+      "updated_at": "2026-05-01T22:52:07"
     }
   ],
   "timeline": [
@@ -522,6 +608,26 @@
         "memory_facts:open_loop:3"
       ],
       "updated_at": "2026-05-01T12:45:58"
+    },
+    {
+      "id": "mem-open_loop-ff904574c5c38ba2",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "监视者",
+      "field": "status",
+      "value": "监视者",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 12,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 12,
+      "evidence": [
+        "memory_facts:open_loop:12"
+      ],
+      "updated_at": "2026-05-01T22:52:07"
     }
   ],
   "reader_promises": [],
@@ -547,7 +653,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-01T14:06:55",
-    "total_items": 30
+    "last_updated": "2026-05-01T22:52:07",
+    "total_items": 36
   }
 }

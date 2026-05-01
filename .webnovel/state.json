@@ -32,9 +32,9 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 11,
-    "total_words": 15787,
-    "last_updated": "2026-05-01 14:06:55",
+    "current_chapter": 12,
+    "total_words": 17745,
+    "last_updated": "2026-05-01 22:52:07",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -83,7 +83,8 @@
       "6": "chapter_committed",
       "9": "chapter_committed",
       "10": "chapter_committed",
-      "11": "chapter_committed"
+      "11": "chapter_committed",
+      "12": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -165,7 +166,11 @@
       "power": {
         "realm": "启息境巅峰（修为松动）"
       },
-      "power_stability": "修为松动"
+      "power_stability": "修为松动",
+      "修为境界": "启息境第一层",
+      "沉渊诀缺陷已修正数": "12",
+      "左手状态": "依旧毫无知觉，垂在身侧像一截枯木",
+      "右手状态": "右手最外侧三根手指经脉末端出现极淡灰败色泽，留有若有若无的迟钝感"
     },
     "mystic_bell": {
       "status": "破碎"
@@ -175,6 +180,9 @@
     },
     "jiang_zhaoxue": {
       "appearance": "正式登场"
+    },
+    "沈观澜": {
+      "realm": null
     }
   },
   "_migrated_to_sqlite": true

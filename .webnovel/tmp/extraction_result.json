@@ -1,45 +1,89 @@
 {
   "accepted_events": [
     {
-      "event_id": "ch0011_e001",
-      "chapter": 11,
-      "event_type": "power_breakthrough",
-      "subject": "shen_hao",
-      "payload": {
-        "new_realm": "启息境四层",
-        "description": "沈浩在沈观澜指点下当众突破"
-      }
-    },
-    {
-      "event_id": "ch0011_e002",
-      "chapter": 11,
-      "event_type": "character_state_changed",
-      "subject": "jiang_zhaoxue",
-      "payload": {
-        "field": "appearance",
-        "new": "正式登场",
-        "description": "北原边城少女，怀抱残剑，观礼外客。"
-      }
-    },
-    {
-      "event_id": "ch0011_e003",
-      "chapter": 11,
+      "event_id": "ch0012_e001",
+      "chapter": 12,
       "event_type": "world_rule_revealed",
-      "subject": "world",
+      "subject": "沈观澜",
       "payload": {
-        "rule_content": "看到真相（照缺）需要付出沉重代价，如肢体失去知觉。",
-        "rule_category": "能力代价"
+        "rule": "修正《沉渊诀》缺陷的过程伴随'缺债'代价——每次使用'照缺'修正经脉缺陷，身体某处经脉末端会出现灰败色泽并伴随麻木或迟钝",
+        "details": "修正第8至第12处缺陷时，右手最外侧三根手指经脉末端出现极淡灰败色泽，三指酥麻后退为若有若无的迟钝感，代价比第11章左手失知觉轻得多"
+      }
+    },
+    {
+      "event_id": "ch0012_e002",
+      "chapter": 12,
+      "event_type": "character_state_changed",
+      "subject": "沈观澜",
+      "payload": {
+        "change": "修正《沉渊诀》第8至第12处缺陷",
+        "total_defects_found": 137,
+        "total_defects_corrected": 12,
+        "details": "逐一冲刷丹田下方三寸窍穴扭曲、丹田左侧支脉分叉口回旋、经脉交汇三岔口扭曲等五处暗礁，每处伴随剧痛和冷汗"
+      }
+    },
+    {
+      "event_id": "ch0012_e003",
+      "chapter": 12,
+      "event_type": "power_breakthrough",
+      "subject": "沈观澜",
+      "payload": {
+        "from_level": "无修为",
+        "to_level": "启息境第一层",
+        "trigger": "修正《沉渊诀》第十二处缺陷后，丹田爆发精纯热流冲刷经脉壁",
+        "details": "热流比之前玄息更精纯凝练，冲刷干净经脉壁上的锈迹和裂痕"
+      }
+    },
+    {
+      "event_id": "ch0012_e004",
+      "chapter": 12,
+      "event_type": "open_loop_created",
+      "subject": "监视者",
+      "payload": {
+        "loop": "监视者在沈观澜突破期间出现在门外，透过门缝注视，是否察觉突破异象未知",
+        "instigator": "沈崇岳",
+        "details": "沈观澜听到门外带压迫感的呼吸声，监视者随后消失，留下悬念"
+      }
+    },
+    {
+      "event_id": "ch0012_e005",
+      "chapter": 12,
+      "event_type": "character_state_changed",
+      "subject": "沈观澜",
+      "payload": {
+        "change": "右手三指出现轻微缺债症状",
+        "body_part": "右手最外侧三根手指",
+        "symptom": "经脉末端出现极淡灰败色泽，酥麻感消退后留有若有若无的迟钝",
+        "severity": "轻微"
       }
     }
   ],
   "state_deltas": [
     {
       "entity_id": "shen_guanlan",
-      "field": "status",
-      "old": "暂无名气",
-      "new": "崭露头角/小有名气"
+      "field": "修为境界",
+      "old": "无修为（废脉杂役）",
+      "new": "启息境第一层"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "沉渊诀缺陷已修正数",
+      "old": "7",
+      "new": "12"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "左手状态",
+      "old": "完全失去知觉（第11章'照缺'全开代价）",
+      "new": "依旧毫无知觉，垂在身侧像一截枯木"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "右手状态",
+      "old": "正常",
+      "new": "右手最外侧三根手指经脉末端出现极淡灰败色泽，留有若有若无的迟钝感"
     }
   ],
   "entity_deltas": [],
-  "summary_text": "沈观澜在演武场通过‘照缺’指点沈浩当众突破，引起全族震动。随后在沈崇岳施压下，不仅顶住威压，更当众揭穿沈崇岳修炼《沉渊诀》进阶篇的致命缺陷与旧疾。姜照雪适时出手干预，制衡了沈崇岳。沈观澜虽然名声大噪，但也因此左手失去知觉，付出了沉重的认知代价。"
+  "summary_text": "沈观澜深夜在后山杂役房中独自修炼，借助'照缺'视界逐一修正《沉渊诀》第8至第12处缺陷。修正过程伴随剧痛和'缺债'代价，右手三指出现轻微灰败色泽和酥麻。第十二处缺陷冲垮的瞬间，丹田爆发精纯热流，沈观澜正式突破至启息境第一层。修炼期间有监视者在门外驻足并通过门缝窥视，但最终离开，疑为沈崇岳派来监视的耳目。全卷共137处缺陷，已修正12处，距离完整修炼仍有漫长前路。"
 }

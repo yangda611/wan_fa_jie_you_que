@@ -1,0 +1,59 @@
+[
+  {
+    "event_id": "ch0012_e001",
+    "chapter": 12,
+    "event_type": "world_rule_revealed",
+    "subject": "沈观澜",
+    "payload": {
+      "rule": "修正《沉渊诀》缺陷的过程伴随'缺债'代价——每次使用'照缺'修正经脉缺陷，身体某处经脉末端会出现灰败色泽并伴随麻木或迟钝",
+      "details": "修正第8至第12处缺陷时，右手最外侧三根手指经脉末端出现极淡灰败色泽，三指酥麻后退为若有若无的迟钝感，代价比第11章左手失知觉轻得多"
+    }
+  },
+  {
+    "event_id": "ch0012_e002",
+    "chapter": 12,
+    "event_type": "character_state_changed",
+    "subject": "沈观澜",
+    "payload": {
+      "change": "修正《沉渊诀》第8至第12处缺陷",
+      "total_defects_found": 137,
+      "total_defects_corrected": 12,
+      "details": "逐一冲刷丹田下方三寸窍穴扭曲、丹田左侧支脉分叉口回旋、经脉交汇三岔口扭曲等五处暗礁，每处伴随剧痛和冷汗"
+    }
+  },
+  {
+    "event_id": "ch0012_e003",
+    "chapter": 12,
+    "event_type": "power_breakthrough",
+    "subject": "沈观澜",
+    "payload": {
+      "from_level": "无修为",
+      "to_level": "启息境第一层",
+      "trigger": "修正《沉渊诀》第十二处缺陷后，丹田爆发精纯热流冲刷经脉壁",
+      "details": "热流比之前玄息更精纯凝练，冲刷干净经脉壁上的锈迹和裂痕"
+    }
+  },
+  {
+    "event_id": "ch0012_e004",
+    "chapter": 12,
+    "event_type": "open_loop_created",
+    "subject": "监视者",
+    "payload": {
+      "loop": "监视者在沈观澜突破期间出现在门外，透过门缝注视，是否察觉突破异象未知",
+      "instigator": "沈崇岳",
+      "details": "沈观澜听到门外带压迫感的呼吸声，监视者随后消失，留下悬念"
+    }
+  },
+  {
+    "event_id": "ch0012_e005",
+    "chapter": 12,
+    "event_type": "character_state_changed",
+    "subject": "沈观澜",
+    "payload": {
+      "change": "右手三指出现轻微缺债症状",
+      "body_part": "右手最外侧三根手指",
+      "symptom": "经脉末端出现极淡灰败色泽，酥麻感消退后留有若有若无的迟钝",
+      "severity": "轻微"
+    }
+  }
+]

@@ -9,18 +9,53 @@
       "is_new": false
     },
     {
-      "entity_id": "jiang_zhaoxue",
-      "mention": "姜照雪",
+      "entity_id": "shen_chongyue",
+      "mention": "沈崇岳",
       "type": "角色",
+      "confidence": 0.9,
+      "is_new": false
+    },
+    {
+      "entity_id": "chenyuan_jue",
+      "mention": "《沉渊诀》",
+      "type": "物品",
+      "confidence": 1.0,
+      "is_new": false
+    },
+    {
+      "entity_id": "chenyuan_jue_copy",
+      "mention": "残破的《沉渊诀》抄本",
+      "type": "物品",
       "confidence": 1.0,
       "is_new": true
     },
     {
-      "entity_id": "shen_chongyue",
-      "mention": "沈崇岳",
-      "type": "角色",
+      "entity_id": "zhaoque",
+      "mention": "照缺",
+      "type": "物品",
       "confidence": 1.0,
       "is_new": false
+    },
+    {
+      "entity_id": "quezhai",
+      "mention": "缺债",
+      "type": "物品",
+      "confidence": 1.0,
+      "is_new": false
+    },
+    {
+      "entity_id": "hou_shan_za_yi_fang",
+      "mention": "后山杂役房",
+      "type": "地点",
+      "confidence": 1.0,
+      "is_new": true
+    },
+    {
+      "entity_id": "jian_shi_zhe",
+      "mention": "监视者",
+      "type": "角色",
+      "confidence": 0.7,
+      "is_new": true
     }
   ],
   "pending": []
