@@ -1,23 +1,27 @@
 {
-  "chapter_id": 6,
-  "disambiguations": [
+  "status": "resolved",
+  "entities": [
     {
-      "mention": "沈观澜",
       "entity_id": "shen_guanlan",
+      "mention": "沈观澜",
+      "type": "角色",
       "confidence": 1.0,
-      "reason": "主角"
+      "is_new": false
     },
     {
-      "mention": "沈浩",
-      "entity_id": "shen_hao",
+      "entity_id": "jiang_zhaoxue",
+      "mention": "姜照雪",
+      "type": "角色",
       "confidence": 1.0,
-      "reason": "反派跟班"
+      "is_new": true
     },
     {
-      "mention": "沈云霆",
-      "entity_id": "shen_yunting",
-      "confidence": 0.9,
-      "reason": "文中提及的沈家领军人物"
+      "entity_id": "shen_chongyue",
+      "mention": "沈崇岳",
+      "type": "角色",
+      "confidence": 1.0,
+      "is_new": false
     }
-  ]
+  ],
+  "pending": []
 }

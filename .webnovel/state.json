@@ -32,9 +32,9 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 10,
-    "total_words": 14020,
-    "last_updated": "2026-05-01 13:52:05",
+    "current_chapter": 11,
+    "total_words": 15787,
+    "last_updated": "2026-05-01 14:06:55",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -82,7 +82,8 @@
       "5": "chapter_committed",
       "6": "chapter_committed",
       "9": "chapter_committed",
-      "10": "chapter_committed"
+      "10": "chapter_committed",
+      "11": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -156,9 +157,7 @@
       "identity": "后山杂役",
       "talent": "万法皆有缺（感知缺陷）",
       "location": "后山杂役房",
-      "status": {
-        "rank": "杂役奴隶"
-      },
+      "status": "崭露头角/小有名气",
       "ability": {
         "talent": "照缺 (成功用于功法修正)"
       },
@@ -170,6 +169,12 @@
     },
     "mystic_bell": {
       "status": "破碎"
+    },
+    "shen_hao": {
+      "realm": null
+    },
+    "jiang_zhaoxue": {
+      "appearance": "正式登场"
     }
   },
   "_migrated_to_sqlite": true

@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 11,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_011.json",
+    "review": "chapter_011.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "summary": "本章是剧情的重要转折点，通过沈浩的临阵突破和对大长老沈崇岳功法缺陷的精准揭露，有力地展示了主角‘照缺’能力的实战价值与威慑力。姜照雪登场。",
+    "issues": [
+      {
+        "severity": "low",
+        "category": "logic",
+        "location": "第19行",
+        "description": "主角状态描写略显矛盾",
+        "evidence": "‘脸色苍白’与逻辑严密有压迫感",
+        "fix_hint": "可以稍微增加一点主角强忍不适的细节",
+        "blocking": false
+      }
+    ]
+  },
+  "fulfillment_result": {
+    "status": "success",
+    "fulfilled_nodes": [
+      {
+        "node_id": "CPN1",
+        "description": "部分长老对沈观澜态度软化",
+        "status": "fulfilled",
+        "content": "通过指点沈浩和揭露沈崇岳，展现了利用价值，引起长老好奇。"
+      },
+      {
+        "node_id": "CEN",
+        "description": "沈崇岳下令彻查沈观澜",
+        "status": "fulfilled",
+        "content": "沈崇岳因秘密被揭穿而陷入惊恐，下令彻查。"
+      }
+    ],
+    "missed_nodes": [],
+    "deviations": []
+  },
+  "disambiguation_result": {
+    "status": "resolved",
+    "entities": [
+      {
+        "entity_id": "shen_guanlan",
+        "mention": "沈观澜",
+        "type": "角色",
+        "confidence": 1.0,
+        "is_new": false
+      },
+      {
+        "entity_id": "jiang_zhaoxue",
+        "mention": "姜照雪",
+        "type": "角色",
+        "confidence": 1.0,
+        "is_new": true
+      },
+      {
+        "entity_id": "shen_chongyue",
+        "mention": "沈崇岳",
+        "type": "角色",
+        "confidence": 1.0,
+        "is_new": false
+      }
+    ],
+    "pending": []
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0011_e001",
+      "chapter": 11,
+      "event_type": "power_breakthrough",
+      "subject": "shen_hao",
+      "payload": {
+        "new_realm": "启息境四层",
+        "description": "沈浩在沈观澜指点下当众突破"
+      }
+    },
+    {
+      "event_id": "ch0011_e002",
+      "chapter": 11,
+      "event_type": "character_state_changed",
+      "subject": "jiang_zhaoxue",
+      "payload": {
+        "field": "appearance",
+        "new": "正式登场",
+        "description": "北原边城少女，怀抱残剑，观礼外客。"
+      }
+    },
+    {
+      "event_id": "ch0011_e003",
+      "chapter": 11,
+      "event_type": "world_rule_revealed",
+      "subject": "world",
+      "payload": {
+        "rule_content": "看到真相（照缺）需要付出沉重代价，如肢体失去知觉。",
+        "rule_category": "能力代价"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "status",
+      "old": "暂无名气",
+      "new": "崭露头角/小有名气"
+    }
+  ],
+  "entity_deltas": [],
+  "summary_text": "沈观澜在演武场通过‘照缺’指点沈浩当众突破，引起全族震动。随后在沈崇岳施压下，不仅顶住威压，更当众揭穿沈崇岳修炼《沉渊诀》进阶篇的致命缺陷与旧疾。姜照雪适时出手干预，制衡了沈崇岳。沈观澜虽然名声大噪，但也因此左手失去知觉，付出了沉重的认知代价。",
+  "projection_status": {
+    "state": "done",
+    "index": "skipped",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}

@@ -312,6 +312,23 @@
         "state_change:shen_guanlan:power.realm:4"
       ],
       "updated_at": "2026-05-01T12:57:35"
+    },
+    {
+      "id": "mem-character_state-ddfd9c67923a51fa",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "status",
+      "value": "崭露头角/小有名气",
+      "payload": {
+        "old_value": "暂无名气"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "state_change:shen_guanlan:status:11"
+      ],
+      "updated_at": "2026-05-01T14:06:55"
     }
   ],
   "story_facts": [],
@@ -405,6 +422,24 @@
         "memory_facts:world_rule:4"
       ],
       "updated_at": "2026-05-01T12:57:35"
+    },
+    {
+      "id": "mem-world_rule-a28839fc5622311f",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "能力代价",
+      "field": "world_rule_revealed",
+      "value": "看到真相（照缺）需要付出沉重代价，如肢体失去知觉。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "看到真相（照缺）需要付出沉重代价，如肢体失去知觉。"
+      },
+      "status": "active",
+      "source_chapter": 11,
+      "evidence": [
+        "memory_facts:world_rule:11"
+      ],
+      "updated_at": "2026-05-01T14:06:55"
     }
   ],
   "timeline": [
@@ -512,7 +547,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-01T12:57:35",
-    "total_items": 28
+    "last_updated": "2026-05-01T14:06:55",
+    "total_items": 30
   }
 }

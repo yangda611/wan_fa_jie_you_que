@@ -1,30 +1,19 @@
 {
-  "chapter_id": 6,
-  "fulfillment": [
-    {
-      "node_id": "CBN",
-      "status": "fulfilled",
-      "evidence": "沈浩带人堵在杂役房后院。"
-    },
+  "status": "success",
+  "fulfilled_nodes": [
     {
       "node_id": "CPN1",
+      "description": "部分长老对沈观澜态度软化",
       "status": "fulfilled",
-      "evidence": "沈浩殴打沈观澜，嘲讽其为废柴、不配给沈云霆提鞋。"
-    },
-    {
-      "node_id": "CPN2",
-      "status": "fulfilled",
-      "evidence": "沈观澜开启‘照缺’，看穿沈浩《雷光拳》的三处破绽：左肋玄息停滞、步伐重心偏差、心脉枢纽风险。"
-    },
-    {
-      "node_id": "CPN3",
-      "status": "fulfilled",
-      "evidence": "沈观澜默默记住所有破绽，视其为解剖。"
+      "content": "通过指点沈浩和揭露沈崇岳，展现了利用价值，引起长老好奇。"
     },
     {
       "node_id": "CEN",
+      "description": "沈崇岳下令彻查沈观澜",
       "status": "fulfilled",
-      "evidence": "沈观澜爬起后擦去血迹，眼神冷静且充满心悸的冷光。"
+      "content": "沈崇岳因秘密被揭穿而陷入惊恐，下令彻查。"
     }
-  ]
+  ],
+  "missed_nodes": [],
+  "deviations": []
 }

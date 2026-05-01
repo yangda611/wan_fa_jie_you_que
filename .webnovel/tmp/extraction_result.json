@@ -1,21 +1,45 @@
 {
-  "chapter_id": 6,
-  "extractions": [
+  "accepted_events": [
     {
-      "type": "plot_thread_updated",
-      "subject": "冲突-沈浩",
+      "event_id": "ch0011_e001",
+      "chapter": 11,
+      "event_type": "power_breakthrough",
+      "subject": "shen_hao",
       "payload": {
-        "status": "active",
-        "description": "沈浩欺凌沈观澜，结下私仇，且其功法破绽已被沈观澜掌握。"
+        "new_realm": "启息境四层",
+        "description": "沈浩在沈观澜指点下当众突破"
       }
     },
     {
-      "type": "world_rule_revealed",
-      "subject": "雷光拳",
+      "event_id": "ch0011_e002",
+      "chapter": 11,
+      "event_type": "character_state_changed",
+      "subject": "jiang_zhaoxue",
       "payload": {
-        "rule_content": "沈家雷光拳存在系统性缺陷，且修炼者沈浩存在三处致命破绽。",
-        "rule_category": "功法缺陷"
+        "field": "appearance",
+        "new": "正式登场",
+        "description": "北原边城少女，怀抱残剑，观礼外客。"
+      }
+    },
+    {
+      "event_id": "ch0011_e003",
+      "chapter": 11,
+      "event_type": "world_rule_revealed",
+      "subject": "world",
+      "payload": {
+        "rule_content": "看到真相（照缺）需要付出沉重代价，如肢体失去知觉。",
+        "rule_category": "能力代价"
       }
     }
-  ]
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "status",
+      "old": "暂无名气",
+      "new": "崭露头角/小有名气"
+    }
+  ],
+  "entity_deltas": [],
+  "summary_text": "沈观澜在演武场通过‘照缺’指点沈浩当众突破，引起全族震动。随后在沈崇岳施压下，不仅顶住威压，更当众揭穿沈崇岳修炼《沉渊诀》进阶篇的致命缺陷与旧疾。姜照雪适时出手干预，制衡了沈崇岳。沈观澜虽然名声大噪，但也因此左手失去知觉，付出了沉重的认知代价。"
 }

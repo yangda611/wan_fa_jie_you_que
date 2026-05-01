@@ -1,0 +1,33 @@
+[
+  {
+    "event_id": "ch0011_e001",
+    "chapter": 11,
+    "event_type": "power_breakthrough",
+    "subject": "shen_hao",
+    "payload": {
+      "new_realm": "启息境四层",
+      "description": "沈浩在沈观澜指点下当众突破"
+    }
+  },
+  {
+    "event_id": "ch0011_e002",
+    "chapter": 11,
+    "event_type": "character_state_changed",
+    "subject": "jiang_zhaoxue",
+    "payload": {
+      "field": "appearance",
+      "new": "正式登场",
+      "description": "北原边城少女，怀抱残剑，观礼外客。"
+    }
+  },
+  {
+    "event_id": "ch0011_e003",
+    "chapter": 11,
+    "event_type": "world_rule_revealed",
+    "subject": "world",
+    "payload": {
+      "rule_content": "看到真相（照缺）需要付出沉重代价，如肢体失去知觉。",
+      "rule_category": "能力代价"
+    }
+  }
+]
