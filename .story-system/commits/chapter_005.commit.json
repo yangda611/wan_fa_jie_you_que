@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 5,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_005.json",
+    "review": "chapter_005.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "chapter": 2,
+    "chapter_file": "C:/Users/Administrator/Desktop/小说/万法皆有缺/正文/第0002章-杂役房.md",
+    "issues": [
+      {
+        "type": "plot_consistency",
+        "severity": "info",
+        "blocking": false,
+        "description": "沈观澜对照缺天赋的理解进境较快，虽符合大纲，但需注意后续代价的体现。",
+        "evidence": "“照缺，能看见万物之缺，并能以最小的代价将其引爆。”",
+        "suggestion": "在第21章缺债爆发前，可适当增加使用天赋后的疲劳感或轻微不适。"
+      },
+      {
+        "type": "ai_flavor",
+        "severity": "low",
+        "blocking": false,
+        "description": "存在少量总结性描写或略显刻意的修辞。",
+        "evidence": "“这间狭窄、发霉、充满铁锈味的杂物间，此刻在他眼中不再是囚牢，而是一个充满了无数待拆解谜题的实验室。”",
+        "suggestion": "减少此类现代感较强的比喻（如“实验室”），改用更符合东方仙侠背景的表述。"
+      }
+    ],
+    "review_summary": {
+      "total_issues": 2,
+      "blocking_issues": 0,
+      "quality_tier": "A"
+    }
+  },
+  "fulfillment_result": {
+    "chapter_id": 5,
+    "fulfillment": [
+      {
+        "node_id": "CBN",
+        "status": "fulfilled",
+        "evidence": "沈观澜白天拉矿（翻倍至两百担），夜间偷偷修炼。"
+      },
+      {
+        "node_id": "CPN1",
+        "status": "fulfilled",
+        "evidence": "沈富发现沈观澜精神不佳（脸色惨白、眼窝深陷），加倍刁难（两百担）。"
+      },
+      {
+        "node_id": "CPN2",
+        "status": "fulfilled",
+        "evidence": "沈观澜成功修正了‘巨阙’穴附近的‘潜龙回首’缺陷。"
+      },
+      {
+        "node_id": "CPN3",
+        "status": "fulfilled",
+        "evidence": "沈观澜感受到玄息变成‘清流’，充盈感填补经脉。"
+      },
+      {
+        "node_id": "CEN",
+        "status": "fulfilled",
+        "evidence": "沈富站在房门口偷听，感受到皮肤发麻的律动感。"
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "chapter_id": 5,
+    "disambiguations": [
+      {
+        "mention": "沈观澜",
+        "entity_id": "shen_guanlan",
+        "confidence": 1.0,
+        "reason": "主角"
+      },
+      {
+        "mention": "沈富",
+        "entity_id": "shen_fu",
+        "confidence": 1.0,
+        "reason": "管事"
+      }
+    ]
+  },
+  "accepted_events": [],
+  "state_deltas": [],
+  "entity_deltas": [],
+  "summary_text": "",
+  "projection_status": {
+    "state": "done",
+    "index": "skipped",
+    "summary": "skipped",
+    "memory": "skipped",
+    "vector": "skipped"
+  }
+}

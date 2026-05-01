@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "CHAPTER_BRIEF",
+    "generator_version": "phase1",
+    "chapter": 6
+  },
+  "chapter_directive": {
+    "goal": "沈观澜被打并看穿对手功法缺陷",
+    "time_anchor": "暗中修炼后的次日清晨",
+    "chapter_span": "半天",
+    "chapter_end_open_question": "他将如何利用这个破绽反击？"
+  },
+  "must_cover_nodes": [
+    "同门弟子（例如管事或外门弟子）找茬，殴打沈观澜",
+    "沈观澜在被打时开启照缺",
+    "看穿对方所用功法的致命缺陷",
+    "忍辱负重，暗自记下缺陷以备后用"
+  ],
+  "forbidden_zones": [
+    "立刻反杀对手",
+    "暴露自己的实力已经恢复或变强"
+  ]
+}

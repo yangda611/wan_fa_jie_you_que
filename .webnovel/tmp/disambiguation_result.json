@@ -1,23 +1,17 @@
 {
-  "chapter_id": 4,
+  "chapter_id": 5,
   "disambiguations": [
     {
       "mention": "沈观澜",
       "entity_id": "shen_guanlan",
       "confidence": 1.0,
-      "reason": "文中明确提及的主角名。"
+      "reason": "主角"
     },
     {
-      "mention": "《沉渊诀》",
-      "entity_id": "chenyuan_jue_canjuan",
-      "confidence": 0.95,
-      "reason": "本文核心物品，抄本残卷。"
-    },
-    {
-      "mention": "后山杂役房",
-      "entity_id": "wan_juan_keng",
-      "confidence": 0.8,
-      "reason": "本章主要场景，虽然后山杂役房和万卷坑可能不同，但文中提及从万卷坑带回。"
+      "mention": "沈富",
+      "entity_id": "shen_fu",
+      "confidence": 1.0,
+      "reason": "管事"
     }
   ]
 }

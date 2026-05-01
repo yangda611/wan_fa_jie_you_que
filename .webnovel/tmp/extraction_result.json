@@ -1,57 +1,23 @@
 {
-  "entities_appeared": [
+  "chapter_id": 5,
+  "extractions": [
     {
-      "id": "shen_guanlan",
-      "type": "角色",
-      "mentions": ["沈观澜"],
-      "confidence": 1.0
-    },
-    {
-      "id": "chenyuan_jue_canjuan",
-      "type": "物品",
-      "mentions": ["《沉渊诀》", "抄本"],
-      "confidence": 1.0
-    }
-  ],
-  "entities_new": [],
-  "state_deltas": [
-    {
-      "entity_id": "shen_guanlan",
-      "field": "ability.talent",
-      "old": "照缺 (确认能视死物及功法之缺)",
-      "new": "照缺 (成功用于功法修正)"
-    },
-    {
-      "entity_id": "shen_guanlan",
-      "field": "power.realm",
-      "old": "启息境巅峰（被判定为废脉）",
-      "new": "启息境巅峰（修为松动）"
-    }
-  ],
-  "entity_deltas": [],
-  "accepted_events": [
-    {
-      "event_id": "ch0004_e001",
-      "chapter": 4,
-      "event_type": "character_state_changed",
+      "type": "character_state_changed",
       "subject": "shen_guanlan",
       "payload": {
-        "field": "power_stability",
-        "new": "修为松动",
-        "old": "停滞"
+        "field": "power.realm",
+        "new": "修为增长（玄息凝练如清流）",
+        "old": "修为松动"
       }
     },
     {
-      "event_id": "ch0004_e002",
-      "chapter": 4,
-      "event_type": "world_rule_revealed",
-      "subject": "universal",
+      "type": "character_state_changed",
+      "subject": "shen_guanlan",
       "payload": {
-        "rule_content": "补全大道缺陷会被原本规则排斥，产生‘缺债’（经脉微痛）。",
-        "rule_category": "因果代价"
+        "field": "status.health",
+        "new": "极度疲劳（精神透支）",
+        "old": "疲劳"
       }
     }
-  ],
-  "summary_text": "---\nchapter: 0004\ntime: \"深夜\"\nlocation: \"后山杂役房\"\ncharacters: [\"沈观澜\"]\nstate_changes: [\"沈观澜: 修正功法成功\", \"沈观澜: 启息境修为松动\"]\nhook_type: \"成长钩\"\nhook_strength: \"high\"\n---\n## 剧情摘要\n沈观澜在深夜借着月光，运用“照缺”天赋对捡回的《沉渊诀》残卷进行了首次修正。他识破了天突穴处的冗余路径缺陷，并大胆尝试以隐脉替代。修正后的功法运转速度提升五成，且玄息更凝练，使得沈观澜原本停滞的修为开始松动。虽然伴随着轻微的“缺债”隐痛，但沈观澜以此为契机，真正开始了逆天改命的修炼之路。\n## 伏笔\n- [埋设] 修补缺陷带来的“经脉微痛”明确了“缺债”概念，预示后续可能有更大的因果反噬。\n- [埋设] 抄本上还有130多处缺陷，暗示了沈家功法的系统性崩坏或蓄意阉割。\n## 承接点\n修为松动后的沈观澜，将如何应对接下来的杂役压榨和家族内部的暗流？",
-  "scenes_chunked": 1
+  ]
 }

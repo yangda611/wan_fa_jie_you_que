@@ -1,7 +1,7 @@
 {
-  "chapter": 4,
-  "start_chapter": 4,
-  "end_chapter": 4,
+  "chapter": 5,
+  "start_chapter": 5,
+  "end_chapter": 5,
   "overall_score": 92.0,
   "dimension_scores": {
     "continuity": 100.0,
@@ -20,12 +20,12 @@
     "low": 1
   },
   "critical_issues": [],
-  "report_file": "审查报告/第0004章审查报告.md",
+  "report_file": "审查报告/第0005章审查报告.md",
   "notes": "issues=2 | blocking=0 | categories=other",
   "issues_count": 2,
   "blocking_count": 0,
   "categories": [
     "other"
   ],
-  "timestamp": "2026-05-01T12:53:23"
+  "timestamp": "2026-05-01T13:03:55"
 }
