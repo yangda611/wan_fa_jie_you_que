@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 6,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_006.json",
+    "review": "chapter_006.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "chapter": 2,
+    "chapter_file": "C:/Users/Administrator/Desktop/小说/万法皆有缺/正文/第0002章-杂役房.md",
+    "issues": [
+      {
+        "type": "plot_consistency",
+        "severity": "info",
+        "blocking": false,
+        "description": "沈观澜对照缺天赋的理解进境较快，虽符合大纲，但需注意后续代价的体现。",
+        "evidence": "“照缺，能看见万物之缺，并能以最小的代价将其引爆。”",
+        "suggestion": "在第21章缺债爆发前，可适当增加使用天赋后的疲劳感或轻微不适。"
+      },
+      {
+        "type": "ai_flavor",
+        "severity": "low",
+        "blocking": false,
+        "description": "存在少量总结性描写或略显刻意的修辞。",
+        "evidence": "“这间狭窄、发霉、充满铁锈味的杂物间，此刻在他眼中不再是囚牢，而是一个充满了无数待拆解谜题的实验室。”",
+        "suggestion": "减少此类现代感较强的比喻（如“实验室”），改用更符合东方仙侠背景的表述。"
+      }
+    ],
+    "review_summary": {
+      "total_issues": 2,
+      "blocking_issues": 0,
+      "quality_tier": "A"
+    }
+  },
+  "fulfillment_result": {
+    "chapter_id": 6,
+    "fulfillment": [
+      {
+        "node_id": "CBN",
+        "status": "fulfilled",
+        "evidence": "沈浩带人堵在杂役房后院。"
+      },
+      {
+        "node_id": "CPN1",
+        "status": "fulfilled",
+        "evidence": "沈浩殴打沈观澜，嘲讽其为废柴、不配给沈云霆提鞋。"
+      },
+      {
+        "node_id": "CPN2",
+        "status": "fulfilled",
+        "evidence": "沈观澜开启‘照缺’，看穿沈浩《雷光拳》的三处破绽：左肋玄息停滞、步伐重心偏差、心脉枢纽风险。"
+      },
+      {
+        "node_id": "CPN3",
+        "status": "fulfilled",
+        "evidence": "沈观澜默默记住所有破绽，视其为解剖。"
+      },
+      {
+        "node_id": "CEN",
+        "status": "fulfilled",
+        "evidence": "沈观澜爬起后擦去血迹，眼神冷静且充满心悸的冷光。"
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "chapter_id": 6,
+    "disambiguations": [
+      {
+        "mention": "沈观澜",
+        "entity_id": "shen_guanlan",
+        "confidence": 1.0,
+        "reason": "主角"
+      },
+      {
+        "mention": "沈浩",
+        "entity_id": "shen_hao",
+        "confidence": 1.0,
+        "reason": "反派跟班"
+      },
+      {
+        "mention": "沈云霆",
+        "entity_id": "shen_yunting",
+        "confidence": 0.9,
+        "reason": "文中提及的沈家领军人物"
+      }
+    ]
+  },
+  "accepted_events": [],
+  "state_deltas": [],
+  "entity_deltas": [],
+  "summary_text": "",
+  "projection_status": {
+    "state": "done",
+    "index": "skipped",
+    "summary": "skipped",
+    "memory": "skipped",
+    "vector": "skipped"
+  }
+}

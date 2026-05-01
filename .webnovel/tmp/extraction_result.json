@@ -1,22 +1,20 @@
 {
-  "chapter_id": 5,
+  "chapter_id": 6,
   "extractions": [
     {
-      "type": "character_state_changed",
-      "subject": "shen_guanlan",
+      "type": "plot_thread_updated",
+      "subject": "冲突-沈浩",
       "payload": {
-        "field": "power.realm",
-        "new": "修为增长（玄息凝练如清流）",
-        "old": "修为松动"
+        "status": "active",
+        "description": "沈浩欺凌沈观澜，结下私仇，且其功法破绽已被沈观澜掌握。"
       }
     },
     {
-      "type": "character_state_changed",
-      "subject": "shen_guanlan",
+      "type": "world_rule_revealed",
+      "subject": "雷光拳",
       "payload": {
-        "field": "status.health",
-        "new": "极度疲劳（精神透支）",
-        "old": "疲劳"
+        "rule_content": "沈家雷光拳存在系统性缺陷，且修炼者沈浩存在三处致命破绽。",
+        "rule_category": "功法缺陷"
       }
     }
   ]

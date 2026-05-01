@@ -1,5 +1,5 @@
 {
-  "chapter_id": 5,
+  "chapter_id": 6,
   "disambiguations": [
     {
       "mention": "沈观澜",
@@ -8,10 +8,16 @@
       "reason": "主角"
     },
     {
-      "mention": "沈富",
-      "entity_id": "shen_fu",
+      "mention": "沈浩",
+      "entity_id": "shen_hao",
       "confidence": 1.0,
-      "reason": "管事"
+      "reason": "反派跟班"
+    },
+    {
+      "mention": "沈云霆",
+      "entity_id": "shen_yunting",
+      "confidence": 0.9,
+      "reason": "文中提及的沈家领军人物"
     }
   ]
 }

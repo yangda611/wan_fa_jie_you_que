@@ -1,30 +1,30 @@
 {
-  "chapter_id": 5,
+  "chapter_id": 6,
   "fulfillment": [
     {
       "node_id": "CBN",
       "status": "fulfilled",
-      "evidence": "沈观澜白天拉矿（翻倍至两百担），夜间偷偷修炼。"
+      "evidence": "沈浩带人堵在杂役房后院。"
     },
     {
       "node_id": "CPN1",
       "status": "fulfilled",
-      "evidence": "沈富发现沈观澜精神不佳（脸色惨白、眼窝深陷），加倍刁难（两百担）。"
+      "evidence": "沈浩殴打沈观澜，嘲讽其为废柴、不配给沈云霆提鞋。"
     },
     {
       "node_id": "CPN2",
       "status": "fulfilled",
-      "evidence": "沈观澜成功修正了‘巨阙’穴附近的‘潜龙回首’缺陷。"
+      "evidence": "沈观澜开启‘照缺’，看穿沈浩《雷光拳》的三处破绽：左肋玄息停滞、步伐重心偏差、心脉枢纽风险。"
     },
     {
       "node_id": "CPN3",
       "status": "fulfilled",
-      "evidence": "沈观澜感受到玄息变成‘清流’，充盈感填补经脉。"
+      "evidence": "沈观澜默默记住所有破绽，视其为解剖。"
     },
     {
       "node_id": "CEN",
       "status": "fulfilled",
-      "evidence": "沈富站在房门口偷听，感受到皮肤发麻的律动感。"
+      "evidence": "沈观澜爬起后擦去血迹，眼神冷静且充满心悸的冷光。"
     }
   ]
 }
