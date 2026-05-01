@@ -103,6 +103,111 @@
         "entity_new:mystic_bell:1"
       ],
       "updated_at": "2026-05-01T12:14:39"
+    },
+    {
+      "id": "mem-character_state-324526b5e967a782",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "后山杂役房",
+      "payload": {
+        "old_value": "沈家广场"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:2"
+      ],
+      "updated_at": "2026-05-01T12:27:27"
+    },
+    {
+      "id": "mem-character_state-5b02dd7d69921bbe",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "status.rank",
+      "value": "杂役奴隶",
+      "payload": {
+        "old_value": "三房少爷/天才"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "state_change:shen_guanlan:status.rank:2"
+      ],
+      "updated_at": "2026-05-01T12:27:27"
+    },
+    {
+      "id": "mem-character_state-06a3189eb6113de7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.talent",
+      "value": "照缺 (确认能视死物及功法之缺)",
+      "payload": {
+        "old_value": "觉醒初期"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "state_change:shen_guanlan:ability.talent:2"
+      ],
+      "updated_at": "2026-05-01T12:27:27"
+    },
+    {
+      "id": "mem-character_state-9892fa3e63b9e1b8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_fu",
+      "field": "first_seen",
+      "value": "沈富",
+      "payload": {
+        "tier": "杂鱼",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "entity_new:shen_fu:2"
+      ],
+      "updated_at": "2026-05-01T12:27:28"
+    },
+    {
+      "id": "mem-character_state-8df6a7121e4ea458",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "back_mountain_handyman_house",
+      "field": "first_seen",
+      "value": "后山杂役房",
+      "payload": {
+        "tier": "普通",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "entity_new:back_mountain_handyman_house:2"
+      ],
+      "updated_at": "2026-05-01T12:27:28"
+    },
+    {
+      "id": "mem-character_state-f830c4a01c5deec3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuan_jue",
+      "field": "first_seen",
+      "value": "《沉渊诀》",
+      "payload": {
+        "tier": "基础",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "entity_new:chenyuan_jue:2"
+      ],
+      "updated_at": "2026-05-01T12:27:28"
     }
   ],
   "story_facts": [],
@@ -124,6 +229,42 @@
         "memory_facts:world_rule:1"
       ],
       "updated_at": "2026-05-01T12:14:39"
+    },
+    {
+      "id": "mem-world_rule-54800c4b18af968a",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "能力规则",
+      "field": "world_rule_revealed",
+      "value": "天赋‘照缺’能看见万物结构上的致命缺陷，并能以最小代价引爆。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "天赋‘照缺’能看见万物结构上的致命缺陷，并能以最小代价引爆。"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "memory_facts:world_rule:2"
+      ],
+      "updated_at": "2026-05-01T12:27:28"
+    },
+    {
+      "id": "mem-world_rule-079c7a7696838f41",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "功法缺陷",
+      "field": "world_rule_revealed",
+      "value": "《沉渊诀》行气路线在第三、第七处窍穴存在隐秘绕路（功法之缺）。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "《沉渊诀》行气路线在第三、第七处窍穴存在隐秘绕路（功法之缺）。"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "memory_facts:world_rule:2"
+      ],
+      "updated_at": "2026-05-01T12:27:28"
     }
   ],
   "timeline": [],
@@ -147,13 +288,33 @@
         "memory_facts:open_loop:1"
       ],
       "updated_at": "2026-05-01T12:14:39"
+    },
+    {
+      "id": "mem-open_loop-386184e40e1cca69",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈富要求沈观澜明天开始去北山矿坑搬矿石（每天一百担），构成了新的生存挑战。",
+      "field": "status",
+      "value": "沈富要求沈观澜明天开始去北山矿坑搬矿石（每天一百担），构成了新的生存挑战。",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 2,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 2,
+      "evidence": [
+        "memory_facts:open_loop:2"
+      ],
+      "updated_at": "2026-05-01T12:27:28"
     }
   ],
   "reader_promises": [],
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-01T12:14:39",
-    "total_items": 8
+    "last_updated": "2026-05-01T12:27:28",
+    "total_items": 17
   }
 }

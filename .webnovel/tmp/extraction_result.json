@@ -1,96 +1,150 @@
 {
   "entities_appeared": [
-    {"id": "shen_guanlan", "type": "角色", "mentions": ["沈观澜"], "confidence": 1.0},
-    {"id": "shen_kaiyang", "type": "角色", "mentions": ["沈开阳"], "confidence": 0.95},
-    {"id": "shen_chongyue", "type": "角色", "mentions": ["沈崇岳"], "confidence": 0.95},
-    {"id": "shen_yunting", "type": "角色", "mentions": ["沈云霆"], "confidence": 0.95},
-    {"id": "shen_family", "type": "组织", "mentions": ["沈家"], "confidence": 1.0},
-    {"id": "mystic_bell", "type": "物品", "mentions": ["玄钟"], "confidence": 0.9}
+    {
+      "id": "shen_guanlan",
+      "type": "角色",
+      "mentions": ["沈观澜"],
+      "confidence": 1.0
+    },
+    {
+      "id": "shen_fu",
+      "type": "角色",
+      "mentions": ["沈富"],
+      "confidence": 0.95
+    }
   ],
   "entities_new": [
-    {"suggested_id": "shen_guanlan", "name": "沈观澜", "type": "角色", "tier": "主要"},
-    {"suggested_id": "shen_kaiyang", "name": "沈开阳", "type": "角色", "tier": "次要"},
-    {"suggested_id": "shen_chongyue", "name": "沈崇岳", "type": "角色", "tier": "次要"},
-    {"suggested_id": "shen_yunting", "name": "沈云霆", "type": "角色", "tier": "次要"},
-    {"suggested_id": "shen_family", "name": "沈家", "type": "组织", "tier": "主要"},
-    {"suggested_id": "mystic_bell", "name": "玄钟", "type": "物品", "tier": "关键道具"}
+    {
+      "suggested_id": "shen_fu",
+      "name": "沈富",
+      "type": "角色",
+      "tier": "杂鱼"
+    },
+    {
+      "suggested_id": "back_mountain_handyman_house",
+      "name": "后山杂役房",
+      "type": "地点",
+      "tier": "普通"
+    },
+    {
+      "suggested_id": "chenyuan_jue",
+      "name": "《沉渊诀》",
+      "type": "物品",
+      "tier": "基础"
+    }
   ],
   "state_deltas": [
-    {"entity_id": "shen_guanlan", "field": "realm", "old": "启息境巅峰", "new": "启息境巅峰（被判定为废脉）"},
-    {"entity_id": "shen_guanlan", "field": "identity", "old": "三房受瞩目后辈", "new": "后山杂役"},
-    {"entity_id": "shen_guanlan", "field": "talent", "old": "未知", "new": "万法皆有缺（感知缺陷）"},
-    {"entity_id": "mystic_bell", "field": "status", "old": "完好（实质有缺）", "new": "破碎"}
+    {
+      "entity_id": "shen_guanlan",
+      "field": "location.current",
+      "old": "沈家广场",
+      "new": "后山杂役房"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "status.rank",
+      "old": "三房少爷/天才",
+      "new": "杂役奴隶"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "ability.talent",
+      "old": "觉醒初期",
+      "new": "照缺 (确认能视死物及功法之缺)"
+    }
   ],
   "entity_deltas": [
     {
-      "entity_id": "shen_guanlan",
+      "entity_id": "shen_fu",
       "action": "upsert",
       "entity_type": "角色",
-      "tier": "主要",
+      "tier": "杂鱼",
       "payload": {
-        "name": "沈观澜",
-        "is_protagonist": true,
-        "description": "沈家三房后辈，天赋觉醒后能看透世间万物缺陷。"
+        "name": "沈富",
+        "identity": "杂役房管事",
+        "traits": ["势利", "虚浮"],
+        "weakness": "丹田处因劣质丹药留下的黑气破绽"
       }
     },
     {
-      "entity_id": "mystic_bell",
+      "entity_id": "back_mountain_handyman_house",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "普通",
+      "payload": {
+        "name": "后山杂役房",
+        "description": "沈家排泄废物的“粪坑”，狭促阴暗。"
+      }
+    },
+    {
+      "entity_id": "chenyuan_jue",
       "action": "upsert",
       "entity_type": "物品",
-      "tier": "关键道具",
+      "tier": "基础",
       "payload": {
-        "name": "玄钟",
-        "description": "沈家传承千年的测试资质重器，实则带有胎里缺。"
+        "name": "《沉渊诀》",
+        "category": "功法",
+        "origin": "沈家基础功法",
+        "features": ["存在行气绕路缺陷"]
       }
     }
   ],
   "accepted_events": [
     {
-      "event_id": "ch0001_e001",
-      "chapter": 1,
+      "event_id": "ch0002_e001",
+      "chapter": 2,
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "rule_content": "天赋‘照缺’能看见万物结构上的致命缺陷，并能以最小代价引爆。",
+        "rule_category": "能力规则"
+      }
+    },
+    {
+      "event_id": "ch0002_e002",
+      "chapter": 2,
       "event_type": "character_state_changed",
       "subject": "shen_guanlan",
       "payload": {
-        "field": "identity",
-        "old": "天才后辈",
-        "new": "杂役/废脉"
+        "field": "location",
+        "new": "后山杂役房",
+        "old": "测试广场"
       }
     },
     {
-      "event_id": "ch0001_e002",
-      "chapter": 1,
-      "event_type": "world_rule_revealed",
-      "subject": "world",
+      "event_id": "ch0002_e003",
+      "chapter": 2,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
       "payload": {
-        "rule_content": "万法皆有缺：世间万物皆有其内在缺陷，觉醒者可感知并利用这些缺陷。",
-        "rule_category": "天赋/世界观核心"
+        "field": "social_status",
+        "new": "最下贱的奴隶",
+        "old": "三房天才"
       }
     },
     {
-      "event_id": "ch0001_e003",
-      "chapter": 1,
+      "event_id": "ch0002_e004",
+      "chapter": 2,
+      "event_type": "world_rule_revealed",
+      "subject": "chenyuan_jue",
+      "payload": {
+        "rule_content": "《沉渊诀》行气路线在第三、第七处窍穴存在隐秘绕路（功法之缺）。",
+        "rule_category": "功法缺陷"
+      }
+    },
+    {
+      "event_id": "ch0002_e005",
+      "chapter": 2,
       "event_type": "open_loop_created",
       "subject": "shen_guanlan",
       "payload": {
-        "content": "沈观澜发现玄钟早有陈旧裂痕（胎里缺），却因实力弱小选择隐忍。",
-        "loop_type": "真相悬念",
-        "unanswered_question": "谁掩盖了玄钟的缺陷？沈观澜何时会揭穿真相？"
-      }
-    },
-    {
-      "event_id": "ch0001_e004",
-      "chapter": 1,
-      "event_type": "character_state_changed",
-      "subject": "shen_guanlan",
-      "payload": {
-        "field": "talent",
-        "old": "未知",
-        "new": "觉醒‘万法皆有缺’"
+        "content": "沈富要求沈观澜明天开始去北山矿坑搬矿石（每天一百担），构成了新的生存挑战。",
+        "loop_type": "危机/生存悬念"
       }
     }
   ],
-  "summary_text": "---\nchapter: 0001\ntime: \"青阳纪三千零二十一年，春初\"\nlocation: \"沈家测试广场、后山杂役房\"\ncharacters: [\"沈观澜\", \"沈开阳\", \"沈崇岳\", \"沈云霆\"]\nstate_changes: [\"沈观澜: 天才后辈→废脉杂役\", \"沈观澜: 觉醒感知缺陷天赋\"]\nhook_type: \"挫折/觉醒钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n沈家三房天才沈观澜在玄钟大试中，因触发玄钟深处隐藏的“胎里缺”导致钟声仅一响且钟身碎裂。面对二房沈云霆的诬陷与家族长老沈崇岳的冷漠放弃，沈观澜被判定为“废脉”并逐出三房，贬入后山杂役房。在逆境中，沈观澜的双眼觉醒了名为“万法皆有缺”的神奇天赋，能够直视世间万物的本源缺陷，自此踏上一条看破虚妄的修炼之路。\n## 伏笔\n- [埋设] 玄钟数十年前就存在的“胎里缺”，暗示家族高层或传承中隐藏的秘密。\n- [埋设] 沈观澜发现自己掌心经脉深处的瘀点也是一种“缺”，预示其后续修炼方式的转变。\n## 承接点\n沈观澜在杂役房闭关探索觉醒的天赋，即将面对杂役房的艰苦生活与接踵而至的麻烦。",
-  "scenes_chunked": 3,
-  "timing_ms": {"extraction": 1200, "total": 2500},
-  "bottlenecks_top3": ["实体关联分析"]
+  "summary_text": "---\nchapter: 0002\ntime: \"傍晚至深夜\"\nlocation: \"后山杂役房\"\ncharacters: [\"沈观澜\", \"沈富\"]\nstate_changes: [\"沈观澜: 贬为奴隶\", \"沈观澜: 天赋‘照缺’觉醒确认\"]\nhook_type: \"成长钩\"\nhook_strength: \"medium\"\n---\n## 剧情摘要\n沈观澜被放逐至后山杂役房，在一间不足五平米的杂物间内，他通过刚觉醒的天赋“照缺”洞察了万物结构中的致命缺陷（如矿镐、破碗）。管事沈富前来羞辱并下达每天搬运一百担矿石的重任。沈观澜不仅识破了沈富因滥用丹药留下的修为破绽，更在《沉渊诀》中发现了导致其经脉淤堵的隐秘功法缺陷。他在黑暗中以碎瓷片推演修正行气图，立誓绝地求生。\n## 伏笔\n- [埋设] 沈富丹田处的黑气破绽，暗示沈观澜未来可能以此实现越级反制。\n- [埋设] 《沉渊诀》的绕路缺陷揭示了沈家修行体系的隐患。\n## 承接点\n沈观澜能否在修正功法的同时，完成明天北山矿坑的高强度体力压榨？",
+  "scenes_chunked": 2,
+  "timing_ms": {"extraction": 800, "total": 1500},
+  "bottlenecks_top3": []
 }

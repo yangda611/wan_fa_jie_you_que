@@ -1,0 +1,54 @@
+[
+  {
+    "event_id": "ch0002_e001",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "天赋‘照缺’能看见万物结构上的致命缺陷，并能以最小代价引爆。",
+      "rule_category": "能力规则"
+    }
+  },
+  {
+    "event_id": "ch0002_e002",
+    "chapter": 2,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "location",
+      "new": "后山杂役房",
+      "old": "测试广场"
+    }
+  },
+  {
+    "event_id": "ch0002_e003",
+    "chapter": 2,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "social_status",
+      "new": "最下贱的奴隶",
+      "old": "三房天才"
+    }
+  },
+  {
+    "event_id": "ch0002_e004",
+    "chapter": 2,
+    "event_type": "world_rule_revealed",
+    "subject": "chenyuan_jue",
+    "payload": {
+      "rule_content": "《沉渊诀》行气路线在第三、第七处窍穴存在隐秘绕路（功法之缺）。",
+      "rule_category": "功法缺陷"
+    }
+  },
+  {
+    "event_id": "ch0002_e005",
+    "chapter": 2,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈富要求沈观澜明天开始去北山矿坑搬矿石（每天一百担），构成了新的生存挑战。",
+      "loop_type": "危机/生存悬念"
+    }
+  }
+]

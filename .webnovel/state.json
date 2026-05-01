@@ -32,9 +32,9 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 1,
-    "total_words": 2247,
-    "last_updated": "2026-05-01 12:14:12",
+    "current_chapter": 2,
+    "total_words": 4042,
+    "last_updated": "2026-05-01 12:27:27",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -75,7 +75,8 @@
       }
     ],
     "chapter_status": {
-      "1": "chapter_committed"
+      "1": "chapter_committed",
+      "2": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -112,7 +113,13 @@
     "active_threads": [],
     "foreshadowing": []
   },
-  "review_checkpoints": [],
+  "review_checkpoints": [
+    {
+      "chapters": "2-2",
+      "report": "审查报告/第0002章-审查报告.md",
+      "reviewed_at": "2026-05-01 12:24:44"
+    }
+  ],
   "chapter_meta": {},
   "strand_tracker": {
     "last_quest_chapter": 0,
@@ -126,7 +133,15 @@
     "shen_guanlan": {
       "realm": "启息境巅峰（被判定为废脉）",
       "identity": "后山杂役",
-      "talent": "万法皆有缺（感知缺陷）"
+      "talent": "万法皆有缺（感知缺陷）",
+      "location": "后山杂役房",
+      "status": {
+        "rank": "杂役奴隶"
+      },
+      "ability": {
+        "talent": "照缺 (确认能视死物及功法之缺)"
+      },
+      "social_status": "最下贱的奴隶"
     },
     "mystic_bell": {
       "status": "破碎"

@@ -1,31 +1,20 @@
 {
-  "status": "success",
-  "fulfilled_nodes": [
+  "chapter_id": 2,
+  "fulfillment": [
     {
       "node_id": "CBN",
-      "description": "沈家测试广场背景交代与玄钟大试开始",
       "status": "fulfilled",
-      "content": "青阳纪三千零二十一年春，沈家测试广场举行玄钟大试，沈观澜作为三房后辈备受瞩目。"
+      "evidence": "沈观澜确认觉醒天赋“照缺”，能看见万物结构上的致命缺陷（如矿镐节点、破碗细纹）。"
     },
     {
-      "node_id": "CPN3",
-      "description": "沈观澜受试玄钟碎裂与家族放逐",
+      "node_id": "CPN2",
       "status": "fulfilled",
-      "content": "沈观澜一击震碎玄钟，被沈云霆诬陷并被长老会判定为废脉，贬入后山杂役房。"
+      "evidence": "沈观澜被丢进后山杂役房，遭遇管事沈富的羞辱，被要求去北山矿坑搬矿石。"
     },
     {
       "node_id": "CEN",
-      "description": "沈观澜觉醒看透缺陷的天赋",
       "status": "fulfilled",
-      "content": "沈观澜在杂役房陷入黑暗时，双眼觉醒‘万法皆有缺’天赋，能看破世界结构与缺陷。"
+      "evidence": "沈观澜通过“照缺”发现功法《沉渊诀》的隐秘缺陷，开始尝试修正行气路线。"
     }
-  ],
-  "missing_nodes": [],
-  "unplanned_nodes": [
-    {
-      "description": "发现玄钟陈旧裂痕（胎里缺）",
-      "impact": "为家族高层腐败或隐秘埋下伏笔"
-    }
-  ],
-  "deviations": []
+  ]
 }

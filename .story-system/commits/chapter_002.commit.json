@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 2,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_002.json",
+    "review": "chapter_002.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "chapter": 2,
+    "chapter_file": "C:/Users/Administrator/Desktop/小说/万法皆有缺/正文/第0002章-杂役房.md",
+    "issues": [
+      {
+        "type": "plot_consistency",
+        "severity": "info",
+        "blocking": false,
+        "description": "沈观澜对照缺天赋的理解进境较快，虽符合大纲，但需注意后续代价的体现。",
+        "evidence": "“照缺，能看见万物之缺，并能以最小的代价将其引爆。”",
+        "suggestion": "在第21章缺债爆发前，可适当增加使用天赋后的疲劳感或轻微不适。"
+      },
+      {
+        "type": "ai_flavor",
+        "severity": "low",
+        "blocking": false,
+        "description": "存在少量总结性描写或略显刻意的修辞。",
+        "evidence": "“这间狭窄、发霉、充满铁锈味的杂物间，此刻在他眼中不再是囚牢，而是一个充满了无数待拆解谜题的实验室。”",
+        "suggestion": "减少此类现代感较强的比喻（如“实验室”），改用更符合东方仙侠背景的表述。"
+      }
+    ],
+    "review_summary": {
+      "total_issues": 2,
+      "blocking_issues": 0,
+      "quality_tier": "A"
+    }
+  },
+  "fulfillment_result": {
+    "chapter_id": 2,
+    "fulfillment": [
+      {
+        "node_id": "CBN",
+        "status": "fulfilled",
+        "evidence": "沈观澜确认觉醒天赋“照缺”，能看见万物结构上的致命缺陷（如矿镐节点、破碗细纹）。"
+      },
+      {
+        "node_id": "CPN2",
+        "status": "fulfilled",
+        "evidence": "沈观澜被丢进后山杂役房，遭遇管事沈富的羞辱，被要求去北山矿坑搬矿石。"
+      },
+      {
+        "node_id": "CEN",
+        "status": "fulfilled",
+        "evidence": "沈观澜通过“照缺”发现功法《沉渊诀》的隐秘缺陷，开始尝试修正行气路线。"
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "chapter_id": 2,
+    "disambiguations": [
+      {
+        "mention": "沈观澜",
+        "entity_id": "shen_guanlan",
+        "confidence": 1.0,
+        "reason": "文中明确提及的主角名。"
+      },
+      {
+        "mention": "沈富",
+        "entity_id": "shen_fu",
+        "confidence": 0.95,
+        "reason": "杂役房管事，新角色。"
+      },
+      {
+        "mention": "沈家",
+        "entity_id": "shen_family",
+        "confidence": 0.9,
+        "reason": "文中背景提及的庞大家族。"
+      },
+      {
+        "mention": "后山杂役房",
+        "entity_id": "back_mountain_handyman_house",
+        "confidence": 0.9,
+        "reason": "本章主要场景。"
+      },
+      {
+        "mention": "《沉渊诀》",
+        "entity_id": "chenyuan_jue",
+        "confidence": 0.9,
+        "reason": "沈家基础功法。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0002_e001",
+      "chapter": 2,
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "rule_content": "天赋‘照缺’能看见万物结构上的致命缺陷，并能以最小代价引爆。",
+        "rule_category": "能力规则"
+      }
+    },
+    {
+      "event_id": "ch0002_e002",
+      "chapter": 2,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "field": "location",
+        "new": "后山杂役房",
+        "old": "测试广场"
+      }
+    },
+    {
+      "event_id": "ch0002_e003",
+      "chapter": 2,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "field": "social_status",
+        "new": "最下贱的奴隶",
+        "old": "三房天才"
+      }
+    },
+    {
+      "event_id": "ch0002_e004",
+      "chapter": 2,
+      "event_type": "world_rule_revealed",
+      "subject": "chenyuan_jue",
+      "payload": {
+        "rule_content": "《沉渊诀》行气路线在第三、第七处窍穴存在隐秘绕路（功法之缺）。",
+        "rule_category": "功法缺陷"
+      }
+    },
+    {
+      "event_id": "ch0002_e005",
+      "chapter": 2,
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "payload": {
+        "content": "沈富要求沈观澜明天开始去北山矿坑搬矿石（每天一百担），构成了新的生存挑战。",
+        "loop_type": "危机/生存悬念"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "location.current",
+      "old": "沈家广场",
+      "new": "后山杂役房"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "status.rank",
+      "old": "三房少爷/天才",
+      "new": "杂役奴隶"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "ability.talent",
+      "old": "觉醒初期",
+      "new": "照缺 (确认能视死物及功法之缺)"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_fu",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "杂鱼",
+      "payload": {
+        "name": "沈富",
+        "identity": "杂役房管事",
+        "traits": [
+          "势利",
+          "虚浮"
+        ],
+        "weakness": "丹田处因劣质丹药留下的黑气破绽"
+      }
+    },
+    {
+      "entity_id": "back_mountain_handyman_house",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "普通",
+      "payload": {
+        "name": "后山杂役房",
+        "description": "沈家排泄废物的“粪坑”，狭促阴暗。"
+      }
+    },
+    {
+      "entity_id": "chenyuan_jue",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "基础",
+      "payload": {
+        "name": "《沉渊诀》",
+        "category": "功法",
+        "origin": "沈家基础功法",
+        "features": [
+          "存在行气绕路缺陷"
+        ]
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0002\ntime: \"傍晚至深夜\"\nlocation: \"后山杂役房\"\ncharacters: [\"沈观澜\", \"沈富\"]\nstate_changes: [\"沈观澜: 贬为奴隶\", \"沈观澜: 天赋‘照缺’觉醒确认\"]\nhook_type: \"成长钩\"\nhook_strength: \"medium\"\n---\n## 剧情摘要\n沈观澜被放逐至后山杂役房，在一间不足五平米的杂物间内，他通过刚觉醒的天赋“照缺”洞察了万物结构中的致命缺陷（如矿镐、破碗）。管事沈富前来羞辱并下达每天搬运一百担矿石的重任。沈观澜不仅识破了沈富因滥用丹药留下的修为破绽，更在《沉渊诀》中发现了导致其经脉淤堵的隐秘功法缺陷。他在黑暗中以碎瓷片推演修正行气图，立誓绝地求生。\n## 伏笔\n- [埋设] 沈富丹田处的黑气破绽，暗示沈观澜未来可能以此实现越级反制。\n- [埋设] 《沉渊诀》的绕路缺陷揭示了沈家修行体系的隐患。\n## 承接点\n沈观澜能否在修正功法的同时，完成明天北山矿坑的高强度体力压榨？",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}

@@ -1,47 +1,35 @@
 {
-  "status": "resolved",
-  "entities": [
+  "chapter_id": 2,
+  "disambiguations": [
     {
       "mention": "沈观澜",
       "entity_id": "shen_guanlan",
-      "type": "角色",
       "confidence": 1.0,
-      "is_new": true
+      "reason": "文中明确提及的主角名。"
     },
     {
-      "mention": "沈开阳",
-      "entity_id": "shen_kaiyang",
-      "type": "角色",
+      "mention": "沈富",
+      "entity_id": "shen_fu",
       "confidence": 0.95,
-      "is_new": true
-    },
-    {
-      "mention": "沈崇岳",
-      "entity_id": "shen_chongyue",
-      "type": "角色",
-      "confidence": 0.95,
-      "is_new": true
-    },
-    {
-      "mention": "沈云霆",
-      "entity_id": "shen_yunting",
-      "type": "角色",
-      "confidence": 0.95,
-      "is_new": true
+      "reason": "杂役房管事，新角色。"
     },
     {
       "mention": "沈家",
       "entity_id": "shen_family",
-      "type": "组织",
-      "confidence": 1.0,
-      "is_new": true
+      "confidence": 0.9,
+      "reason": "文中背景提及的庞大家族。"
     },
     {
-      "mention": "玄钟",
-      "entity_id": "mystic_bell",
-      "type": "物品",
+      "mention": "后山杂役房",
+      "entity_id": "back_mountain_handyman_house",
       "confidence": 0.9,
-      "is_new": true
+      "reason": "本章主要场景。"
+    },
+    {
+      "mention": "《沉渊诀》",
+      "entity_id": "chenyuan_jue",
+      "confidence": 0.9,
+      "reason": "沈家基础功法。"
     }
   ]
 }
