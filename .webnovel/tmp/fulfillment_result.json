@@ -1,38 +1,44 @@
 {
-  "chapter": 15,
-  "outline_coverage": {
-    "CBN": {
-      "node": "沈观澜登上小比擂台，对手是沈峰",
-      "status": "covered",
-      "evidence": "沈观澜持丙三十七号铜牌登上青石擂台，对手沈峰已站在对面"
+  "chapter": 16,
+  "outline_chapter": 16,
+  "fulfilled_nodes": [
+    {
+      "node_id": "CBN",
+      "type": "chapter_beginning_node",
+      "outline": "沈观澜面对半决赛对手沈逸",
+      "evidence": "Line 19: 执事弟子念到'沈逸'这个名字; Line 27-28: 擂台上，沈逸已经站在那里了; Line 33: '你就是沈观澜。'",
+      "confidence": 0.95
     },
-    "CPN1": {
-      "node": "沈峰出手，实力远超沈观澜",
-      "status": "covered",
-      "evidence": "沈峰启息境四层连续出拳，拳风能影响沈观澜身体，连续十拳将沈观澜逼至擂台边角"
+    {
+      "node_id": "CPN1",
+      "type": "chapter_point_node",
+      "outline": "沈逸攻势更猛，沈观澜难以招架",
+      "evidence": "Line 47-61: 沈逸的拳法精准瓦解沈观澜节奏; Line 63-65: 第四拳打在胸口，后背撞石柱; Line 81-87: 被打得满擂台跑，右臂麻到失去知觉，左臂毫无知觉",
+      "confidence": 0.95
     },
-    "CPN2": {
-      "node": "沈观澜用照缺看到沈峰功法的致命破绽",
-      "status": "covered",
-      "evidence": "照缺开启后看到沈峰拳法第三转在右肘内侧曲池穴处有半息停顿，气路拐了一个不必要的弯"
+    {
+      "node_id": "CPN2",
+      "type": "chapter_point_node",
+      "outline": "沈观澜照缺锁定沈逸功法核心破绽",
+      "evidence": "Line 103-126: 照缺开启扫描沈逸气路十二处窍穴，第十一处窍穴发现微裂纹; Line 129: 沈逸的右腰侧有一处窍穴边缘的微裂纹",
+      "confidence": 0.95
     },
-    "CPN3": {
-      "node": "沈观澜抓住破绽，一击制胜",
-      "status": "covered",
-      "evidence": "沈观澜等沈峰第十拳惯性前倾时，精准一拳打在右肘内侧曲池穴，截断第三转气路，沈峰右臂僵住无法续接"
+    {
+      "node_id": "CPN3",
+      "type": "chapter_point_node",
+      "outline": "沈观澜抓住转瞬即逝的破绽反败为胜",
+      "evidence": "Line 148-149: 他的拳落在沈逸的右腰侧; Line 151: 玄息从拳面透进去，精准撞在微裂纹上; Line 165-167: 借沈逸拳劲余波拽其失去平衡",
+      "confidence": 0.95
     },
-    "CEN": {
-      "node": "全场震惊，沈崇岳站起身",
-      "status": "covered",
-      "evidence": "看台上无人说话，长老茶杯停在嘴边。沈崇岳从太师椅上站起，目光追随沈观澜离去背影"
+    {
+      "node_id": "CEN",
+      "type": "chapter_ending_node",
+      "outline": "族人开始议论——'废脉'可能不是真的废",
+      "evidence": "Line 192-199: '废脉'这个词在看台上飘来飘去，但说它的人越来越多，听它的人越来越安静; Line 201-202: 也许不是",
+      "confidence": 0.95
     }
-  },
-  "prohibitions_check": {
-    "沈观澜不能靠蛮力获胜": {
-      "status": "not_violated",
-      "evidence": "以启息境一层之力精准打击气路节点曲池穴，靠的是照缺看穿破绽的精度而非蛮力"
-    }
-  },
-  "uncovered_nodes": [],
-  "fulfillment_score": 100
+  ],
+  "missed_nodes": [],
+  "fulfillment_score": 100,
+  "notes": "所有必须覆盖节点均完整覆盖。沈逸被击败的方式（旧伤微裂纹被玄息震荡扩大导致气路紊乱）比大纲的'一击制胜'更精细，符合'不能让沈观澜轻松获胜'的禁区要求。"
 }

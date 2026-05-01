@@ -511,12 +511,12 @@
       "payload": {
         "old_value": "三根手指迟钝感仍在"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 14,
       "evidence": [
         "state_change:shen_guanlan:right_hand.finger_numbness:14"
       ],
-      "updated_at": "2026-05-02T03:02:13"
+      "updated_at": "2026-05-02T03:35:02"
     },
     {
       "id": "mem-character_state-c20e507ce572a9b4",
@@ -616,12 +616,12 @@
       "payload": {
         "old_value": "连续高强度使用后停用，代价累积中"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 15,
       "evidence": [
         "state_change:shen_guanlan:ability.照缺使用状态:15"
       ],
-      "updated_at": "2026-05-02T03:20:26"
+      "updated_at": "2026-05-02T03:35:02"
     },
     {
       "id": "mem-character_state-ae693671f80483e7",
@@ -633,12 +633,12 @@
       "payload": {
         "old_value": "尚未参赛"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 15,
       "evidence": [
         "state_change:shen_guanlan:小比战绩:15"
       ],
-      "updated_at": "2026-05-02T03:20:26"
+      "updated_at": "2026-05-02T03:35:02"
     },
     {
       "id": "mem-character_state-7bced0d7e10da26c",
@@ -667,12 +667,12 @@
       "payload": {
         "old_value": "崭露头角/小有名气"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 15,
       "evidence": [
         "state_change:shen_guanlan:status:15"
       ],
-      "updated_at": "2026-05-02T03:20:26"
+      "updated_at": "2026-05-02T03:35:02"
     },
     {
       "id": "mem-character_state-e8f21dddd1ae9de9",
@@ -727,6 +727,109 @@
         "entity_new:gaogezi_huiyi:15"
       ],
       "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-character_state-e37aae629c3ac9e7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand.finger_numbness",
+      "value": "右手三根手指迟钝扩展到整只右手，攥拳需额外一息，格挡手臂几乎失去知觉",
+      "payload": {
+        "old_value": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand.finger_numbness:16"
+      ],
+      "updated_at": "2026-05-02T03:35:40"
+    },
+    {
+      "id": "mem-character_state-ec4721a155e26e18",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "小比第二轮再次开启扫描沈逸十二处窍穴，代价显著加重（鼻血+视野发灰+右手迟钝加重）",
+      "payload": {
+        "old_value": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:16"
+      ],
+      "updated_at": "2026-05-02T03:35:40"
+    },
+    {
+      "id": "mem-character_state-ec47fe91a8d7094d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "小比战绩",
+      "value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）",
+      "payload": {
+        "old_value": "小比第一轮胜（击败沈峰）"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "state_change:shen_guanlan:小比战绩:16"
+      ],
+      "updated_at": "2026-05-02T03:35:40"
+    },
+    {
+      "id": "mem-character_state-5296f228e8e7d84d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "status",
+      "value": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注",
+      "payload": {
+        "old_value": "小比一战成名——看台震动，族中高层沈崇岳开始关注"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "state_change:shen_guanlan:status:16"
+      ],
+      "updated_at": "2026-05-02T03:35:40"
+    },
+    {
+      "id": "mem-character_state-636b119124044b8c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "social_status",
+      "value": "仍为杂役身份，但族人态度从嘲讽转为警惕和不确定",
+      "payload": {
+        "old_value": "最下贱的奴隶"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "state_change:shen_guanlan:social_status:16"
+      ],
+      "updated_at": "2026-05-02T03:35:40"
+    },
+    {
+      "id": "mem-character_state-eb11dcde367a4f6e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_yi",
+      "field": "first_seen",
+      "value": "沈逸",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "entity_new:shen_yi:16"
+      ],
+      "updated_at": "2026-05-02T03:35:40"
     }
   ],
   "story_facts": [],
@@ -1112,6 +1215,46 @@
         "memory_facts:open_loop:15"
       ],
       "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-open_loop-29369ad42256a2b5",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜连续两轮以弱胜强，'废脉'定论受到动摇。族中议论从嘲讽转向不确定，沈崇岳持续关注。半决赛对手未知。",
+      "field": "status",
+      "value": "沈观澜连续两轮以弱胜强，'废脉'定论受到动摇。族中议论从嘲讽转向不确定，沈崇岳持续关注。半决赛对手未知。",
+      "payload": {
+        "urgency": "medium",
+        "planted_chapter": 16,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "memory_facts:open_loop:16"
+      ],
+      "updated_at": "2026-05-02T03:35:40"
+    },
+    {
+      "id": "mem-open_loop-7c653d1ee3425d29",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "照缺代价持续加重：视野发灰从边缘往中间蔓延，鼻血流出，右手整只迟钝。'身体里的债务还没还清'暗示缺债机制在小比期间持续累积。",
+      "field": "status",
+      "value": "照缺代价持续加重：视野发灰从边缘往中间蔓延，鼻血流出，右手整只迟钝。'身体里的债务还没还清'暗示缺债机制在小比期间持续累积。",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 16,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 16,
+      "evidence": [
+        "memory_facts:open_loop:16"
+      ],
+      "updated_at": "2026-05-02T03:35:40"
     }
   ],
   "reader_promises": [
@@ -1174,7 +1317,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T03:20:26",
-    "total_items": 65
+    "last_updated": "2026-05-02T03:35:40",
+    "total_items": 73
   }
 }

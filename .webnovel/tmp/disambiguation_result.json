@@ -1,56 +1,51 @@
 {
-  "chapter": 15,
-  "disambiguations": [
+  "chapter": 16,
+  "disambiguation_results": [
     {
-      "mention": "沈观澜",
-      "resolved_to": "shen_guanlan",
-      "confidence": 1.0,
-      "method": "alias_match",
-      "note": "主角，已有实体"
+      "entity_id": "shen_guanlan",
+      "canonical_name": "沈观澜",
+      "aliases_found": ["沈观澜"],
+      "mentions": 42,
+      "confidence": 0.99,
+      "status": "auto_resolved"
     },
     {
-      "mention": "沈峰",
-      "resolved_to": "shen_feng",
+      "entity_id": "shen_yi",
+      "canonical_name": "沈逸",
+      "aliases_found": ["沈逸"],
+      "mentions": 24,
       "confidence": 0.95,
-      "method": "new_entity_with_context_merge",
-      "note": "新角色，但与第14章提取的'高个子（灰衣参赛者）'为同一人：灰衣、启息境四层、第三转半拍停顿破绽完全吻合。合并为shen_feng"
+      "status": "new_entity",
+      "note": "首次出场，本章建立全部属性：启息境五层、沈峰同门师兄、连击拳法、右腰旧伤"
     },
     {
-      "mention": "高个子灰衣参赛者（ch14提取）",
-      "resolved_to": "shen_feng",
+      "entity_id": "shen_feng",
+      "canonical_name": "沈峰",
+      "aliases_found": ["沈峰"],
+      "mentions": 5,
       "confidence": 0.95,
-      "method": "cross_chapter_identity_merge",
-      "note": "第14章观察时提取的'高个子灰衣参赛者'破绽描述（第三窍穴裂纹+第三转半拍停顿）与第15章沈峰完全一致，确认为同一人"
+      "status": "auto_resolved",
+      "note": "本章未出场，仅被提及（沈逸的师弟）"
     },
     {
-      "mention": "沈崇岳",
-      "resolved_to": "shen_chongyue",
+      "entity_id": "shen_chongyue",
+      "canonical_name": "沈崇岳",
+      "aliases_found": ["沈崇岳"],
+      "mentions": 4,
       "confidence": 0.95,
-      "method": "new_entity",
-      "note": "新角色，族中高层，坐在看台最高处太师椅上，对沈观澜的胜利表现出审视兴趣"
-    },
-    {
-      "mention": "三房长老",
-      "resolved_to": "unnamed_sanfang_elder",
-      "confidence": 0.8,
-      "method": "unnamed_npc",
-      "note": "坐在沈崇岳旁边的三房长老，低声问话，未给出姓名，暂不建实体"
-    },
-    {
-      "mention": "执事弟子",
-      "resolved_to": "unnamed_zhishi_disciple",
-      "confidence": 0.8,
-      "method": "unnamed_npc",
-      "note": "主持比试的执事弟子，功能性角色，暂不建实体"
-    },
-    {
-      "mention": "沈清源",
-      "resolved_to": "shen_qingyuan",
-      "confidence": 1.0,
-      "method": "existing_entity_no_direct_mention",
-      "note": "本章未直接出场，但沈观澜的参赛资格来源于其附荐名额"
+      "status": "auto_resolved",
+      "note": "看台最高处观战，说了'两场了'"
     }
   ],
-  "ambiguous_mentions": [],
-  "all_resolved": true
+  "warnings": [
+    {
+      "entity": "shen_yi",
+      "message": "新实体'沈逸'首次登场，需创建entity记录。建议ID: shen_yi，tier: 装饰"
+    },
+    {
+      "entity": "三房长老",
+      "message": "'旁边的三房长老'（Line 192）未具名，可能是已知实体或新实体。state.json中shen_chongyue标记为'三房长老沈崇岳'，此处的'三房长老'是另一个人（坐在沈崇岳旁边），无法确定具体身份。"
+    }
+  ],
+  "pending_review": []
 }

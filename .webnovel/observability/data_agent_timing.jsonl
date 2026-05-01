@@ -40,3 +40,16 @@
 {"timestamp": "2026-05-02T03:17:03.172866", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 照缺"}
 {"timestamp": "2026-05-02T03:17:18.617089", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈峰"}
 {"timestamp": "2026-05-02T03:17:19.014992", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: shen_feng"}
+{"timestamp": "2026-05-02T03:23:33.221763", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T03:26:33.515004", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T03:26:40.031042", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈逸"}
+{"timestamp": "2026-05-02T03:26:40.522903", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-02T03:26:50.015325", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T03:32:20.147684", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T03:32:20.649721", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T03:32:25.729738", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T03:32:36.386208", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈逸"}
+{"timestamp": "2026-05-02T03:32:36.882183", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T03:32:37.426070", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T03:32:43.750424", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T03:35:12.370854", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}

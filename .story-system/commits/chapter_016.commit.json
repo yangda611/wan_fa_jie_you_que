@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 16,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_016.json",
+    "review": "chapter_016.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "issues": [
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第11行、第95行、第137行、第195行",
+        "description": "章节内存在多处'展示后紧跟总结句'的模式：先用身体反应/动作展示信息，紧接着一句概括性叙述将信息再说一遍。Line 11 '照缺的代价在叠加'（前文已有后脑闷疼+手指迟钝+鼻腔温热三重展示）；Line 95 '一息。在沈逸面前，一息就是生死'（孤立短句+解释性扩写）；Line 137 '一个持续的紊乱，比一个瞬间的停顿更有用'（战术结论总结）；Line 195 '不是尊敬，是困惑。困惑比尊敬更安全，但也更危险'（模糊格言式判断）。四处分布于章节不同段落，形成可预测的节奏模式。",
+        "evidence": "原文Line 9-11: '他试着攥拳，指节弯曲到一半就卡住了……鼻腔深处有一丝温热，他咽了回去。\n\n照缺的代价在叠加。' — 前三句已充分展示代价叠加，总结句冗余。原文Line 195: '不是尊敬，是困惑。困惑比尊敬更安全，但也更危险。' — '安全'与'危险'并列未展开，为格言而格言。",
+        "fix_hint": "删除或改写Line 11的总结句，让物理描写自行传达；Line 95可融入动作节奏而非独立成段；Line 137可删除，让读者自行从上文推导结论；Line 195可改为具体的行为暗示而非抽象格言。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "continuity",
+        "location": "第163-164行（本章） vs 第15章第123行",
+        "description": "沈逸被击中后的反应描写与沈峰被击中后的反应几乎完全一致：'低头看了看自己的右腰，又抬头看了看沈观澜'。沈峰在第15章是'低头看了看自己的右肘，又抬头看了看沈观澜'。连续两章的对手使用相同的'看伤口→看主角'反应模板，削弱了两个角色的个体性，也削弱了第二场战斗的独特感。",
+        "evidence": "本章Line 163-164: '沈逸低头看了看自己的右腰，又抬头看了看沈观澜。' 第15章Line 123: '他低头看了看自己的右肘，又抬头看了看沈观澜。' 结构完全一致，仅替换受伤部位。",
+        "fix_hint": "为沈逸设计不同的反应方式。例如：沈逸可能直接攥拳试探紊乱程度，或闭目调息检查气路，或直接开口追问——这比重复'低头看→抬头看'更能体现他与沈峰的性格差异。",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "timeline",
+        "location": "第93行",
+        "description": "文中称'他已经连续两天高强度使用'照缺，但第15章仅记录了小比第一轮中的首次实战使用。'连续两天'暗示小比前一天（春初第18日）也有高强度使用，但此前章节未明确展示这一天的照缺使用场景。结合state.json中的'小比备战进度: 已掌握多数参赛者功法缺陷'，可推断赛前有观察使用，但属于隐含信息而非已建立事实。",
+        "evidence": "本章Line 93: '他已经连续两天高强度使用'。第15章摘要: '春初·第19日'，首次实战开启照缺。state.json: '小比备战进度: 已掌握多数参赛者功法缺陷'——暗示赛前使用但未有章节直接描写。",
+        "fix_hint": "可在前文（第13或14章）补充一段赛前用照缺观察对手的场景，使'连续两天'有明确文本支撑；或改为'连续高强度使用'去掉'两天'的具体数字。",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "setting",
+        "location": "沈逸（全章）",
+        "description": "沈逸作为本章核心对手，以'沈峰的同门师兄'身份首次登场（启息境五层），但state.json中无其实体记录（entity查询返回NOT_FOUND）。其境界、战斗风格、旧伤等关键属性均在本章首次建立，无法与已有数据交叉验证。",
+        "evidence": "entity查询 '沈逸' 返回: {\"status\": \"error\", \"error\": {\"code\": \"NOT_FOUND\", \"message\": \"未找到实体: 沈逸\"}}。本章为其首次出场，所有属性为新建。",
+        "fix_hint": "建议在state.json中为沈逸创建实体记录，记录其境界（启息境五层）、师承关系（沈峰同门师兄）、战斗风格（连击拳法/计算型）、旧伤（右腰侧窍穴微裂纹）等信息，以便后续章节一致性校验。",
+        "blocking": false
+      }
+    ],
+    "summary": "4个问题：0个阻断，0个高优，2个中等，2个低等"
+  },
+  "fulfillment_result": {
+    "chapter": 16,
+    "outline_chapter": 16,
+    "fulfilled_nodes": [
+      {
+        "node_id": "CBN",
+        "type": "chapter_beginning_node",
+        "outline": "沈观澜面对半决赛对手沈逸",
+        "evidence": "Line 19: 执事弟子念到'沈逸'这个名字; Line 27-28: 擂台上，沈逸已经站在那里了; Line 33: '你就是沈观澜。'",
+        "confidence": 0.95
+      },
+      {
+        "node_id": "CPN1",
+        "type": "chapter_point_node",
+        "outline": "沈逸攻势更猛，沈观澜难以招架",
+        "evidence": "Line 47-61: 沈逸的拳法精准瓦解沈观澜节奏; Line 63-65: 第四拳打在胸口，后背撞石柱; Line 81-87: 被打得满擂台跑，右臂麻到失去知觉，左臂毫无知觉",
+        "confidence": 0.95
+      },
+      {
+        "node_id": "CPN2",
+        "type": "chapter_point_node",
+        "outline": "沈观澜照缺锁定沈逸功法核心破绽",
+        "evidence": "Line 103-126: 照缺开启扫描沈逸气路十二处窍穴，第十一处窍穴发现微裂纹; Line 129: 沈逸的右腰侧有一处窍穴边缘的微裂纹",
+        "confidence": 0.95
+      },
+      {
+        "node_id": "CPN3",
+        "type": "chapter_point_node",
+        "outline": "沈观澜抓住转瞬即逝的破绽反败为胜",
+        "evidence": "Line 148-149: 他的拳落在沈逸的右腰侧; Line 151: 玄息从拳面透进去，精准撞在微裂纹上; Line 165-167: 借沈逸拳劲余波拽其失去平衡",
+        "confidence": 0.95
+      },
+      {
+        "node_id": "CEN",
+        "type": "chapter_ending_node",
+        "outline": "族人开始议论——'废脉'可能不是真的废",
+        "evidence": "Line 192-199: '废脉'这个词在看台上飘来飘去，但说它的人越来越多，听它的人越来越安静; Line 201-202: 也许不是",
+        "confidence": 0.95
+      }
+    ],
+    "missed_nodes": [],
+    "fulfillment_score": 100,
+    "notes": "所有必须覆盖节点均完整覆盖。沈逸被击败的方式（旧伤微裂纹被玄息震荡扩大导致气路紊乱）比大纲的'一击制胜'更精细，符合'不能让沈观澜轻松获胜'的禁区要求。"
+  },
+  "disambiguation_result": {
+    "chapter": 16,
+    "disambiguation_results": [
+      {
+        "entity_id": "shen_guanlan",
+        "canonical_name": "沈观澜",
+        "aliases_found": [
+          "沈观澜"
+        ],
+        "mentions": 42,
+        "confidence": 0.99,
+        "status": "auto_resolved"
+      },
+      {
+        "entity_id": "shen_yi",
+        "canonical_name": "沈逸",
+        "aliases_found": [
+          "沈逸"
+        ],
+        "mentions": 24,
+        "confidence": 0.95,
+        "status": "new_entity",
+        "note": "首次出场，本章建立全部属性：启息境五层、沈峰同门师兄、连击拳法、右腰旧伤"
+      },
+      {
+        "entity_id": "shen_feng",
+        "canonical_name": "沈峰",
+        "aliases_found": [
+          "沈峰"
+        ],
+        "mentions": 5,
+        "confidence": 0.95,
+        "status": "auto_resolved",
+        "note": "本章未出场，仅被提及（沈逸的师弟）"
+      },
+      {
+        "entity_id": "shen_chongyue",
+        "canonical_name": "沈崇岳",
+        "aliases_found": [
+          "沈崇岳"
+        ],
+        "mentions": 4,
+        "confidence": 0.95,
+        "status": "auto_resolved",
+        "note": "看台最高处观战，说了'两场了'"
+      }
+    ],
+    "warnings": [
+      {
+        "entity": "shen_yi",
+        "message": "新实体'沈逸'首次登场，需创建entity记录。建议ID: shen_yi，tier: 装饰"
+      },
+      {
+        "entity": "三房长老",
+        "message": "'旁边的三房长老'（Line 192）未具名，可能是已知实体或新实体。state.json中shen_chongyue标记为'三房长老沈崇岳'，此处的'三房长老'是另一个人（坐在沈崇岳旁边），无法确定具体身份。"
+      }
+    ],
+    "pending_review": []
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0016_e001",
+      "chapter": 16,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.95,
+      "payload": {
+        "field": "right_hand.finger_numbness",
+        "old": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍",
+        "new": "右手三根手指迟钝扩展到整只右手，攥拳需额外一息，格挡手臂几乎失去知觉"
+      }
+    },
+    {
+      "event_id": "ch0016_e002",
+      "chapter": 16,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.95,
+      "payload": {
+        "field": "ability.照缺使用状态",
+        "old": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）",
+        "new": "小比第二轮再次开启扫描沈逸十二处窍穴，代价显著加重（鼻血流出+视野发灰从边缘蔓延+右手迟钝加重）"
+      }
+    },
+    {
+      "event_id": "ch0016_e003",
+      "chapter": 16,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.95,
+      "payload": {
+        "field": "小比战绩",
+        "old": "小比第一轮胜（击败沈峰）",
+        "new": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）"
+      }
+    },
+    {
+      "event_id": "ch0016_e004",
+      "chapter": 16,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.9,
+      "payload": {
+        "field": "status",
+        "old": "小比一战成名——看台震动，族中高层沈崇岳开始关注",
+        "new": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注并说出'两场了'"
+      }
+    },
+    {
+      "event_id": "ch0016_e005",
+      "chapter": 16,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.85,
+      "payload": {
+        "field": "social_status",
+        "old": "最下贱的奴隶",
+        "new": "仍为杂役身份，但族人对其态度从嘲讽转为警惕和不确定"
+      }
+    },
+    {
+      "event_id": "ch0016_e006",
+      "chapter": 16,
+      "event_type": "power_breakthrough",
+      "subject": "shen_guanlan",
+      "confidence": 0.6,
+      "payload": {
+        "field": "ability.照缺实战运用",
+        "old": "首次实战运用（第一轮对沈峰）",
+        "new": "二次实战运用，扫描精度提升（七息扫九处窍穴），战术运用更成熟（利用旧伤微裂纹制造持续紊乱而非一击断裂）",
+        "note": "照缺本身未升级，但使用者的运用技巧有明显进步"
+      }
+    },
+    {
+      "event_id": "ch0016_e007",
+      "chapter": 16,
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "confidence": 0.85,
+      "payload": {
+        "content": "沈观澜连续两轮以弱胜强，'废脉'定论受到动摇。族中议论从嘲讽转向不确定，沈崇岳持续关注。半决赛对手未知。",
+        "loop_type": "悬念钩",
+        "unanswered_question": "沈观澜的连胜会持续到什么程度？沈崇岳会如何应对？",
+        "urgency": "medium",
+        "planted_chapter": 16
+      }
+    },
+    {
+      "event_id": "ch0016_e008",
+      "chapter": 16,
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "confidence": 0.8,
+      "payload": {
+        "content": "照缺代价持续加重：视野发灰从边缘往中间蔓延，鼻血流出，右手整只迟钝。'身体里的债务还没还清'暗示缺债机制在小比期间持续累积。",
+        "loop_type": "代价钩",
+        "unanswered_question": "缺债累积到什么程度会触发不可逆后果？沈观澜能否在半决赛前恢复？",
+        "urgency": "high",
+        "planted_chapter": 16
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "right_hand.finger_numbness",
+      "old": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍",
+      "new": "右手三根手指迟钝扩展到整只右手，攥拳需额外一息，格挡手臂几乎失去知觉"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "old": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）",
+      "new": "小比第二轮再次开启扫描沈逸十二处窍穴，代价显著加重（鼻血+视野发灰+右手迟钝加重）"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "小比战绩",
+      "old": "小比第一轮胜（击败沈峰）",
+      "new": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "status",
+      "old": "小比一战成名——看台震动，族中高层沈崇岳开始关注",
+      "new": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "social_status",
+      "old": "最下贱的奴隶",
+      "new": "仍为杂役身份，但族人态度从嘲讽转为警惕和不确定"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_yi",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "沈逸",
+        "realm": "启息境五层",
+        "relationship": "沈峰同门师兄",
+        "fighting_style": "连击拳法，计算型，浑然一体",
+        "old_injury": "右腰侧第十一处窍穴微裂纹，旧伤未完全愈合",
+        "status": "小比第二轮败于沈观澜（因右腰旧伤被玄息震荡扩大导致气路紊乱）"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0016\ntime: \"春初·第19日午后\"\nlocation: \"演武场青石擂台\"\ncharacters: [\"沈观澜\", \"沈逸\", \"沈崇岳\"]\nstate_changes: [\"沈观澜: 小比两连胜\", \"沈观澜: 右手迟钝加重（整只右手）\", \"沈观澜: 照缺代价加重（鼻血+视野发灰）\"]\nhook_type: \"悬念钩+代价钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n小比第二轮，沈观澜对阵沈峰同门师兄沈逸（启息境五层）。沈逸连击拳法浑然一体，打得沈观澜满擂台跑，第四拳撞上石柱。沈观澜开启照缺七息扫九处窍穴，第十一处发现沈逸右腰旧伤微裂纹。他用玄息震荡扩大裂纹，沈逸连击节奏紊乱，沈观澜借力拽其失去平衡获胜。代价：鼻血流出、视野发灰、右手整只迟钝。看台上'废脉'之声渐弱，沈崇岳说了句'两场了'。\n## 伏笔\n- [埋设] 照缺代价持续累积，缺债机制在实战中的压力测试\n- [埋设] 沈崇岳'两场了'——对沈观澜的关注从好奇升级为警觉\n- [承接] 半决赛对手未明，悬念延续\n## 承接点\n两连胜后族人态度动摇，半决赛在即，照缺代价已近临界。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}

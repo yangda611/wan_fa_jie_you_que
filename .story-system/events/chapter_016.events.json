@@ -1,0 +1,95 @@
+[
+  {
+    "event_id": "ch0016_e001",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "right_hand.finger_numbness",
+      "old": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍",
+      "new": "右手三根手指迟钝扩展到整只右手，攥拳需额外一息，格挡手臂几乎失去知觉"
+    }
+  },
+  {
+    "event_id": "ch0016_e002",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.照缺使用状态",
+      "old": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）",
+      "new": "小比第二轮再次开启扫描沈逸十二处窍穴，代价显著加重（鼻血流出+视野发灰从边缘蔓延+右手迟钝加重）"
+    }
+  },
+  {
+    "event_id": "ch0016_e003",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "小比战绩",
+      "old": "小比第一轮胜（击败沈峰）",
+      "new": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）"
+    }
+  },
+  {
+    "event_id": "ch0016_e004",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "status",
+      "old": "小比一战成名——看台震动，族中高层沈崇岳开始关注",
+      "new": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注并说出'两场了'"
+    }
+  },
+  {
+    "event_id": "ch0016_e005",
+    "chapter": 16,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "social_status",
+      "old": "最下贱的奴隶",
+      "new": "仍为杂役身份，但族人对其态度从嘲讽转为警惕和不确定"
+    }
+  },
+  {
+    "event_id": "ch0016_e006",
+    "chapter": 16,
+    "event_type": "power_breakthrough",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.照缺实战运用",
+      "old": "首次实战运用（第一轮对沈峰）",
+      "new": "二次实战运用，扫描精度提升（七息扫九处窍穴），战术运用更成熟（利用旧伤微裂纹制造持续紊乱而非一击断裂）",
+      "note": "照缺本身未升级，但使用者的运用技巧有明显进步"
+    }
+  },
+  {
+    "event_id": "ch0016_e007",
+    "chapter": 16,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜连续两轮以弱胜强，'废脉'定论受到动摇。族中议论从嘲讽转向不确定，沈崇岳持续关注。半决赛对手未知。",
+      "loop_type": "悬念钩",
+      "unanswered_question": "沈观澜的连胜会持续到什么程度？沈崇岳会如何应对？",
+      "urgency": "medium",
+      "planted_chapter": 16
+    }
+  },
+  {
+    "event_id": "ch0016_e008",
+    "chapter": 16,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "照缺代价持续加重：视野发灰从边缘往中间蔓延，鼻血流出，右手整只迟钝。'身体里的债务还没还清'暗示缺债机制在小比期间持续累积。",
+      "loop_type": "代价钩",
+      "unanswered_question": "缺债累积到什么程度会触发不可逆后果？沈观澜能否在半决赛前恢复？",
+      "urgency": "high",
+      "planted_chapter": 16
+    }
+  }
+]

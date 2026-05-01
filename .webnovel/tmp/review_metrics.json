@@ -1,14 +1,14 @@
 {
-  "chapter": 15,
-  "start_chapter": 15,
-  "end_chapter": 15,
-  "overall_score": 90.0,
+  "chapter": 16,
+  "start_chapter": 16,
+  "end_chapter": 16,
+  "overall_score": 84.0,
   "dimension_scores": {
     "continuity": 94.0,
-    "setting": 100.0,
+    "setting": 98.0,
     "character": 100.0,
-    "timeline": 100.0,
-    "ai_flavor": 96.0,
+    "timeline": 98.0,
+    "ai_flavor": 94.0,
     "logic": 100.0,
     "pacing": 100.0,
     "other": 100.0
@@ -16,17 +16,19 @@
   "severity_counts": {
     "critical": 0,
     "high": 0,
-    "medium": 1,
+    "medium": 2,
     "low": 2
   },
   "critical_issues": [],
-  "report_file": "审查报告/第15章审查报告.md",
-  "notes": "3个问题：0个阻断，0个高优，1个中优，2个低优 | issues=3 | blocking=0 | categories=ai_flavor,continuity",
-  "issues_count": 3,
+  "report_file": "审查报告/第16章审查报告.md",
+  "notes": "4个问题：0个阻断，0个高优，2个中等，2个低等 | issues=4 | blocking=0 | categories=ai_flavor,continuity,setting,timeline",
+  "issues_count": 4,
   "blocking_count": 0,
   "categories": [
     "ai_flavor",
-    "continuity"
+    "continuity",
+    "setting",
+    "timeline"
   ],
-  "timestamp": "2026-05-02T03:15:48"
+  "timestamp": "2026-05-02T03:31:31"
 }
