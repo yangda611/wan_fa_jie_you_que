@@ -1,0 +1,7 @@
+{"timestamp": "2026-05-01T12:09:11.028137", "tool_name": "index_manager:get-protagonist", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未设置主角"}
+{"timestamp": "2026-05-01T12:09:15.004122", "tool_name": "index_manager:get-entities-by-type", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-01T12:11:30.425829", "tool_name": "index_manager:get-protagonist", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未设置主角"}
+{"timestamp": "2026-05-01T12:11:33.679986", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-01T12:12:27.021577", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-01T12:13:44.421676", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-01T12:13:50.442004", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}

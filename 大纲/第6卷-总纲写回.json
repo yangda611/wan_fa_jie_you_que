@@ -1,0 +1,19 @@
+{
+  "next_volume_anchor": {
+    "volume": 7,
+    "volume_name": "道烬真相",
+    "core_conflict": "远古大劫真相、补天与毁世的选择",
+    "volume_end_climax": "面对终极问题：完整是否等于毁灭？"
+  },
+  "foreshadow_writeback": [
+    {"content": "圣衡殿维持残缺秩序的真正目的——曾有人试图补全缺界，引发道烬重燃，差点毁灭烬玄界", "buried_chapter": "第1000章", "payoff_chapter": "第7卷终极揭示", "level": "势力层"},
+    {"content": "照缺天赋源自远古大道的'道烬'，是大道焚毁后残留的'求全本能'", "buried_chapter": "第1080章", "payoff_chapter": "第7卷终极揭示", "level": "世界层"},
+    {"content": "玄衡司内部存在对残缺体系的不同派系——守缺派与补天派", "buried_chapter": "第400章", "payoff_chapter": "第6卷揭示", "level": "势力层"},
+    {"content": "姜照雪的残脉是远古大道焚毁时残留的'道种'——缺界的活体钥匙", "buried_chapter": "第960章", "payoff_chapter": "第7卷", "level": "世界层"}
+  ],
+  "open_loop_writeback": [
+    {"content": "照缺天赋来源之谜——与远古焚道之力同源", "buried_chapter": "第2章", "payoff_chapter": "第1080章揭示来源", "level": "持续开放环"},
+    {"content": "远古大道为何被主动焚毁——焚道的'意志'是否仍存在", "buried_chapter": "第4卷暗示", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "补天与毁世的选择——完整是否等于毁灭", "buried_chapter": "第1000章", "payoff_chapter": "", "level": "持续开放环"}
+  ]
+}

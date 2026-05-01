@@ -1,0 +1,45 @@
+[
+  {
+    "event_id": "ch0001_e001",
+    "chapter": 1,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "identity",
+      "old": "天才后辈",
+      "new": "杂役/废脉"
+    }
+  },
+  {
+    "event_id": "ch0001_e002",
+    "chapter": 1,
+    "event_type": "world_rule_revealed",
+    "subject": "world",
+    "payload": {
+      "rule_content": "万法皆有缺：世间万物皆有其内在缺陷，觉醒者可感知并利用这些缺陷。",
+      "rule_category": "天赋/世界观核心"
+    }
+  },
+  {
+    "event_id": "ch0001_e003",
+    "chapter": 1,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜发现玄钟早有陈旧裂痕（胎里缺），却因实力弱小选择隐忍。",
+      "loop_type": "真相悬念",
+      "unanswered_question": "谁掩盖了玄钟的缺陷？沈观澜何时会揭穿真相？"
+    }
+  },
+  {
+    "event_id": "ch0001_e004",
+    "chapter": 1,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "talent",
+      "old": "未知",
+      "new": "觉醒‘万法皆有缺’"
+    }
+  }
+]

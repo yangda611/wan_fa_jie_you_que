@@ -1,0 +1,96 @@
+{
+  "entities_appeared": [
+    {"id": "shen_guanlan", "type": "角色", "mentions": ["沈观澜"], "confidence": 1.0},
+    {"id": "shen_kaiyang", "type": "角色", "mentions": ["沈开阳"], "confidence": 0.95},
+    {"id": "shen_chongyue", "type": "角色", "mentions": ["沈崇岳"], "confidence": 0.95},
+    {"id": "shen_yunting", "type": "角色", "mentions": ["沈云霆"], "confidence": 0.95},
+    {"id": "shen_family", "type": "组织", "mentions": ["沈家"], "confidence": 1.0},
+    {"id": "mystic_bell", "type": "物品", "mentions": ["玄钟"], "confidence": 0.9}
+  ],
+  "entities_new": [
+    {"suggested_id": "shen_guanlan", "name": "沈观澜", "type": "角色", "tier": "主要"},
+    {"suggested_id": "shen_kaiyang", "name": "沈开阳", "type": "角色", "tier": "次要"},
+    {"suggested_id": "shen_chongyue", "name": "沈崇岳", "type": "角色", "tier": "次要"},
+    {"suggested_id": "shen_yunting", "name": "沈云霆", "type": "角色", "tier": "次要"},
+    {"suggested_id": "shen_family", "name": "沈家", "type": "组织", "tier": "主要"},
+    {"suggested_id": "mystic_bell", "name": "玄钟", "type": "物品", "tier": "关键道具"}
+  ],
+  "state_deltas": [
+    {"entity_id": "shen_guanlan", "field": "realm", "old": "启息境巅峰", "new": "启息境巅峰（被判定为废脉）"},
+    {"entity_id": "shen_guanlan", "field": "identity", "old": "三房受瞩目后辈", "new": "后山杂役"},
+    {"entity_id": "shen_guanlan", "field": "talent", "old": "未知", "new": "万法皆有缺（感知缺陷）"},
+    {"entity_id": "mystic_bell", "field": "status", "old": "完好（实质有缺）", "new": "破碎"}
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "主要",
+      "payload": {
+        "name": "沈观澜",
+        "is_protagonist": true,
+        "description": "沈家三房后辈，天赋觉醒后能看透世间万物缺陷。"
+      }
+    },
+    {
+      "entity_id": "mystic_bell",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "关键道具",
+      "payload": {
+        "name": "玄钟",
+        "description": "沈家传承千年的测试资质重器，实则带有胎里缺。"
+      }
+    }
+  ],
+  "accepted_events": [
+    {
+      "event_id": "ch0001_e001",
+      "chapter": 1,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "field": "identity",
+        "old": "天才后辈",
+        "new": "杂役/废脉"
+      }
+    },
+    {
+      "event_id": "ch0001_e002",
+      "chapter": 1,
+      "event_type": "world_rule_revealed",
+      "subject": "world",
+      "payload": {
+        "rule_content": "万法皆有缺：世间万物皆有其内在缺陷，觉醒者可感知并利用这些缺陷。",
+        "rule_category": "天赋/世界观核心"
+      }
+    },
+    {
+      "event_id": "ch0001_e003",
+      "chapter": 1,
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "payload": {
+        "content": "沈观澜发现玄钟早有陈旧裂痕（胎里缺），却因实力弱小选择隐忍。",
+        "loop_type": "真相悬念",
+        "unanswered_question": "谁掩盖了玄钟的缺陷？沈观澜何时会揭穿真相？"
+      }
+    },
+    {
+      "event_id": "ch0001_e004",
+      "chapter": 1,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "field": "talent",
+        "old": "未知",
+        "new": "觉醒‘万法皆有缺’"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0001\ntime: \"青阳纪三千零二十一年，春初\"\nlocation: \"沈家测试广场、后山杂役房\"\ncharacters: [\"沈观澜\", \"沈开阳\", \"沈崇岳\", \"沈云霆\"]\nstate_changes: [\"沈观澜: 天才后辈→废脉杂役\", \"沈观澜: 觉醒感知缺陷天赋\"]\nhook_type: \"挫折/觉醒钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n沈家三房天才沈观澜在玄钟大试中，因触发玄钟深处隐藏的“胎里缺”导致钟声仅一响且钟身碎裂。面对二房沈云霆的诬陷与家族长老沈崇岳的冷漠放弃，沈观澜被判定为“废脉”并逐出三房，贬入后山杂役房。在逆境中，沈观澜的双眼觉醒了名为“万法皆有缺”的神奇天赋，能够直视世间万物的本源缺陷，自此踏上一条看破虚妄的修炼之路。\n## 伏笔\n- [埋设] 玄钟数十年前就存在的“胎里缺”，暗示家族高层或传承中隐藏的秘密。\n- [埋设] 沈观澜发现自己掌心经脉深处的瘀点也是一种“缺”，预示其后续修炼方式的转变。\n## 承接点\n沈观澜在杂役房闭关探索觉醒的天赋，即将面对杂役房的艰苦生活与接踵而至的麻烦。",
+  "scenes_chunked": 3,
+  "timing_ms": {"extraction": 1200, "total": 2500},
+  "bottlenecks_top3": ["实体关联分析"]
+}

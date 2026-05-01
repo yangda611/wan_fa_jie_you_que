@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "VOLUME_BRIEF",
+    "generator_version": "phase2",
+    "source_trace": []
+  },
+  "volume_goal": {
+    "summary": "第1卷延续 传统修真 的主冲突"
+  },
+  "selected_tropes": [
+    "传统修真"
+  ],
+  "selected_pacing": {
+    "wave": "修炼段短写斗法段强兑现"
+  },
+  "selected_scenes": [],
+  "anti_patterns": [
+    "境界突破无代价",
+    "闭关流水账",
+    "因果规则失效",
+    "物件名膨胀",
+    "只会嘲讽主角",
+    "失败后立刻消失",
+    "天才身份没有任何压力",
+    "两人互相说大道至理，旁人不停惊叹但读者不知道赢在哪里。",
+    "修炼变流水账",
+    "感悟靠顿悟标签"
+  ],
+  "system_constraints": [
+    "因果约束下的长期升级"
+  ],
+  "overrides": {
+    "locked": {},
+    "append_only": {},
+    "override_allowed": {}
+  }
+}

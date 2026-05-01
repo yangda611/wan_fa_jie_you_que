@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "contract_type": "MASTER_SETTING",
+    "generator_version": "phase1",
+    "query": "沈观澜在测试广场敲响玄钟，玄钟只响一声便裂开，沈观澜被判定为废脉并看到玄钟早已存在的裂痕，最终被押入杂役房，照缺天赋觉醒。"
+  },
+  "route": {
+    "primary_genre": "传统修真",
+    "canonical_genre": "仙侠",
+    "route_source": "keyword_or_alias_match",
+    "genre_filter": "仙侠",
+    "recommended_base_tables": [
+      "命名规则",
+      "金手指与设定",
+      "人设与关系"
+    ],
+    "recommended_dynamic_tables": [
+      "爽点与节奏",
+      "场景写法",
+      "桥段套路"
+    ]
+  },
+  "master_constraints": {
+    "core_tone": "因果约束下的长期升级",
+    "pacing_strategy": "修炼段短写斗法段强兑现"
+  },
+  "base_context": [
+    {
+      "编号": "SP-087",
+      "适用技能": "write|plan",
+      "分类": "仙侠",
+      "层级": "知识补充",
+      "关键词": "论道场景|道心交锋|宗门旁听|异象克制",
+      "意图与同义词": "仙侠论道场景怎么写|宗门辩经怎么写|道心交锋怎么落场",
+      "适用题材": "仙侠|玄幻",
+      "大模型指令": "论道场景要写听众反应、对手立论和主角破题，少堆玄词空话。",
+      "核心摘要": "文斗场面的张力来自观点击中修行根基。",
+      "详细展开": "适合用蒲团、钟声、香火、旁听弟子和短暂异象控制节奏。",
+      "场景类型": "仙侠场景",
+      "模式名称": "道心交锋文斗场",
+      "说明": "适合宗门论道、师徒分歧、佛道辩经和心境突破。",
+      "示例片段": "殿中钟声无风自响时，原本低笑的弟子忽然都收了声。",
+      "毒点": "两人互相说大道至理，旁人不停惊叹但读者不知道赢在哪里。",
+      "_table": "场景写法",
+      "_priority_rank": 2,
+      "_reasoning_rule": "仙侠",
+      "_chapter_keyword_score": 0,
+      "_combined_rank_score": 0.333333
+    }
+  ],
+  "source_trace": [
+    {
+      "table": "题材与调性推理",
+      "id": "GR-011",
+      "reason": "keyword_or_alias_match"
+    },
+    {
+      "table": "场景写法",
+      "id": "SP-087",
+      "summary": "文斗场面的张力来自观点击中修行根基。",
+      "reasoning_rule": "仙侠",
+      "priority_rank": 2,
+      "chapter_keyword_score": 0,
+      "combined_rank_score": 0.333333,
+      "inject_target": "CHAPTER_BRIEF.writing_guidance"
+    },
+    {
+      "table": "命名规则",
+      "id": "NR-077",
+      "summary": "丹药法宝名最好让读者知道它大概做什么。",
+      "reasoning_rule": "仙侠",
+      "priority_rank": 999,
+      "chapter_keyword_score": 0,
+      "combined_rank_score": 0.0,
+      "inject_target": "CHAPTER_BRIEF.writing_guidance"
+    },
+    {
+      "table": "金手指与设定",
+      "id": "SY-009",
+      "summary": "经营型组织设定要让人手、财富、名望互相牵制，危机出现时必须做真实取舍。",
+      "reasoning_rule": "仙侠",
+      "priority_rank": 999,
+      "chapter_keyword_score": 0,
+      "combined_rank_score": 0.0,
+      "inject_target": "CHAPTER_BRIEF.writing_guidance"
+    },
+    {
+      "table": "人设与关系",
+      "id": "CH-072",
+      "summary": "好看的同门劲敌不是坏，而是他确实背负着天才应该赢的成本。",
+      "reasoning_rule": "仙侠",
+      "priority_rank": 999,
+      "chapter_keyword_score": 0,
+      "combined_rank_score": 0.0,
+      "inject_target": "CHAPTER_BRIEF.writing_guidance"
+    }
+  ],
+  "override_policy": {
+    "locked": [
+      "route.primary_genre",
+      "master_constraints.core_tone"
+    ],
+    "append_only": [
+      "anti_patterns"
+    ],
+    "override_allowed": []
+  }
+}

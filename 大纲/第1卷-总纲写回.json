@@ -1,0 +1,20 @@
+{
+  "next_volume_anchor": {
+    "volume": 2,
+    "volume_name": "青岚宗",
+    "core_conflict": "功法阁残卷、外门大比、宗门规矩之缺",
+    "volume_end_climax": "看穿宗门核心功法缺陷，震动全宗"
+  },
+  "foreshadow_writeback": [
+    {"content": "玄钟第九道灵纹的裂痕来源——铸造缺陷+人为掩盖", "buried_chapter": "第1章", "payoff_chapter": "第64-80章", "level": "卷级"},
+    {"content": "玄钟深处的法则之缺——不属于钟本身，而是铸造钟的某种法则", "buried_chapter": "第87章", "payoff_chapter": "", "level": "世界层"},
+    {"content": "沈家并非小城原住民，家族来自更远的地方", "buried_chapter": "第86章", "payoff_chapter": "", "level": "家族层"},
+    {"content": "《沉渊诀》真正完整版本在外界", "buried_chapter": "第86章", "payoff_chapter": "", "level": "家族层"},
+    {"content": "照缺天赋的来源——天生还是被赋予？", "buried_chapter": "第2章", "payoff_chapter": "", "level": "世界层"}
+  ],
+  "open_loop_writeback": [
+    {"content": "万法皆有缺，而有些缺不该被补——这句话的真正含义", "buried_chapter": "第89章", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "缺债的代价会不会越来越大？", "buried_chapter": "第21章", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "烬玄界的缺界真相——远古大道为何被焚毁", "buried_chapter": "第1卷暗示", "payoff_chapter": "", "level": "持续开放环"}
+  ]
+}

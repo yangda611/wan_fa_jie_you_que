@@ -1,0 +1,19 @@
+{
+  "next_volume_anchor": {
+    "volume": 3,
+    "volume_name": "郡城与王朝",
+    "core_conflict": "玄衡司调查、王朝秩序之缺",
+    "volume_end_climax": "正确的真相引发混乱，沈观澜被王朝追捕"
+  },
+  "foreshadow_writeback": [
+    {"content": "功法阁中存在远古残卷，暗示更古老的修炼体系", "buried_chapter": "第120章", "payoff_chapter": "", "level": "宗门层"},
+    {"content": "《沉渊诀》完整版线索——宗门中有类似残缺功法的记载", "buried_chapter": "第150章", "payoff_chapter": "", "level": "家族层"},
+    {"content": "圣衡殿对异常修炼者的监控体系", "buried_chapter": "第250章", "payoff_chapter": "", "level": "势力层"}
+  ],
+  "open_loop_writeback": [
+    {"content": "照缺天赋来源之谜", "buried_chapter": "第2章", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "缺债的代价会不会越来越大", "buried_chapter": "第21章", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "万法皆有缺，有些缺不该被补", "buried_chapter": "第89章", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "烬玄界的缺界真相", "buried_chapter": "第1卷暗示", "payoff_chapter": "", "level": "持续开放环"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "next_volume_anchor": {
+    "volume": 8,
+    "volume_name": "完结",
+    "core_conflict": "故事完结",
+    "volume_end_climax": "沈观澜找到第三条路"
+  },
+  "foreshadow_writeback": [
+    {"content": "远古大道被主动焚毁的终极真相——焚道者是谁，为何焚道", "buried_chapter": "第1400章", "payoff_chapter": "第2500章揭示", "level": "世界层"},
+    {"content": "照缺天赋与焚道之力同源——是大道焚毁后残留的'求全本能'", "buried_chapter": "第1250章", "payoff_chapter": "第2000章完整揭示", "level": "世界层"},
+    {"content": "姜照雪残脉中的'道种'是补全缺界的关键，但代价是她的生命", "buried_chapter": "第1600章", "payoff_chapter": "第2800章", "level": "世界层"},
+    {"content": "圣衡殿千年维持残缺秩序的根源——道烬重燃实验的惨痛教训", "buried_chapter": "第1800章", "payoff_chapter": "第2200章", "level": "势力层"}
+  ],
+  "open_loop_writeback": [
+    {"content": "完整是否等于毁灭——终极问题的最终答案", "buried_chapter": "第7卷全程", "payoff_chapter": "第3000章结局", "level": "终极开放环"},
+    {"content": "沈观澜的第三条路——既不补天也不毁世，而是'承担'", "buried_chapter": "第2800章", "payoff_chapter": "第3000章", "level": "终极开放环"}
+  ]
+}

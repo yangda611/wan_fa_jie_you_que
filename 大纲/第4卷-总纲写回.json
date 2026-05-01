@@ -1,0 +1,17 @@
+{
+  "next_volume_anchor": {
+    "volume": 5,
+    "volume_name": "北原边城",
+    "core_conflict": "世界裂隙、姜照雪残脉真相",
+    "volume_end_climax": "发现烬玄界并非完整世界"
+  },
+  "foreshadow_writeback": [
+    {"content": "远古大道为何被焚毁——本卷暗示（古阵封印的旧灾与焚道有关）", "buried_chapter": "第650章", "payoff_chapter": "第7卷揭示", "level": "世界层"},
+    {"content": "姜照雪残脉与缺界的关联开始显现", "buried_chapter": "第600章", "payoff_chapter": "第7卷揭示", "level": "世界层"}
+  ],
+  "open_loop_writeback": [
+    {"content": "照缺天赋来源之谜", "buried_chapter": "第2章", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "烬玄界的缺界真相", "buried_chapter": "第1卷暗示", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "补全古阵释放的旧灾——道烬是什么", "buried_chapter": "第700章", "payoff_chapter": "", "level": "持续开放环"}
+  ]
+}

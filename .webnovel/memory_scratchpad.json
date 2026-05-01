@@ -1,0 +1,159 @@
+{
+  "character_state": [
+    {
+      "id": "mem-character_state-b5ea0da205eeea31",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "realm",
+      "value": "启息境巅峰（被判定为废脉）",
+      "payload": {
+        "old_value": "启息境巅峰"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:shen_guanlan:realm:1"
+      ],
+      "updated_at": "2026-05-01T12:14:39"
+    },
+    {
+      "id": "mem-character_state-3c4c262e330507cc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "identity",
+      "value": "后山杂役",
+      "payload": {
+        "old_value": "三房受瞩目后辈"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:shen_guanlan:identity:1"
+      ],
+      "updated_at": "2026-05-01T12:14:39"
+    },
+    {
+      "id": "mem-character_state-d3541ec6306561d6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "talent",
+      "value": "万法皆有缺（感知缺陷）",
+      "payload": {
+        "old_value": "未知"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:shen_guanlan:talent:1"
+      ],
+      "updated_at": "2026-05-01T12:14:39"
+    },
+    {
+      "id": "mem-character_state-91738462fd20fc5b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "status",
+      "value": "破碎",
+      "payload": {
+        "old_value": "完好（实质有缺）"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:mystic_bell:status:1"
+      ],
+      "updated_at": "2026-05-01T12:14:39"
+    },
+    {
+      "id": "mem-character_state-716548ab4fba79c8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:shen_guanlan:1"
+      ],
+      "updated_at": "2026-05-01T12:14:39"
+    },
+    {
+      "id": "mem-character_state-76d1f681a1c93229",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "first_seen",
+      "value": "玄钟",
+      "payload": {
+        "tier": "关键道具",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "entity_new:mystic_bell:1"
+      ],
+      "updated_at": "2026-05-01T12:14:39"
+    }
+  ],
+  "story_facts": [],
+  "world_rules": [
+    {
+      "id": "mem-world_rule-088a5cff4c198484",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "天赋/世界观核心",
+      "field": "world_rule_revealed",
+      "value": "万法皆有缺：世间万物皆有其内在缺陷，觉醒者可感知并利用这些缺陷。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "万法皆有缺：世间万物皆有其内在缺陷，觉醒者可感知并利用这些缺陷。"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:world_rule:1"
+      ],
+      "updated_at": "2026-05-01T12:14:39"
+    }
+  ],
+  "timeline": [],
+  "open_loops": [
+    {
+      "id": "mem-open_loop-e89e45b0d3646338",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜发现玄钟早有陈旧裂痕（胎里缺），却因实力弱小选择隐忍。",
+      "field": "status",
+      "value": "沈观澜发现玄钟早有陈旧裂痕（胎里缺），却因实力弱小选择隐忍。",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 1,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 1,
+      "evidence": [
+        "memory_facts:open_loop:1"
+      ],
+      "updated_at": "2026-05-01T12:14:39"
+    }
+  ],
+  "reader_promises": [],
+  "relationships": [],
+  "meta": {
+    "version": 1,
+    "last_updated": "2026-05-01T12:14:39",
+    "total_items": 8
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "next_volume_anchor": {
+    "volume": 4,
+    "volume_name": "丹塔与阵师盟",
+    "core_conflict": "丹方之缺、古阵修复、缺债首次爆发",
+    "volume_end_climax": "补全古阵释放旧灾，缺债代价显现"
+  },
+  "foreshadow_writeback": [
+    {"content": "圣衡殿维持残缺秩序的真正目的——本卷首次暗示", "buried_chapter": "第450章", "payoff_chapter": "第6卷揭示", "level": "势力层"},
+    {"content": "玄衡司内部存在对残缺体系的不同派系", "buried_chapter": "第400章", "payoff_chapter": "", "level": "势力层"}
+  ],
+  "open_loop_writeback": [
+    {"content": "照缺天赋来源之谜", "buried_chapter": "第2章", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "缺债从个人层面扩展到天地层面", "buried_chapter": "第21章", "payoff_chapter": "", "level": "持续开放环"},
+    {"content": "烬玄界的缺界真相", "buried_chapter": "第1卷暗示", "payoff_chapter": "", "level": "持续开放环"}
+  ]
+}

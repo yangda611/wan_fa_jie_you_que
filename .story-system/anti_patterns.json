@@ -1,0 +1,52 @@
+[
+  {
+    "text": "境界突破无代价",
+    "source_table": "题材与调性推理",
+    "source_id": "GR-011"
+  },
+  {
+    "text": "闭关流水账",
+    "source_table": "题材与调性推理",
+    "source_id": "GR-011"
+  },
+  {
+    "text": "因果规则失效",
+    "source_table": "题材与调性推理",
+    "source_id": "GR-011"
+  },
+  {
+    "text": "物件名膨胀",
+    "source_table": "命名规则",
+    "source_id": "NR-077"
+  },
+  {
+    "text": "只会嘲讽主角",
+    "source_table": "人设与关系",
+    "source_id": "CH-072"
+  },
+  {
+    "text": "失败后立刻消失",
+    "source_table": "人设与关系",
+    "source_id": "CH-072"
+  },
+  {
+    "text": "天才身份没有任何压力",
+    "source_table": "人设与关系",
+    "source_id": "CH-072"
+  },
+  {
+    "text": "两人互相说大道至理，旁人不停惊叹但读者不知道赢在哪里。",
+    "source_table": "场景写法",
+    "source_id": "SP-087"
+  },
+  {
+    "text": "修炼变流水账",
+    "source_table": "裁决规则",
+    "source_id": "RS-002"
+  },
+  {
+    "text": "感悟靠顿悟标签",
+    "source_table": "裁决规则",
+    "source_id": "RS-002"
+  }
+]

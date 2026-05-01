@@ -32,12 +32,51 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 0,
-    "total_words": 0,
-    "last_updated": "2026-05-01 04:34:01",
+    "current_chapter": 1,
+    "total_words": 2247,
+    "last_updated": "2026-05-01 12:14:12",
     "volumes_completed": [],
     "current_volume": 1,
-    "volumes_planned": []
+    "volumes_planned": [
+      {
+        "volume": 1,
+        "chapters_range": "1-100",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 2,
+        "chapters_range": "101-300",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 3,
+        "chapters_range": "301-500",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 4,
+        "chapters_range": "501-700",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 5,
+        "chapters_range": "701-900",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 6,
+        "chapters_range": "901-1200",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 7,
+        "chapters_range": "1201-3000",
+        "planned_at": "2026-05-01"
+      }
+    ],
+    "chapter_status": {
+      "1": "chapter_committed"
+    }
   },
   "protagonist_state": {
     "name": "沈观澜",
@@ -56,7 +95,10 @@
       "cooldown": 0,
       "skills": []
     },
-    "attributes": {}
+    "attributes": {},
+    "realm": "启息境巅峰（被判定为废脉）",
+    "identity": "后山杂役",
+    "talent": "万法皆有缺（感知缺陷）"
   },
   "relationships": {},
   "disambiguation_warnings": [],
@@ -79,5 +121,15 @@
     "current_dominant": "quest",
     "chapters_since_switch": 0,
     "history": []
+  },
+  "entity_state": {
+    "shen_guanlan": {
+      "realm": "启息境巅峰（被判定为废脉）",
+      "identity": "后山杂役",
+      "talent": "万法皆有缺（感知缺陷）"
+    },
+    "mystic_bell": {
+      "status": "破碎"
+    }
   }
 }
