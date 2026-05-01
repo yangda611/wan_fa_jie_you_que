@@ -1,8 +1,8 @@
 {
-  "chapter": 6,
-  "start_chapter": 6,
-  "end_chapter": 6,
-  "overall_score": 92.0,
+  "chapter": 8,
+  "start_chapter": 8,
+  "end_chapter": 8,
+  "overall_score": 98.0,
   "dimension_scores": {
     "continuity": 100.0,
     "setting": 100.0,
@@ -11,21 +11,21 @@
     "ai_flavor": 100.0,
     "logic": 100.0,
     "pacing": 100.0,
-    "other": 92.0
+    "other": 98.0
   },
   "severity_counts": {
     "critical": 0,
     "high": 0,
-    "medium": 1,
+    "medium": 0,
     "low": 1
   },
   "critical_issues": [],
-  "report_file": "审查报告/第0006章审查报告.md",
-  "notes": "issues=2 | blocking=0 | categories=other",
-  "issues_count": 2,
+  "report_file": "审查报告/第0008章审查报告.md",
+  "notes": "issues=1 | blocking=0 | categories=other",
+  "issues_count": 1,
   "blocking_count": 0,
   "categories": [
     "other"
   ],
-  "timestamp": "2026-05-01T13:06:34"
+  "timestamp": "2026-05-01T13:13:53"
 }

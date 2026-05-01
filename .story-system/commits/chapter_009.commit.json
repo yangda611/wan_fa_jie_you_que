@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 9,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_009.json",
+    "review": "chapter_009.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "chapter": 9,
+    "issues": [],
+    "review_summary": {
+      "total_issues": 0,
+      "blocking_issues": 0,
+      "quality_tier": "S"
+    }
+  },
+  "fulfillment_result": {
+    "chapter_id": 9,
+    "fulfillment": [
+      {
+        "node_id": "CBN",
+        "status": "fulfilled",
+        "evidence": "沈观澜在演武场看到族中小比公告。"
+      },
+      {
+        "node_id": "CPN1",
+        "status": "fulfilled",
+        "evidence": "沈观澜发现杂役弟子可通过自荐挑战参加。"
+      },
+      {
+        "node_id": "CPN2",
+        "status": "fulfilled",
+        "evidence": "赵执事拒绝了沈观澜的自荐请求。"
+      },
+      {
+        "node_id": "CPN3",
+        "status": "fulfilled",
+        "evidence": "沈观澜通过照缺发现可以通过叩钟三响强行挑战。"
+      },
+      {
+        "node_id": "CEN",
+        "status": "fulfilled",
+        "evidence": "沈观澜决定在小比当天现场叩钟挑战。"
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "chapter_id": 9,
+    "disambiguations": [
+      {
+        "mention": "沈观澜",
+        "entity_id": "shen_guanlan",
+        "confidence": 1.0,
+        "reason": "主角"
+      },
+      {
+        "mention": "赵执事",
+        "entity_id": "zhao_zhishi",
+        "confidence": 1.0,
+        "reason": "杂役房主管"
+      }
+    ]
+  },
+  "accepted_events": [],
+  "state_deltas": [],
+  "entity_deltas": [],
+  "summary_text": "",
+  "projection_status": {
+    "state": "done",
+    "index": "skipped",
+    "summary": "skipped",
+    "memory": "skipped",
+    "vector": "skipped"
+  }
+}

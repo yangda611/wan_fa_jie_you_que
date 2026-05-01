@@ -1,0 +1,17 @@
+{
+  "chapter_id": 9,
+  "disambiguations": [
+    {
+      "mention": "沈观澜",
+      "entity_id": "shen_guanlan",
+      "confidence": 1.0,
+      "reason": "主角"
+    },
+    {
+      "mention": "赵执事",
+      "entity_id": "zhao_zhishi",
+      "confidence": 1.0,
+      "reason": "杂役房主管"
+    }
+  ]
+}

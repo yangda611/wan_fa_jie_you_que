@@ -32,9 +32,9 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 6,
-    "total_words": 10301,
-    "last_updated": "2026-05-01 13:06:35",
+    "current_chapter": 9,
+    "total_words": 11829,
+    "last_updated": "2026-05-01 13:43:18",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -80,7 +80,8 @@
       "3": "chapter_committed",
       "4": "chapter_committed",
       "5": "chapter_committed",
-      "6": "chapter_committed"
+      "6": "chapter_committed",
+      "9": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -122,6 +123,16 @@
       "chapters": "2-2",
       "report": "审查报告/第0002章-审查报告.md",
       "reviewed_at": "2026-05-01 12:24:44"
+    },
+    {
+      "chapters": "7-7",
+      "report": "审查报告/第0007章审查报告.md",
+      "reviewed_at": "2026-05-01 13:09:46"
+    },
+    {
+      "chapters": "8-8",
+      "report": "审查报告/第0008章审查报告.md",
+      "reviewed_at": "2026-05-01 13:13:54"
     }
   ],
   "chapter_meta": {},

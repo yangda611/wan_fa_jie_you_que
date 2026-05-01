@@ -1,27 +1,17 @@
 {
-  "chapter": 2,
-  "chapter_file": "C:/Users/Administrator/Desktop/小说/万法皆有缺/正文/第0002章-杂役房.md",
   "issues": [
     {
-      "type": "plot_consistency",
-      "severity": "info",
-      "blocking": false,
-      "description": "沈观澜对照缺天赋的理解进境较快，虽符合大纲，但需注意后续代价的体现。",
-      "evidence": "“照缺，能看见万物之缺，并能以最小的代价将其引爆。”",
-      "suggestion": "在第21章缺债爆发前，可适当增加使用天赋后的疲劳感或轻微不适。"
-    },
-    {
-      "type": "ai_flavor",
+      "type": "plot",
       "severity": "low",
       "blocking": false,
-      "description": "存在少量总结性描写或略显刻意的修辞。",
-      "evidence": "“这间狭窄、发霉、充满铁锈味的杂物间，此刻在他眼中不再是囚牢，而是一个充满了无数待拆解谜题的实验室。”",
-      "suggestion": "减少此类现代感较强的比喻（如“实验室”），改用更符合东方仙侠背景的表述。"
+      "description": "心理描写的比例较高，可以增加一点点扫帚清扫的具体动作细节来平衡虚实。",
+      "evidence": "“沈观澜埋着头，一下又一下地挥动着扫帚”",
+      "suggestion": "描写一下枯叶在扫帚下聚拢又散开的质感。"
     }
   ],
-  "review_summary": {
-    "total_issues": 2,
-    "blocking_issues": 0,
-    "quality_tier": "A"
+  "stats": {
+    "word_count": 850,
+    "cool_points": 3,
+    "pacing_score": 5
   }
 }
