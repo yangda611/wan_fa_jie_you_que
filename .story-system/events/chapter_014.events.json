@@ -1,0 +1,75 @@
+[
+  {
+    "event_id": "ch0014_e001",
+    "chapter": 14,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.照缺使用强度",
+      "old": "间歇使用，代价可控",
+      "new": "连续四时辰高强度使用，代价显著（鼻血+视野发灰+手指迟钝加重）",
+      "details": "照缺用于分析对手功法缺陷——看清气路走向、窍穴裂纹、行气节奏停顿。第一天分析3人后太阳穴跳，第二天累计约四时辰后鼻血流淌、视野边缘发灰、右手三根手指迟钝感比昨天更明显"
+    }
+  },
+  {
+    "event_id": "ch0014_e002",
+    "chapter": 14,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "小比备战状态",
+      "old": "未开始观察对手",
+      "new": "已掌握多数参赛者的功法缺陷和破绽，脑中有完整对手弱点图",
+      "details": "高个子：第三窍穴裂纹+第三转半拍停顿；青衫少年：窍穴变形+持久战弱点；气路干净的普通人：暂无破绽待确认；另三名参赛者各有破绽。两三人照缺看不透标注待确认"
+    }
+  },
+  {
+    "event_id": "ch0014_e003",
+    "chapter": 14,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "右手状态",
+      "old": "三根手指迟钝感仍在，像隔着薄纱触碰东西",
+      "new": "三根手指的迟钝感比昨天更明显，攥拳时指节弯曲速度慢了半拍",
+      "details": "照缺代价递增——右手迟钝感加重，是缺债的持续表现"
+    }
+  },
+  {
+    "event_id": "ch0014_e004",
+    "chapter": 14,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "照缺的代价机制：使用时间越长、分析越深入，代价越重。表现为太阳穴跳动→视野发灰→鼻血流淌→手指迟钝加重。代价不是即时的而是累积的，断续使用也会累积消耗",
+      "rule_category": "金手指代价机制",
+      "scope": "照缺天赋"
+    }
+  },
+  {
+    "event_id": "ch0014_e005",
+    "chapter": 14,
+    "event_type": "open_loop_created",
+    "subject": "qilu_ganjing_de_putongren",
+    "payload": {
+      "content": "气路干净得不正常的参赛者——启息境三层，衣着长相气息都普通，但气路清澈流畅无杂质，窍穴无变形，行气节奏如节拍器。与所有已见修士都不同，沈观澜暂未发现破绽",
+      "loop_type": "身份悬念",
+      "unanswered_question": "此人是谁？为何气路如此干净？是否隐藏了实力或有特殊来历？",
+      "urgency": "中",
+      "planted_chapter": 14,
+      "expected_payoff": "小比对战时"
+    }
+  },
+  {
+    "event_id": "ch0014_e006",
+    "chapter": 14,
+    "event_type": "promise_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜已掌握多数参赛者的功法破绽，脑中有完整的对手弱点图。小比即将开始，他准备利用这些信息以弱胜强",
+      "promise_type": "战斗伏笔",
+      "planted_chapter": 14,
+      "expected_payoff": "第15章小比第一轮"
+    }
+  }
+]

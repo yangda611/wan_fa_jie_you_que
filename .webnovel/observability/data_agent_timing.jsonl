@@ -14,3 +14,19 @@
 {"timestamp": "2026-05-01T13:09:46.040013", "tool_name": "index_manager:save-review-metrics", "success": true, "elapsed_ms": 24}
 {"timestamp": "2026-05-01T13:13:54.120506", "tool_name": "index_manager:save-review-metrics", "success": true, "elapsed_ms": 25}
 {"timestamp": "2026-05-01T13:49:12.315778", "tool_name": "index_manager:save-review-metrics", "success": true, "elapsed_ms": 22}
+{"timestamp": "2026-05-02T02:42:45.047144", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: all"}
+{"timestamp": "2026-05-02T02:42:51.335216", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T02:42:52.325270", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T02:42:57.839609", "tool_name": "index_manager:get-entities-by-type", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T02:42:58.347473", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到实体: 照缺"}
+{"timestamp": "2026-05-02T02:48:56.028768", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T02:48:56.518656", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到章节: 13"}
+{"timestamp": "2026-05-02T02:48:57.044804", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到章节: 14"}
+{"timestamp": "2026-05-02T02:49:02.603156", "tool_name": "index_manager:get-protagonist", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未设置主角"}
+{"timestamp": "2026-05-02T02:49:03.100432", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-02T02:54:50.939944", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T02:55:05.022280", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T02:55:10.678407", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T02:55:30.712909", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T02:55:31.212931", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T02:55:31.707197", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 照缺"}

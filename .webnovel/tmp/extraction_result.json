@@ -1,113 +1,146 @@
 {
+  "chapter": 14,
   "accepted_events": [
     {
-      "event_id": "ch0013_e001",
-      "chapter": 13,
+      "event_id": "ch0014_e001",
+      "chapter": 14,
       "event_type": "character_state_changed",
-      "subject": "沈观澜",
+      "subject": "shen_guanlan",
       "payload": {
-        "change": "报名小比自荐轮次被执事弟子拒绝",
-        "reason": "执事弟子引用族规第七十三条，将原文'可'篡改为'仅限'，声称杂役弟子不在此列",
-        "details": "沈观澜意识到规矩存在灰色地带——'可'不等于'仅限'，但未当场争辩，因解释权不在他手中"
+        "field": "ability.照缺使用强度",
+        "old": "间歇使用，代价可控",
+        "new": "连续四时辰高强度使用，代价显著（鼻血+视野发灰+手指迟钝加重）",
+        "details": "照缺用于分析对手功法缺陷——看清气路走向、窍穴裂纹、行气节奏停顿。第一天分析3人后太阳穴跳，第二天累计约四时辰后鼻血流淌、视野边缘发灰、右手三根手指迟钝感比昨天更明显"
       }
     },
     {
-      "event_id": "ch0013_e002",
-      "chapter": 13,
-      "event_type": "relationship_changed",
-      "subject": "沈清源",
+      "event_id": "ch0014_e002",
+      "chapter": 14,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
       "payload": {
-        "relation_type": "二房长老对杂役弟子的帮助",
-        "target": "沈观澜",
-        "change": "沈清源主动用附荐名额帮助沈观澜获得小比参赛资格",
-        "nuance": "沈清源刻意保持距离——使用'用我的附荐名额'而非'我推荐此人'，仅动用制度内权利，不为沈观澜个人背书",
-        "motive_unknown": true
+        "field": "小比备战状态",
+        "old": "未开始观察对手",
+        "new": "已掌握多数参赛者的功法缺陷和破绽，脑中有完整对手弱点图",
+        "details": "高个子：第三窍穴裂纹+第三转半拍停顿；青衫少年：窍穴变形+持久战弱点；气路干净的普通人：暂无破绽待确认；另三名参赛者各有破绽。两三人照缺看不透标注待确认"
       }
     },
     {
-      "event_id": "ch0013_e003",
-      "chapter": 13,
+      "event_id": "ch0014_e003",
+      "chapter": 14,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "field": "右手状态",
+        "old": "三根手指迟钝感仍在，像隔着薄纱触碰东西",
+        "new": "三根手指的迟钝感比昨天更明显，攥拳时指节弯曲速度慢了半拍",
+        "details": "照缺代价递增——右手迟钝感加重，是缺债的持续表现"
+      }
+    },
+    {
+      "event_id": "ch0014_e004",
+      "chapter": 14,
       "event_type": "world_rule_revealed",
-      "subject": "沈家",
+      "subject": "shen_guanlan",
       "payload": {
-        "rule": "族规第七十三条附则第三款：长老可附荐一名弟子参加自荐轮次，名额从长老本房推荐名额中扣除",
-        "context": "沈清源利用此条附荐规则为沈观澜打开了小比的入场通道"
+        "rule_content": "照缺的代价机制：使用时间越长、分析越深入，代价越重。表现为太阳穴跳动→视野发灰→鼻血流淌→手指迟钝加重。代价不是即时的而是累积的，断续使用也会累积消耗",
+        "rule_category": "金手指代价机制",
+        "scope": "照缺天赋"
       }
     },
     {
-      "event_id": "ch0013_e004",
-      "chapter": 13,
-      "event_type": "artifact_obtained",
-      "subject": "沈观澜",
-      "payload": {
-        "item": "沈家小比参赛令牌",
-        "number": "丙三十七",
-        "material": "铜质",
-        "description": "正面刻'沈家小比'，背面编号丙三十七，边缘打磨光滑，用了不止一届"
-      }
-    },
-    {
-      "event_id": "ch0013_e005",
-      "chapter": 13,
+      "event_id": "ch0014_e005",
+      "chapter": 14,
       "event_type": "open_loop_created",
-      "subject": "沈清源",
+      "subject": "qilu_ganjing_de_putongren",
       "payload": {
-        "loop": "沈清源袖中藏有一枚早已失去光泽的旧铜牌，背面编号已被岁月磨得看不清",
-        "hint": "沈清源为何帮助一个杂役弟子？旧铜牌暗示他与沈观澜或类似处境的前辈之间可能存在渊源",
-        "details": "沈清源目送沈观澜离去时低声自语'这孩子……不简单'，目光中的平静裂开一道细缝，转身时袖中手指无意识摩挲旧铜牌"
+        "content": "气路干净得不正常的参赛者——启息境三层，衣着长相气息都普通，但气路清澈流畅无杂质，窍穴无变形，行气节奏如节拍器。与所有已见修士都不同，沈观澜暂未发现破绽",
+        "loop_type": "身份悬念",
+        "unanswered_question": "此人是谁？为何气路如此干净？是否隐藏了实力或有特殊来历？",
+        "urgency": "中",
+        "planted_chapter": 14,
+        "expected_payoff": "小比对战时"
       }
     },
     {
-      "event_id": "ch0013_e006",
-      "chapter": 13,
-      "event_type": "open_loop_created",
-      "subject": "监视者",
+      "event_id": "ch0014_e006",
+      "chapter": 14,
+      "event_type": "promise_created",
+      "subject": "shen_guanlan",
       "payload": {
-        "loop": "沈观澜自昨夜突破后持续感受到被注视感，从杂役房到演武场一路跟随，但回头查看时石径空荡，无法确认监视者身份",
-        "details": "这种被注视感从未消散，与第12章门外的监视者事件相连，暗示监视仍在继续"
+        "content": "沈观澜已掌握多数参赛者的功法破绽，脑中有完整的对手弱点图。小比即将开始，他准备利用这些信息以弱胜强",
+        "promise_type": "战斗伏笔",
+        "planted_chapter": 14,
+        "expected_payoff": "第15章小比第一轮"
       }
     }
   ],
   "state_deltas": [
     {
       "entity_id": "shen_guanlan",
-      "field": "小比参赛资格",
-      "old": "无（被执事弟子以族规拒绝）",
-      "new": "有（通过沈清源附荐名额获得，令牌编号丙三十七）"
+      "field": "ability.照缺使用状态",
+      "old": "间歇使用",
+      "new": "连续高强度使用后停用，代价累积中"
     },
     {
       "entity_id": "shen_guanlan",
-      "field": "左手状态",
-      "old": "完全失去知觉",
-      "new": "依旧毫无知觉，出门前用腰带固定在身侧"
+      "field": "right_hand.finger_numbness",
+      "old": "三根手指迟钝感仍在",
+      "new": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍"
     },
     {
       "entity_id": "shen_guanlan",
-      "field": "右手状态",
-      "old": "最外侧三根手指有迟钝感",
-      "new": "三根手指迟钝感仍在，像隔着薄纱触碰东西"
+      "field": "小比备战进度",
+      "old": "尚未观察对手",
+      "new": "已掌握多数参赛者功法缺陷，脑中完成对手弱点图"
     },
     {
-      "entity_id": "shen_qingyuan",
-      "field": "与沈观澜关系",
-      "old": "无交集",
-      "new": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书"
+      "entity_id": "shen_guanlan",
+      "field": "location.current",
+      "old": "杂役房/演武场",
+      "new": "杂役房"
     }
   ],
   "entity_deltas": [
     {
-      "entity_id": "shen_qingyuan",
-      "action": "created",
-      "type": "角色",
-      "name": "沈清源",
-      "attributes": {
-        "身份": "二房长老",
-        "修为": "立窍境后期",
-        "立场": "中立派，不站队",
-        "描述": "素灰长袍，面容平和，两鬓微霜，气息完全内敛如枯木石头",
-        "背景": "资历极老，年轻时曾在外游历多年，回到沈家后深居简出"
+      "entity_id": "gaogezi_huiyi",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "高个子（灰衣参赛者）",
+        "realm": "启息境四层",
+        "appearance": "高个子，灰衣",
+        "defect": "第三窍穴边缘有极细裂纹，气路第三转有半拍停顿（不必要的弯路）",
+        "exploitable_weakness": "抓第三转半拍停顿可打穿连击节奏"
+      }
+    },
+    {
+      "entity_id": "qingshan_shaonian",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "青衫少年",
+        "realm": "启息境五层",
+        "appearance": "十七八岁，洗得发白的青衫，独自练剑",
+        "defect": "窍穴变形，丹田玄息浓如雾但横冲直撞，窍穴边缘鼓出不规则弧度",
+        "exploitable_weakness": "打法凶但不稳，前二十息不被爆发压住，等窍穴隐伤积累到临界剑法自乱，拖入持久战即可"
+      }
+    },
+    {
+      "entity_id": "qilu_ganjing_de_putongren",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "气路干净的普通人",
+        "realm": "启息境三层",
+        "appearance": "衣着普通，长相普通，闭眼打坐",
+        "defect": "暂无——气路清澈流畅无杂质，窍穴无变形，行气节奏如节拍器",
+        "note": "气路干净得不正常，与所有已见修士都不同，需进一步观察"
       }
     }
   ],
-  "summary_text": "沈观澜前往荐才堂报名小比第四轮自荐轮次，被执事弟子以族规第七十三条（将原文'可'篡改为'仅限'）拒之门外。他在侧面石径梳理局面时偶遇二房长老沈清源。沈清源修为极高（立窍境后期），气息完全内敛，主动提起族规并点出沈观澜注意到了'可'字的灰色地带。随后沈清源带沈观澜回到荐才堂，利用族规第七十三条附则第三款的附荐名额，从二房推荐名额中扣除，帮沈观澜获得参赛资格。沈观澜获得铜质令牌（编号丙三十七），以平实语气道谢。沈清源在帮助时刻意保持距离，仅动用制度权利不作个人背书。章末沈清源目送沈观澜离去，低声自语'这孩子……不简单'，袖中手指无意识摩挲一枚失去光泽的旧铜牌——伏笔暗示二人之间可能存在渊源。沈观澜全程持续感受到被注视感，但无法确认监视者身份。"
+  "summary_text": "---\nchapter: 0014\ntime: \"春初·第17-18日\"\nlocation: \"演武场/杂役房\"\ncharacters: [\"沈观澜\"]\nstate_changes: [\"沈观澜: 完成小比对手分析，右手迟钝感加重\"]\nhook_type: \"战前蓄势钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n沈观澜获得令牌后并未去找沈清源，而是以杂役拎水为掩护，连续两天在演武场用照缺暗中观察所有参赛者。他逐一分析对手的气路走向、窍穴裂纹和行气节奏——高个子第三窍穴有裂纹，青衫少年窍穴变形适合拖入持久战，一个气路异常干净的普通人暂无破绽。他在脑中绘制了一张完整的对手弱点图。高强度使用照缺的代价显现：鼻血、视野发灰、右手手指迟钝感加重。小比前夜，他闭目默背气路细节，做好了以弱胜强的准备。\n## 伏笔\n- [埋设] 气路干净的普通人身份未知，留待小比中确认\n- [强化] 照缺代价递增机制——右手迟钝感比昨天更明显\n## 承接点\n小比即将开始，沈观澜已掌握多数对手破绽，准备以弱胜强"
 }

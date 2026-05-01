@@ -114,12 +114,12 @@
       "payload": {
         "old_value": "沈家广场"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 2,
       "evidence": [
         "state_change:shen_guanlan:location.current:2"
       ],
-      "updated_at": "2026-05-01T12:27:27"
+      "updated_at": "2026-05-02T03:01:01"
     },
     {
       "id": "mem-character_state-5b02dd7d69921bbe",
@@ -483,6 +483,128 @@
         "entity_new:shen_qingyuan:13"
       ],
       "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-character_state-e34dcabdd7d1d07c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "连续高强度使用后停用，代价累积中",
+      "payload": {
+        "old_value": "间歇使用"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-character_state-cd9e12e818a68762",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand.finger_numbness",
+      "value": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍",
+      "payload": {
+        "old_value": "三根手指迟钝感仍在"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand.finger_numbness:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-character_state-c20e507ce572a9b4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "小比备战进度",
+      "value": "已掌握多数参赛者功法缺陷，脑中完成对手弱点图",
+      "payload": {
+        "old_value": "尚未观察对手"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "state_change:shen_guanlan:小比备战进度:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-character_state-f4afb2e344dcdcf6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "杂役房",
+      "payload": {
+        "old_value": "杂役房/演武场"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-character_state-d73288c3e409914e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gaogezi_huiyi",
+      "field": "first_seen",
+      "value": "高个子（灰衣参赛者）",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "entity_new:gaogezi_huiyi:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-character_state-420fa2071c3238cd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "qingshan_shaonian",
+      "field": "first_seen",
+      "value": "青衫少年",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "entity_new:qingshan_shaonian:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
+    },
+    {
+      "id": "mem-character_state-d8e3b9213ea61493",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "qilu_ganjing_de_putongren",
+      "field": "first_seen",
+      "value": "气路干净的普通人",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "entity_new:qilu_ganjing_de_putongren:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
     }
   ],
   "story_facts": [],
@@ -630,6 +752,24 @@
         "memory_facts:world_rule:13"
       ],
       "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-world_rule-27237887cfd54ece",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "金手指代价机制",
+      "field": "world_rule_revealed",
+      "value": "照缺的代价机制：使用时间越长、分析越深入，代价越重。表现为太阳穴跳动→视野发灰→鼻血流淌→手指迟钝加重。代价不是即时的而是累积的，断续使用也会累积消耗",
+      "payload": {
+        "scope": "照缺天赋",
+        "rule_text": "照缺的代价机制：使用时间越长、分析越深入，代价越重。表现为太阳穴跳动→视野发灰→鼻血流淌→手指迟钝加重。代价不是即时的而是累积的，断续使用也会累积消耗"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "memory_facts:world_rule:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
     }
   ],
   "timeline": [
@@ -772,9 +912,48 @@
         "memory_facts:open_loop:13"
       ],
       "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-open_loop-c5de8da21d31deda",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "气路干净得不正常的参赛者——启息境三层，衣着长相气息都普通，但气路清澈流畅无杂质，窍穴无变形，行气节奏如节拍器。与所有已见修士都不同，沈观澜暂未发现破绽",
+      "field": "status",
+      "value": "气路干净得不正常的参赛者——启息境三层，衣着长相气息都普通，但气路清澈流畅无杂质，窍穴无变形，行气节奏如节拍器。与所有已见修士都不同，沈观澜暂未发现破绽",
+      "payload": {
+        "urgency": "中",
+        "planted_chapter": 14,
+        "expected_payoff": "小比对战时",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "memory_facts:open_loop:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
     }
   ],
-  "reader_promises": [],
+  "reader_promises": [
+    {
+      "id": "mem-reader_promise-2d959583bbcf5137",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "沈观澜已掌握多数参赛者的功法破绽，脑中有完整的对手弱点图。小比即将开始，他准备利用这些信息以弱胜强",
+      "field": "promise",
+      "value": "沈观澜已掌握多数参赛者的功法破绽，脑中有完整的对手弱点图。小比即将开始，他准备利用这些信息以弱胜强",
+      "payload": {
+        "promise_type": "promise_created",
+        "target": "shen_guanlan"
+      },
+      "status": "active",
+      "source_chapter": 14,
+      "evidence": [
+        "memory_facts:reader_promise:14"
+      ],
+      "updated_at": "2026-05-02T03:02:13"
+    }
+  ],
   "relationships": [
     {
       "id": "mem-relationship-aeed73318302c5a2",
@@ -797,7 +976,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-01T23:12:27",
-    "total_items": 44
+    "last_updated": "2026-05-02T03:02:13",
+    "total_items": 54
   }
 }
