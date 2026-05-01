@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 13,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_013.json",
+    "review": "chapter_013.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "chapter": 13,
+    "overall_score": 7.5,
+    "blocking_issues": [
+      {
+        "type": "narrative_continuity",
+        "description": "Chapter 12 explicitly established that 沈观澜's left arm was completely numb (左臂依旧毫无知觉，垂在身侧像一截枯木) after the eighth defect correction. Chapter 13 makes no mention of this condition at all. While it's possible the left arm recovered between chapters, this is a significant physical state that should be addressed or explicitly noted as resolved, especially since the right-hand 缺债 is carried over.",
+        "location": "Throughout chapter -- no mention of left arm condition from ch12"
+      }
+    ],
+    "medium_issues": [
+      {
+        "type": "narrative_continuity",
+        "description": "Chapter 12 ended with a 监视者 (spy) breathing outside 沈观澜's door with intimidating presence. Chapter 13 opens with 沈观澜 casually walking to 荐才堂 without any mention of increased vigilance, the spy, or 沈崇岳's surveillance. Given that the outline for ch11 established 沈崇岳 was actively monitoring 沈观澜, this thread is dropped entirely.",
+        "location": "Opening of chapter 13"
+      },
+      {
+        "type": "ai_writing_pattern",
+        "description": "Lines 70-72: '在不开启\"照缺\"的情况下，他也能隐约感觉到，这个中年人身上的气息极其内敛——内敛到了一种不正常的程度。就像一潭深水，表面看不出任何波澜，但你就是知道，那下面藏着的东西远比你看到的要多得多。' This is a classic AI pattern: first stating an observation, then immediately over-explaining it with an extended metaphor. The metaphor (deep water hiding things) is also generic. The observation alone ('气息极其内敛——内敛到了一种不正常的程度') is more effective.",
+        "location": "Lines 70-72"
+      },
+      {
+        "type": "ai_writing_pattern",
+        "description": "Lines 165-175: The final scene with 沈清源 lingers too long with multiple stacked 'meaningful' details: standing under the tree, wind blowing his robe, fingers unconsciously touching an old token with worn numbering. The '素灰色的长袍在风中微微摆动' is a stock cultivation-novel image. The old token reveal is a good hook, but it's buried under atmospheric padding.",
+        "location": "Lines 165-175"
+      },
+      {
+        "type": "pacing",
+        "description": "The chapter is structurally imbalanced. The registration rejection (the actual obstacle) occupies only ~50 lines (lines 1-53), while 沈清源's appearance and assistance occupies ~120 lines (lines 63-175). The obstacle feels thin -- the 执事弟子 is a flat gatekeeper with no personality beyond mild contempt, and 沈观澜 walks away without any real tension. The 沈清源 encounter then resolves the problem quickly via an existing rule (附荐) rather than requiring 沈观澜 to actively solve it.",
+        "location": "Lines 1-53 vs 63-175"
+      },
+      {
+        "type": "setting_consistency",
+        "description": "If the 附荐 mechanism already exists in 族规第七十三条附则第三款, the 执事弟子's rejection was not just rude but actually incorrect -- he should have mentioned the 附荐 option when turning away a杂役弟子. This makes the 执事弟子 look incompetent rather than gatekeeping, which weakens the obstacle. Consider either having the 执事弟子 deliberately withhold the information (showing institutional bias), or adjusting the rule structure so 附荐 is less commonly known.",
+        "location": "Lines 33-48 and 113-117"
+      }
+    ],
+    "minor_issues": [
+      {
+        "type": "ai_writing_pattern",
+        "description": "Lines 142-143: '他的语气很平，没有感激涕零，也没有受宠若惊。只是陈述一个事实——你帮了我，我记住了。' The narrator explicitly explaining what the character's tone 'is not' before stating what it 'is' is an AI tell. Show, don't explain the absence of emotion."
+      },
+      {
+        "type": "ai_writing_pattern",
+        "description": "Line 169: '他的声音很低，低到只有自己能听见。' Double-clause emphasis pattern (X很Y，Y到Z) appears frequently in AI writing. Could be simplified."
+      },
+      {
+        "type": "continuity_detail",
+        "description": "Chapter 12 states the right-hand 缺债 affected '右手最外侧三根手指'. Chapter 13 describes it as '三根手指的迟钝感' without specifying which three fingers. Consistent but slightly less precise than ch12."
+      },
+      {
+        "type": "character_consistency",
+        "description": "沈观澜's inner monologue about the 族规灰色地带 (lines 41-47) is excellent and in-character. However, his decision not to argue is presented as pure pragmatism ('规矩的解释权不在他手里'). Given his character trait of '明知有错却选择掩盖' being a trigger point, there should be at least a flicker of internal frustration at the injustice, not just cold calculation."
+      }
+    ],
+    "strengths": [
+      "Excellent character consistency for 沈观澜: his diagnostic observation habits (scanning the building foundation and 执事弟子's old injury via 照缺 before acting), his restraint in not arguing the rule, and his measured gratitude toward 沈清源 all align perfectly with his established personality.",
+      "The legal detail about '可' vs '仅限' in 族规第七十三条 is a smart, in-character observation that reinforces 沈观澜's analytical mind without being heavy-handed.",
+      "沈清源's subtle distinction between '用我的附荐名额' and '我推荐此人' is a masterful piece of political writing that shows rather than tells his intention to maintain distance.",
+      "The chapter-ending mystery of 沈清源's old copper token (same type as the competition token, with worn numbering) is a compelling hook that suggests a personal connection to 沈观澜's situation without over-explaining.",
+      "Dialogue is restrained and natural. 沈清源's clipped speech pattern ('嗯', '你跟我来') contrasts well with the verbose 执事弟子 and establishes authority without exposition.",
+      "The old scholar tree (老槐树) as a recurring spatial anchor connecting the opening observation, the meeting, and the closing scene gives the chapter visual coherence.",
+      "Narrative continuity from ch12's 缺债 is well-handled: 沈观澜 checking his right hand, noting the lingering numbness, and factoring it into his assessment of combat readiness.",
+      "All outline nodes covered: CBN (前往报名处被拒), CPN1 (遇到沈清源), CPN2 (暗中争取资格), CPN3 (获得令牌), CEN (沈清源低声自语'不简单'). Must-cover CPN2 + CEN confirmed. 禁区 (no direct discipleship) respected.",
+      "沈清源's characterization is economical: his deliberately plain clothing, his '散步的闲人' demeanor masking deep power, and his knowledge of the exact rule wording all suggest a long-game player without any explicit exposition."
+    ],
+    "verdict": "revise"
+  },
+  "fulfillment_result": {
+    "status": "success",
+    "fulfilled_nodes": [
+      {
+        "node_id": "CBN",
+        "description": "沈观澜前往荐才堂报名小比后续轮次，被执事弟子拒之门外",
+        "status": "fulfilled",
+        "content": "沈观澜前往演武场东侧的荐才堂报名小比第四轮自荐轮次，执事弟子翻查名册后，将族规第七十三条原文中的'可'篡改为'仅限'，以杂役弟子不在范围内为由拒绝。沈观澜注意到原文写的是'可'而非'仅限'，存在灰色地带，但未当场争辩，转身离开。"
+      },
+      {
+        "node_id": "CPN1",
+        "description": "沈观澜在荐才堂侧面石径上遇到二房长老沈清源",
+        "status": "fulfilled",
+        "content": "沈观澜绕到荐才堂侧面石径坐下梳理局面时，遇到一名素灰长袍的中年男人。此人气息完全内敛，沈观澜感觉不到任何修为波动，说明其修为远超周围所有人。中年人自报身份：二房长老沈清源，立窍境后期，族中少数不站队的中立派之一，资历极老，年轻时曾在外游历多年。沈清源主动提起族规第七十三条，并点出沈观澜注意到了'可'字。"
+      },
+      {
+        "node_id": "CPN2",
+        "description": "沈清源利用附荐名额（族规第七十三条附则第三款）为沈观澜争取参赛资格",
+        "status": "fulfilled",
+        "content": "沈清源带沈观澜回到荐才堂，向执事弟子提起小比第四轮的'附荐'规矩。执事弟子查阅名册附页确认：族规第七十三条附则第三款规定长老可附荐一名弟子参加自荐轮次，名额从长老本房推荐名额中扣除。沈清源取出刻有'二房'字样的玉牌放在桌上，说'用我的附荐名额'——刻意使用制度内权利的表述，而非'我推荐此人'的背书表述，在帮助沈观澜的同时保持距离。"
+      },
+      {
+        "node_id": "CPN3",
+        "description": "沈观澜获得小比参赛令牌，编号丙三十七",
+        "status": "fulfilled",
+        "content": "执事弟子从铜质令牌中取出一枚，正面刻着'沈家小比'四个字，背面编号为丙三十七。沈清源示意执事弟子直接递给沈观澜。令牌入手微沉，边缘打磨光滑，显然用了不止一届。沈观澜以平实语气道谢：'多谢沈长老。'——不感激涕零，也不受宠若惊，只是陈述'你帮了我，我记住了'。"
+      },
+      {
+        "node_id": "CEN",
+        "description": "沈清源目送沈观澜离去后低声自语，袖中摩挲一枚旧铜牌（伏笔）",
+        "status": "fulfilled",
+        "content": "沈观澜走出十余步后回头，见沈清源站在老槐树下背对他，似在看什么又似什么都没看。沈清源看着沈观澜瘦削的背影消失在石径尽头，目光中的平静裂开一道细缝，低声自语：'这孩子……不简单。'转身离开时，袖中手指无意识地摩挲着一枚早已失去光泽的旧铜牌，背面编号已被岁月磨得看不清——此处为伏笔，暗示沈清源与沈观澜之间可能存在某种渊源。"
+      }
+    ],
+    "missed_nodes": [],
+    "deviations": []
+  },
+  "disambiguation_result": {
+    "status": "resolved",
+    "entities": [
+      {
+        "entity_id": "shen_guanlan",
+        "mention": "沈观澜",
+        "type": "角色",
+        "confidence": 1.0,
+        "is_new": false
+      },
+      {
+        "entity_id": "shen_qingyuan",
+        "mention": "沈清源",
+        "type": "角色",
+        "confidence": 1.0,
+        "is_new": true
+      },
+      {
+        "entity_id": "jian_cai_tang",
+        "mention": "荐才堂",
+        "type": "地点",
+        "confidence": 1.0,
+        "is_new": true
+      },
+      {
+        "entity_id": "yan_wu_chang",
+        "mention": "演武场",
+        "type": "地点",
+        "confidence": 1.0,
+        "is_new": true
+      },
+      {
+        "entity_id": "er_fang",
+        "mention": "二房",
+        "type": "势力",
+        "confidence": 1.0,
+        "is_new": true
+      },
+      {
+        "entity_id": "bi_san_shi_qi_pai",
+        "mention": "丙三十七号令牌",
+        "type": "物品",
+        "confidence": 1.0,
+        "is_new": true
+      },
+      {
+        "entity_id": "er_fang_yu_pai",
+        "mention": "二房玉牌",
+        "type": "物品",
+        "confidence": 1.0,
+        "is_new": true
+      },
+      {
+        "entity_id": "jiu_tong_pai",
+        "mention": "旧铜牌",
+        "type": "物品",
+        "confidence": 0.9,
+        "is_new": true
+      },
+      {
+        "entity_id": "jian_shi_zhe",
+        "mention": "监视者",
+        "type": "角色",
+        "confidence": 0.7,
+        "is_new": false
+      },
+      {
+        "entity_id": "zhaoque",
+        "mention": "照缺",
+        "type": "物品",
+        "confidence": 1.0,
+        "is_new": false
+      }
+    ],
+    "pending": []
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0013_e001",
+      "chapter": 13,
+      "event_type": "character_state_changed",
+      "subject": "沈观澜",
+      "payload": {
+        "change": "报名小比自荐轮次被执事弟子拒绝",
+        "reason": "执事弟子引用族规第七十三条，将原文'可'篡改为'仅限'，声称杂役弟子不在此列",
+        "details": "沈观澜意识到规矩存在灰色地带——'可'不等于'仅限'，但未当场争辩，因解释权不在他手中"
+      }
+    },
+    {
+      "event_id": "ch0013_e002",
+      "chapter": 13,
+      "event_type": "relationship_changed",
+      "subject": "沈清源",
+      "payload": {
+        "relation_type": "二房长老对杂役弟子的帮助",
+        "target": "沈观澜",
+        "change": "沈清源主动用附荐名额帮助沈观澜获得小比参赛资格",
+        "nuance": "沈清源刻意保持距离——使用'用我的附荐名额'而非'我推荐此人'，仅动用制度内权利，不为沈观澜个人背书",
+        "motive_unknown": true
+      }
+    },
+    {
+      "event_id": "ch0013_e003",
+      "chapter": 13,
+      "event_type": "world_rule_revealed",
+      "subject": "沈家",
+      "payload": {
+        "rule": "族规第七十三条附则第三款：长老可附荐一名弟子参加自荐轮次，名额从长老本房推荐名额中扣除",
+        "context": "沈清源利用此条附荐规则为沈观澜打开了小比的入场通道"
+      }
+    },
+    {
+      "event_id": "ch0013_e004",
+      "chapter": 13,
+      "event_type": "artifact_obtained",
+      "subject": "沈观澜",
+      "payload": {
+        "item": "沈家小比参赛令牌",
+        "number": "丙三十七",
+        "material": "铜质",
+        "description": "正面刻'沈家小比'，背面编号丙三十七，边缘打磨光滑，用了不止一届"
+      }
+    },
+    {
+      "event_id": "ch0013_e005",
+      "chapter": 13,
+      "event_type": "open_loop_created",
+      "subject": "沈清源",
+      "payload": {
+        "loop": "沈清源袖中藏有一枚早已失去光泽的旧铜牌，背面编号已被岁月磨得看不清",
+        "hint": "沈清源为何帮助一个杂役弟子？旧铜牌暗示他与沈观澜或类似处境的前辈之间可能存在渊源",
+        "details": "沈清源目送沈观澜离去时低声自语'这孩子……不简单'，目光中的平静裂开一道细缝，转身时袖中手指无意识摩挲旧铜牌"
+      }
+    },
+    {
+      "event_id": "ch0013_e006",
+      "chapter": 13,
+      "event_type": "open_loop_created",
+      "subject": "监视者",
+      "payload": {
+        "loop": "沈观澜自昨夜突破后持续感受到被注视感，从杂役房到演武场一路跟随，但回头查看时石径空荡，无法确认监视者身份",
+        "details": "这种被注视感从未消散，与第12章门外的监视者事件相连，暗示监视仍在继续"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "小比参赛资格",
+      "old": "无（被执事弟子以族规拒绝）",
+      "new": "有（通过沈清源附荐名额获得，令牌编号丙三十七）"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "左手状态",
+      "old": "完全失去知觉",
+      "new": "依旧毫无知觉，出门前用腰带固定在身侧"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "右手状态",
+      "old": "最外侧三根手指有迟钝感",
+      "new": "三根手指迟钝感仍在，像隔着薄纱触碰东西"
+    },
+    {
+      "entity_id": "shen_qingyuan",
+      "field": "与沈观澜关系",
+      "old": "无交集",
+      "new": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_qingyuan",
+      "action": "created",
+      "type": "角色",
+      "name": "沈清源",
+      "attributes": {
+        "身份": "二房长老",
+        "修为": "立窍境后期",
+        "立场": "中立派，不站队",
+        "描述": "素灰长袍，面容平和，两鬓微霜，气息完全内敛如枯木石头",
+        "背景": "资历极老，年轻时曾在外游历多年，回到沈家后深居简出"
+      }
+    }
+  ],
+  "summary_text": "沈观澜前往荐才堂报名小比第四轮自荐轮次，被执事弟子以族规第七十三条（将原文'可'篡改为'仅限'）拒之门外。他在侧面石径梳理局面时偶遇二房长老沈清源。沈清源修为极高（立窍境后期），气息完全内敛，主动提起族规并点出沈观澜注意到了'可'字的灰色地带。随后沈清源带沈观澜回到荐才堂，利用族规第七十三条附则第三款的附荐名额，从二房推荐名额中扣除，帮沈观澜获得参赛资格。沈观澜获得铜质令牌（编号丙三十七），以平实语气道谢。沈清源在帮助时刻意保持距离，仅动用制度权利不作个人背书。章末沈清源目送沈观澜离去，低声自语'这孩子……不简单'，袖中手指无意识摩挲一枚失去光泽的旧铜牌——伏笔暗示二人之间可能存在渊源。沈观澜全程持续感受到被注视感，但无法确认监视者身份。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}

@@ -1,54 +1,68 @@
 {
-  "chapter": 12,
-  "overall_score": 7.0,
+  "chapter": 13,
+  "overall_score": 7.5,
   "blocking_issues": [
     {
-      "type": "outline_deviation",
-      "description": "严重偏离章纲规划。chapter_012.md 和 MASTER_SETTING.json 中第12章的规划是'沈观澜作为散修独行客路过一个凡人村庄，发现村中守村阵法和香火神存在致命缺陷'，但实际内容是沈观澜仍在沈家杂役房中修正《沉渊诀》缺陷并突破到启息境一层。这是从'流浪修者行善'到'宅院闭关修炼'的根本性偏离，需确认是否为有意调整。",
-      "location": "全章"
+      "type": "narrative_continuity",
+      "description": "Chapter 12 explicitly established that 沈观澜's left arm was completely numb (左臂依旧毫无知觉，垂在身侧像一截枯木) after the eighth defect correction. Chapter 13 makes no mention of this condition at all. While it's possible the left arm recovered between chapters, this is a significant physical state that should be addressed or explicitly noted as resolved, especially since the right-hand 缺债 is carried over.",
+      "location": "Throughout chapter -- no mention of left arm condition from ch12"
     }
   ],
   "medium_issues": [
     {
-      "type": "anti_pattern_risk",
-      "description": "触及'闭关流水账'反模式。中段第9-11处缺陷被压缩为一行'第九处，第十处，第十一处……'，虽然效率高但读者对这些修正过程毫无感知，使修炼段落从'第8处'到'第12处'之间出现了叙事空洞。建议至少给其中一处增加一个差异化细节（比如不同位置的缺陷有不同的修正难点），避免沦为打卡式推进。",
-      "location": "第69行"
+      "type": "narrative_continuity",
+      "description": "Chapter 12 ended with a 监视者 (spy) breathing outside 沈观澜's door with intimidating presence. Chapter 13 opens with 沈观澜 casually walking to 荐才堂 without any mention of increased vigilance, the spy, or 沈崇岳's surveillance. Given that the outline for ch11 established 沈崇岳 was actively monitoring 沈观澜, this thread is dropped entirely.",
+      "location": "Opening of chapter 13"
+    },
+    {
+      "type": "ai_writing_pattern",
+      "description": "Lines 70-72: '在不开启\"照缺\"的情况下，他也能隐约感觉到，这个中年人身上的气息极其内敛——内敛到了一种不正常的程度。就像一潭深水，表面看不出任何波澜，但你就是知道，那下面藏着的东西远比你看到的要多得多。' This is a classic AI pattern: first stating an observation, then immediately over-explaining it with an extended metaphor. The metaphor (deep water hiding things) is also generic. The observation alone ('气息极其内敛——内敛到了一种不正常的程度') is more effective.",
+      "location": "Lines 70-72"
+    },
+    {
+      "type": "ai_writing_pattern",
+      "description": "Lines 165-175: The final scene with 沈清源 lingers too long with multiple stacked 'meaningful' details: standing under the tree, wind blowing his robe, fingers unconsciously touching an old token with worn numbering. The '素灰色的长袍在风中微微摆动' is a stock cultivation-novel image. The old token reveal is a good hook, but it's buried under atmospheric padding.",
+      "location": "Lines 165-175"
     },
     {
       "type": "pacing",
-      "description": "突破时刻的代价感不足。启息境突破是本章高潮，但描写偏'爽感'（清凉气流、毛孔张开、力量感），缺债的痛感在突破瞬间消失了。按力量体系设定'补缺必有缺债'，突破本身应伴随某种代价显现或加剧（比如左手状况恶化），而非单纯正向反馈。",
-      "location": "第73-81行"
+      "description": "The chapter is structurally imbalanced. The registration rejection (the actual obstacle) occupies only ~50 lines (lines 1-53), while 沈清源's appearance and assistance occupies ~120 lines (lines 63-175). The obstacle feels thin -- the 执事弟子 is a flat gatekeeper with no personality beyond mild contempt, and 沈观澜 walks away without any real tension. The 沈清源 encounter then resolves the problem quickly via an existing rule (附荐) rather than requiring 沈观澜 to actively solve it.",
+      "location": "Lines 1-53 vs 63-175"
     },
     {
-      "type": "ai_pattern",
-      "description": "第91行'一个在黑暗中睁开眼的人，面前是变强了的自己，门外是未知的威胁。'带有明显的总结性旁白感，像是作者在替读者归纳情绪，而非角色自然的心理活动。与全章克制、沉浸的叙事基调不一致。",
-      "location": "第91行"
+      "type": "setting_consistency",
+      "description": "If the 附荐 mechanism already exists in 族规第七十三条附则第三款, the 执事弟子's rejection was not just rude but actually incorrect -- he should have mentioned the 附荐 option when turning away a杂役弟子. This makes the 执事弟子 look incompetent rather than gatekeeping, which weakens the obstacle. Consider either having the 执事弟子 deliberately withhold the information (showing institutional bias), or adjusting the rule structure so 附荐 is less commonly known.",
+      "location": "Lines 33-48 and 113-117"
     }
   ],
   "minor_issues": [
     {
-      "type": "cliche",
-      "description": "'浑身毛孔都张开了'是修仙小说极度常见的突破描写，缺乏辨识度。"
+      "type": "ai_writing_pattern",
+      "description": "Lines 142-143: '他的语气很平，没有感激涕零，也没有受宠若惊。只是陈述一个事实——你帮了我，我记住了。' The narrator explicitly explaining what the character's tone 'is not' before stating what it 'is' is an AI tell. Show, don't explain the absence of emotion."
     },
     {
-      "type": "continuity",
-      "description": "第11章末尾姜照雪登场保护沈观澜，但第12章完全没有提及此人的后续。虽然本章聚焦独处修炼，但至少应在主角的内心独白中带过一句（比如对姜照雪的意图产生疑问），否则这条线断裂了。"
+      "type": "ai_writing_pattern",
+      "description": "Line 169: '他的声音很低，低到只有自己能听见。' Double-clause emphasis pattern (X很Y，Y到Z) appears frequently in AI writing. Could be simplified."
     },
     {
-      "type": "logic",
-      "description": "137处缺陷中修正到第12处即突破启息境一层，进度约9%。虽然启息境是最低境界，但这个比例暗示后续境界的突破可能需要修正更多缺陷，需在后续章节中保持节奏一致性，避免'前期飞速后期拖沓'的通病。"
+      "type": "continuity_detail",
+      "description": "Chapter 12 states the right-hand 缺债 affected '右手最外侧三根手指'. Chapter 13 describes it as '三根手指的迟钝感' without specifying which three fingers. Consistent but slightly less precise than ch12."
     },
     {
-      "type": "detail",
-      "description": "第17行'三天来用照缺扫完全卷'与第15行'一百三十七处缺陷'形成信息密度较高的设定交代，读感偏说明文。可以考虑将数字分散在修正过程中逐步透露。"
+      "type": "character_consistency",
+      "description": "沈观澜's inner monologue about the 族规灰色地带 (lines 41-47) is excellent and in-character. However, his decision not to argue is presented as pure pragmatism ('规矩的解释权不在他手里'). Given his character trait of '明知有错却选择掩盖' being a trigger point, there should be at least a flicker of internal frustration at the injustice, not just cold calculation."
     }
   ],
   "strengths": [
-    "与第11章的衔接非常扎实：左手无知觉从'开始失去知觉'自然过渡到'毫无知觉'，沈崇岳的监视从暗示到落实，时间线合理（三天后）。",
-    "修炼过程的比喻体系（暗礁、河道、锈迹、冲刷）统一且直观，将抽象的'修正缺陷'转化为读者可感知的物理过程，避免了修炼段常见的空洞感悟。",
-    "缺债概念的落地执行到位：修正每处缺陷都伴随剧痛和玄息损耗，'暗礁吞噬玄息化作废渣'这个细节让'补缺必有缺债'不再只是设定词条，而成为有体感的叙事元素。",
-    "角色性格高度一致：沈观澜的冷静、分析型思维、不因突破而忘形（听到呼吸声立刻收敛），完全符合主角卡中'理性、冷静、诊断思维'的核心性格。",
-    "结尾悬念设置有效：监视者的两次出现（先脚步声后呼吸声，压迫感递增）制造了明确的下一章期待感。"
+    "Excellent character consistency for 沈观澜: his diagnostic observation habits (scanning the building foundation and 执事弟子's old injury via 照缺 before acting), his restraint in not arguing the rule, and his measured gratitude toward 沈清源 all align perfectly with his established personality.",
+    "The legal detail about '可' vs '仅限' in 族规第七十三条 is a smart, in-character observation that reinforces 沈观澜's analytical mind without being heavy-handed.",
+    "沈清源's subtle distinction between '用我的附荐名额' and '我推荐此人' is a masterful piece of political writing that shows rather than tells his intention to maintain distance.",
+    "The chapter-ending mystery of 沈清源's old copper token (same type as the competition token, with worn numbering) is a compelling hook that suggests a personal connection to 沈观澜's situation without over-explaining.",
+    "Dialogue is restrained and natural. 沈清源's clipped speech pattern ('嗯', '你跟我来') contrasts well with the verbose 执事弟子 and establishes authority without exposition.",
+    "The old scholar tree (老槐树) as a recurring spatial anchor connecting the opening observation, the meeting, and the closing scene gives the chapter visual coherence.",
+    "Narrative continuity from ch12's 缺债 is well-handled: 沈观澜 checking his right hand, noting the lingering numbness, and factoring it into his assessment of combat readiness.",
+    "All outline nodes covered: CBN (前往报名处被拒), CPN1 (遇到沈清源), CPN2 (暗中争取资格), CPN3 (获得令牌), CEN (沈清源低声自语'不简单'). Must-cover CPN2 + CEN confirmed. 禁区 (no direct discipleship) respected.",
+    "沈清源's characterization is economical: his deliberately plain clothing, his '散步的闲人' demeanor masking deep power, and his knowledge of the exact rule wording all suggest a long-game player without any explicit exposition."
   ],
   "verdict": "revise"
 }

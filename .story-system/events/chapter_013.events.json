@@ -1,0 +1,69 @@
+[
+  {
+    "event_id": "ch0013_e001",
+    "chapter": 13,
+    "event_type": "character_state_changed",
+    "subject": "沈观澜",
+    "payload": {
+      "change": "报名小比自荐轮次被执事弟子拒绝",
+      "reason": "执事弟子引用族规第七十三条，将原文'可'篡改为'仅限'，声称杂役弟子不在此列",
+      "details": "沈观澜意识到规矩存在灰色地带——'可'不等于'仅限'，但未当场争辩，因解释权不在他手中"
+    }
+  },
+  {
+    "event_id": "ch0013_e002",
+    "chapter": 13,
+    "event_type": "relationship_changed",
+    "subject": "沈清源",
+    "payload": {
+      "relation_type": "二房长老对杂役弟子的帮助",
+      "target": "沈观澜",
+      "change": "沈清源主动用附荐名额帮助沈观澜获得小比参赛资格",
+      "nuance": "沈清源刻意保持距离——使用'用我的附荐名额'而非'我推荐此人'，仅动用制度内权利，不为沈观澜个人背书",
+      "motive_unknown": true
+    }
+  },
+  {
+    "event_id": "ch0013_e003",
+    "chapter": 13,
+    "event_type": "world_rule_revealed",
+    "subject": "沈家",
+    "payload": {
+      "rule": "族规第七十三条附则第三款：长老可附荐一名弟子参加自荐轮次，名额从长老本房推荐名额中扣除",
+      "context": "沈清源利用此条附荐规则为沈观澜打开了小比的入场通道"
+    }
+  },
+  {
+    "event_id": "ch0013_e004",
+    "chapter": 13,
+    "event_type": "artifact_obtained",
+    "subject": "沈观澜",
+    "payload": {
+      "item": "沈家小比参赛令牌",
+      "number": "丙三十七",
+      "material": "铜质",
+      "description": "正面刻'沈家小比'，背面编号丙三十七，边缘打磨光滑，用了不止一届"
+    }
+  },
+  {
+    "event_id": "ch0013_e005",
+    "chapter": 13,
+    "event_type": "open_loop_created",
+    "subject": "沈清源",
+    "payload": {
+      "loop": "沈清源袖中藏有一枚早已失去光泽的旧铜牌，背面编号已被岁月磨得看不清",
+      "hint": "沈清源为何帮助一个杂役弟子？旧铜牌暗示他与沈观澜或类似处境的前辈之间可能存在渊源",
+      "details": "沈清源目送沈观澜离去时低声自语'这孩子……不简单'，目光中的平静裂开一道细缝，转身时袖中手指无意识摩挲旧铜牌"
+    }
+  },
+  {
+    "event_id": "ch0013_e006",
+    "chapter": 13,
+    "event_type": "open_loop_created",
+    "subject": "监视者",
+    "payload": {
+      "loop": "沈观澜自昨夜突破后持续感受到被注视感，从杂役房到演武场一路跟随，但回头查看时石径空荡，无法确认监视者身份",
+      "details": "这种被注视感从未消散，与第12章门外的监视者事件相连，暗示监视仍在继续"
+    }
+  }
+]

@@ -374,12 +374,12 @@
       "payload": {
         "old_value": "完全失去知觉（第11章'照缺'全开代价）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 12,
       "evidence": [
         "state_change:shen_guanlan:左手状态:12"
       ],
-      "updated_at": "2026-05-01T22:52:07"
+      "updated_at": "2026-05-01T23:12:27"
     },
     {
       "id": "mem-character_state-a184adc36e3f8152",
@@ -391,12 +391,98 @@
       "payload": {
         "old_value": "正常"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 12,
       "evidence": [
         "state_change:shen_guanlan:右手状态:12"
       ],
-      "updated_at": "2026-05-01T22:52:07"
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-character_state-2398219fff961fba",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "小比参赛资格",
+      "value": "有（通过沈清源附荐名额获得，令牌编号丙三十七）",
+      "payload": {
+        "old_value": "无（被执事弟子以族规拒绝）"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "state_change:shen_guanlan:小比参赛资格:13"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-character_state-e8b69d20df3aa9e7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "左手状态",
+      "value": "依旧毫无知觉，出门前用腰带固定在身侧",
+      "payload": {
+        "old_value": "完全失去知觉"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "state_change:shen_guanlan:左手状态:13"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-character_state-5e3d7c38bf87fd79",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "右手状态",
+      "value": "三根手指迟钝感仍在，像隔着薄纱触碰东西",
+      "payload": {
+        "old_value": "最外侧三根手指有迟钝感"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "state_change:shen_guanlan:右手状态:13"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-character_state-4e6d40e179e000e0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "与沈观澜关系",
+      "value": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书",
+      "payload": {
+        "old_value": "无交集"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "state_change:shen_qingyuan:与沈观澜关系:13"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-character_state-11023df5ee55b279",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "沈清源",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "entity_new:shen_qingyuan:13"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
     }
   ],
   "story_facts": [],
@@ -526,6 +612,24 @@
         "memory_facts:world_rule:12"
       ],
       "updated_at": "2026-05-01T22:52:07"
+    },
+    {
+      "id": "mem-world_rule-5a3deb43be320fa8",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家",
+      "field": "world_rule_revealed",
+      "value": "族规第七十三条附则第三款：长老可附荐一名弟子参加自荐轮次，名额从长老本房推荐名额中扣除",
+      "payload": {
+        "scope": "global",
+        "rule_text": "族规第七十三条附则第三款：长老可附荐一名弟子参加自荐轮次，名额从长老本房推荐名额中扣除"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "memory_facts:world_rule:13"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
     }
   ],
   "timeline": [
@@ -622,12 +726,52 @@
         "expected_payoff": null,
         "status": "active"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 12,
       "evidence": [
         "memory_facts:open_loop:12"
       ],
-      "updated_at": "2026-05-01T22:52:07"
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-open_loop-c2a8acf7a5c0b745",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈清源",
+      "field": "status",
+      "value": "沈清源",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 13,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "memory_facts:open_loop:13"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-open_loop-23d24acc6f148739",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "监视者",
+      "field": "status",
+      "value": "监视者",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 13,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 13,
+      "evidence": [
+        "memory_facts:open_loop:13"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
     }
   ],
   "reader_promises": [],
@@ -653,7 +797,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-01T22:52:07",
-    "total_items": 36
+    "last_updated": "2026-05-01T23:12:27",
+    "total_items": 44
   }
 }

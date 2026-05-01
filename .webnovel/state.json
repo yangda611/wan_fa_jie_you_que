@@ -32,9 +32,9 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 12,
-    "total_words": 17745,
-    "last_updated": "2026-05-01 22:52:07",
+    "current_chapter": 13,
+    "total_words": 20937,
+    "last_updated": "2026-05-01 23:12:27",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -84,7 +84,8 @@
       "9": "chapter_committed",
       "10": "chapter_committed",
       "11": "chapter_committed",
-      "12": "chapter_committed"
+      "12": "chapter_committed",
+      "13": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -169,8 +170,9 @@
       "power_stability": "修为松动",
       "修为境界": "启息境第一层",
       "沉渊诀缺陷已修正数": "12",
-      "左手状态": "依旧毫无知觉，垂在身侧像一截枯木",
-      "右手状态": "右手最外侧三根手指经脉末端出现极淡灰败色泽，留有若有若无的迟钝感"
+      "左手状态": "依旧毫无知觉，出门前用腰带固定在身侧",
+      "右手状态": "三根手指迟钝感仍在，像隔着薄纱触碰东西",
+      "小比参赛资格": "有（通过沈清源附荐名额获得，令牌编号丙三十七）"
     },
     "mystic_bell": {
       "status": "破碎"
@@ -183,6 +185,9 @@
     },
     "沈观澜": {
       "realm": null
+    },
+    "shen_qingyuan": {
+      "与沈观澜关系": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书"
     }
   },
   "_migrated_to_sqlite": true

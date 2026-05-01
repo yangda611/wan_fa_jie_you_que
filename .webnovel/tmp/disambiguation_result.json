@@ -9,45 +9,52 @@
       "is_new": false
     },
     {
-      "entity_id": "shen_chongyue",
-      "mention": "沈崇岳",
+      "entity_id": "shen_qingyuan",
+      "mention": "沈清源",
       "type": "角色",
-      "confidence": 0.9,
-      "is_new": false
-    },
-    {
-      "entity_id": "chenyuan_jue",
-      "mention": "《沉渊诀》",
-      "type": "物品",
       "confidence": 1.0,
-      "is_new": false
+      "is_new": true
     },
     {
-      "entity_id": "chenyuan_jue_copy",
-      "mention": "残破的《沉渊诀》抄本",
+      "entity_id": "jian_cai_tang",
+      "mention": "荐才堂",
+      "type": "地点",
+      "confidence": 1.0,
+      "is_new": true
+    },
+    {
+      "entity_id": "yan_wu_chang",
+      "mention": "演武场",
+      "type": "地点",
+      "confidence": 1.0,
+      "is_new": true
+    },
+    {
+      "entity_id": "er_fang",
+      "mention": "二房",
+      "type": "势力",
+      "confidence": 1.0,
+      "is_new": true
+    },
+    {
+      "entity_id": "bi_san_shi_qi_pai",
+      "mention": "丙三十七号令牌",
       "type": "物品",
       "confidence": 1.0,
       "is_new": true
     },
     {
-      "entity_id": "zhaoque",
-      "mention": "照缺",
+      "entity_id": "er_fang_yu_pai",
+      "mention": "二房玉牌",
       "type": "物品",
       "confidence": 1.0,
-      "is_new": false
+      "is_new": true
     },
     {
-      "entity_id": "quezhai",
-      "mention": "缺债",
+      "entity_id": "jiu_tong_pai",
+      "mention": "旧铜牌",
       "type": "物品",
-      "confidence": 1.0,
-      "is_new": false
-    },
-    {
-      "entity_id": "hou_shan_za_yi_fang",
-      "mention": "后山杂役房",
-      "type": "地点",
-      "confidence": 1.0,
+      "confidence": 0.9,
       "is_new": true
     },
     {
@@ -55,7 +62,14 @@
       "mention": "监视者",
       "type": "角色",
       "confidence": 0.7,
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "entity_id": "zhaoque",
+      "mention": "照缺",
+      "type": "物品",
+      "confidence": 1.0,
+      "is_new": false
     }
   ],
   "pending": []
