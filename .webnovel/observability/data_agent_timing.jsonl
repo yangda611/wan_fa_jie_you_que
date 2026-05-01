@@ -10,3 +10,4 @@
 {"timestamp": "2026-05-01T12:25:33.565583", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-01T12:25:37.223790", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-01T12:25:37.611834", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈富"}
+{"timestamp": "2026-05-01T12:45:59.002518", "tool_name": "state_manager:process-chapter", "success": true, "elapsed_ms": 294, "chapter": 3}

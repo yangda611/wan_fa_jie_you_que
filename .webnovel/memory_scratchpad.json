@@ -148,12 +148,12 @@
       "payload": {
         "old_value": "觉醒初期"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 2,
       "evidence": [
         "state_change:shen_guanlan:ability.talent:2"
       ],
-      "updated_at": "2026-05-01T12:27:27"
+      "updated_at": "2026-05-01T12:45:58"
     },
     {
       "id": "mem-character_state-9892fa3e63b9e1b8",
@@ -208,6 +208,76 @@
         "entity_new:chenyuan_jue:2"
       ],
       "updated_at": "2026-05-01T12:27:28"
+    },
+    {
+      "id": "mem-character_state-b2221fe5c1a853e5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental_state",
+      "value": "亢奋/希望",
+      "payload": {
+        "old_value": "生存压力"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "state_change:shen_guanlan:mental_state:3"
+      ],
+      "updated_at": "2026-05-01T12:45:58"
+    },
+    {
+      "id": "mem-character_state-91afe8b6b626446d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.talent",
+      "value": "照缺 (确认能视本源路径)",
+      "payload": {
+        "old_value": "照缺 (确认能视死物及功法之缺)"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "state_change:shen_guanlan:ability.talent:3"
+      ],
+      "updated_at": "2026-05-01T12:45:58"
+    },
+    {
+      "id": "mem-character_state-4c80ade444577dfb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuan_jue_canjuan",
+      "field": "first_seen",
+      "value": "《沉渊诀》抄本（残缺版）",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "entity_new:chenyuan_jue_canjuan:3"
+      ],
+      "updated_at": "2026-05-01T12:45:58"
+    },
+    {
+      "id": "mem-character_state-c0d73081ebc3da23",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "wan_juan_keng",
+      "field": "first_seen",
+      "value": "万卷坑",
+      "payload": {
+        "tier": "普通",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "entity_new:wan_juan_keng:3"
+      ],
+      "updated_at": "2026-05-01T12:45:58"
     }
   ],
   "story_facts": [],
@@ -265,9 +335,46 @@
         "memory_facts:world_rule:2"
       ],
       "updated_at": "2026-05-01T12:27:28"
+    },
+    {
+      "id": "mem-world_rule-996f8f3b77926400",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "力量体系",
+      "field": "沈家传承的《沉渊诀》可能是某种更高深功法的‘阉割版’",
+      "value": "沈家传承的《沉渊诀》可能是某种更高深功法的‘阉割版’",
+      "payload": {
+        "scope": "功法设定",
+        "rule_text": "沈家传承的《沉渊诀》可能是某种更高深功法的‘阉割版’"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "memory_facts:world_rule:3"
+      ],
+      "updated_at": "2026-05-01T12:45:58"
     }
   ],
-  "timeline": [],
+  "timeline": [
+    {
+      "id": "mem-timeline-aea1e3e26f2fc6a0",
+      "layer": "semantic",
+      "category": "timeline",
+      "subject": "沈观澜在万卷坑清扫时发现并私藏了《沉渊诀》残卷",
+      "field": "event",
+      "value": "沈观澜在万卷坑清扫时发现并私藏了《沉渊诀》残卷",
+      "payload": {
+        "time_hint": null,
+        "event_type": "key_item_obtained"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "memory_facts:timeline:3"
+      ],
+      "updated_at": "2026-05-01T12:45:58"
+    }
+  ],
   "open_loops": [
     {
       "id": "mem-open_loop-e89e45b0d3646338",
@@ -308,13 +415,52 @@
         "memory_facts:open_loop:2"
       ],
       "updated_at": "2026-05-01T12:27:28"
+    },
+    {
+      "id": "mem-open_loop-0e95bc8f4f5953c3",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜能否在修正残卷的一百三十七处缺陷后成功修炼？",
+      "field": "status",
+      "value": "沈观澜能否在修正残卷的一百三十七处缺陷后成功修炼？",
+      "payload": {
+        "urgency": 0.8,
+        "planted_chapter": 3,
+        "expected_payoff": null,
+        "status": null
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "memory_facts:open_loop:3"
+      ],
+      "updated_at": "2026-05-01T12:45:58"
     }
   ],
   "reader_promises": [],
-  "relationships": [],
+  "relationships": [
+    {
+      "id": "mem-relationship-aeed73318302c5a2",
+      "layer": "semantic",
+      "category": "relationship",
+      "subject": "shen_guanlan",
+      "field": "chenyuan_jue_canjuan",
+      "value": "持有",
+      "payload": {
+        "description": "沈观澜在万卷坑中捡到并私藏了这本残卷",
+        "to_entity": "chenyuan_jue_canjuan"
+      },
+      "status": "active",
+      "source_chapter": 3,
+      "evidence": [
+        "relationship:shen_guanlan:chenyuan_jue_canjuan:3"
+      ],
+      "updated_at": "2026-05-01T12:45:58"
+    }
+  ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-01T12:27:28",
-    "total_items": 17
+    "last_updated": "2026-05-01T12:45:58",
+    "total_items": 25
   }
 }

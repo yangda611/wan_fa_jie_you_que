@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 3,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_003.json",
+    "review": "chapter_003.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "issues": [
+      {
+        "severity": "low",
+        "category": "ai_flavor",
+        "location": "开头及清扫描写",
+        "description": "虽然描写了由于推演导致的血丝和疲劳，但转入万卷坑的速度较快，缺乏一点点身体的沉重感（毕竟连续高强度劳动）。",
+        "evidence": "“由于昨夜过度推演……他的眼眶微微凹陷……但在沈富厌恶且讥讽的目光中，沈观澜领到了一份特殊的任务”",
+        "fix_hint": "在被沈富踢开门时，可以增加一两句描写沈观澜手脚酸软但强行支撑的动作描写。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "logic",
+        "location": "万卷坑发现残卷",
+        "description": "家族镇族功法哪怕是废件，直接丢在露天大坑任由雨淋腐烂，在逻辑上略显草率，沈家对功法的管控应更严格。",
+        "evidence": "“说三书库，其实就是沈家几百年来堆放废弃纸张……其实沈观澜在杂物堆中发现一本残缺的《沉渊诀》抄本”",
+        "fix_hint": "可以解释为这是一名抄录弟子在精神恍惚或走火入魔前夕偷偷带出、试图销毁却未果被混入杂物的，或者强调万卷坑虽是废墟但也有隐秘阵法覆盖（只是年久失修）。",
+        "blocking": false
+      }
+    ],
+    "summary": "本章完整覆盖了大纲要求的CBN/CPN/CEN节点，节奏紧凑，金手指的‘直视本质’特性得到了很好的体现。沈家功法阉割版的反转为后续冲突埋下了伏笔。"
+  },
+  "fulfillment_result": {
+    "chapter_id": 3,
+    "fulfillment": [
+      {
+        "node_id": "CBN",
+        "status": "fulfilled",
+        "evidence": "沈观澜在杂物堆深处清扫时发现了残卷。"
+      },
+      {
+        "node_id": "CPN2",
+        "status": "fulfilled",
+        "evidence": "沈观澜用照缺看到抄本上密密麻麻的一百三十七处缺陷标记。"
+      },
+      {
+        "node_id": "CEN",
+        "status": "fulfilled",
+        "evidence": "沈观澜将残卷藏入怀中，决定夜晚尝试修正并修炼。"
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "chapter_id": 3,
+    "disambiguations": [
+      {
+        "mention": "沈观澜",
+        "entity_id": "shen_guanlan",
+        "confidence": 1.0,
+        "reason": "主角名"
+      },
+      {
+        "mention": "沈富",
+        "entity_id": "shen_fu",
+        "confidence": 1.0,
+        "reason": "确定的反派管事"
+      },
+      {
+        "mention": "残卷",
+        "entity_id": "chenyuan_jue_canjuan",
+        "confidence": 0.95,
+        "reason": "本章核心物品"
+      },
+      {
+        "mention": "万卷坑",
+        "entity_id": "wan_juan_keng",
+        "confidence": 1.0,
+        "reason": "确定的场景"
+      }
+    ]
+  },
+  "accepted_events": [],
+  "state_deltas": [],
+  "entity_deltas": [],
+  "summary_text": "",
+  "projection_status": {
+    "state": "done",
+    "index": "skipped",
+    "summary": "skipped",
+    "memory": "skipped",
+    "vector": "skipped"
+  }
+}
