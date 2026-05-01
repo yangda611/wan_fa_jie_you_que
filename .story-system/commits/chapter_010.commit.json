@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 10,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_010.json",
+    "review": "chapter_010.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "chapter": 10,
+    "issues": [
+      {
+        "type": "plot_logic",
+        "severity": "low",
+        "blocking": false,
+        "description": "沈浩作为正式弟子，在被主角言语指点后下意识跟随运转玄息，其心理转变过程略显仓促。",
+        "evidence": "沈浩此时已经被狂暴的玄息冲得神志模糊，下意识地按照沈观澜所说的路径..."
+      },
+      {
+        "type": "pacing",
+        "severity": "low",
+        "blocking": false,
+        "description": "高潮后的收尾极快，全场反应的描写可以更具层次感。",
+        "evidence": "报幕人忘了说话，围观子弟忘了喝彩。"
+      }
+    ],
+    "stats": {
+      "word_count": 1850,
+      "quality_score": 92
+    }
+  },
+  "fulfillment_result": {
+    "chapter_id": 10,
+    "fulfillment": [
+      {
+        "node_id": "CBN",
+        "status": "fulfilled",
+        "evidence": "沈观澜闯入小比现场，叩钟发起挑战。"
+      },
+      {
+        "node_id": "CPN1",
+        "status": "fulfilled",
+        "evidence": "沈浩应战。"
+      },
+      {
+        "node_id": "CPN2",
+        "status": "fulfilled",
+        "evidence": "沈浩强攻，沈观澜闪避。"
+      },
+      {
+        "node_id": "CPN3",
+        "status": "fulfilled",
+        "evidence": "沈观澜当众指出沈浩功法的三处破绽。"
+      },
+      {
+        "node_id": "CPN4",
+        "status": "fulfilled",
+        "evidence": "沈浩按指点调整后临阵突破到启息境四层。"
+      },
+      {
+        "node_id": "CEN",
+        "status": "fulfilled",
+        "evidence": "全场寂静，沈崇岳眼神阴沉，露出敌意。"
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "chapter_id": 10,
+    "disambiguations": [
+      {
+        "mention": "沈观澜",
+        "entity_id": "shen_guanlan",
+        "confidence": 1.0
+      },
+      {
+        "mention": "沈浩",
+        "entity_id": "shen_hao",
+        "confidence": 1.0
+      },
+      {
+        "mention": "沈崇岳",
+        "entity_id": "shen_chongyue",
+        "confidence": 1.0
+      }
+    ]
+  },
+  "accepted_events": [],
+  "state_deltas": [],
+  "entity_deltas": [],
+  "summary_text": "",
+  "projection_status": {
+    "state": "done",
+    "index": "skipped",
+    "summary": "skipped",
+    "memory": "skipped",
+    "vector": "skipped"
+  }
+}

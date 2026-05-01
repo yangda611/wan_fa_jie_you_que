@@ -1,0 +1,8 @@
+{
+  "chapter_id": 10,
+  "disambiguations": [
+    {"mention": "沈观澜", "entity_id": "shen_guanlan", "confidence": 1.0},
+    {"mention": "沈浩", "entity_id": "shen_hao", "confidence": 1.0},
+    {"mention": "沈崇岳", "entity_id": "shen_chongyue", "confidence": 1.0}
+  ]
+}
