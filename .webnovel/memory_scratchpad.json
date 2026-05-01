@@ -236,12 +236,12 @@
       "payload": {
         "old_value": "照缺 (确认能视死物及功法之缺)"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "state_change:shen_guanlan:ability.talent:3"
       ],
-      "updated_at": "2026-05-01T12:45:58"
+      "updated_at": "2026-05-01T12:57:35"
     },
     {
       "id": "mem-character_state-4c80ade444577dfb",
@@ -278,6 +278,40 @@
         "entity_new:wan_juan_keng:3"
       ],
       "updated_at": "2026-05-01T12:45:58"
+    },
+    {
+      "id": "mem-character_state-d595e9af2eeeaff2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.talent",
+      "value": "照缺 (成功用于功法修正)",
+      "payload": {
+        "old_value": "照缺 (确认能视死物及功法之缺)"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:shen_guanlan:ability.talent:4"
+      ],
+      "updated_at": "2026-05-01T12:57:35"
+    },
+    {
+      "id": "mem-character_state-a5ff2b8d861bdc75",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "power.realm",
+      "value": "启息境巅峰（修为松动）",
+      "payload": {
+        "old_value": "启息境巅峰（被判定为废脉）"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:shen_guanlan:power.realm:4"
+      ],
+      "updated_at": "2026-05-01T12:57:35"
     }
   ],
   "story_facts": [],
@@ -353,6 +387,24 @@
         "memory_facts:world_rule:3"
       ],
       "updated_at": "2026-05-01T12:45:58"
+    },
+    {
+      "id": "mem-world_rule-3b60d5e329abf519",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "因果代价",
+      "field": "world_rule_revealed",
+      "value": "补全大道缺陷会被原本规则排斥，产生‘缺债’（经脉微痛）。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "补全大道缺陷会被原本规则排斥，产生‘缺债’（经脉微痛）。"
+      },
+      "status": "active",
+      "source_chapter": 4,
+      "evidence": [
+        "memory_facts:world_rule:4"
+      ],
+      "updated_at": "2026-05-01T12:57:35"
     }
   ],
   "timeline": [
@@ -460,7 +512,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-01T12:45:58",
-    "total_items": 25
+    "last_updated": "2026-05-01T12:57:35",
+    "total_items": 28
   }
 }

@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 4,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_004.json",
+    "review": "chapter_004.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "chapter": 2,
+    "chapter_file": "C:/Users/Administrator/Desktop/小说/万法皆有缺/正文/第0002章-杂役房.md",
+    "issues": [
+      {
+        "type": "plot_consistency",
+        "severity": "info",
+        "blocking": false,
+        "description": "沈观澜对照缺天赋的理解进境较快，虽符合大纲，但需注意后续代价的体现。",
+        "evidence": "“照缺，能看见万物之缺，并能以最小的代价将其引爆。”",
+        "suggestion": "在第21章缺债爆发前，可适当增加使用天赋后的疲劳感或轻微不适。"
+      },
+      {
+        "type": "ai_flavor",
+        "severity": "low",
+        "blocking": false,
+        "description": "存在少量总结性描写或略显刻意的修辞。",
+        "evidence": "“这间狭窄、发霉、充满铁锈味的杂物间，此刻在他眼中不再是囚牢，而是一个充满了无数待拆解谜题的实验室。”",
+        "suggestion": "减少此类现代感较强的比喻（如“实验室”），改用更符合东方仙侠背景的表述。"
+      }
+    ],
+    "review_summary": {
+      "total_issues": 2,
+      "blocking_issues": 0,
+      "quality_tier": "A"
+    }
+  },
+  "fulfillment_result": {
+    "chapter_id": 4,
+    "fulfillment": [
+      {
+        "node_id": "CBN",
+        "status": "fulfilled",
+        "evidence": "沈观澜在深夜杂役房翻开《沉渊诀》抄本，‘照缺’全开。"
+      },
+      {
+        "node_id": "CPN1",
+        "status": "fulfilled",
+        "evidence": "沈观澜发现‘天突穴’附近的冗余圆弧路径是关键缺陷。"
+      },
+      {
+        "node_id": "CPN2",
+        "status": "fulfilled",
+        "evidence": "沈观澜模拟将路径拉直，衔接到隐脉。"
+      },
+      {
+        "node_id": "CPN3",
+        "status": "fulfilled",
+        "evidence": "沈观澜运转修正后的功法，玄息流动且经脉微痛。"
+      },
+      {
+        "node_id": "CEN",
+        "status": "fulfilled",
+        "evidence": "沈观澜感受到玄息增长，意识到这是对抗世界的资本。"
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "chapter_id": 4,
+    "disambiguations": [
+      {
+        "mention": "沈观澜",
+        "entity_id": "shen_guanlan",
+        "confidence": 1.0,
+        "reason": "文中明确提及的主角名。"
+      },
+      {
+        "mention": "《沉渊诀》",
+        "entity_id": "chenyuan_jue_canjuan",
+        "confidence": 0.95,
+        "reason": "本文核心物品，抄本残卷。"
+      },
+      {
+        "mention": "后山杂役房",
+        "entity_id": "wan_juan_keng",
+        "confidence": 0.8,
+        "reason": "本章主要场景，虽然后山杂役房和万卷坑可能不同，但文中提及从万卷坑带回。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0004_e001",
+      "chapter": 4,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "payload": {
+        "field": "power_stability",
+        "new": "修为松动",
+        "old": "停滞"
+      }
+    },
+    {
+      "event_id": "ch0004_e002",
+      "chapter": 4,
+      "event_type": "world_rule_revealed",
+      "subject": "universal",
+      "payload": {
+        "rule_content": "补全大道缺陷会被原本规则排斥，产生‘缺债’（经脉微痛）。",
+        "rule_category": "因果代价"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "ability.talent",
+      "old": "照缺 (确认能视死物及功法之缺)",
+      "new": "照缺 (成功用于功法修正)"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "power.realm",
+      "old": "启息境巅峰（被判定为废脉）",
+      "new": "启息境巅峰（修为松动）"
+    }
+  ],
+  "entity_deltas": [],
+  "summary_text": "---\nchapter: 0004\ntime: \"深夜\"\nlocation: \"后山杂役房\"\ncharacters: [\"沈观澜\"]\nstate_changes: [\"沈观澜: 修正功法成功\", \"沈观澜: 启息境修为松动\"]\nhook_type: \"成长钩\"\nhook_strength: \"high\"\n---\n## 剧情摘要\n沈观澜在深夜借着月光，运用“照缺”天赋对捡回的《沉渊诀》残卷进行了首次修正。他识破了天突穴处的冗余路径缺陷，并大胆尝试以隐脉替代。修正后的功法运转速度提升五成，且玄息更凝练，使得沈观澜原本停滞的修为开始松动。虽然伴随着轻微的“缺债”隐痛，但沈观澜以此为契机，真正开始了逆天改命的修炼之路。\n## 伏笔\n- [埋设] 修补缺陷带来的“经脉微痛”明确了“缺债”概念，预示后续可能有更大的因果反噬。\n- [埋设] 抄本上还有130多处缺陷，暗示了沈家功法的系统性崩坏或蓄意阉割。\n## 承接点\n修为松动后的沈观澜，将如何应对接下来的杂役压榨和家族内部的暗流？",
+  "projection_status": {
+    "state": "done",
+    "index": "skipped",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}

@@ -32,9 +32,9 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 3,
-    "total_words": 5712,
-    "last_updated": "2026-05-01 12:47:43",
+    "current_chapter": 4,
+    "total_words": 7424,
+    "last_updated": "2026-05-01 12:57:35",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -77,7 +77,8 @@
     "chapter_status": {
       "1": "chapter_committed",
       "2": "chapter_committed",
-      "3": "chapter_committed"
+      "3": "chapter_committed",
+      "4": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -140,9 +141,13 @@
         "rank": "杂役奴隶"
       },
       "ability": {
-        "talent": "照缺 (确认能视死物及功法之缺)"
+        "talent": "照缺 (成功用于功法修正)"
       },
-      "social_status": "最下贱的奴隶"
+      "social_status": "最下贱的奴隶",
+      "power": {
+        "realm": "启息境巅峰（修为松动）"
+      },
+      "power_stability": "修为松动"
     },
     "mystic_bell": {
       "status": "破碎"

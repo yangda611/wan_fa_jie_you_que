@@ -3,7 +3,7 @@
     "schema_version": "story-system/v1",
     "contract_type": "MASTER_SETTING",
     "generator_version": "phase1",
-    "query": "在杂役房活下来，理解照缺天赋"
+    "query": "获取引气诀尝试补缺"
   },
   "route": {
     "primary_genre": "传统修真",

@@ -1,0 +1,23 @@
+[
+  {
+    "event_id": "ch0004_e001",
+    "chapter": 4,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "power_stability",
+      "new": "修为松动",
+      "old": "停滞"
+    }
+  },
+  {
+    "event_id": "ch0004_e002",
+    "chapter": 4,
+    "event_type": "world_rule_revealed",
+    "subject": "universal",
+    "payload": {
+      "rule_content": "补全大道缺陷会被原本规则排斥，产生‘缺债’（经脉微痛）。",
+      "rule_category": "因果代价"
+    }
+  }
+]
