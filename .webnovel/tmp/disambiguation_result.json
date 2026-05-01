@@ -1,31 +1,31 @@
 {
-  "chapter": 16,
+  "chapter": 17,
   "disambiguation_results": [
     {
       "entity_id": "shen_guanlan",
       "canonical_name": "沈观澜",
       "aliases_found": ["沈观澜"],
-      "mentions": 42,
+      "mentions": 38,
       "confidence": 0.99,
       "status": "auto_resolved"
     },
     {
-      "entity_id": "shen_yi",
-      "canonical_name": "沈逸",
-      "aliases_found": ["沈逸"],
-      "mentions": 24,
+      "entity_id": "shen_lingchuan",
+      "canonical_name": "沈凌川",
+      "aliases_found": ["沈凌川"],
+      "mentions": 22,
       "confidence": 0.95,
       "status": "new_entity",
-      "note": "首次出场，本章建立全部属性：启息境五层、沈峰同门师兄、连击拳法、右腰旧伤"
+      "note": "首次出场。启息境六层，沈云霆亲传弟子。战斗风格精准压制，功法'层层嵌套'由沈云霆手把手教导。旧伤：功法极限缝隙（后腰第十一处窍穴后方）。灰衣，袖口收窄，腰间暗色带子。比沈逸高半头，站姿如枪。"
     },
     {
-      "entity_id": "shen_feng",
-      "canonical_name": "沈峰",
-      "aliases_found": ["沈峰"],
-      "mentions": 5,
-      "confidence": 0.95,
-      "status": "auto_resolved",
-      "note": "本章未出场，仅被提及（沈逸的师弟）"
+      "entity_id": "shen_yunting",
+      "canonical_name": "沈云霆",
+      "aliases_found": ["沈云霆"],
+      "mentions": 6,
+      "confidence": 0.98,
+      "status": "new_entity",
+      "note": "第1章大纲已提及（当众嘲讽），本章正式实体登场。族中年轻一代第一人，沈凌川师父。灰衣剪裁讲究，走路每一步像量好距离。本章末走上擂台宣布'决赛，我来'。"
     },
     {
       "entity_id": "shen_chongyue",
@@ -34,18 +34,9 @@
       "mentions": 4,
       "confidence": 0.95,
       "status": "auto_resolved",
-      "note": "看台最高处观战，说了'两场了'"
+      "note": "看台最高处。本章态度变化：从坐着审视变为站起来身体前倾判断（Line 169-170），决赛宣布后坐回接茶杯未喝（Line 207-209）。"
     }
   ],
-  "warnings": [
-    {
-      "entity": "shen_yi",
-      "message": "新实体'沈逸'首次登场，需创建entity记录。建议ID: shen_yi，tier: 装饰"
-    },
-    {
-      "entity": "三房长老",
-      "message": "'旁边的三房长老'（Line 192）未具名，可能是已知实体或新实体。state.json中shen_chongyue标记为'三房长老沈崇岳'，此处的'三房长老'是另一个人（坐在沈崇岳旁边），无法确定具体身份。"
-    }
-  ],
+  "warnings": [],
   "pending_review": []
 }

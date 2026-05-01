@@ -738,12 +738,12 @@
       "payload": {
         "old_value": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 16,
       "evidence": [
         "state_change:shen_guanlan:right_hand.finger_numbness:16"
       ],
-      "updated_at": "2026-05-02T03:35:40"
+      "updated_at": "2026-05-02T07:49:14"
     },
     {
       "id": "mem-character_state-ec4721a155e26e18",
@@ -755,12 +755,12 @@
       "payload": {
         "old_value": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 16,
       "evidence": [
         "state_change:shen_guanlan:ability.照缺使用状态:16"
       ],
-      "updated_at": "2026-05-02T03:35:40"
+      "updated_at": "2026-05-02T07:49:14"
     },
     {
       "id": "mem-character_state-ec47fe91a8d7094d",
@@ -772,12 +772,12 @@
       "payload": {
         "old_value": "小比第一轮胜（击败沈峰）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 16,
       "evidence": [
         "state_change:shen_guanlan:小比战绩:16"
       ],
-      "updated_at": "2026-05-02T03:35:40"
+      "updated_at": "2026-05-02T07:49:14"
     },
     {
       "id": "mem-character_state-5296f228e8e7d84d",
@@ -789,12 +789,12 @@
       "payload": {
         "old_value": "小比一战成名——看台震动，族中高层沈崇岳开始关注"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 16,
       "evidence": [
         "state_change:shen_guanlan:status:16"
       ],
-      "updated_at": "2026-05-02T03:35:40"
+      "updated_at": "2026-05-02T07:49:14"
     },
     {
       "id": "mem-character_state-636b119124044b8c",
@@ -806,12 +806,12 @@
       "payload": {
         "old_value": "最下贱的奴隶"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 16,
       "evidence": [
         "state_change:shen_guanlan:social_status:16"
       ],
-      "updated_at": "2026-05-02T03:35:40"
+      "updated_at": "2026-05-02T07:49:14"
     },
     {
       "id": "mem-character_state-eb11dcde367a4f6e",
@@ -830,6 +830,144 @@
         "entity_new:shen_yi:16"
       ],
       "updated_at": "2026-05-02T03:35:40"
+    },
+    {
+      "id": "mem-character_state-2fe121fe06315a93",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand.finger_numbness",
+      "value": "右手迟钝从小臂扩展到整条手臂，指节弯曲速度持续下降，格挡后整条右臂震得发抖",
+      "payload": {
+        "old_value": "右手三根手指迟钝扩展到整只右手，攥拳需额外一息，格挡手臂几乎失去知觉"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand.finger_numbness:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-character_state-6120bfa6b492383c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "小比半决赛全力开动扫描沈凌川十一处窍穴，代价极重（视野从发灰→模糊→光晕→逐渐恢复，鼻血流出，关闭后视野带光晕模糊持续数十息）",
+      "payload": {
+        "old_value": "小比第二轮再次开启扫描沈逸十二处窍穴，代价显著加重（鼻血+视野发灰+右手迟钝加重）"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-character_state-3b28968f1a44d7bc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "小比战绩",
+      "value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）+小比半决赛胜（击败沈凌川）——三连胜进入决赛",
+      "payload": {
+        "old_value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "state_change:shen_guanlan:小比战绩:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-character_state-d94df7ad1ef427ee",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "status",
+      "value": "小比三连胜进入决赛——沉默比前两场更深，'废脉连赢三场闯入决赛超出运气或巧合能解释的范围'，沈崇岳站起来身体前倾判断",
+      "payload": {
+        "old_value": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "state_change:shen_guanlan:status:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-character_state-d3f63a192053fc64",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "social_status",
+      "value": "仍为杂役身份，但族人态度从警惕转为更复杂的东西——有人往后缩，有人目光追到出口，没有人说话也没有人挡路",
+      "payload": {
+        "old_value": "仍为杂役身份，但族人态度从嘲讽转为警惕和不确定"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "state_change:shen_guanlan:social_status:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-character_state-ca2100396c2cce2b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "attitude_toward_guanlan",
+      "value": "站起来身体前倾判断——从坐着审视变为站立确认，决赛宣布后坐回接茶杯未喝（茶已凉）",
+      "payload": {
+        "old_value": "持续关注，说出'两场了'"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "state_change:shen_chongyue:attitude_toward_guanlan:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-character_state-6373bf6f40fa5a6f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_lingchuan",
+      "field": "first_seen",
+      "value": "沈凌川",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "entity_new:shen_lingchuan:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-character_state-2501b325c1f25178",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_yunting",
+      "field": "first_seen",
+      "value": "沈云霆",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "entity_new:shen_yunting:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
     }
   ],
   "story_facts": [],
@@ -1013,6 +1151,42 @@
         "memory_facts:world_rule:15"
       ],
       "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-world_rule-1919f66d9249781d",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "天赋代价",
+      "field": "world_rule_revealed",
+      "value": "照缺代价递进模式：视野从发灰（眼角往中间蔓延如泼墨）→模糊（轮廓散开，气路变光晕）→光晕（关闭后仍带薄纱般模糊）→逐渐恢复（数十息后光晕淡去，能看清人影→细节）。关闭后世界猛地一暗再慢慢亮回。代价与扫描范围/时间正相关。",
+      "payload": {
+        "scope": "照缺使用",
+        "rule_text": "照缺代价递进模式：视野从发灰（眼角往中间蔓延如泼墨）→模糊（轮廓散开，气路变光晕）→光晕（关闭后仍带薄纱般模糊）→逐渐恢复（数十息后光晕淡去，能看清人影→细节）。关闭后世界猛地一暗再慢慢亮回。代价与扫描范围/时间正相关。"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "memory_facts:world_rule:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-world_rule-d29c2b5dd3e0716c",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "功法结构",
+      "field": "world_rule_revealed",
+      "value": "沈云霆功法精密到'恰到好处'即'没有余量'。当功法运转到接近极限时，精密结构中没有余量的地方会出现发丝般的缝隙——这不是破绽，是极限本身的代价。沈凌川的打法太凶，八处窍穴同时承受的压力已接近极限。",
+      "payload": {
+        "scope": "沈云霆一脉功法",
+        "rule_text": "沈云霆功法精密到'恰到好处'即'没有余量'。当功法运转到接近极限时，精密结构中没有余量的地方会出现发丝般的缝隙——这不是破绽，是极限本身的代价。沈凌川的打法太凶，八处窍穴同时承受的压力已接近极限。"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "memory_facts:world_rule:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
     }
   ],
   "timeline": [
@@ -1255,6 +1429,46 @@
         "memory_facts:open_loop:16"
       ],
       "updated_at": "2026-05-02T03:35:40"
+    },
+    {
+      "id": "mem-open_loop-fa666fd186a67e7d",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈云霆亲自走上擂台，面对沈观澜说出'决赛，我来'。族中年轻一代第一人亲自下场对阵废脉杂役——看台最高处沈崇岳坐回太师椅，接过茶杯，没有喝。茶已经凉了。",
+      "field": "status",
+      "value": "沈云霆亲自走上擂台，面对沈观澜说出'决赛，我来'。族中年轻一代第一人亲自下场对阵废脉杂役——看台最高处沈崇岳坐回太师椅，接过茶杯，没有喝。茶已经凉了。",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 17,
+        "expected_payoff": 18,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "memory_facts:open_loop:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-open_loop-01d2e2a3d56fab2d",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "照缺代价已逼近临界：半决赛中视野完全模糊到只能看见轮廓光影，关闭后数十息才恢复。决赛对手是沈云霆本人——启息境巅峰的族中第一人，照缺需要扫描的范围和精度都将远超前三场。身体亏欠累积（膝盖酸得更早、右手迟钝加重），是否能在决赛前恢复足够状态？",
+      "field": "status",
+      "value": "照缺代价已逼近临界：半决赛中视野完全模糊到只能看见轮廓光影，关闭后数十息才恢复。决赛对手是沈云霆本人——启息境巅峰的族中第一人，照缺需要扫描的范围和精度都将远超前三场。身体亏欠累积（膝盖酸得更早、右手迟钝加重），是否能在决赛前恢复足够状态？",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 17,
+        "expected_payoff": 18,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 17,
+      "evidence": [
+        "memory_facts:open_loop:17"
+      ],
+      "updated_at": "2026-05-02T07:49:34"
     }
   ],
   "reader_promises": [
@@ -1317,7 +1531,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T03:35:40",
-    "total_items": 73
+    "last_updated": "2026-05-02T07:49:34",
+    "total_items": 85
   }
 }

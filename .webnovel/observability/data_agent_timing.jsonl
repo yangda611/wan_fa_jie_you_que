@@ -53,3 +53,11 @@
 {"timestamp": "2026-05-02T03:32:37.426070", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-02T03:32:43.750424", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-02T03:35:12.370854", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T07:38:04.435127", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈凌川"}
+{"timestamp": "2026-05-02T07:38:04.965252", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到实体: 照缺"}
+{"timestamp": "2026-05-02T07:47:06.119577", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T07:47:06.681612", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T07:47:07.209758", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T07:47:16.343880", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈凌川"}
+{"timestamp": "2026-05-02T07:47:16.866146", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈云霆"}
+{"timestamp": "2026-05-02T07:47:22.675970", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
