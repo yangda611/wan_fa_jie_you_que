@@ -1,0 +1,170 @@
+{
+  "project_info": {
+    "title": "万法皆有缺",
+    "genre": "玄幻修仙",
+    "created_at": "2026-05-01",
+    "target_words": 3000000,
+    "target_chapters": 3000,
+    "golden_finger_name": "照缺",
+    "golden_finger_type": "古老天赋",
+    "golden_finger_style": "克制",
+    "core_selling_points": "别人修炼靠天赋沈观澜靠照缺看穿万法漏洞;可当他一步步补全残缺大道时整个世界却开始害怕他真的成功",
+    "protagonist_structure": "单主角",
+    "heroine_config": "单女主",
+    "heroine_names": "姜照雪",
+    "heroine_role": "来自北原边城的剑修天生残脉有自己道路和信念让沈观澜明白有些残缺不需要被修好",
+    "co_protagonists": "",
+    "co_protagonist_roles": "",
+    "antagonist_tiers": "{\"小反派\":\"沈家天才长老地方权贵害怕沈观澜证明评判标准是错的\",\"中反派\":\"宗门高层玄衡司丹塔阵师盟知道体系有问题但不能允许动摇权威\",\"大反派\":\"圣衡殿与旧秩序维护者清楚真相选择维持残缺体系\"}",
+    "world_scale": "大陆级",
+    "factions": "家族-宗门-王朝-圣地-隐秘旧秩序五层结构;五大圣地:青离圣地荒骨圣山万药丹塔寒渊剑宗圣衡殿;特殊势力:阵师盟器宗商盟玄衡司散修盟",
+    "power_system_type": "玄息修炼体系",
+    "social_class": "凡民-家族子弟-宗门弟子-王朝官修-圣地与古老势力",
+    "resource_distribution": "底层靠天赋分配中层靠规矩分配高层靠垄断分配",
+    "gf_visibility": "渐被发现",
+    "gf_irreversible_cost": "双重代价:认知代价(越看越难像普通人看待世界)+因果代价(缺债:补全缺陷会产生新的代价不可凭空消失只能被承受延后转移或重新分配)",
+    "target_reader": "起点中文网男频读者",
+    "platform": "起点",
+    "currency_system": "灵石",
+    "currency_exchange": "灵石为通用货币",
+    "sect_hierarchy": "杂役弟子-外门弟子-内门弟子-真传弟子-长老-峰主-宗主-太上长老",
+    "cultivation_chain": "启息-开脉-立窍-玄府-命炉-法相-山海-天门-圣衡-道烬",
+    "cultivation_subtiers": "前五境修自身后五境触天地"
+  },
+  "progress": {
+    "current_chapter": 9,
+    "total_words": 11829,
+    "last_updated": "2026-05-01 13:43:18",
+    "volumes_completed": [],
+    "current_volume": 1,
+    "volumes_planned": [
+      {
+        "volume": 1,
+        "chapters_range": "1-100",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 2,
+        "chapters_range": "101-300",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 3,
+        "chapters_range": "301-500",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 4,
+        "chapters_range": "501-700",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 5,
+        "chapters_range": "701-900",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 6,
+        "chapters_range": "901-1200",
+        "planned_at": "2026-05-01"
+      },
+      {
+        "volume": 7,
+        "chapters_range": "1201-3000",
+        "planned_at": "2026-05-01"
+      }
+    ],
+    "chapter_status": {
+      "1": "chapter_committed",
+      "2": "chapter_committed",
+      "3": "chapter_committed",
+      "4": "chapter_committed",
+      "5": "chapter_committed",
+      "6": "chapter_committed",
+      "9": "chapter_committed"
+    }
+  },
+  "protagonist_state": {
+    "name": "沈观澜",
+    "power": {
+      "realm": "",
+      "layer": 1,
+      "bottleneck": ""
+    },
+    "location": {
+      "current": "",
+      "last_chapter": 0
+    },
+    "golden_finger": {
+      "name": "照缺",
+      "level": 1,
+      "cooldown": 0,
+      "skills": []
+    },
+    "attributes": {},
+    "realm": "启息境巅峰（被判定为废脉）",
+    "identity": "后山杂役",
+    "talent": "万法皆有缺（感知缺陷）"
+  },
+  "relationships": {},
+  "disambiguation_warnings": [],
+  "disambiguation_pending": [],
+  "world_settings": {
+    "power_system": [],
+    "factions": [],
+    "locations": []
+  },
+  "plot_threads": {
+    "active_threads": [],
+    "foreshadowing": []
+  },
+  "review_checkpoints": [
+    {
+      "chapters": "2-2",
+      "report": "审查报告/第0002章-审查报告.md",
+      "reviewed_at": "2026-05-01 12:24:44"
+    },
+    {
+      "chapters": "7-7",
+      "report": "审查报告/第0007章审查报告.md",
+      "reviewed_at": "2026-05-01 13:09:46"
+    },
+    {
+      "chapters": "8-8",
+      "report": "审查报告/第0008章审查报告.md",
+      "reviewed_at": "2026-05-01 13:13:54"
+    }
+  ],
+  "chapter_meta": {},
+  "strand_tracker": {
+    "last_quest_chapter": 0,
+    "last_fire_chapter": 0,
+    "last_constellation_chapter": 0,
+    "current_dominant": "quest",
+    "chapters_since_switch": 0,
+    "history": []
+  },
+  "entity_state": {
+    "shen_guanlan": {
+      "realm": "启息境巅峰（被判定为废脉）",
+      "identity": "后山杂役",
+      "talent": "万法皆有缺（感知缺陷）",
+      "location": "后山杂役房",
+      "status": {
+        "rank": "杂役奴隶"
+      },
+      "ability": {
+        "talent": "照缺 (成功用于功法修正)"
+      },
+      "social_status": "最下贱的奴隶",
+      "power": {
+        "realm": "启息境巅峰（修为松动）"
+      },
+      "power_stability": "修为松动"
+    },
+    "mystic_bell": {
+      "status": "破碎"
+    }
+  },
+  "_migrated_to_sqlite": true
+}

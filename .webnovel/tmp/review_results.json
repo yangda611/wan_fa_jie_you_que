@@ -1,17 +1,23 @@
 {
+  "chapter": 10,
   "issues": [
     {
-      "type": "plot",
+      "type": "plot_logic",
       "severity": "low",
       "blocking": false,
-      "description": "心理描写的比例较高，可以增加一点点扫帚清扫的具体动作细节来平衡虚实。",
-      "evidence": "“沈观澜埋着头，一下又一下地挥动着扫帚”",
-      "suggestion": "描写一下枯叶在扫帚下聚拢又散开的质感。"
+      "description": "沈浩作为正式弟子，在被主角言语指点后下意识跟随运转玄息，其心理转变过程略显仓促。",
+      "evidence": "沈浩此时已经被狂暴的玄息冲得神志模糊，下意识地按照沈观澜所说的路径..."
+    },
+    {
+      "type": "pacing",
+      "severity": "low",
+      "blocking": false,
+      "description": "高潮后的收尾极快，全场反应的描写可以更具层次感。",
+      "evidence": "报幕人忘了说话，围观子弟忘了喝彩。"
     }
   ],
   "stats": {
-    "word_count": 850,
-    "cool_points": 3,
-    "pacing_score": 5
+    "word_count": 1850,
+    "quality_score": 92
   }
 }
