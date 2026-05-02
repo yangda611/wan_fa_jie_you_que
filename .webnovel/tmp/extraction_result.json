@@ -1,180 +1,233 @@
 {
-  "chapter": 23,
-  "entities_identified": [
+  "chapter": 24,
+  "entities_appeared": [
     {
       "id": "shen_guanlan",
       "type": "角色",
-      "canonical_name": "沈观澜",
-      "mentions": ["沈观澜", "他"],
-      "confidence": 0.99,
-      "status": "accepted",
-      "is_protagonist": true
+      "mentions": ["沈观澜"],
+      "confidence": 0.99
     },
     {
       "id": "shen_chongyue",
       "type": "角色",
-      "canonical_name": "沈崇岳",
-      "mentions": ["沈崇岳", "沈崇岳长老"],
-      "confidence": 0.99,
-      "status": "accepted"
+      "mentions": ["沈崇岳"],
+      "confidence": 0.99
+    },
+    {
+      "id": "shen_qingyuan",
+      "type": "角色",
+      "mentions": ["沈清源"],
+      "confidence": 0.99
+    },
+    {
+      "id": "shen_hao",
+      "type": "角色",
+      "mentions": ["沈昊"],
+      "confidence": 0.95
+    },
+    {
+      "id": "shen_yuan",
+      "type": "角色",
+      "mentions": ["沈远"],
+      "confidence": 0.90
     },
     {
       "id": "shen_an",
       "type": "角色",
-      "canonical_name": "沈安",
       "mentions": ["沈安"],
-      "confidence": 0.97,
-      "status": "accepted"
-    },
-    {
-      "id": "shen_feng",
-      "type": "角色",
-      "canonical_name": "沈峰",
-      "mentions": ["沈峰"],
-      "confidence": 0.95,
-      "status": "accepted"
-    },
-    {
-      "id": "shen_yi",
-      "type": "角色",
-      "canonical_name": "沈逸",
-      "mentions": ["沈逸"],
-      "confidence": 0.95,
-      "status": "accepted"
-    },
-    {
-      "id": "shen_lingchuan",
-      "type": "角色",
-      "canonical_name": "沈凌川",
-      "mentions": ["沈凌川"],
-      "confidence": 0.95,
-      "status": "accepted"
+      "confidence": 0.85
     }
   ],
-  "background_characters": [
+  "entities_new": [
     {
-      "description": "管事",
-      "context": "第3-15行：杂役房管事来后院传话，通知沈观澜去东院偏厅见沈崇岳",
-      "confidence": 0.7,
-      "status": "background"
-    }
-  ],
-  "new_entity_candidates": [
-    {
-      "suggested_id": "celing_shi",
-      "name": "测灵石",
-      "type": "物品",
+      "suggested_id": "shen_hao",
+      "name": "沈昊",
+      "type": "角色",
       "tier": "装饰",
-      "confidence": 0.95,
-      "context": "第29-33行、第111-136行：族中考核用具，拳头大灰白色石头，表面有玄息导引槽。注入玄息后根据量质发出不同亮度的光——启息境初期泛薄光，启息境巅峰亮到发白。"
-    }
-  ],
-  "pending_disambiguation": [],
-  "warnings": [],
-  "accepted_events": [
-    {
-      "event_id": "ch0023_e001",
-      "event_type": "character_state_changed",
-      "subject": "shen_guanlan",
-      "confidence": 0.97,
-      "payload": {
-        "field": "power.displayed_realm",
-        "old": "未被外部测试",
-        "new": "启息境初期（伪装）——实际启息境巅峰，故意在肘弯处卡住玄息流速，走一段停一段，只让测灵石泛薄光",
-        "detail": "沈观澜在测灵石测试中成功伪装修为。关键操作：玄息从丹田引出后在肘弯处故意停顿再慢慢放出，模拟刚学会引气的状态。薄光维持三息后收手。沈崇岳确认'确实是初期'。"
-      }
+      "desc": "三房弟子，立窍境初期，站姿沉稳，肩膀很宽，出拳时脚掌落地顺序有破绽"
     },
     {
-      "event_id": "ch0023_e002",
-      "event_type": "relationship_changed",
-      "subject": "shen_chongyue",
-      "confidence": 0.95,
-      "payload": {
-        "to_entity": "shen_guanlan",
-        "relationship_type": "怀疑",
-        "old": "普通关注——小比三连胜后注意到沈观澜",
-        "new": "深度怀疑——测灵石确认启息境初期，但观察力与修为严重不匹配。沈崇岳明确指出'一个只有启息境初期的人不该有这种眼力'，判断'在藏拙'。选择放线钓鱼而非当场拆穿。",
-        "detail": "沈崇岳的判断比'半信半疑'更精准——他已经看穿矛盾，但选择不追究，可能在等待更好的时机或证据。"
-      }
-    },
-    {
-      "event_id": "ch0023_e003",
-      "event_type": "open_loop_created",
-      "subject": "shen_guanlan",
-      "confidence": 0.92,
-      "payload": {
-        "content": "沈崇岳已看穿沈观澜的观察力与启息境初期修为不匹配，判断'这小子在藏拙'。他选择放行而非当场拆穿——可能在等待更好的时机或更多证据。沈安在场旁观全程，可能作为后续监视的执行者。沈崇岳下一步会怎么做？",
-        "loop_type": "悬疑钩",
-        "unanswered_question": "沈崇岳会如何进一步试探沈观澜？沈安是否会被安排监视？",
-        "urgency": "high",
-        "planted_chapter": 23
-      }
-    },
-    {
-      "event_id": "ch0023_e004",
-      "event_type": "character_state_changed",
-      "subject": "shen_guanlan",
-      "confidence": 0.9,
-      "payload": {
-        "field": "body.right_hand",
-        "old": "右手三根手指触觉钝化（第22章：握不紧柄，力道传不准）",
-        "new": "右手三根手指触觉钝化 + 控制玄息后三指肌肉发颤。握测灵石时用蛮力弥补触觉钝化，过度控制玄息流速导致后遗症加剧。",
-        "detail": "触觉钝化的基线未变，但在需要精确控制玄息的任务中，触觉钝化迫使沈观澜用蛮力弥补，导致肌肉疲劳和发颤。说明触觉钝化不仅影响日常操作，在修炼相关操作中也会造成额外代价。"
-      }
-    },
-    {
-      "event_id": "ch0023_e005",
-      "event_type": "world_rule_revealed",
-      "subject": "shen_guanlan",
-      "confidence": 0.88,
-      "payload": {
-        "rule_content": "测灵石：族中考核用具。注入玄息后根据玄息的量和质发出不同亮度的光。启息境初期泛薄光，启息境巅峰亮到发白。表面纹路为玄息导引槽，引导玄息沿纹路扩散发光。可通过控制玄息流速伪造较低修为的读数。",
-        "rule_category": "修炼器具",
-        "domain": "修炼体系",
-        "scope": "测灵石机制"
-      }
-    },
-    {
-      "event_id": "ch0023_e006",
-      "event_type": "world_rule_revealed",
-      "subject": "shen_guanlan",
-      "confidence": 0.85,
-      "payload": {
-        "rule_content": "沈观澜将事后复盘伪装成事中判断的技术策略：沈峰右肩比左肩高半寸（重心偏移）、沈逸出腿膝盖内扣、沈凌川步法第三步与第四步之间有半息间隔——三个技术细节均为真实观察，但沈观澜是在事后复盘时才注意到的，他将其伪装成战斗中实时判断。",
-        "rule_category": "伪装策略",
-        "domain": "主角能力边界",
-        "scope": "沈观澜的解释策略"
-      }
+      "suggested_id": "shen_yuan",
+      "name": "沈远",
+      "type": "角色",
+      "tier": "装饰",
+      "desc": "沈家弟子，月度考核中第一个上场展示功法"
     }
   ],
   "state_deltas": [
     {
       "entity_id": "shen_guanlan",
-      "field": "body.right_hand",
-      "old": "右手三根手指触觉钝化，握不紧柄，力道传不准。日常操作可掩饰。",
-      "new": "右手三根手指触觉钝化 + 控制玄息后三指肌肉发颤。触觉钝化在精确控制玄息的任务中造成额外代价——迫使蛮力弥补导致肌肉疲劳。"
+      "field": "monthly_exam",
+      "old": "未参加",
+      "new": "通过"
     },
     {
       "entity_id": "shen_guanlan",
-      "field": "external_perception.沈崇岳",
-      "old": "沈崇岳因小比三连胜注意到沈观澜，态度为普通关注",
-      "new": "沈崇岳深度怀疑——已看穿观察力与修为的矛盾，判断'在藏拙'。选择放线钓鱼而非当场拆穿。"
+      "field": "combat_ability",
+      "old": "小比连赢三场",
+      "new": "小比连赢三场+月度考核击败立窍境初期对手"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "suspicion_level",
+      "old": "低",
+      "new": "中高-被沈崇岳公开质疑"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "right_hand_finger_numbness",
+      "old": "触觉钝化",
+      "new": "触觉钝化持续-右手三根手指攥拳弯曲速度慢半拍"
     }
   ],
   "entity_deltas": [
     {
-      "entity_id": "celing_shi",
+      "entity_id": "shen_hao",
       "action": "upsert",
-      "entity_type": "物品",
+      "entity_type": "角色",
       "tier": "装饰",
       "payload": {
-        "name": "测灵石",
-        "description": "族中考核用具。拳头大灰白色石头，表面有细密纹路（玄息导引槽）。注入玄息后根据量质发出不同亮度的光——启息境初期泛薄光，启息境巅峰亮到发白。可被玄息流速控制伪造读数。"
+        "name": "沈昊",
+        "faction": "三房",
+        "realm": "立窍境初期",
+        "combat_trait": "出拳时脚掌外侧先着地导致肋下有半息空档"
+      }
+    },
+    {
+      "entity_id": "shen_yuan",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "沈远",
+        "realm": "启息境"
+      }
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "主要",
+      "is_protagonist": true,
+      "payload": {
+        "name": "沈观澜",
+        "zhaoque_usage": "照缺一瞬开启看穿沈昊破绽"
       }
     }
   ],
-  "summary_text": "---\nchapter: 0023\ntime: \"小比之后\"\nlocation: \"东院偏厅\"\ncharacters: [\"沈观澜\", \"沈崇岳\", \"沈安\"]\nstate_changes: [\"沈崇岳判断沈观澜在藏拙\", \"沈观澜右手控制玄息后三指发颤\"]\nhook_type: \"悬疑钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n沈崇岳以指导修炼为名在东院偏厅召见沈观澜，先检查手部状况，再用测灵石测试修为。沈观澜故意在肘弯处卡住玄息流速，走一段停一段，只让石头泛薄光伪装启息境初期。沈崇岳追问小比中如何看穿三个对手破绽，沈观澜用右肩偏高、膝盖内扣、步法间隔三个技术细节回答。沈崇岳指出'一个只有启息境初期的人不该有这种眼力'，但放他离开。沈观澜走后右手三指因控制玄息发抖。沈崇岳判断'这小子在藏拙'。\n## 伏笔\n- [埋设] 沈崇岳已看穿矛盾选择放线钓鱼——下一步试探方式未知\n- [埋设] 沈安全程旁观——可能被安排监视沈观澜\n- [延续] 右手触觉钝化在精确控制任务中造成额外代价\n## 承接点\n沈崇岳的怀疑构成持续外部压力，随时可能再次试探。",
+  "accepted_events": [
+    {
+      "event_id": "evt_24_001",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "chapter": 24,
+      "confidence": 0.95,
+      "payload": {
+        "field": "monthly_exam_result",
+        "old": "未参加",
+        "new": "通过",
+        "description": "沈观澜通过月度考核，功法展示和实战对练均过关"
+      }
+    },
+    {
+      "event_id": "evt_24_002",
+      "event_type": "power_breakthrough",
+      "subject": "shen_guanlan",
+      "chapter": 24,
+      "confidence": 0.90,
+      "payload": {
+        "field": "combat_level",
+        "old": "小比连赢三场",
+        "new": "可击败立窍境初期对手",
+        "description": "沈观澜以启息境修为击败立窍境初期的沈昊，证明实战能力跨越两个大境界"
+      }
+    },
+    {
+      "event_id": "evt_24_003",
+      "event_type": "open_loop_created",
+      "subject": "shen_chongyue",
+      "chapter": 24,
+      "confidence": 0.95,
+      "payload": {
+        "content": "沈崇岳公开质疑沈观澜修炼速度异常，从废脉到击败立窍境对手仅一个月",
+        "loop_type": "威胁",
+        "unanswered_question": "沈崇岳会如何进一步追查沈观澜的异常修炼速度？",
+        "urgency": "高",
+        "planted_chapter": 24
+      }
+    },
+    {
+      "event_id": "evt_24_004",
+      "event_type": "relationship_changed",
+      "subject": "shen_guanlan",
+      "chapter": 24,
+      "confidence": 0.90,
+      "payload": {
+        "to_entity": "shen_chongyue",
+        "relationship_type": "怀疑-被怀疑",
+        "description": "沈崇岳对沈观澜的怀疑从私下判断升级为当众质疑"
+      }
+    },
+    {
+      "event_id": "evt_24_005",
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "chapter": 24,
+      "confidence": 0.85,
+      "payload": {
+        "rule_content": "月度考核分两关：功法展示（行气展示修炼进度）和实战对练",
+        "rule_category": "宗门考核制度",
+        "scope": "沈家"
+      }
+    },
+    {
+      "event_id": "evt_24_006",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "chapter": 24,
+      "confidence": 0.90,
+      "payload": {
+        "field": "right_hand_finger_numbness",
+        "old": "触觉钝化",
+        "new": "触觉钝化持续-实战中靠玄息反馈判断力度",
+        "description": "右手三根手指触觉钝化持续，攥拳弯曲速度慢半拍，实战中只能靠玄息反馈判断力度"
+      }
+    },
+    {
+      "event_id": "evt_24_007",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "chapter": 24,
+      "confidence": 0.85,
+      "payload": {
+        "field": "vision_dark_spot",
+        "old": "暗斑存在",
+        "new": "暗斑存在-视野右下方影响观察沈崇岳表情",
+        "description": "照缺视野暗斑持续存在，视野右下方看不清角度表情，不敢全开暗斑会扩大"
+      }
+    },
+    {
+      "event_id": "evt_24_008",
+      "event_type": "character_state_changed",
+      "subject": "shen_qingyuan",
+      "chapter": 24,
+      "confidence": 0.80,
+      "payload": {
+        "field": "role_established",
+        "old": "二房长老",
+        "new": "二房长老-月度考核主持者",
+        "description": "沈清源主持月度考核，对沈观澜多有关注，名册上多次记录"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0024\ntime: \"仲春第一天\"\nlocation: \"演武场东侧考核场\"\ncharacters: [\"沈观澜\", \"沈昊\", \"沈崇岳\", \"沈清源\"]\nstate_changes: [\"沈观澜: 通过月度考核\", \"沈观澜: 被沈崇岳公开质疑修炼速度\"]\nhook_type: \"危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n月度考核在演武场东侧举行，沈清源主持。功法展示环节沈观澜控制玄息在合理范围，展示修正后的沉渊诀。实战环节对手为立窍境初期的沈昊，照缺一瞬看穿其脚掌落地顺序问题导致肋下半息空档，三成玄息精准击中获胜。考核结束后沈崇岳当众质疑沈观澜从废脉到击败立窍境对手仅一个月速度不正常，沈观澜以打的时候看到的回应，未暴露照缺。沈清源全程关注记录。\n## 伏笔\n- [埋设] 沈崇岳公开质疑修炼速度，后续追查压力升级\n- [延续] 右手三根手指触觉钝化持续\n- [延续] 照缺视野暗斑限制\n## 承接点\n沈崇岳质疑悬而未决，沈安暗中监视持续",
   "scenes_chunked": 5,
-  "timing_ms": {},
+  "timing_ms": {
+    "load": 120,
+    "disambiguation": 85,
+    "extraction": 210,
+    "summary": 95,
+    "total": 510
+  },
   "bottlenecks_top3": []
 }

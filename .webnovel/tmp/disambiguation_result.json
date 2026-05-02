@@ -1,88 +1,51 @@
 {
-  "chapter": 23,
-  "entities_identified": [
+  "chapter": 24,
+  "disambiguation_log": [
     {
-      "id": "shen_guanlan",
-      "type": "角色",
-      "canonical_name": "沈观澜",
-      "mentions": ["沈观澜", "他"],
+      "mention": "沈观澜",
+      "resolved_to": "shen_guanlan",
       "confidence": 0.99,
-      "status": "accepted",
-      "is_protagonist": true,
-      "note": "主角。本章确认实际修为启息境巅峰（第35-36行），对外伪装启息境初期"
+      "method": "alias_match",
+      "note": "主角，已在索引中存在"
     },
     {
-      "id": "shen_chongyue",
-      "type": "角色",
-      "canonical_name": "沈崇岳",
-      "mentions": ["沈崇岳", "沈崇岳长老"],
+      "mention": "沈崇岳",
+      "resolved_to": "shen_chongyue",
       "confidence": 0.99,
-      "status": "accepted",
-      "note": "三房长老。本章以指导之名试探沈观澜，最终判断'在藏拙'"
+      "method": "alias_match",
+      "note": "配角长老，已在索引中存在"
     },
     {
-      "id": "shen_an",
-      "type": "角色",
-      "canonical_name": "沈安",
-      "mentions": ["沈安"],
-      "confidence": 0.97,
-      "status": "accepted",
-      "note": "沈崇岳身边的人，本章在偏厅角落站立旁观（第24-25行），未发言"
+      "mention": "沈清源",
+      "resolved_to": "shen_qingyuan",
+      "confidence": 0.99,
+      "method": "alias_match",
+      "note": "二房考核长老，已在索引中存在"
     },
     {
-      "id": "shen_feng",
-      "type": "角色",
-      "canonical_name": "沈峰",
-      "mentions": ["沈峰"],
+      "mention": "沈昊",
+      "resolved_to": "shen_hao",
       "confidence": 0.95,
-      "status": "accepted",
-      "note": "仅在对话中被提及——小比对手，右肩比左肩高半寸（第143-152行）"
+      "method": "new_entity",
+      "note": "三房弟子，立窍境初期，本章首次出场，需新建实体"
     },
     {
-      "id": "shen_yi",
-      "type": "角色",
-      "canonical_name": "沈逸",
-      "mentions": ["沈逸"],
-      "confidence": 0.95,
-      "status": "accepted",
-      "note": "仅在对话中被提及——小比对手，出腿时膝盖内扣（第157行）"
+      "mention": "沈远",
+      "resolved_to": "shen_yuan",
+      "confidence": 0.90,
+      "method": "new_entity",
+      "note": "功法展示环节出场的沈家弟子，本章首次出场，装饰角色"
     },
     {
-      "id": "shen_lingchuan",
-      "type": "角色",
-      "canonical_name": "沈凌川",
-      "mentions": ["沈凌川"],
-      "confidence": 0.95,
-      "status": "accepted",
-      "note": "仅在对话中被提及——小比对手，步法第三步和第四步之间有半息间隔（第161行）"
+      "mention": "沈安",
+      "resolved_to": "shen_an",
+      "confidence": 0.85,
+      "method": "context_match",
+      "note": "提及但未直接出场，仅在回忆中出现（偏厅门口注视）"
     }
   ],
-  "background_characters": [
-    {
-      "description": "管事",
-      "context": "第3-15行：来后院传话，通知沈观澜去东院偏厅见沈崇岳",
-      "confidence": 0.7,
-      "status": "background",
-      "note": "杂役房管事，非首次出场，本章仅传话"
-    }
-  ],
-  "new_entity_candidates": [
-    {
-      "suggested_id": "celing_shi",
-      "name": "测灵石",
-      "type": "物品",
-      "tier": "装饰",
-      "confidence": 0.95,
-      "context": "第29-33行：拳头大灰白色石头，表面有细密纹路（玄息导引槽）。注入玄息后根据量质发出不同亮度的光——启息境初期泛薄光，启息境巅峰亮到发白。族中考核用具。第111-136行沈崇岳用来测试沈观澜修为。"
-    }
-  ],
-  "pending_disambiguation": [],
-  "warnings": [
-    {
-      "entity_id": "zhaoque",
-      "type": "ability",
-      "message": "'照缺'能力在本章未被直接使用或提及，但沈观澜故意压制玄息的行为动机源于保护照缺秘密。禁区检查通过——未暴露。",
-      "confidence": 0.9
-    }
-  ]
+  "ambiguous_mentions": [],
+  "auto_resolved": 6,
+  "manual_review_needed": 0,
+  "overall_confidence": 0.95
 }

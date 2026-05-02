@@ -32,9 +32,9 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 23,
-    "total_words": 51661,
-    "last_updated": "2026-05-02 19:17:23",
+    "current_chapter": 24,
+    "total_words": 54171,
+    "last_updated": "2026-05-02 19:42:41",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -95,7 +95,8 @@
       "20": "chapter_committed",
       "21": "chapter_committed",
       "22": "chapter_committed",
-      "23": "chapter_committed"
+      "23": "chapter_committed",
+      "24": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -118,7 +119,14 @@
     "attributes": {},
     "realm": "启息境巅峰（被判定为废脉）",
     "identity": "后山杂役",
-    "talent": "万法皆有缺（感知缺陷）"
+    "talent": "万法皆有缺（感知缺陷）",
+    "monthly_exam": "通过",
+    "combat_ability": "小比连赢三场+月度考核击败立窍境初期对手",
+    "suspicion_level": "中高-被沈崇岳公开质疑",
+    "right_hand_finger_numbness": "触觉钝化持续-右手三根手指攥拳弯曲速度慢半拍",
+    "monthly_exam_result": "通过",
+    "combat_level": "可击败立窍境初期对手",
+    "vision_dark_spot": "暗斑存在-视野右下方影响观察沈崇岳表情"
   },
   "relationships": {},
   "disambiguation_warnings": [],
@@ -206,7 +214,14 @@
       },
       "external_perception": {
         "沈崇岳": "沈崇岳深度怀疑——已看穿观察力与修为的矛盾，判断'在藏拙'。选择放线钓鱼而非当场拆穿。"
-      }
+      },
+      "monthly_exam": "通过",
+      "combat_ability": "小比连赢三场+月度考核击败立窍境初期对手",
+      "suspicion_level": "中高-被沈崇岳公开质疑",
+      "right_hand_finger_numbness": "触觉钝化持续-右手三根手指攥拳弯曲速度慢半拍",
+      "monthly_exam_result": "通过",
+      "combat_level": "可击败立窍境初期对手",
+      "vision_dark_spot": "暗斑存在-视野右下方影响观察沈崇岳表情"
     },
     "mystic_bell": {
       "status": "破碎"
@@ -221,7 +236,8 @@
       "realm": null
     },
     "shen_qingyuan": {
-      "与沈观澜关系": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书"
+      "与沈观澜关系": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书",
+      "role_established": "二房长老-月度考核主持者"
     },
     "shen_chongyue": {
       "attitude_toward_guanlan": "通过三日调查确认沈观澜有特殊能力（精准找弱点+异常恢复+非常规观察+夜间活动），决定亲自调查，命令'不要打草惊蛇，我亲自来'",

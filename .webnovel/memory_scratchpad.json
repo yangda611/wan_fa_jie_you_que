@@ -79,12 +79,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 1,
       "evidence": [
         "entity_new:shen_guanlan:1"
       ],
-      "updated_at": "2026-05-01T12:14:39"
+      "updated_at": "2026-05-02T19:42:41"
     },
     {
       "id": "mem-character_state-76d1f681a1c93229",
@@ -1237,12 +1237,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 19,
       "evidence": [
         "entity_new:shen_yuan:19"
       ],
-      "updated_at": "2026-05-02T09:00:11"
+      "updated_at": "2026-05-02T19:42:41"
     },
     {
       "id": "mem-character_state-b1c5ad63fa53e8a8",
@@ -1551,6 +1551,128 @@
         "entity_new:celing_shi:23"
       ],
       "updated_at": "2026-05-02T19:17:59"
+    },
+    {
+      "id": "mem-character_state-981454e97d668524",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "monthly_exam",
+      "value": "通过",
+      "payload": {
+        "old_value": "未参加"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "state_change:shen_guanlan:monthly_exam:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
+    },
+    {
+      "id": "mem-character_state-740a062d50aae1de",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "combat_ability",
+      "value": "小比连赢三场+月度考核击败立窍境初期对手",
+      "payload": {
+        "old_value": "小比连赢三场"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "state_change:shen_guanlan:combat_ability:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
+    },
+    {
+      "id": "mem-character_state-ec0661d9227d32ef",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "suspicion_level",
+      "value": "中高-被沈崇岳公开质疑",
+      "payload": {
+        "old_value": "低"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "state_change:shen_guanlan:suspicion_level:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
+    },
+    {
+      "id": "mem-character_state-947deb35eecd7bcb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand_finger_numbness",
+      "value": "触觉钝化持续-右手三根手指攥拳弯曲速度慢半拍",
+      "payload": {
+        "old_value": "触觉钝化"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand_finger_numbness:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
+    },
+    {
+      "id": "mem-character_state-3486e14d588114fa",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_hao",
+      "field": "first_seen",
+      "value": "沈昊",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "entity_new:shen_hao:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
+    },
+    {
+      "id": "mem-character_state-69e1cc25559fdf77",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_yuan",
+      "field": "first_seen",
+      "value": "沈远",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "entity_new:shen_yuan:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
+    },
+    {
+      "id": "mem-character_state-f6638807f54c1899",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "entity_new:shen_guanlan:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
     }
   ],
   "story_facts": [],
@@ -1932,6 +2054,24 @@
         "memory_facts:world_rule:23"
       ],
       "updated_at": "2026-05-02T19:17:59"
+    },
+    {
+      "id": "mem-world_rule-428b76869dc33ec2",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "宗门考核制度",
+      "field": "world_rule_revealed",
+      "value": "月度考核分两关：功法展示（行气展示修炼进度）和实战对练",
+      "payload": {
+        "scope": "沈家",
+        "rule_text": "月度考核分两关：功法展示（行气展示修炼进度）和实战对练"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "memory_facts:world_rule:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
     }
   ],
   "timeline": [
@@ -2394,6 +2534,26 @@
         "memory_facts:open_loop:23"
       ],
       "updated_at": "2026-05-02T19:17:59"
+    },
+    {
+      "id": "mem-open_loop-3d0b5108e11225a9",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳公开质疑沈观澜修炼速度异常，从废脉到击败立窍境对手仅一个月",
+      "field": "status",
+      "value": "沈崇岳公开质疑沈观澜修炼速度异常，从废脉到击败立窍境对手仅一个月",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 24,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 24,
+      "evidence": [
+        "memory_facts:open_loop:24"
+      ],
+      "updated_at": "2026-05-02T19:43:16"
     }
   ],
   "reader_promises": [
@@ -2456,7 +2616,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T19:17:59",
-    "total_items": 137
+    "last_updated": "2026-05-02T19:43:16",
+    "total_items": 146
   }
 }
