@@ -1,14 +1,14 @@
 {
-  "chapter": 24,
-  "start_chapter": 24,
-  "end_chapter": 24,
-  "overall_score": 94.0,
+  "chapter": 25,
+  "start_chapter": 25,
+  "end_chapter": 25,
+  "overall_score": 88.0,
   "dimension_scores": {
     "continuity": 100.0,
-    "setting": 94.0,
+    "setting": 100.0,
     "character": 100.0,
     "timeline": 100.0,
-    "ai_flavor": 100.0,
+    "ai_flavor": 88.0,
     "logic": 100.0,
     "pacing": 100.0,
     "other": 100.0
@@ -16,16 +16,16 @@
   "severity_counts": {
     "critical": 0,
     "high": 0,
-    "medium": 1,
+    "medium": 2,
     "low": 0
   },
   "critical_issues": [],
-  "report_file": "审查报告/第24章审查报告.md",
-  "notes": "1个问题：0个阻断，0个高优，1个中优。CPN2（实战照缺看穿破绽获胜）和CEN（沈崇岳当众质疑修炼速度）均已覆盖。禁区（不暴露照缺）未违反。与第23章五个连续性检查点（沈崇岳'在藏拙'判断、右手触觉钝化、左手基线下移、视野暗斑、沈安监视）全部通过。战斗描写具体（脚掌外侧先着地→肋下半息空档→三成玄息精准打击）。对话有真实冲突意图（沈崇岳步步紧逼，沈观澜最小化回应）。AI味检查通过：无情绪标签、无主题总结句、无'殊不知/他不知道的是'、无瞳孔微缩等模板、段末均为动作或场景收束而非思考收束。 | issues=1 | blocking=0 | categories=setting",
-  "issues_count": 1,
+  "report_file": "审查报告/第25章审查报告.md",
+  "notes": "2个问题：0个阻断，2个中优（均为AI味/叙事层'展示后紧跟解释'模式）。设定一致性、时间线、角色一致性、逻辑性均通过检查。照缺暗斑扩大及手指触觉钝化进展与第24章衔接一致。上章钩子（沈崇岳公开质疑）通过下午场景获得推进。章末非安全着陆，留存充分张力。 | issues=2 | blocking=0 | categories=ai_flavor",
+  "issues_count": 2,
   "blocking_count": 0,
   "categories": [
-    "setting"
+    "ai_flavor"
   ],
-  "timestamp": "2026-05-02T19:39:28"
+  "timestamp": "2026-05-02T23:24:52"
 }

@@ -1,43 +1,48 @@
 [
   {
-    "text": "境界突破无代价",
+    "text": "打脸不能软收尾",
     "source_table": "题材与调性推理",
-    "source_id": "GR-011"
+    "source_id": "GR-001"
   },
   {
-    "text": "闭关流水账",
+    "text": "主角还没兑现就被配角代打",
     "source_table": "题材与调性推理",
-    "source_id": "GR-011"
+    "source_id": "GR-001"
   },
   {
-    "text": "因果规则失效",
-    "source_table": "题材与调性推理",
-    "source_id": "GR-011"
+    "text": "全书只有一种爽法",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-044"
   },
   {
-    "text": "物件名膨胀",
-    "source_table": "命名规则",
-    "source_id": "NR-077"
+    "text": "换挡过猛丢掉主卖点",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-044"
   },
   {
-    "text": "只会嘲讽主角",
-    "source_table": "人设与关系",
-    "source_id": "CH-072"
+    "text": "为了换而换却不服务主线",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-044"
   },
   {
-    "text": "失败后立刻消失",
-    "source_table": "人设与关系",
-    "source_id": "CH-072"
+    "text": "没有铺垫直接爆",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-061"
   },
   {
-    "text": "天才身份没有任何压力",
-    "source_table": "人设与关系",
-    "source_id": "CH-072"
+    "text": "兑现不改局面",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-061"
   },
   {
-    "text": "两人互相说大道至理，旁人不停惊叹但读者不知道赢在哪里。",
+    "text": "微反转和前文无关",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-061"
+  },
+  {
+    "text": "刚被嘲讽完立刻无代价开挂秒杀，全程没有铺垫和反转支点",
     "source_table": "场景写法",
-    "source_id": "SP-087"
+    "source_id": "SP-004"
   },
   {
     "text": "修炼变流水账",
@@ -45,8 +50,27 @@
     "source_id": "RS-002"
   },
   {
+    "text": "境界突破无代价",
+    "source_table": "裁决规则",
+    "source_id": "RS-002"
+  },
+  {
     "text": "感悟靠顿悟标签",
     "source_table": "裁决规则",
     "source_id": "RS-002"
+  },
+  {
+    "text": "第27-36行（展示）：'第一处在肘弯...多绕半弯'；'第二处在肩前...散了'；'第三处在经脉末梢...浪费了一半'。第37-38行（总结）：'一处路线错误，一处强度失衡，一处节奏偏差'。第39-41行（再解释修复）：'不需要修改功法原文。只需要...把路线改直，把肩髎穴收住，把回收节奏放慢'。三组文字的信息增量为零，后两组是对第一组的抽象化复述。",
+    "source_table": "review_extracted",
+    "source_id": "ch0025_issue_1",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T23:24:52"
+  },
+  {
+    "text": "第194行：'他的脸不是红——是铁青。被事实堵住了嘴的沉默。'——前文已展示'嘴唇抿成一条线，颜色发青'（第181行），'铁青'和'被事实堵住'是重复解释。第200行：'步子比平时短——不是故意走得沉，是下意识短了，每一步都要用力'——'步子短'的动作已足够传达沉重感，'不是故意...是下意识'为冗余区分。第232行：'沈崇岳放下笔。不是搁，是放——手指松开，笔杆落在笔架上，滚了半圈，掉在案面上'",
+    "source_table": "review_extracted",
+    "source_id": "ch0025_issue_2",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T23:24:52"
   }
 ]

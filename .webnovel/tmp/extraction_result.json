@@ -1,5 +1,5 @@
 {
-  "chapter": 24,
+  "chapter": 25,
   "entities_appeared": [
     {
       "id": "shen_guanlan",
@@ -8,99 +8,109 @@
       "confidence": 0.99
     },
     {
+      "id": "shen_jun",
+      "type": "角色",
+      "mentions": ["沈峻"],
+      "confidence": 0.95
+    },
+    {
+      "id": "shen_heng",
+      "type": "角色",
+      "mentions": ["沈衡"],
+      "confidence": 0.95
+    },
+    {
       "id": "shen_chongyue",
       "type": "角色",
       "mentions": ["沈崇岳"],
       "confidence": 0.99
     },
     {
-      "id": "shen_qingyuan",
-      "type": "角色",
-      "mentions": ["沈清源"],
-      "confidence": 0.99
-    },
-    {
-      "id": "shen_hao",
-      "type": "角色",
-      "mentions": ["沈昊"],
-      "confidence": 0.95
-    },
-    {
-      "id": "shen_yuan",
-      "type": "角色",
-      "mentions": ["沈远"],
-      "confidence": 0.90
-    },
-    {
       "id": "shen_an",
       "type": "角色",
       "mentions": ["沈安"],
-      "confidence": 0.85
+      "confidence": 0.95
     }
   ],
   "entities_new": [
     {
-      "suggested_id": "shen_hao",
-      "name": "沈昊",
+      "suggested_id": "shen_jun",
+      "name": "沈峻",
       "type": "角色",
       "tier": "装饰",
-      "desc": "三房弟子，立窍境初期，站姿沉稳，肩膀很宽，出拳时脚掌落地顺序有破绽"
+      "desc": "三房弟子，二十出头，启息境巅峰卡两个月瓶颈。本章被沈观澜指出行气路线三处缺陷（肘弯走弧、肩髎过宽、回收过快）后当场突破。此前从未发现自己的行气路线偏离了功法原文。"
     },
     {
-      "suggested_id": "shen_yuan",
-      "name": "沈远",
+      "suggested_id": "shen_heng",
+      "name": "沈衡",
       "type": "角色",
       "tier": "装饰",
-      "desc": "沈家弟子，月度考核中第一个上场展示功法"
+      "desc": "沈家族中功法教授长老，负责在修炼场指导弟子集体修炼。教了沈峻半年，纠正过姿态但从未发现其行气路线偏离。本章被杂役弟子沈观澜在其专业领域内当众超越，脸色铁青沉默离场——未发一言，但权威已被事实架空。"
     }
   ],
   "state_deltas": [
     {
       "entity_id": "shen_guanlan",
-      "field": "monthly_exam",
-      "old": "未参加",
-      "new": "通过"
+      "field": "zhaoque.dark_spot",
+      "old": "视野右下暗斑存在",
+      "new": "暗斑扩大-观察沈峻全程后扩张，但室外光线充足处不明显"
     },
     {
       "entity_id": "shen_guanlan",
-      "field": "combat_ability",
-      "old": "小比连赢三场",
-      "new": "小比连赢三场+月度考核击败立窍境初期对手"
+      "field": "zhaoque.finger_numbness",
+      "old": "右手三指触觉钝化",
+      "new": "指尖发白血管收缩，攥拳张开动作慢半拍"
     },
     {
       "entity_id": "shen_guanlan",
       "field": "suspicion_level",
-      "old": "低",
-      "new": "中高-被沈崇岳公开质疑"
+      "old": "中高-被沈崇岳公开质疑修炼速度",
+      "new": "高危-沈崇岳拍案下令'必须尽快处理这个废物'"
     },
     {
       "entity_id": "shen_guanlan",
-      "field": "right_hand_finger_numbness",
-      "old": "触觉钝化",
-      "new": "触觉钝化持续-右手三根手指攥拳弯曲速度慢半拍"
+      "field": "reputation",
+      "old": "小比连胜+月度考核通过",
+      "new": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "zhaoque.capability_confirmed",
+      "old": "能观察玄息流动路线",
+      "new": "可精确诊断行气路线三处微观缺陷并给出可行修正方案"
+    },
+    {
+      "entity_id": "shen_chongyue",
+      "field": "intent_toward_guanlan",
+      "old": "公开质疑修炼速度",
+      "new": "必欲除之-拍案下令处理"
     }
   ],
   "entity_deltas": [
     {
-      "entity_id": "shen_hao",
+      "entity_id": "shen_jun",
       "action": "upsert",
       "entity_type": "角色",
       "tier": "装饰",
       "payload": {
-        "name": "沈昊",
+        "name": "沈峻",
         "faction": "三房",
-        "realm": "立窍境初期",
-        "combat_trait": "出拳时脚掌外侧先着地导致肋下有半息空档"
+        "realm": "启息境巅峰→刚突破",
+        "defect_history": "肘弯行气走弧线非直走尺泽到手三里、肩髎穴过宽致玄息发散、回收速度过快浪费积蓄玄息",
+        "first_appearance_chapter": 25
       }
     },
     {
-      "entity_id": "shen_yuan",
+      "entity_id": "shen_heng",
       "action": "upsert",
       "entity_type": "角色",
       "tier": "装饰",
       "payload": {
-        "name": "沈远",
-        "realm": "启息境"
+        "name": "沈衡",
+        "role": "功法教授长老",
+        "responsibility": "修炼场集体修炼指导",
+        "first_appearance_chapter": 25,
+        "note": "教授沈峻半年未发现其三处行气缺陷，被杂役弟子沈观澜当众超越，权威受挫"
       }
     },
     {
@@ -111,123 +121,135 @@
       "is_protagonist": true,
       "payload": {
         "name": "沈观澜",
-        "zhaoque_usage": "照缺一瞬开启看穿沈昊破绽"
+        "zhaoque_dark_spot": "暗斑扩大但室外可控",
+        "right_hand_status": "三指指尖发白血管收缩，动作慢半拍",
+        "reputation_update": "指点同辈突破-全族震动",
+        "threat_level": "沈崇岳已下令处理"
+      }
+    },
+    {
+      "entity_id": "shen_chongyue",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "配角",
+      "payload": {
+        "name": "沈崇岳",
+        "current_intent": "必须尽快处理沈观澜",
+        "emotional_state": "震怒-拍案泄墨"
+      }
+    },
+    {
+      "entity_id": "shen_an",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "沈安",
+        "role": "沈崇岳眼线/情报传递",
+        "note": "修炼场监视未直接现身，下午向沈崇岳报告沈峻突破事件"
       }
     }
   ],
   "accepted_events": [
     {
-      "event_id": "evt_24_001",
-      "event_type": "character_state_changed",
-      "subject": "shen_guanlan",
-      "chapter": 24,
-      "confidence": 0.95,
-      "payload": {
-        "field": "monthly_exam_result",
-        "old": "未参加",
-        "new": "通过",
-        "description": "沈观澜通过月度考核，功法展示和实战对练均过关"
-      }
-    },
-    {
-      "event_id": "evt_24_002",
-      "event_type": "power_breakthrough",
-      "subject": "shen_guanlan",
-      "chapter": 24,
-      "confidence": 0.90,
-      "payload": {
-        "field": "combat_level",
-        "old": "小比连赢三场",
-        "new": "可击败立窍境初期对手",
-        "description": "沈观澜以启息境修为击败立窍境初期的沈昊，证明实战能力跨越两个大境界"
-      }
-    },
-    {
-      "event_id": "evt_24_003",
-      "event_type": "open_loop_created",
-      "subject": "shen_chongyue",
-      "chapter": 24,
-      "confidence": 0.95,
-      "payload": {
-        "content": "沈崇岳公开质疑沈观澜修炼速度异常，从废脉到击败立窍境对手仅一个月",
-        "loop_type": "威胁",
-        "unanswered_question": "沈崇岳会如何进一步追查沈观澜的异常修炼速度？",
-        "urgency": "高",
-        "planted_chapter": 24
-      }
-    },
-    {
-      "event_id": "evt_24_004",
-      "event_type": "relationship_changed",
-      "subject": "shen_guanlan",
-      "chapter": 24,
-      "confidence": 0.90,
-      "payload": {
-        "to_entity": "shen_chongyue",
-        "relationship_type": "怀疑-被怀疑",
-        "description": "沈崇岳对沈观澜的怀疑从私下判断升级为当众质疑"
-      }
-    },
-    {
-      "event_id": "evt_24_005",
+      "event_id": "evt_25_001",
       "event_type": "world_rule_revealed",
       "subject": "shen_guanlan",
-      "chapter": 24,
-      "confidence": 0.85,
+      "chapter": 25,
+      "confidence": 0.92,
       "payload": {
-        "rule_content": "月度考核分两关：功法展示（行气展示修炼进度）和实战对练",
-        "rule_category": "宗门考核制度",
-        "scope": "沈家"
+        "rule_content": "行气路线的微观偏差（肘弯走弧而非直走尺泽到手三里、窍穴开合不当、回收节奏偏差）会在日常修炼中累积放大，导致修炼效率损失三成以上甚至瓶颈期为零。功法原文写的是理想路线，修炼者实际走的路线可能已偏离而不自知。三处缺陷叠加可在两个月内使修炼效果归零。",
+        "rule_category": "修炼体系",
+        "domain": "行气路线与瓶颈",
+        "scope": "通用修炼原理"
       }
     },
     {
-      "event_id": "evt_24_006",
+      "event_id": "evt_25_002",
+      "event_type": "power_breakthrough",
+      "subject": "shen_jun",
+      "chapter": 25,
+      "confidence": 0.95,
+      "payload": {
+        "field": "realm",
+        "old": "启息境巅峰-卡两个月瓶颈",
+        "new": "突破瓶颈-丹田震颤灵光散开",
+        "description": "沈峻按沈观澜指出的三处修正（直走尺泽到手三里、收住肩髎穴、放慢半拍回收）行气两遍，当场丹田震颤灵光散开蒲团周边草被压伏，围观众弟子为之震动"
+      }
+    },
+    {
+      "event_id": "evt_25_003",
       "event_type": "character_state_changed",
       "subject": "shen_guanlan",
-      "chapter": 24,
+      "chapter": 25,
+      "confidence": 0.88,
+      "payload": {
+        "field": "zhaoque_consumption",
+        "old": "暗斑存在+手指触觉钝化",
+        "new": "暗斑扩大-手指指尖发白血管收缩-照缺消耗累积加速",
+        "description": "观察沈峻三处缺陷的全程让视野右下暗斑扩大，右手三指指尖发白血管收缩，攥拳张开动作比昨天慢半拍。照缺的消耗正在往上累积。"
+      }
+    },
+    {
+      "event_id": "evt_25_004",
+      "event_type": "open_loop_created",
+      "subject": "shen_chongyue",
+      "chapter": 25,
+      "confidence": 0.95,
+      "payload": {
+        "content": "沈崇岳在书房拍案，墨汁溅污沈观澜的考核记录，低沉而咬字极准地说'必须尽快处理这个废物'。与此同时门外有人经过，脚步声在门槛外停了一下然后退一步消失。沈崇岳抬头往门口看了一眼但没有让沈安去追。",
+        "loop_type": "危机-必欲除之",
+        "unanswered_question": "沈崇岳会采取什么手段处理沈观澜？门外偷听的人是谁？偷听者会站在哪一边？",
+        "urgency": "高",
+        "planted_chapter": 25
+      }
+    },
+    {
+      "event_id": "evt_25_005",
+      "event_type": "relationship_changed",
+      "subject": "shen_guanlan",
+      "chapter": 25,
       "confidence": 0.90,
       "payload": {
-        "field": "right_hand_finger_numbness",
-        "old": "触觉钝化",
-        "new": "触觉钝化持续-实战中靠玄息反馈判断力度",
-        "description": "右手三根手指触觉钝化持续，攥拳弯曲速度慢半拍，实战中只能靠玄息反馈判断力度"
+        "to_entity": "shen_heng",
+        "relationship_type": "超越-被超越",
+        "description": "杂役弟子沈观澜在修炼场上公开指出同辈功法缺陷并助其当场突破，功法教授长老沈衡教了沈峻半年未发现问题，被事实架空权威。沈衡未发一言沉默离场——两人未直接对话，但专业能力上的高低已在众目睽睽下形成对比。"
       }
     },
     {
-      "event_id": "evt_24_007",
+      "event_id": "evt_25_006",
       "event_type": "character_state_changed",
       "subject": "shen_guanlan",
-      "chapter": 24,
-      "confidence": 0.85,
+      "chapter": 25,
+      "confidence": 0.90,
       "payload": {
-        "field": "vision_dark_spot",
-        "old": "暗斑存在",
-        "new": "暗斑存在-视野右下方影响观察沈崇岳表情",
-        "description": "照缺视野暗斑持续存在，视野右下方看不清角度表情，不敢全开暗斑会扩大"
+        "field": "threat_and_reputation",
+        "old": "被沈崇岳公开质疑+小有名气",
+        "new": "被沈崇岳下令必除+全族震动级声誉",
+        "description": "沈观澜的名声从小比和考核层面的'异类杂役'升级为能指点正式弟子突破的'奇人'，同时沈崇岳的敌意从公开质疑升级为必欲除之。能力暴露与威胁升级同步发生。"
       }
     },
     {
-      "event_id": "evt_24_008",
-      "event_type": "character_state_changed",
-      "subject": "shen_qingyuan",
-      "chapter": 24,
-      "confidence": 0.80,
+      "event_id": "evt_25_007",
+      "event_type": "relationship_changed",
+      "subject": "shen_chongyue",
+      "chapter": 25,
+      "confidence": 0.90,
       "payload": {
-        "field": "role_established",
-        "old": "二房长老",
-        "new": "二房长老-月度考核主持者",
-        "description": "沈清源主持月度考核，对沈观澜多有关注，名册上多次记录"
+        "to_entity": "shen_guanlan",
+        "relationship_type": "必除-被必除",
+        "description": "沈崇岳对沈观澜的态度从'公开质疑修炼速度'升级为'必须尽快处理'，拍案下令表明已从观察/质疑阶段进入预备行动阶段。同时门外有人偷听，暗示三方势力可能介入。"
       }
     }
   ],
-  "summary_text": "---\nchapter: 0024\ntime: \"仲春第一天\"\nlocation: \"演武场东侧考核场\"\ncharacters: [\"沈观澜\", \"沈昊\", \"沈崇岳\", \"沈清源\"]\nstate_changes: [\"沈观澜: 通过月度考核\", \"沈观澜: 被沈崇岳公开质疑修炼速度\"]\nhook_type: \"危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n月度考核在演武场东侧举行，沈清源主持。功法展示环节沈观澜控制玄息在合理范围，展示修正后的沉渊诀。实战环节对手为立窍境初期的沈昊，照缺一瞬看穿其脚掌落地顺序问题导致肋下半息空档，三成玄息精准击中获胜。考核结束后沈崇岳当众质疑沈观澜从废脉到击败立窍境对手仅一个月速度不正常，沈观澜以打的时候看到的回应，未暴露照缺。沈清源全程关注记录。\n## 伏笔\n- [埋设] 沈崇岳公开质疑修炼速度，后续追查压力升级\n- [延续] 右手三根手指触觉钝化持续\n- [延续] 照缺视野暗斑限制\n## 承接点\n沈崇岳质疑悬而未决，沈安暗中监视持续",
+  "summary_text": "---\nchapter: 0025\ntime: \"仲春第二天\"\nlocation: \"修炼场→沈崇岳书房\"\ncharacters: [\"沈观澜\", \"沈峻\", \"沈衡\", \"沈崇岳\", \"沈安\"]\nstate_changes: [\"沈观澜: 照缺消耗加剧→暗斑扩大手指钝化\", \"沈峻: 启息境巅峰→突破瓶颈\", \"沈衡: 教授权威→被杂役弟子超越\", \"沈崇岳: 公开质疑→下令必除\"]\nhook_type: \"危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n月度考核第二天沈观澜到修炼场用照缺观察弟子行气。发现三房弟子沈峻（启息境巅峰卡了两个月瓶颈）行气路线存在三处缺陷：肘弯走弧、肩髎过宽、回收过快。沈观澜以请教之名逐一点破，沈峻按修正直走尺泽、收肩髎、慢回收，当场丹田震颤突破瓶颈。功法教授长老沈衡教了半年未发现任何问题，脸色铁青沉默离场。下午沈安报告沈崇岳，沈崇岳拍案下令\"必须尽快处理这个废物\"，门外有人偷听。\n## 伏笔\n- [埋设] 沈崇岳下令必除沈观澜，门外偷听者身份不明\n- [延续] 照缺暗斑扩大手指触觉持续钝化\n- [延续] 沈安作为沈崇岳眼线持续监视\n## 承接点\n沈崇岳拍案必除+门外偷听者悬念，危机逼近。",
   "scenes_chunked": 5,
   "timing_ms": {
-    "load": 120,
-    "disambiguation": 85,
-    "extraction": 210,
-    "summary": 95,
-    "total": 510
+    "load": 98,
+    "disambiguation": 72,
+    "extraction": 245,
+    "summary": 110,
+    "total": 525
   },
   "bottlenecks_top3": []
 }

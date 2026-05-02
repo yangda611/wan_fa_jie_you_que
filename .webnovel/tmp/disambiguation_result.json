@@ -1,5 +1,5 @@
 {
-  "chapter": 24,
+  "chapter": 25,
   "disambiguation_log": [
     {
       "mention": "沈观澜",
@@ -9,43 +9,42 @@
       "note": "主角，已在索引中存在"
     },
     {
+      "mention": "沈峻",
+      "resolved_to": "shen_jun",
+      "confidence": 0.95,
+      "method": "new_entity",
+      "note": "三房弟子，启息境巅峰卡两个月瓶颈，本章被沈观澜指出三处功法缺陷后当场突破，需新建实体"
+    },
+    {
+      "mention": "沈衡",
+      "resolved_to": "shen_heng",
+      "confidence": 0.95,
+      "method": "new_entity",
+      "note": "功法教授长老，修炼场上指导弟子，全程在场却未发现沈峻的缺陷，被杂役弟子沈观澜当众超越，脸色铁青离去，需新建实体"
+    },
+    {
       "mention": "沈崇岳",
       "resolved_to": "shen_chongyue",
       "confidence": 0.99,
       "method": "alias_match",
-      "note": "配角长老，已在索引中存在"
-    },
-    {
-      "mention": "沈清源",
-      "resolved_to": "shen_qingyuan",
-      "confidence": 0.99,
-      "method": "alias_match",
-      "note": "二房考核长老，已在索引中存在"
-    },
-    {
-      "mention": "沈昊",
-      "resolved_to": "shen_hao",
-      "confidence": 0.95,
-      "method": "new_entity",
-      "note": "三房弟子，立窍境初期，本章首次出场，需新建实体"
-    },
-    {
-      "mention": "沈远",
-      "resolved_to": "shen_yuan",
-      "confidence": 0.90,
-      "method": "new_entity",
-      "note": "功法展示环节出场的沈家弟子，本章首次出场，装饰角色"
+      "note": "三房长老，已在索引中存在"
     },
     {
       "mention": "沈安",
       "resolved_to": "shen_an",
-      "confidence": 0.85,
-      "method": "context_match",
-      "note": "提及但未直接出场，仅在回忆中出现（偏厅门口注视）"
+      "confidence": 0.95,
+      "method": "alias_match",
+      "note": "沈崇岳的眼线，已在索引中存在。修炼场段落提到沈安不在身后（第204行），下午向沈崇岳报告"
     }
   ],
-  "ambiguous_mentions": [],
-  "auto_resolved": 6,
+  "ambiguous_mentions": [
+    {
+      "mention": "门外经过的人（第262行）",
+      "candidates": ["未知角色"],
+      "note": "沈崇岳下令时门外有人停步偷听，身份不明，疑为新角色或已有的第三方耳目"
+    }
+  ],
+  "auto_resolved": 5,
   "manual_review_needed": 0,
-  "overall_confidence": 0.95
+  "overall_confidence": 0.96
 }

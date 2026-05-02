@@ -703,12 +703,12 @@
         "tier": "配角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 15,
       "evidence": [
         "entity_new:shen_chongyue:15"
       ],
-      "updated_at": "2026-05-02T03:20:26"
+      "updated_at": "2026-05-02T23:33:15"
     },
     {
       "id": "mem-character_state-86e0e48ac68afc9f",
@@ -1219,12 +1219,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 19,
       "evidence": [
         "entity_new:shen_an:19"
       ],
-      "updated_at": "2026-05-02T09:00:11"
+      "updated_at": "2026-05-02T23:33:15"
     },
     {
       "id": "mem-character_state-04e090932f44aaa5",
@@ -1596,12 +1596,12 @@
       "payload": {
         "old_value": "低"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 24,
       "evidence": [
         "state_change:shen_guanlan:suspicion_level:24"
       ],
-      "updated_at": "2026-05-02T19:43:16"
+      "updated_at": "2026-05-02T23:33:15"
     },
     {
       "id": "mem-character_state-947deb35eecd7bcb",
@@ -1667,12 +1667,204 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 24,
       "evidence": [
         "entity_new:shen_guanlan:24"
       ],
-      "updated_at": "2026-05-02T19:43:16"
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-6a25c042cf25d787",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.dark_spot",
+      "value": "暗斑扩大-观察沈峻全程后扩张，但室外光线充足处不明显",
+      "payload": {
+        "old_value": "视野右下暗斑存在"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.dark_spot:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-325b5828a3f62775",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.finger_numbness",
+      "value": "指尖发白血管收缩，攥拳张开动作慢半拍",
+      "payload": {
+        "old_value": "右手三指触觉钝化"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.finger_numbness:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-38d46fc0dd28709a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "suspicion_level",
+      "value": "高危-沈崇岳拍案下令'必须尽快处理这个废物'",
+      "payload": {
+        "old_value": "中高-被沈崇岳公开质疑修炼速度"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_guanlan:suspicion_level:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-7883b5ac090532dd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "reputation",
+      "value": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族",
+      "payload": {
+        "old_value": "小比连胜+月度考核通过"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_guanlan:reputation:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-57afab97e2fd113a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.capability_confirmed",
+      "value": "可精确诊断行气路线三处微观缺陷并给出可行修正方案",
+      "payload": {
+        "old_value": "能观察玄息流动路线"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.capability_confirmed:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-b718594778e110ec",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "intent_toward_guanlan",
+      "value": "必欲除之-拍案下令处理",
+      "payload": {
+        "old_value": "公开质疑修炼速度"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_chongyue:intent_toward_guanlan:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-1f2d56516d99ad15",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_jun",
+      "field": "first_seen",
+      "value": "沈峻",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "entity_new:shen_jun:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-ce3e4bfad397e479",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_heng",
+      "field": "first_seen",
+      "value": "沈衡",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "entity_new:shen_heng:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-e981467ddda9a0f7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "entity_new:shen_guanlan:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-d2798faf0774908d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "entity_new:shen_chongyue:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-character_state-68f9bb34f8eac4dd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "first_seen",
+      "value": "沈安",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "entity_new:shen_an:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
     }
   ],
   "story_facts": [],
@@ -2072,6 +2264,24 @@
         "memory_facts:world_rule:24"
       ],
       "updated_at": "2026-05-02T19:43:16"
+    },
+    {
+      "id": "mem-world_rule-20d82d7a07683b82",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "行气路线与瓶颈",
+      "field": "world_rule_revealed",
+      "value": "行气路线的微观偏差（肘弯走弧而非直走尺泽到手三里、窍穴开合不当、回收节奏偏差）会在日常修炼中累积放大，导致修炼效率损失三成以上甚至瓶颈期为零。功法原文写的是理想路线，修炼者实际走的路线可能已偏离而不自知。三处缺陷叠加可在两个月内使修炼效果归零。",
+      "payload": {
+        "scope": "通用修炼原理",
+        "rule_text": "行气路线的微观偏差（肘弯走弧而非直走尺泽到手三里、窍穴开合不当、回收节奏偏差）会在日常修炼中累积放大，导致修炼效率损失三成以上甚至瓶颈期为零。功法原文写的是理想路线，修炼者实际走的路线可能已偏离而不自知。三处缺陷叠加可在两个月内使修炼效果归零。"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "memory_facts:world_rule:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
     }
   ],
   "timeline": [
@@ -2554,6 +2764,26 @@
         "memory_facts:open_loop:24"
       ],
       "updated_at": "2026-05-02T19:43:16"
+    },
+    {
+      "id": "mem-open_loop-5898d0673d6eaceb",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳在书房拍案，墨汁溅污沈观澜的考核记录，低沉而咬字极准地说'必须尽快处理这个废物'。与此同时门外有人经过，脚步声在门槛外停了一下然后退一步消失。沈崇岳抬头往门口看了一眼但没有让沈安去追。",
+      "field": "status",
+      "value": "沈崇岳在书房拍案，墨汁溅污沈观澜的考核记录，低沉而咬字极准地说'必须尽快处理这个废物'。与此同时门外有人经过，脚步声在门槛外停了一下然后退一步消失。沈崇岳抬头往门口看了一眼但没有让沈安去追。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 25,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 25,
+      "evidence": [
+        "memory_facts:open_loop:25"
+      ],
+      "updated_at": "2026-05-02T23:33:15"
     }
   ],
   "reader_promises": [
@@ -2616,7 +2846,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T19:43:16",
-    "total_items": 146
+    "last_updated": "2026-05-02T23:33:15",
+    "total_items": 159
   }
 }

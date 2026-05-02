@@ -167,3 +167,22 @@
 {"timestamp": "2026-05-02T19:40:55.303724", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-02T19:40:55.947711", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-02T19:40:56.539866", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈昊"}
+{"timestamp": "2026-05-02T23:16:41.978101", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN"}
+{"timestamp": "2026-05-02T23:16:42.562661", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 21, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_CHONGYUE"}
+{"timestamp": "2026-05-02T23:16:58.436764", "tool_name": "state_manager:list-entities", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-02T23:17:20.597046", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-02T23:17:21.139529", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-02T23:17:21.739245", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T23:26:26.327664", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T23:26:26.893640", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T23:27:00.100370", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T23:27:00.728617", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T23:27:01.326665", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈峻"}
+{"timestamp": "2026-05-02T23:27:01.901407", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 20, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈衡"}
+{"timestamp": "2026-05-02T23:27:02.520359", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T23:27:03.098678", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T23:27:20.449201", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 小比"}
+{"timestamp": "2026-05-02T23:27:21.029170", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 10, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沉渊诀"}
+{"timestamp": "2026-05-02T23:27:58.686313", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T23:27:59.238267", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T23:28:35.065208", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}

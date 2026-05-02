@@ -1,0 +1,85 @@
+[
+  {
+    "event_id": "evt_25_001",
+    "chapter": 25,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "行气路线的微观偏差（肘弯走弧而非直走尺泽到手三里、窍穴开合不当、回收节奏偏差）会在日常修炼中累积放大，导致修炼效率损失三成以上甚至瓶颈期为零。功法原文写的是理想路线，修炼者实际走的路线可能已偏离而不自知。三处缺陷叠加可在两个月内使修炼效果归零。",
+      "rule_category": "修炼体系",
+      "domain": "行气路线与瓶颈",
+      "scope": "通用修炼原理"
+    }
+  },
+  {
+    "event_id": "evt_25_002",
+    "chapter": 25,
+    "event_type": "power_breakthrough",
+    "subject": "shen_jun",
+    "payload": {
+      "field": "realm",
+      "old": "启息境巅峰-卡两个月瓶颈",
+      "new": "突破瓶颈-丹田震颤灵光散开",
+      "description": "沈峻按沈观澜指出的三处修正（直走尺泽到手三里、收住肩髎穴、放慢半拍回收）行气两遍，当场丹田震颤灵光散开蒲团周边草被压伏，围观众弟子为之震动"
+    }
+  },
+  {
+    "event_id": "evt_25_003",
+    "chapter": 25,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "zhaoque_consumption",
+      "old": "暗斑存在+手指触觉钝化",
+      "new": "暗斑扩大-手指指尖发白血管收缩-照缺消耗累积加速",
+      "description": "观察沈峻三处缺陷的全程让视野右下暗斑扩大，右手三指指尖发白血管收缩，攥拳张开动作比昨天慢半拍。照缺的消耗正在往上累积。"
+    }
+  },
+  {
+    "event_id": "evt_25_004",
+    "chapter": 25,
+    "event_type": "open_loop_created",
+    "subject": "shen_chongyue",
+    "payload": {
+      "content": "沈崇岳在书房拍案，墨汁溅污沈观澜的考核记录，低沉而咬字极准地说'必须尽快处理这个废物'。与此同时门外有人经过，脚步声在门槛外停了一下然后退一步消失。沈崇岳抬头往门口看了一眼但没有让沈安去追。",
+      "loop_type": "危机-必欲除之",
+      "unanswered_question": "沈崇岳会采取什么手段处理沈观澜？门外偷听的人是谁？偷听者会站在哪一边？",
+      "urgency": "高",
+      "planted_chapter": 25
+    }
+  },
+  {
+    "event_id": "evt_25_005",
+    "chapter": 25,
+    "event_type": "relationship_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "to_entity": "shen_heng",
+      "relationship_type": "超越-被超越",
+      "description": "杂役弟子沈观澜在修炼场上公开指出同辈功法缺陷并助其当场突破，功法教授长老沈衡教了沈峻半年未发现问题，被事实架空权威。沈衡未发一言沉默离场——两人未直接对话，但专业能力上的高低已在众目睽睽下形成对比。"
+    }
+  },
+  {
+    "event_id": "evt_25_006",
+    "chapter": 25,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "threat_and_reputation",
+      "old": "被沈崇岳公开质疑+小有名气",
+      "new": "被沈崇岳下令必除+全族震动级声誉",
+      "description": "沈观澜的名声从小比和考核层面的'异类杂役'升级为能指点正式弟子突破的'奇人'，同时沈崇岳的敌意从公开质疑升级为必欲除之。能力暴露与威胁升级同步发生。"
+    }
+  },
+  {
+    "event_id": "evt_25_007",
+    "chapter": 25,
+    "event_type": "relationship_changed",
+    "subject": "shen_chongyue",
+    "payload": {
+      "to_entity": "shen_guanlan",
+      "relationship_type": "必除-被必除",
+      "description": "沈崇岳对沈观澜的态度从'公开质疑修炼速度'升级为'必须尽快处理'，拍案下令表明已从观察/质疑阶段进入预备行动阶段。同时门外有人偷听，暗示三方势力可能介入。"
+    }
+  }
+]
