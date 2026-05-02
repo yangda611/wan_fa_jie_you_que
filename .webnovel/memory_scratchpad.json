@@ -996,12 +996,12 @@
       "payload": {
         "old_value": "小比半决赛全力开动扫描沈凌川十一处窍穴，代价极重（视野从发灰→模糊→光晕→逐渐恢复，鼻血流出，关闭后视野带光晕模糊持续数十息）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 18,
       "evidence": [
         "state_change:shen_guanlan:ability.照缺使用状态:18"
       ],
-      "updated_at": "2026-05-02T08:24:15"
+      "updated_at": "2026-05-02T08:59:34"
     },
     {
       "id": "mem-character_state-e58b0f7ef2a3fe34",
@@ -1013,12 +1013,12 @@
       "payload": {
         "old_value": "右手迟钝从小臂扩展到整条手臂，指节弯曲速度持续下降，格挡后整条右臂震得发抖"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 18,
       "evidence": [
         "state_change:shen_guanlan:right_hand:18"
       ],
-      "updated_at": "2026-05-02T08:24:15"
+      "updated_at": "2026-05-02T08:59:34"
     },
     {
       "id": "mem-character_state-4476946fec54e631",
@@ -1047,12 +1047,12 @@
       "payload": {
         "old_value": "仍为杂役身份，但族人态度从警惕转为更复杂的东西——有人往后缩，有人目光追到出口，没有人说话也没有人挡路"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 18,
       "evidence": [
         "state_change:shen_guanlan:social_status:18"
       ],
-      "updated_at": "2026-05-02T08:24:15"
+      "updated_at": "2026-05-02T08:59:34"
     },
     {
       "id": "mem-character_state-02efe7e605ea819d",
@@ -1064,12 +1064,12 @@
       "payload": {
         "old_value": "站起来身体前倾判断——从坐着审视变为站立确认，决赛宣布后坐回接茶杯未喝（茶已凉）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 18,
       "evidence": [
         "state_change:shen_chongyue:attitude_toward_guanlan:18"
       ],
-      "updated_at": "2026-05-02T08:24:15"
+      "updated_at": "2026-05-02T08:59:34"
     },
     {
       "id": "mem-character_state-5820558595f03655",
@@ -1105,6 +1105,144 @@
         "entity_new:shen_yunting:18"
       ],
       "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-character_state-7dc32a8a598a0758",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand",
+      "value": "右手发凉触觉持续钝化，攥拳速度慢，但震颤已消失（决赛后一天恢复到不抖）；第24日调用照缺时刺痛从指尖蔓延到手腕",
+      "payload": {
+        "old_value": "右手手指发凉，触觉比上擂台之前又钝了一分，攥拳速度慢得让人揪心"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-character_state-b62bbcb889d1cfaa",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "决赛后第24日小幅调用——右手刺痛从指尖蔓延到手腕，暗斑晃了一下后安静下来；身体仍在还债（缺债持续）",
+      "payload": {
+        "old_value": "小比决赛扫描沈云霆十五处窍穴，代价新台阶（视野从模糊→发暗如灯灭→黑暗→缓慢透光，比半决赛更重；鼻血从左边鼻孔淌下；关闭后黑暗持续更久）"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-character_state-1e551befaae70367",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "social_status",
+      "value": "'废脉在族中第一人手下撑了十四招'被族人议论三次；第22-23日被跟踪监视，第23日被管事打量，第24日监视突然撤除",
+      "payload": {
+        "old_value": "仍为杂役身份，但族人态度进一步变化——'废脉居然没被一招打死'这句话在看台上传来传去"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "state_change:shen_guanlan:social_status:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-character_state-ccc919cd7c4e4a55",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "surveillance_status",
+      "value": "被沈崇岳通过沈安严密监视三日（第22-24日）：跟踪（巷子脚印）、观察（井台管事打量）、记录（作息/恢复/演武场行为/夜间活动）。第24日夜监视突然撤除，疑为沈崇岳改变策略为亲自试探",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "state_change:shen_guanlan:surveillance_status:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-character_state-b1192a6eb726ac42",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "attitude_toward_guanlan",
+      "value": "通过三日调查确认沈观澜有特殊能力（精准找弱点+异常恢复+非常规观察+夜间活动），决定亲自调查，命令'不要打草惊蛇，我亲自来'",
+      "payload": {
+        "old_value": "站起来对三房长老说了一句话后转身离开——从判断变为决定性动作（三房长老脸色变了一下）"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "state_change:shen_chongyue:attitude_toward_guanlan:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-character_state-1d4818188e0bfd9f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "investigation_progress",
+      "value": "已通过沈安完成三日详细调查（作息规律、恢复速度异常、擂台攻击均为提前算好的精准打击、演武场观察模式不按修为排序、夜间有不明活动），掌握多项异常证据，进入亲自试探阶段",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "state_change:shen_chongyue:investigation_progress:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-character_state-f5c48deb0ad66c67",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "first_seen",
+      "value": "沈安",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "entity_new:shen_an:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-character_state-04e090932f44aaa5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_yuan",
+      "field": "first_seen",
+      "value": "沈远",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "entity_new:shen_yuan:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
     }
   ],
   "story_facts": [],
@@ -1360,6 +1498,24 @@
         "memory_facts:world_rule:18"
       ],
       "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-world_rule-3d0548c5b4e6ad0a",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "照缺",
+      "field": "world_rule_revealed",
+      "value": "沈崇岳的分析揭示了照缺的一个特性：沈观澜在演武场的观察模式与常规修炼认知不同——看沈峰（启息境四层，正式弟子前十）只用半柱香，看沈远（启息境三层，修炼平平）用了半个时辰。他看的不是修为高低，而是别的东西（功法缺陷/弱点）。这说明照缺的观察维度与修炼等级无关。",
+      "payload": {
+        "scope": "沈崇岳的推理",
+        "rule_text": "沈崇岳的分析揭示了照缺的一个特性：沈观澜在演武场的观察模式与常规修炼认知不同——看沈峰（启息境四层，正式弟子前十）只用半柱香，看沈远（启息境三层，修炼平平）用了半个时辰。他看的不是修为高低，而是别的东西（功法缺陷/弱点）。这说明照缺的观察维度与修炼等级无关。"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "memory_facts:world_rule:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
     }
   ],
   "timeline": [
@@ -1682,6 +1838,66 @@
         "memory_facts:open_loop:18"
       ],
       "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-open_loop-3b07ff0d77e1d1e1",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳通过三日详细调查确认沈观澜拥有某种特殊能力：能在擂台上精准找到对手弱点（三场均为提前算好的精准打击）、手臂恢复速度异常（一天止抖）、演武场观察时看的不是修为高低而是别的东西（看沈远半个时辰远超看沈峰半柱香）、夜间有反复闭目睁眼的练习活动。他决定亲自调查，不再通过沈安间接监视。",
+      "field": "status",
+      "value": "沈崇岳通过三日详细调查确认沈观澜拥有某种特殊能力：能在擂台上精准找到对手弱点（三场均为提前算好的精准打击）、手臂恢复速度异常（一天止抖）、演武场观察时看的不是修为高低而是别的东西（看沈远半个时辰远超看沈峰半柱香）、夜间有反复闭目睁眼的练习活动。他决定亲自调查，不再通过沈安间接监视。",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 19,
+        "expected_payoff": "next_arc",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "memory_facts:open_loop:19"
+      ],
+      "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-open_loop-1b619dcc33386f8e",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜在演武场观察沈远（启息境三层旁支弟子）近半个时辰，远超其他对手。沈远修炼平平，但沈观澜看他的时间最长。暗示沈远的功法可能存在某种特殊缺陷，或沈观澜在沈远身上发现了某种值得深入研究的东西。",
+      "field": "status",
+      "value": "沈观澜在演武场观察沈远（启息境三层旁支弟子）近半个时辰，远超其他对手。沈远修炼平平，但沈观澜看他的时间最长。暗示沈远的功法可能存在某种特殊缺陷，或沈观澜在沈远身上发现了某种值得深入研究的东西。",
+      "payload": {
+        "urgency": "low",
+        "planted_chapter": 19,
+        "expected_payoff": "future",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "memory_facts:open_loop:19"
+      ],
+      "updated_at": "2026-05-02T09:00:12"
+    },
+    {
+      "id": "mem-open_loop-ff97f6013009a470",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜夜间活动的性质未揭示——灭灯后反复闭目睁眼、中间偶尔有手指比划。沈崇岳判断'那不是修炼，修炼不会反复睁眼，那是某种练习或者某种使用'。决赛后该活动消失。这可能是照缺的某种训练方式或特殊使用方法。",
+      "field": "status",
+      "value": "沈观澜夜间活动的性质未揭示——灭灯后反复闭目睁眼、中间偶尔有手指比划。沈崇岳判断'那不是修炼，修炼不会反复睁眼，那是某种练习或者某种使用'。决赛后该活动消失。这可能是照缺的某种训练方式或特殊使用方法。",
+      "payload": {
+        "urgency": "medium",
+        "planted_chapter": 19,
+        "expected_payoff": "future",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 19,
+      "evidence": [
+        "memory_facts:open_loop:19"
+      ],
+      "updated_at": "2026-05-02T09:00:12"
     }
   ],
   "reader_promises": [
@@ -1744,7 +1960,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T08:24:15",
-    "total_items": 97
+    "last_updated": "2026-05-02T09:00:12",
+    "total_items": 109
   }
 }

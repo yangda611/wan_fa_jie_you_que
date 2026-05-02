@@ -1,0 +1,113 @@
+[
+  {
+    "event_id": "ch0019_e001",
+    "chapter": 19,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "right_hand",
+      "old": "右手手指发凉，触觉比上擂台之前又钝了一分，攥拳速度慢得让人揪心",
+      "new": "右手发凉触觉持续钝化，攥拳速度慢，但震颤已消失（决赛后一天恢复到不抖）；第24日调用照缺时刺痛从指尖蔓延到手腕",
+      "note": "沈安观察到异常恢复速度——启息境一层被巅峰对手打十四招手臂震伤一天就不抖，不合常理"
+    }
+  },
+  {
+    "event_id": "ch0019_e002",
+    "chapter": 19,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.照缺使用状态",
+      "old": "小比决赛扫描沈云霆十五处窍穴，代价新台阶（视野从模糊→发暗如灯灭→黑暗→缓慢透光，比半决赛更重；鼻血从左边鼻孔淌下；关闭后黑暗持续更久）",
+      "new": "决赛后第24日小幅调用——右手刺痛从指尖蔓延到手腕，暗斑晃了一下后安静下来；身体仍在还债（缺债持续）"
+    }
+  },
+  {
+    "event_id": "ch0019_e003",
+    "chapter": 19,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "social_status",
+      "old": "仍为杂役身份，但族人态度进一步变化——'废脉居然没被一招打死'这句话在看台上传来传去",
+      "new": "'废脉在族中第一人手下撑了十四招'被族人议论三次（杂役房门口/井台路上/灶房外），困惑多于嘲讽；第22日被跟踪监视，第23日被管事打量，第24日监视突然撤除"
+    }
+  },
+  {
+    "event_id": "ch0019_e004",
+    "chapter": 19,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "照缺使用者的身体仍在持续'还债'——视野暗斑未消、手指触觉钝化、使用照缺时刺痛从指尖蔓延到手腕。缺债不会在战斗结束后立即消失，而是持续影响日常状态，即使不再高强度使用也会缓慢恢复。",
+      "rule_category": "代价机制",
+      "domain": "照缺",
+      "scope": "沈观澜个人"
+    }
+  },
+  {
+    "event_id": "ch0019_e005",
+    "chapter": 19,
+    "event_type": "open_loop_created",
+    "subject": "shen_chongyue",
+    "payload": {
+      "content": "沈崇岳通过三日详细调查确认沈观澜拥有某种特殊能力：能在擂台上精准找到对手弱点（三场均为提前算好的精准打击）、手臂恢复速度异常（一天止抖）、演武场观察时看的不是修为高低而是别的东西（看沈远半个时辰远超看沈峰半柱香）、夜间有反复闭目睁眼的练习活动。他决定亲自调查，不再通过沈安间接监视。",
+      "loop_type": "危机钩",
+      "unanswered_question": "沈崇岳亲自出手会如何试探沈观澜？沈观澜能否应对一个实权长老的直接调查？",
+      "urgency": "high",
+      "planted_chapter": 19,
+      "expected_payoff": "next_arc"
+    }
+  },
+  {
+    "event_id": "ch0019_e006",
+    "chapter": 19,
+    "event_type": "relationship_changed",
+    "subject": "shen_chongyue",
+    "payload": {
+      "to_entity": "shen_guanlan",
+      "relationship_type": "敌对升级",
+      "detail": "沈崇岳从暗中派人监视升级为决定亲自调查。他分析出沈观澜的异常远超'废脉'所能解释，已确认其拥有某种未知能力，态度从怀疑转为确定性的警觉。下令'不要打草惊蛇'表明他要精准出击而非打草惊蛇。"
+    }
+  },
+  {
+    "event_id": "ch0019_e007",
+    "chapter": 19,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_chongyue",
+    "payload": {
+      "rule_content": "沈崇岳的分析揭示了照缺的一个特性：沈观澜在演武场的观察模式与常规修炼认知不同——看沈峰（启息境四层，正式弟子前十）只用半柱香，看沈远（启息境三层，修炼平平）用了半个时辰。他看的不是修为高低，而是别的东西（功法缺陷/弱点）。这说明照缺的观察维度与修炼等级无关。",
+      "rule_category": "照缺特性",
+      "domain": "照缺",
+      "scope": "沈崇岳的推理"
+    }
+  },
+  {
+    "event_id": "ch0019_e008",
+    "chapter": 19,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜在演武场观察沈远（启息境三层旁支弟子）近半个时辰，远超其他对手。沈远修炼平平，但沈观澜看他的时间最长。暗示沈远的功法可能存在某种特殊缺陷，或沈观澜在沈远身上发现了某种值得深入研究的东西。",
+      "loop_type": "伏笔钩",
+      "unanswered_question": "沈远的功法有什么特殊之处？沈观澜在他身上看到了什么？",
+      "urgency": "low",
+      "planted_chapter": 19,
+      "expected_payoff": "future"
+    }
+  },
+  {
+    "event_id": "ch0019_e009",
+    "chapter": 19,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜夜间活动的性质未揭示——灭灯后反复闭目睁眼、中间偶尔有手指比划。沈崇岳判断'那不是修炼，修炼不会反复睁眼，那是某种练习或者某种使用'。决赛后该活动消失。这可能是照缺的某种训练方式或特殊使用方法。",
+      "loop_type": "悬念钩",
+      "unanswered_question": "沈观澜夜间的闭目睁眼和手指比划是什么？是照缺的练习方式还是其他能力的训练？",
+      "urgency": "medium",
+      "planted_chapter": 19,
+      "expected_payoff": "future"
+    }
+  }
+]

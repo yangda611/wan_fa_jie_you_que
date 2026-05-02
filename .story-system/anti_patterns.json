@@ -50,24 +50,73 @@
     "source_id": "RS-002"
   },
   {
-    "text": "第25行：'不是压制，是运转'；第41行：'不是要打穿他的防御，是要拆开他的节奏'；第103行：'不是局部的缝隙。是整张结构的极限。'；第119行：'不是上一次的光晕→恢复，而是一片纯粹的黑'；第131行：'不是疑问。不是嘲讽。是确认。'；第161行：'不是前几场那种震惊的沉默，也不是质疑的沉默。是一种更安静的东西'；第167行：'不是回头。不是说话。就是停了一下。'",
+    "text": "L127:'不是运气，不是本能。他知道对手的弱点在哪里。'",
     "source_table": "review_extracted",
-    "source_id": "ch0018_issue_1",
+    "source_id": "ch0019_issue_3",
     "category": "ai_flavor",
-    "added_at": "2026-05-02T08:19:27"
+    "added_at": "2026-05-02T08:41:17"
   },
   {
-    "text": "第25行：先展示沈云霆拳法路径没有一丝多余，紧接着加'功法本身就是他的拳法'（信息重复）。第63行：'功法本身在呼吸。'独立成段，是对前一段气路描写的总结性解释。第161行：先展示沉默的质感，紧接着用一整段解释'废脉在族中第一人手下撑了十四招'的意义。",
+    "text": "L106-107:'他在演武场看人的时候，看的是什么？' 三房长老和沈安都没有回答。他们不知道。",
     "source_table": "review_extracted",
-    "source_id": "ch0018_issue_2",
+    "source_id": "ch0019_issue_4",
     "category": "ai_flavor",
-    "added_at": "2026-05-02T08:19:27"
+    "added_at": "2026-05-02T08:41:17"
   },
   {
-    "text": "第101行：'整张结构像一张绷到极限的弓弦'；第104行：'像多米诺骨牌一样连锁崩解'；第105行：'极细微的震动频率'+'频率的波峰上用玄息共振'。三个比喻堆叠在同一段落。对比第17章第105-106行沈凌川缺陷仅用'没有余量'一句话概括。",
+    "text": "L29没有喝、L39没有说话、L63没有多看、L69没有声张、L83沈崇岳没有动、L92没有喝、L107没有回答、L111没有喝、L129没有回答",
     "source_table": "review_extracted",
-    "source_id": "ch0018_issue_3",
+    "source_id": "ch0019_issue_5",
     "category": "ai_flavor",
-    "added_at": "2026-05-02T08:19:27"
+    "added_at": "2026-05-02T08:41:17"
+  },
+  {
+    "text": "L37顿了一下、L41顿了一下、L83皱了一下眉、L103叩了两下停了、L115脸色变了一下、L127顿了一下",
+    "source_table": "review_extracted",
+    "source_id": "ch0019_issue_6",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T08:41:17"
+  },
+  {
+    "text": "L25:不是信件是记录、L57:不是以前那种扫视而是带着打量的注视、L127:不是运气不是本能",
+    "source_table": "review_extracted",
+    "source_id": "ch0019_issue_8",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T08:41:17"
+  },
+  {
+    "text": "第22日夜：'三房的偏厅里点着两盏油灯。沈崇岳坐在太师椅上...沈安站在偏厅角落的阴影里'。第23日夜：'偏厅里，沈安把一沓纸放在桌上...沈崇岳端起茶杯...偏厅里又安静了几息'。",
+    "source_table": "review_extracted",
+    "source_id": "ch0019_issue_2",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T08:45:51"
+  },
+  {
+    "text": "'偏厅里安静得能听见灯芯燃烧的细响'（L26）、'偏厅里安静了几息'（L87）、'偏厅里又安静了几息'（L99）。'端起茶杯'（L29/L47/L89）、'放下茶杯'（L29/L97/L111）。'沈安站在偏厅角落的阴影里'（L27）、'沈安站在原地'（L109）。",
+    "source_table": "review_extracted",
+    "source_id": "ch0019_issue_3",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T08:45:51"
+  },
+  {
+    "text": "L76-L95：沈安连续汇报了二月十五日、十六日、十七至十八日、二十日、二十一日的观察记录，每段以日期起头，以观察细节收尾，无一次被打断。",
+    "source_table": "review_extracted",
+    "source_id": "ch0019_issue_4",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T08:45:51"
+  },
+  {
+    "text": "'沈崇岳看着他'（L39/L127）、'沈崇岳的目光落在桌上的纸上'（L99）、'沈安站在原地，目光低垂'（L109）、'沈安没有回答'（L103）。",
+    "source_table": "review_extracted",
+    "source_id": "ch0019_issue_5",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T08:45:51"
+  },
+  {
+    "text": "场景序列：Day22昼→Day22夜→Day23昼→Day23夜→Day24昼→Day24夜。每个白天场景均为沈观澜出门→观察异常→回到杂役房；每个夜晚场景均为沈安汇报→沈崇岳分析→简短收尾。",
+    "source_table": "review_extracted",
+    "source_id": "ch0019_issue_4",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T08:56:05"
   }
 ]

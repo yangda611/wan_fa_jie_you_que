@@ -70,3 +70,34 @@
 {"timestamp": "2026-05-02T08:21:54.074576", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 三房长老"}
 {"timestamp": "2026-05-02T08:23:48.889880", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-02T08:23:52.448360", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-02T08:33:20.053124", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-02T08:33:21.161690", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 51}
+{"timestamp": "2026-05-02T08:33:22.105699", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈安"}
+{"timestamp": "2026-05-02T08:33:22.803281", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈远"}
+{"timestamp": "2026-05-02T08:34:23.795409", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 23}
+{"timestamp": "2026-05-02T08:34:25.183299", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T08:41:40.401319", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T08:41:40.981495", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈安"}
+{"timestamp": "2026-05-02T08:41:49.463537", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 19"}
+{"timestamp": "2026-05-02T08:41:50.062703", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 10, "error_code": "NOT_FOUND", "error_message": "未找到章节: 18"}
+{"timestamp": "2026-05-02T08:41:51.243634", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈远"}
+{"timestamp": "2026-05-02T08:41:51.859658", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-02T08:48:21.373580", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T08:48:21.953676", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: 陆沉"}
+{"timestamp": "2026-05-02T08:48:33.529807", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-02T08:48:41.206184", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈安"}
+{"timestamp": "2026-05-02T08:48:41.786208", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T08:48:54.736739", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T08:48:55.312556", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-02T08:48:55.874691", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-02T08:56:30.311954", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T08:56:30.941636", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T08:56:37.011873", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T08:56:37.615885", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T08:56:38.235869", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈安"}
+{"timestamp": "2026-05-02T08:56:45.960190", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T08:56:46.558107", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-02T08:56:47.168114", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-02T08:56:47.794087", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈远"}
+{"timestamp": "2026-05-02T08:56:57.170434", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T08:56:57.742360", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}

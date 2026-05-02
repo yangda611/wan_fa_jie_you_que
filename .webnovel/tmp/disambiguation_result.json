@@ -1,54 +1,65 @@
 {
-  "chapter": 18,
-  "disambiguation_results": [
+  "chapter": 19,
+  "entities_mentioned": [
     {
-      "entity_id": "shen_guanlan",
-      "canonical_name": "沈观澜",
-      "aliases_found": ["沈观澜"],
-      "mentions": 42,
+      "mention": "沈观澜",
+      "resolved_id": "shen_guanlan",
       "confidence": 0.99,
       "status": "auto_resolved",
-      "note": "主角。本章照缺代价新台阶：视野从模糊→发暗如灯灭→黑暗→缓慢透光（比半决赛更重）。右手状态：手指发凉，触觉减退。十四招后败北但全场见证实力。"
+      "note": "主角。本章状态：右手发凉触觉钝化但震颤消失；视野暗斑仍在但比前天淡；第24日小幅调用照缺（刺痛指尖到手腕）确认缺债持续；察觉被跟踪但未声张"
     },
     {
-      "entity_id": "shen_yunting",
-      "canonical_name": "沈云霆",
-      "aliases_found": ["沈云霆"],
-      "mentions": 28,
-      "confidence": 0.98,
+      "mention": "沈崇岳",
+      "resolved_id": "shen_chongyue",
+      "confidence": 0.99,
       "status": "auto_resolved",
-      "note": "族中年轻一代第一人。本章展示碾压实力（十五处窍穴严丝合缝），功法缺陷被照缺看穿（绷到极限的弓弦，丹田下方三寸第十二处窍穴内侧壁为崩解起始点）。赢后停步看自己右手（手指攥了攥松开）。境界'远在启息境之上'。"
+      "note": "三房长老。本章从暗中派人监视推进到确认沈观澜有秘密并决定亲自调查。分析能力极强——从恢复速度、攻击精准度、观察模式、夜间活动四条线索交叉验证"
     },
     {
-      "entity_id": "shen_chongyue",
-      "canonical_name": "沈崇岳",
-      "aliases_found": ["沈崇岳"],
-      "mentions": 5,
+      "mention": "沈安",
+      "resolved_id": null,
+      "confidence": 0.95,
+      "status": "new_entity",
+      "suggested_id": "shen_an",
+      "reason": "首次出场。沈崇岳的心腹手下，负责暗中监视沈观澜。汇报精确细致（精确到半柱香/一炷香/两炷香/半个时辰的时间区分），沉默寡言（不说话的时候像一根柱子）"
+    },
+    {
+      "mention": "沈峰",
+      "resolved_id": "shen_feng",
       "confidence": 0.95,
       "status": "auto_resolved",
-      "note": "看台最高处。本章态度推进：从站起来判断→对三房长老说了一句话后转身离开（决定性动作）。"
+      "note": "仅在回忆中出现。沈安记录：沈观澜在演武场看沈峰半柱香；擂台上一拳打在右肘内侧第三转气路拐弯处"
     },
     {
-      "entity_id": "shen_lingchuan",
-      "canonical_name": "沈凌川",
-      "aliases_found": ["沈凌川"],
-      "mentions": 2,
+      "mention": "沈逸",
+      "resolved_id": "shen_yi",
       "confidence": 0.95,
       "status": "auto_resolved",
-      "note": "仅作为对比出现（沈凌川的拳法是精准压制vs沈云霆的拳法像呼吸一样自然）。"
+      "note": "仅在回忆中出现。沈安记录：沈观澜看沈逸一炷香；擂台上打右腰侧旧伤"
     },
     {
-      "entity_id": "三房长老",
-      "canonical_name": "三房长老",
-      "aliases_found": ["三房长老"],
-      "mentions": 1,
-      "confidence": 0.85,
-      "status": "pending_review",
-      "note": "沈崇岳对其说了一句话后脸色变了一下。未在索引中找到对应实体。"
+      "mention": "沈凌川",
+      "resolved_id": "shen_lingchuan",
+      "confidence": 0.95,
+      "status": "auto_resolved",
+      "note": "仅在回忆中出现。沈安记录：沈观澜看沈凌川两炷香；擂台上打后腰功法极限缝隙"
+    },
+    {
+      "mention": "沈远",
+      "resolved_id": null,
+      "confidence": 0.92,
+      "status": "new_entity",
+      "suggested_id": "shen_yuan",
+      "reason": "首次提及。旁支弟子，启息境三层，修炼平平。沈观澜在演武场观察时间最长的对象（近半个时辰），比看正式弟子前十的沈峰还长。暗示其功法可能存在沈观澜感兴趣的特殊缺陷"
+    },
+    {
+      "mention": "沈云霆",
+      "resolved_id": "shen_yunting",
+      "confidence": 0.95,
+      "status": "auto_resolved",
+      "note": "仅在沈安回忆中作为擂台对手出现。沈安记录：决赛对手为启息境巅峰"
     }
   ],
-  "warnings": [
-    "三房长老实体未在索引中找到，需确认是否需要创建新实体"
-  ],
-  "pending_review": []
+  "warnings": [],
+  "pending_manual_review": []
 }
