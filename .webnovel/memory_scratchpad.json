@@ -2942,12 +2942,12 @@
         "tier": "配角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 30,
       "evidence": [
         "entity_new:shen_qingyuan:30"
       ],
-      "updated_at": "2026-05-03T01:41:23"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-77d7bbe60262ab6e",
@@ -3132,12 +3132,12 @@
       "payload": {
         "old_value": "灵药坊市（柳家摊位侧后方）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "state_change:shen_guanlan:location.current:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-088fa41530e53e5e",
@@ -3149,12 +3149,12 @@
       "payload": {
         "old_value": "慢不只三拍——拇指和食指拢了三次才夹住麻绳；灰白三根手指贴住掌心迟了三拍"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-462d6a03e8c236fd",
@@ -3166,12 +3166,12 @@
       "payload": {
         "old_value": "严重钝化——几乎感觉不到自己拇指在捏什么，像在捏别人的手指"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-5ffc3294b75ffa7e",
@@ -3183,12 +3183,12 @@
       "payload": {
         "old_value": "决断——经历'自保vs救人'挣扎后，身体先于大脑行动，选择向沈崇礼说出真相"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "state_change:shen_guanlan:mental_state:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-d2aa8039bc130ba9",
@@ -3200,12 +3200,12 @@
       "payload": {
         "old_value": "仅知沈崇礼签了联署（第30章沈清源告知），不知其签字理由和真实立场"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "state_change:shen_guanlan:knowledge.对沈崇礼签字的判断:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-c88bbe56699d086d",
@@ -3251,12 +3251,12 @@
       "payload": {
         "old_value": "调查沈观澜——已完成杂役房搜查（被角翻过→放头发），持续监控"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "state_change:shen_an:current_task:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-5d133e86f05cc381",
@@ -3286,12 +3286,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "entity_new:shen_chongli:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-eef3ea6a34e352e6",
@@ -3304,12 +3304,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "entity_new:shen_chongyue:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-fec4345c4310b8ff",
@@ -3322,12 +3322,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "entity_new:shen_an:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-61e1e15e7ccfae40",
@@ -3346,6 +3346,334 @@
         "entity_new:liu_alchemist:32"
       ],
       "updated_at": "2026-05-03T02:53:06"
+    },
+    {
+      "id": "mem-character_state-12f7a3bd925be6a3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "杂役房→围墙边石板路→沈崇礼住所（东院长老区北角）→返回杂役房",
+      "payload": {
+        "old_value": "灵药坊市出口→离开坊市返程"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-20023467f94c6bbe",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.finger_control_delay",
+      "value": "慢了不止三拍——但攥住的速度没有比白天更慢，没有继续恶化（第7行）。手指一根一根弯下去——慢了不止三拍但弯下去了（第119行）。回到杂役房后在月光下攥住——'迟了不止三拍。但攥住了。'（第163行）。代价暂时停止恶化——首次出现稳定的信号",
+      "payload": {
+        "old_value": "慢了几拍他没数——灰白手指在袖子里弯下去的速度仍严重滞后，但能攥住了（'迟了不止三拍。但贴住了。'）"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-adb5ae26b1f9d4eb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.touch_sensation",
+      "value": "触觉还是钝的——'隔着一张油纸在感觉自己的体温'（第7行）。右手灰白三根手指互相碰触时触觉钝。指节贴住掌心的力道不是通过触觉感知的——是腕用力时从前臂传上来的压力（第141行）。触觉钝化保持在与第32章相当的水平——未恢复但未加深",
+      "payload": {
+        "old_value": "右手触觉在粗糙麻绳上只剩一层极薄触感——像隔了一张油纸在摸东西。持续钝化未恢复"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-8454b40bc1a74082",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental_state",
+      "value": "从'确认沈崇礼立场'推进到'确认了且拿到了比预期更多的东西'。夜访拿到三件事：1)沈崇礼的签字理由死了——沈崇岳拿不到沈崇礼的第三票推荐；2)沈崇礼会查破障丹并做沈崇岳管不到的事；3)第三票在二房——不在保守派。结论：'他的阵营不再是一个人。'（第155行）。下一步行动已明确：需要见沈清源——确认沈清源是否知道沈崇岳在他的房属里拉拢别人。关键转变：从'单次接触确认立场'升级为'系统性构建反审查阵营'",
+      "payload": {
+        "old_value": "从被动应对转向主动确认——复盘沈崇礼三问后意识到'这不对'（沈崇礼跳过'是不是真的'环节），推断沈崇礼立场不稳，决定今晚主动找沈崇礼确认联署签字的理由今天还在不在。关键转变：不再只防沈崇岳的陷阱，开始主动探查关键人的立场"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:mental_state:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-d7176ca65a240e36",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.对沈崇礼签字的判断",
+      "value": "已确认。沈崇礼签字的完整真相：1)被沈崇岳以'功法缺陷洞察威胁沈家弟子'的说辞压住——签时真心相信在守规矩；2)签字后沈崇岳展示第三票授权文件——意识到'他的规矩不是族规'；3)自己成为连环锁第一环——签字被用来套取第二第三票。签名技术上不能撤回——但签字的理由已经死了。沈崇礼表态'规矩没说签了字的人不能做别的'——在规则框架内保留了行动空间。沈观澜判断：'沈崇礼的联署签字是死的——签字的理由已经死了，沈崇岳拿不到沈崇礼的第三票推荐。'",
+      "payload": {
+        "old_value": "从沈崇礼的侧身掩护+摸袖子的动作（与昨日签联署前一模一样）推断：1)沈崇礼签联署可能不是完全自愿——'被沈崇岳用别的理由逼的'；2)沈崇礼的立场没有沈崇岳以为的那么稳。决定今晚去确认"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.对沈崇礼签字的判断:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-979ee23babc47391",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.对沈崇岳审查策略的认知",
+      "value": "已完全掌握沈崇岳的连环锁策略全貌：第一步→说服沈崇礼签联署（以'保护沈家弟子安全'为说辞）；第二步→给沈崇礼看第三票授权文件（'任何必要措施'包括禁闭/强制体检/搜魂验证）；第三步→以'沈崇礼都签了'为杠杆说服第三票；第四步→已谈得差不多的第三票在二房。策略链条中沈崇礼不是第一颗棋子而是连环锁的第一环——沈崇岳用他打开第二环再用两环套第三环。现在关键脆弱点：第三票在二房但沈清源可能不知道——沈崇岳在沈清源房属里秘密运作",
+      "payload": {
+        "old_value": "已知沈崇岳设了双层陷阱（审查联署+灵药坊市公开暴露陷阱），坊市陷阱捕到了'跟预期不一样的东西'"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.对沈崇岳审查策略的认知:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-9cbf709e67d06890",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.第三票情报",
+      "value": "第三票在二房——不在保守派（第133行）。被拉拢的不是沈清源——是二房另一个人。沈崇岳对沈崇礼只说房属不说名字——暴露操作方向但保护操作细节。沈观澜的下一个关键判断：沈清源知不知道沈崇岳在他的房属里暗中拉拢别人？如果知道——坊市上为什么没露出任何暗示？如果不知道——沈崇岳在二房的布局比所有人想的都深。",
+      "payload": {
+        "old_value": "未知沈崇岳找的第三票是谁——仅从沈崇岳在第二章茶铺分析中得知'第三票他已经谈得差不多了'"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.第三票情报:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-de8141487ea8652a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "situation_analysis.next_action",
+      "value": "需要见沈清源——确认沈清源是否知道沈崇岳在他的房属里暗中拉拢别的人。但今晚不用（第159行）。下一步行动方向已明确：把沈崇岳在二房秘密拉拢第三票的信息传递给沈清源——如果沈清源还不知道——以激活二房长老的内部防御。",
+      "payload": {
+        "old_value": "决定今晚去找沈崇礼——确认联署签字的理由今天还在不在"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:situation_analysis.next_action:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-d9145aa057a5a94f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "relationship.shen_chongli",
+      "value": "已完成面对面摊牌——沈崇礼签字理由已死，沈观澜确认沈崇礼不再站在沈崇岳那边。两人达成沉默的理解：不是明确同盟——沈崇礼没有承诺任何具体行动——但他在'沈崇岳在耍规矩'这一点上与沈观澜立场一致。沈崇礼保留行动空间：'规矩没说签了字的人不能做别的。'沈观澜确认沈崇礼的下一步——会查破障丹——查完之后做什么沈崇岳管不到。关系从'潜在同盟'升级为'已确认的沉默理解者'——在审查阵营中撬开了第一道真实的裂缝。",
+      "payload": {
+        "old_value": "沈观澜第31章走向沈崇礼——第一次直接互动。沈观澜作为告密者，沈崇礼作为信息接收者——单向信息传递。沈观澜不知沈崇礼的真实立场。第32章坊市三人私下对话——立场从'审查者-被审查者'向'彼此试探的潜在同盟'转变"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:relationship.shen_chongli:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-23478762603a429d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "stance.signing_reason_revealed",
+      "value": "签字理由已完整揭示——分两阶段：1)签字时的认知——被沈崇岳以族规语言说服（'这件事不审清楚后果是什么'），相信自己在'守规矩'（'我签字的时候以为自己在守规矩'→第93行）；2)签字后的认知反转——沈崇岳展示第三票授权文件后意识到'他不是在守规矩。他是在用规矩做他的棋。'（第93行）。签字理由的关键矛盾：沈崇礼签的是'规矩怎么来怎么去'的承诺，沈崇岳给的是'我的规矩'。这个矛盾被沈崇礼在簽字后才看清楚——现在看清楚了但签字不能撤回。",
+      "payload": {
+        "old_value": "签字理由未知——沈观澜仅从摸袖子的动作推断沈崇礼签字时可能已有犹豫。沈崇岳认为沈崇礼是被'功法缺陷洞察威胁沈家弟子'说服的"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_chongli:stance.signing_reason_revealed:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-230b78b32a68e2a9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "stance.current_position",
+      "value": "签字的理由已死（沈观澜的判断）——沈崇礼不会用自己的长老身份替沈崇岳拉第三票。与此同时沈崇礼在规则边缘开辟了独立的行动空间：'规矩没说签了字的人不能做别的。'（第127行）。具体已知行动：会查那颗破障丹（第123行）。未知行动：查完之后会做什么——沈崇岳管不到（第147行）。沈崇礼从'沈崇岳的被动工具'转变为'在规则框架内保留独立行动权的中立规则派'——不再是同盟也不是敌人，是规则空间内的不确定因子。",
+      "payload": {
+        "old_value": "对审查对象的警告选择私下追问→侧身掩护→用'那我回头再看看'压下事件。摸袖子的动作与昨日签联署前一模一样。立场加速偏离沈崇岳的预期"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_chongli:stance.current_position:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-8fd1b25a1480e22e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "knowledge.shared_with_guanlan",
+      "value": "确认沈观澜的能力——'你确实有这个能力。功法缺陷，丹药缺陷，都看得见。'（第89行）。同时给出了对沈崇岳恐惧的正确解读：'他怕的就是这个——你想在评判大会上证明玄钟是错的。如果评判大会的根基被动摇，沈家的规矩就走到头了。'（第89行）。沈崇礼不是修炼者——但对沈观澜能力辐射范围的预测（威胁评判大会根基）与沈崇岳的分析一致。这意味着沈崇礼已经理解了沈观澜能力的体量——不是个人层面的'杂役有天赋'而是系统层面的'评判标准可能被推翻'。",
+      "payload": {
+        "old_value": "仅从坊市沈观澜的'我看了'推断沈观澜有看缺陷的能力——但不知手段和范围"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_chongli:knowledge.shared_with_guanlan:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-fa74ccd3c6ee59a1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "strategy.3rd_vote_status",
+      "value": "第三票在二房——不在保守派（由沈崇礼透露，第133行）。沈崇岳说漏了方向但没说名字。沈崇岳的操作手法被沈崇礼完整复盘——以'沈崇礼都签了'为杠杆说服第三票。沈崇岳的策略脆弱点暴露：1)他需要三票联署但第二票（沈崇礼）的态度已经反转——沈崇礼不会再替他拉第三票；2)第三票在二房——如果沈清源知道沈崇岳在拉拢自己的人，二房内部可能产生反制。",
+      "payload": {
+        "old_value": "第三票已谈得差不多——具体是谁未知。沈崇岳在坊市分析后下令调查沈崇礼昨晚行踪"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_chongyue:strategy.3rd_vote_status:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-25d180bc47721925",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "current_task",
+      "value": "今晚在执行第二条任务——调查沈崇礼昨晚行踪（第5-6行沈观澜的判断）。沈安被调查任务占用——未出现在杂役房。沈观澜利用沈安被调开的窗口完成夜访。沈安的调查与沈观澜的夜访在时间上重叠——两人从不同方向同时逼近沈崇礼。调查结果未知——悬念延至下一章。",
+      "payload": {
+        "old_value": "双线并行——1)持续监控沈观澜警觉度；2)调查沈崇礼昨晚离开东院偏厅后见过谁"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_an:current_task:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-7e8302331c41f325",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "first_seen",
+      "value": "沈崇礼",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "entity_new:shen_chongli:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-ceaff87f04c1cb57",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "entity_new:shen_chongyue:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-b67b7eae77dbfc37",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "first_seen",
+      "value": "沈安",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "entity_new:shen_an:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-b9f3c8af8c251181",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "沈清源",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "entity_new:shen_qingyuan:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-55782440daa0d216",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "elder_vote_authorization",
+      "field": "first_seen",
+      "value": "长老会投票授权文件",
+      "payload": {
+        "tier": "道具",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "entity_new:elder_vote_authorization:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
     }
   ],
   "story_facts": [],
@@ -4709,6 +5037,26 @@
         "memory_facts:open_loop:32"
       ],
       "updated_at": "2026-05-03T02:53:06"
+    },
+    {
+      "id": "mem-open_loop-7a767a83a692f44a",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "两张并行的下一章悬念：1)沈观澜需要见沈清源——确认沈清源是否知道沈崇岳在他的房属里暗中拉拢第三票。如果沈清源不知道——沈观澜将传递这个情报以激活二房内部防御。沈清源的反应——给更多信息？公开站队？还是继续保持弃权？2)沈安在查沈崇礼昨晚行踪——调查结果会是什么？沈安会查出沈清源（给沈观澜传信）、守档老人（功法缺陷调查线）还是查不出什么？两条线可能在下一次交锋中交汇——沈观澜找沈清源和沈安查沈崇礼行踪可能指向同一个真相（沈清源与沈崇礼的接触）。",
+      "field": "status",
+      "value": "两张并行的下一章悬念：1)沈观澜需要见沈清源——确认沈清源是否知道沈崇岳在他的房属里暗中拉拢第三票。如果沈清源不知道——沈观澜将传递这个情报以激活二房内部防御。沈清源的反应——给更多信息？公开站队？还是继续保持弃权？2)沈安在查沈崇礼昨晚行踪——调查结果会是什么？沈安会查出沈清源（给沈观澜传信）、守档老人（功法缺陷调查线）还是查不出什么？两条线可能在下一次交锋中交汇——沈观澜找沈清源和沈安查沈崇礼行踪可能指向同一个真相（沈清源与沈崇礼的接触）。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 33,
+        "expected_payoff": "沈观澜与沈清源的对话+沈安调查回报预计在1-2章内（第34-35章）兑现",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 33,
+      "evidence": [
+        "memory_facts:open_loop:33"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
     }
   ],
   "reader_promises": [
@@ -4771,7 +5119,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T02:53:06",
-    "total_items": 267
+    "last_updated": "2026-05-03T03:14:30",
+    "total_items": 287
   }
 }

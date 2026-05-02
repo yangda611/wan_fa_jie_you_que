@@ -1,38 +1,20 @@
 {
   "issues": [
     {
-      "severity": "medium",
-      "category": "ai_flavor",
-      "location": "全文",
-      "description": "双连字符破折号密度偏高。已大幅减少：用逗号、句号、冒号替代约半数破折号，保留约15处用于语义转折。",
-      "evidence": "已修复。破折号从约34次减少到约15次。",
-      "fix_hint": "已修复。",
-      "blocking": false
-    },
-    {
-      "severity": "medium",
-      "category": "ai_flavor",
-      "location": "全文",
-      "description": "不是X是Y二元判断句密度偏高。已将约10处改写为直接陈述，保留4-5处关键判断。",
-      "evidence": "已修复。不是X是Y从约14处减少到约5处。",
-      "fix_hint": "已修复。",
-      "blocking": false
-    },
-    {
       "severity": "low",
       "category": "logic",
-      "location": "沈崇岳/沈观澜双POV分析",
-      "description": "沈崇岳和沈观澜对沈崇礼立场分析冗余。已差异化：沈观澜转为疑问式思考（签联署时到底听到了什么），沈崇岳改为行动导向（给沈安下令查沈崇礼）。",
-      "evidence": "已修复。两处POV分析走向不同方向。",
+      "location": "第39行",
+      "description": "元引用'第30章'已修复为事件描述：'上一次在东院偏厅，沈崇岳对他说过的原话。'",
+      "evidence": "已修复。",
       "fix_hint": "已修复。",
       "blocking": false
     },
     {
       "severity": "low",
-      "category": "character",
-      "location": "炼丹师察觉场景",
-      "description": "柳家炼丹师缺乏内心刻画。已加入生理细节：指腹在瓷盘边缘多停一息、指腹上的汗在丹面上留印子。",
-      "evidence": "已修复。行53-67加入两个生理细节。",
+      "category": "ai_flavor",
+      "location": "全文",
+      "description": "不是X是Y二元判断句式偏高。保留4-5处关键判断，已调整月光等处为直接陈述。",
+      "evidence": "已修复。'不是恶化，是月光冷'→'月光偏冷，衬得颜色比白天更深'等。",
       "fix_hint": "已修复。",
       "blocking": false
     },
@@ -40,11 +22,11 @@
       "severity": "low",
       "category": "pacing",
       "location": "全章末端",
-      "description": "全章纯蓄势无兑现。已加入两个高风险决定：沈崇岳命沈安查沈崇礼、沈观澜决定今晚找沈崇礼。",
-      "evidence": "已修复。沈崇岳：去查沈崇礼见过谁。沈观澜：今晚去找沈崇礼——确认联署文件上签字的理由今天还在不在。",
+      "description": "对话后信息复述冗余。已精简为前瞻性推理，删除读者已目睹的事实重述。",
+      "evidence": "已修复。结尾仅保留关键推理：第三票在二房、沈清源是否知情。",
       "fix_hint": "已修复。",
       "blocking": false
     }
   ],
-  "summary": "5个问题已全部修复：0个阻断（blocking）。2个中优（ai_flavor破折号/二元判断），3个低优（logic/character/pacing）。"
+  "summary": "3个低优问题已全部修复：0个阻断（blocking）。Score 94。"
 }
