@@ -2594,12 +2594,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 28,
       "evidence": [
         "entity_new:chenyuanjue_evidence_papers:28"
       ],
-      "updated_at": "2026-05-03T00:56:25"
+      "updated_at": "2026-05-03T07:07:44"
     },
     {
       "id": "mem-character_state-2968d0cf38fe13ae",
@@ -4897,12 +4897,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 38,
       "evidence": [
         "entity_new:shen_qingyuan:38"
       ],
-      "updated_at": "2026-05-03T06:08:30"
+      "updated_at": "2026-05-03T07:07:43"
     },
     {
       "id": "mem-character_state-ef32a8dc4a4f05c6",
@@ -5004,12 +5004,12 @@
       "payload": {
         "old_value": "拇指弯不到两成，食指纹丝不动，中指触心慢得不再计数"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "state_change:shen_guanlan:physical.手指控制:39"
       ],
-      "updated_at": "2026-05-03T06:37:20"
+      "updated_at": "2026-05-03T07:07:43"
     },
     {
       "id": "mem-character_state-f2a20df08763f6fa",
@@ -5038,12 +5038,12 @@
       "payload": {
         "old_value": "边缘烧灼感，闭眼时眼皮后红色小片，比昨天更清楚"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "state_change:shen_guanlan:physical.暗斑状态:39"
       ],
-      "updated_at": "2026-05-03T06:37:20"
+      "updated_at": "2026-05-03T07:07:43"
     },
     {
       "id": "mem-character_state-7636f3842064a195",
@@ -5243,12 +5243,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:shen_guanlan:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:43"
     },
     {
       "id": "mem-character_state-4a235f2695ab56c5",
@@ -5261,12 +5261,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:mystic_bell:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:44"
     },
     {
       "id": "mem-character_state-7d919bd3c31d0b6b",
@@ -5297,12 +5297,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:shen_chongyue:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:43"
     },
     {
       "id": "mem-character_state-e0605ac3d8a0a964",
@@ -5315,12 +5315,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:gray_material:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:44"
     },
     {
       "id": "mem-character_state-5a7a521d769a2681",
@@ -5333,12 +5333,12 @@
         "tier": "次要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:dark_spot:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:44"
     },
     {
       "id": "mem-character_state-668d74949d2cd71f",
@@ -5351,12 +5351,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:spirit_inscription_9:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:44"
     },
     {
       "id": "mem-character_state-b6df362d412e34a3",
@@ -5369,12 +5369,12 @@
         "tier": "次要",
         "type": "地点"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:ceshi_guangchang:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:44"
     },
     {
       "id": "mem-character_state-0d9b058d17952443",
@@ -5405,12 +5405,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:chenyuan_jue:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:44"
     },
     {
       "id": "mem-character_state-801a78aee83bab03",
@@ -5423,12 +5423,539 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:zhaoque_ability:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-f13f5a34e7fe247b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.手指控制",
+      "value": "拇指弯不到一成半，食指纹丝不动，中指弯碰掌心——触感比昨天又钝一层，碰到掌心的瞬间感觉到笔从指间滑落时那一丝陌生的轻（十几年握笔捏诀掐穴位从没掉过东西）。无名指——昨天还没问题——今天弯的时候指节发涩，像有什么东西在关节里垫了一层。恶化从已伤手指加速+扩展到新手指（无名指）",
+      "payload": {
+        "old_value": "拇指弯不到两成——也许只剩一成半，食指纹丝不动，中指碰到掌心但慢——触感比昨天更钝"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:physical.手指控制:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-59cf4da9839123a1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.暗斑状态",
+      "value": "边缘在烧——眼皮后红色比昨晚更大。边缘从昨天的圆形变成不规则锯齿状。锯齿状边缘在视野下方一闪一闪地明灭。器质性损伤从圆形扩散进入锯齿状不规则扩散阶段——暗示损伤机制正在变化",
+      "payload": {
+        "old_value": "烧灼从'烫'升级为'灼'——像东西在视野边缘一寸一寸往里吃。面积比昨日大了一圈。闭眼时眼皮后红色范围扩大"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:physical.暗斑状态:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-4ef6419f30d5687f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.沉渊诀缺陷图谱",
+      "value": "完整缺陷图谱组装完成：三组材料（撕页六处疑缺+照缺损伤点+灰质预设失效框架）交叉印证。六处疑缺与照缺损伤点逐一对照——四处重合（肩髎/尺泽/曲池/手三里），第五处揭示归寂入口地门不可逆，第六处指向功法核心命名伪装。核心结论：第四重窍穴壁系统性变薄是为第五重归寂陷阱做准备的——两个阶段构成一个完整的两步自毁程序。功法不是偶然有缺陷——创制者植入了预设失效机制",
+      "payload": {
+        "old_value": "《沉渊诀》分析尚未完成——灰质和撕页都在指向归寂可能有深层问题，但三组材料尚未系统关联"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.沉渊诀缺陷图谱:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-28c76d1fa06ea7e4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.归寂陷阱机制",
+      "value": "归寂陷阱完整机制：1) 归寂让窍穴进入假死状态降低玄息消耗；2) 部分窍穴在假死状态下接触环境从玄息切换为空腔——与灰质在裂缝中接触空气同理；3) 空腔状态下的窍穴壁继续变薄——无玄息滋养失去修复能力；4) 复苏时这些窍穴已不具备复苏条件——不可逆坏死；5) 一个窍穴坏死→邻近经脉失去支撑→损伤从点扩散到面→整个经脉体系崩塌。核心洞察：修炼者不是在归寂中'出了意外'——归寂本身才是意外。灰质是预设失效，归寂也是。两种陷阱同一种伪装",
+      "payload": {
+        "old_value": "沈清源撕页暗示归寂可能是陷阱——窍穴在归寂后醒不过来不是意外。归寂后的环境变化可能是核心问题。但完整机制未解码"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.归寂陷阱机制:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-e428e3bb1658d615",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.第四重与第五重关系",
+      "value": "第四重和第五重不是两个独立修炼阶段——是一个完整的、分两步完成的自毁程序。起点不在第五重——在第四重的窍穴壁变薄。先让墙变薄（第四重），再在墙上开洞（第五重）。两个阶段的时序和因果关系被完整建立",
+      "payload": {
+        "old_value": "第四重和第五重是《沉渊诀》的两个连续修炼阶段——各有各的问题（第四重损伤窍穴壁/第五重归寂可能有问题）"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.第四重与第五重关系:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-165edcc6a483b0a1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.第二房执票人信息",
+      "value": "二房执票人具体信息：非长老组成员，不受功法阁管辖，不在沈家任何一张权力表上——但票权与长老票同等效力。不接受绕过沈崇岳的接触（让试图绕过者门外等一个时辰后不见）。只信任沈崇岳为唯一信息通道。比沈崇岳更早知道《沉渊诀》有系统性缺陷——二十年前给了沈崇岳一份标注损伤点的功法简图（与官方记录对不上，沈崇岳未存档以避公开矛盾）。简图只到第四重以前——此人不知道第五重的归寂陷阱。这是沈观澜唯一比他多知道的东西",
+      "payload": {
+        "old_value": "第三票在二房未知执票人手中——其签票逻辑是技术判断，需要比说服沈崇岳更深的功法理解。执票人身份、位置、联系方式完全不明"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.第二房执票人信息:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-1e02a2d6d37e64c5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.获取第三票方案",
+      "value": "具体方案建立：1) 通过沈崇岳约见二房执票人（明天，不保证见到）；2) 以沈清源二十年前简图+今天组装的完整缺陷图谱说服——执票人只知第四重以前损伤，不知第五重归寂陷阱，沈观澜手里有他不知道的那一半；3) 说服逻辑不是'说'——是把完整的损伤链摊在对方面前",
+      "payload": {
+        "old_value": "硬性倒计时——三到五天内必须拿到第三票。《沉渊诀》分析尚未完成，无具体接触执票人的方案"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.获取第三票方案:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-045a911f8acb7c36",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.时间压力",
+      "value": "时间窗口收窄：又过了一夜——剩二到四天。玄钟还在漏灰质——不快但均匀。二到四天窗口内第九道灵纹根基悬空。必须在明天到四天内见到二房执票人并说服他签票",
+      "payload": {
+        "old_value": "硬性倒计时——三到五天内必须拿到第三票。灰质根基三到五天内消失"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.时间压力:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-f7d48d7ac428b673",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "knowledge.对二房执票人了解",
+      "value": "与二房执票人有三次接触历史：第一次——功法阁缺页事件，执票人问沈崇岳查到什么；第二次——有人试图绕过沈崇岳直接联系被拒；第三次——去年执票人主动给《沉渊诀》第四重以前运转路线简图，损伤点与官方记录对不上，沈崇岳选择不存档以避公开矛盾。沈崇岳是执票人唯一可接触渠道——此人不接受绕过沈崇岳的接触",
+      "payload": {
+        "old_value": "第三票在二房执票人手里——知道执票人的存在但不清楚具体联系方式"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_chongyue:knowledge.对二房执票人了解:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-9fe9d5879f4c123b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "strategy.协助沈观澜进度",
+      "value": "升级为主动协助获取第三票——同意明天去约二房执票人（但不保证见到）。在听到完整缺陷图谱后敲了一下——但这一声比之前任何一次都轻。注意到沈观澜手指进一步恶化——看了但没说话",
+      "payload": {
+        "old_value": "保护性管控——给予偏厅案和厢房，禁止开照缺修复。提供沈清源撕页。安排沈观澜专心分析沉渊诀"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_chongyue:strategy.协助沈观澜进度:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-c5a564da1cf7f2c8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "status.灰质倒计时",
+      "value": "又过一夜——倒计时从三到五天推进为二到四天。第九道灵纹裂痕在晨光里像发丝贴在铜壁——裂缝尚未进一步扩展但灰质持续往外漏，不快但均匀。二到四天内第九道灵纹根基会在窗口里悬空",
+      "payload": {
+        "old_value": "灰质根基三到五天内完全消失——粉末每日泄漏"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:mystic_bell:status.灰质倒计时:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-afce14f0fc6f67bd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuan_jue",
+      "field": "knowledge.系统性缺陷定论",
+      "value": "系统性缺陷定论确立：创制者在功法底层植入了预设失效机制——灰质式预设失效。第四重和第五重是一个完整的两步自毁程序。归寂是伪装成功能的陷阱。功法基础定义被刻意篡改。线索可溯源至沈清源二十年前的发现——他在功法名称上画圈暗示'归寂'这个词本身就在撒谎",
+      "payload": {
+        "old_value": "分析尚未完成——归寂可能有问题，损伤从第四重开始加剧。需要系统分析"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:chenyuan_jue:knowledge.系统性缺陷定论:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-656b919d62245e96",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "knowledge.二十年前分析深度",
+      "value": "沈清源二十年前的分析比已知更深：他在撕页背面将'功法否定'软化为'功法补充'以求通过——暗示他面对的权力结构阻止了功法层面的审查。他的六处疑缺与照缺损伤点形成时空错位印证——两个不同的人、二十年的间隔、用两种不同方法、得到了指向同一结论的证据",
+      "payload": {
+        "old_value": "沈清源在二十年前发现六处疑缺——包括归寂后部分窍穴永不苏醒。在功法名称上画圈。撕页背面指甲压痕写'若功法之本义为缺——则补之已非功法，或为破法'"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_qingyuan:knowledge.二十年前分析深度:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-9452e79d6e1cf177",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:shen_guanlan:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-dad02e0386df34ac",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:shen_chongyue:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-c4cf12ca0161b2c0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "沈清源",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:shen_qingyuan:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-233b4f88c2ca1f5a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "second_room_holder",
+      "field": "first_seen",
+      "value": "二房执票人",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:second_room_holder:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-5981a8f996196c71",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "defect_map",
+      "field": "first_seen",
+      "value": "缺陷图谱",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:defect_map:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-aa1f00a1f179b603",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dimen_acupoint",
+      "field": "first_seen",
+      "value": "地门",
+      "payload": {
+        "tier": "装饰",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:dimen_acupoint:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-761d62689aedf835",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dongyuan_pianting",
+      "field": "first_seen",
+      "value": "东院偏厅",
+      "payload": {
+        "tier": "次要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:dongyuan_pianting:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-7438475c187326ec",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gongfa_pavilion",
+      "field": "first_seen",
+      "value": "功法阁",
+      "payload": {
+        "tier": "次要",
+        "type": "组织"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:gongfa_pavilion:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-7992b6dcf5006dfc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "pingpan_assembly",
+      "field": "first_seen",
+      "value": "评判大会",
+      "payload": {
+        "tier": "次要",
+        "type": "组织"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:pingpan_assembly:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-1fdd7a65eff9c5bb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuan_jue",
+      "field": "first_seen",
+      "value": "沉渊诀",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:chenyuan_jue:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-5e84796431e8ba69",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuanjue_evidence_papers",
+      "field": "first_seen",
+      "value": "沉渊诀损伤证据（三张旧纸）",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:chenyuanjue_evidence_papers:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-70fb2895c3f4c813",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dark_spot",
+      "field": "first_seen",
+      "value": "暗斑",
+      "payload": {
+        "tier": "次要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:dark_spot:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-fd215dbf1086f544",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "first_seen",
+      "value": "玄钟",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:mystic_bell:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-a9f0e615a851c437",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gray_material",
+      "field": "first_seen",
+      "value": "灰质",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:gray_material:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-79deff65e23c96a4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhaoque_ability",
+      "field": "first_seen",
+      "value": "照缺",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:zhaoque_ability:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-d77c2d9f815574ae",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "ceshi_guangchang",
+      "field": "first_seen",
+      "value": "测试广场",
+      "payload": {
+        "tier": "次要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:ceshi_guangchang:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-def34637e7cb2b30",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "spirit_inscription_9",
+      "field": "first_seen",
+      "value": "第九道灵纹",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:spirit_inscription_9:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
     }
   ],
   "story_facts": [],
@@ -6092,12 +6619,12 @@
         "scope": "沈家功法体系",
         "rule_text": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 38,
       "evidence": [
         "memory_facts:world_rule:38"
       ],
-      "updated_at": "2026-05-03T06:08:30"
+      "updated_at": "2026-05-03T07:07:44"
     },
     {
       "id": "mem-world_rule-efdbb3aa9950ebe0",
@@ -6188,6 +6715,78 @@
         "memory_facts:world_rule:39"
       ],
       "updated_at": "2026-05-03T06:37:21"
+    },
+    {
+      "id": "mem-world_rule-04c6a27f2967e010",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沉渊诀",
+      "field": "world_rule_revealed",
+      "value": "归寂不是功能描述——是伪装。功法命名'沉渊归寂'暗示修炼者只是'沉睡'可醒来，但实测显示部分窍穴在归寂后永不复苏。归寂的实质：让窍穴进入假死状态降低玄息消耗→部分窍穴接触环境从玄息变为空腔（如同灰质在裂缝中接触空气）→空腔状态下窍穴壁不具备复苏条件→不可逆坏死。'归寂'不是功能——是把陷阱包装成功能。修炼者不是在归寂中'出了意外'——归寂本身才是意外。灰质被包装成'修补裂缝的填充材料'——实质是定时拆除材料。两种陷阱同一种伪装：把陷阱包装成功能。",
+      "payload": {
+        "scope": "归寂功能的真实意图和命名伪装",
+        "rule_text": "归寂不是功能描述——是伪装。功法命名'沉渊归寂'暗示修炼者只是'沉睡'可醒来，但实测显示部分窍穴在归寂后永不复苏。归寂的实质：让窍穴进入假死状态降低玄息消耗→部分窍穴接触环境从玄息变为空腔（如同灰质在裂缝中接触空气）→空腔状态下窍穴壁不具备复苏条件→不可逆坏死。'归寂'不是功能——是把陷阱包装成功能。修炼者不是在归寂中'出了意外'——归寂本身才是意外。灰质被包装成'修补裂缝的填充材料'——实质是定时拆除材料。两种陷阱同一种伪装：把陷阱包装成功能。"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "memory_facts:world_rule:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-world_rule-e932a4407d0fad8d",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家功法审查史",
+      "field": "world_rule_revealed",
+      "value": "沈清源二十年前发现的《沉渊诀》第五重六处疑缺：1)肩髎——标准路径走手三阴经入肩髎，实测玄息到肩髎后转向外侧络脉未进窍穴；2)尺泽——玄息在尺泽穴外侧打弯绕过穴位；3)曲池——重合；4)手三里——重合；5)地门辅穴——玄息进入后停住，进得去出不来，归寂入口不可逆；6)功法名称'沉渊归寂'——沈清源圈出暗示核心定义从命名就在撒谎。撕页背面指甲压痕：'若功法之本义为缺——则补之已非功法，或为破法。'沈清源最后将'功法否定'软化为'功法补充'以求通过——暗示权力结构阻止了功法层面的审查。与沈观澜照缺发现形成跨时空印证——两个人、二十年间隔、两种方法、同一结论。",
+      "payload": {
+        "scope": "二十年前已有人发现沉渊诀系统性缺陷但被压制",
+        "rule_text": "沈清源二十年前发现的《沉渊诀》第五重六处疑缺：1)肩髎——标准路径走手三阴经入肩髎，实测玄息到肩髎后转向外侧络脉未进窍穴；2)尺泽——玄息在尺泽穴外侧打弯绕过穴位；3)曲池——重合；4)手三里——重合；5)地门辅穴——玄息进入后停住，进得去出不来，归寂入口不可逆；6)功法名称'沉渊归寂'——沈清源圈出暗示核心定义从命名就在撒谎。撕页背面指甲压痕：'若功法之本义为缺——则补之已非功法，或为破法。'沈清源最后将'功法否定'软化为'功法补充'以求通过——暗示权力结构阻止了功法层面的审查。与沈观澜照缺发现形成跨时空印证——两个人、二十年间隔、两种方法、同一结论。"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "memory_facts:world_rule:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-world_rule-0c00c15d26f4cecd",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家评判体系",
+      "field": "world_rule_revealed",
+      "value": "二房执票人（第三票持有者）的身份设定：非长老组成员，不受功法阁管辖，不在沈家任何一张权力表上——但其票在评判大会上与任何一张长老票同等效力。不接受绕过沈崇岳的接触——沈崇岳是唯一信息通道。沈崇岳与他三次接触：第一次——功法阁缺页事件，他来问沈崇岳查到什么；第二次——有人试图绕过沈崇岳直接找他，他让那人在门外等了一个时辰后没见；第三次——去年他主动找沈崇岳，给了《沉渊诀》第四重以前运转路线简图，标注的损伤点与官方记录对不上——说明他比沈崇岳更早知道功法有系统性缺陷。沈崇岳选择不存档——存档等于公开矛盾。此人手中的简图只到第四重以前——不知道第五重的归寂陷阱。",
+      "payload": {
+        "scope": "二房执票人的身份、权力来源、信息掌握程度和联系方式",
+        "rule_text": "二房执票人（第三票持有者）的身份设定：非长老组成员，不受功法阁管辖，不在沈家任何一张权力表上——但其票在评判大会上与任何一张长老票同等效力。不接受绕过沈崇岳的接触——沈崇岳是唯一信息通道。沈崇岳与他三次接触：第一次——功法阁缺页事件，他来问沈崇岳查到什么；第二次——有人试图绕过沈崇岳直接找他，他让那人在门外等了一个时辰后没见；第三次——去年他主动找沈崇岳，给了《沉渊诀》第四重以前运转路线简图，标注的损伤点与官方记录对不上——说明他比沈崇岳更早知道功法有系统性缺陷。沈崇岳选择不存档——存档等于公开矛盾。此人手中的简图只到第四重以前——不知道第五重的归寂陷阱。"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "memory_facts:world_rule:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-world_rule-4755d23afb09bd6d",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家功法审查制度",
+      "field": "world_rule_revealed",
+      "value": "功法阁审查《沉渊诀》走火事件时采用的是个人资质审查法——查每个走火者的测试成绩/修炼习惯/经脉状态——而非审查功法本身的设计逻辑。审查方法存在系统性方法论缺陷：只看个人不看系统，未能发现跨案例的损伤点关联。同一损伤模式在不同修炼者身上反复出现——被归因为'个人资质不足'而非'功法设计缺陷'。沈清源二十年前发现的六处疑缺和沈观澜现在的照缺发现都指向同一个结论——但官方记录上功法没有问题。官方记录与沈清源/二房执票人手头数据存在矛盾——存在人为维持的虚假共识。",
+      "payload": {
+        "scope": "功法阁审查方法论导致系统性功法问题长期被掩盖",
+        "rule_text": "功法阁审查《沉渊诀》走火事件时采用的是个人资质审查法——查每个走火者的测试成绩/修炼习惯/经脉状态——而非审查功法本身的设计逻辑。审查方法存在系统性方法论缺陷：只看个人不看系统，未能发现跨案例的损伤点关联。同一损伤模式在不同修炼者身上反复出现——被归因为'个人资质不足'而非'功法设计缺陷'。沈清源二十年前发现的六处疑缺和沈观澜现在的照缺发现都指向同一个结论——但官方记录上功法没有问题。官方记录与沈清源/二房执票人手头数据存在矛盾——存在人为维持的虚假共识。"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "memory_facts:world_rule:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
     }
   ],
   "timeline": [
@@ -7350,6 +7949,46 @@
         "memory_facts:open_loop:39"
       ],
       "updated_at": "2026-05-03T06:37:21"
+    },
+    {
+      "id": "mem-open_loop-e15323cfbfa546e9",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜组装完成《沉渊诀》完整缺陷图谱——三组材料（撕页六处疑缺+照缺损伤点+灰质预设失效框架）交叉印证，确证功法是刻意植入的两步自毁程序。但他需要让第二房那个人看到这一点——不是靠说，是靠把完整的损伤链摊在对方面前。沈崇岳同意明天去约——但不保证见到。灰质倒计时剩二到四天。如果二房执票人不见——如果见到了但简图+图谱仍不足以说服签票——如果任何一步延迟超过四天——玄钟灵纹根基悬空。",
+      "field": "status",
+      "value": "沈观澜组装完成《沉渊诀》完整缺陷图谱——三组材料（撕页六处疑缺+照缺损伤点+灰质预设失效框架）交叉印证，确证功法是刻意植入的两步自毁程序。但他需要让第二房那个人看到这一点——不是靠说，是靠把完整的损伤链摊在对方面前。沈崇岳同意明天去约——但不保证见到。灰质倒计时剩二到四天。如果二房执票人不见——如果见到了但简图+图谱仍不足以说服签票——如果任何一步延迟超过四天——玄钟灵纹根基悬空。",
+      "payload": {
+        "urgency": "critical",
+        "planted_chapter": 40,
+        "expected_payoff": "明天到四天内——必须完成约见+说服+签票三连环",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "memory_facts:open_loop:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-open_loop-91daf66e34a65271",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "二房执票人以沈崇岳叙述间接登场——非长老却拥有长老同等票权，不接受绕过沈崇岳的接触，比沈崇岳更早知道《沉渊诀》有系统性缺陷。他的简图只到第四重——不知道第五重归寂陷阱。沈崇岳说他给过简图而又不让存档——两人都知道这份材料一旦公开会引发什么。沈观澜把他二十年前交的简图和今天组装的完整图谱作为说服筹码。但此人真实身份、他与玄钟/灰质的可能关联、他与匠人袖神秘人是否为同一人——全部待解。沈崇岳明天去约——不保证见到。",
+      "field": "status",
+      "value": "二房执票人以沈崇岳叙述间接登场——非长老却拥有长老同等票权，不接受绕过沈崇岳的接触，比沈崇岳更早知道《沉渊诀》有系统性缺陷。他的简图只到第四重——不知道第五重归寂陷阱。沈崇岳说他给过简图而又不让存档——两人都知道这份材料一旦公开会引发什么。沈观澜把他二十年前交的简图和今天组装的完整图谱作为说服筹码。但此人真实身份、他与玄钟/灰质的可能关联、他与匠人袖神秘人是否为同一人——全部待解。沈崇岳明天去约——不保证见到。",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 40,
+        "expected_payoff": "明天约见——身份将在见面时（部分）揭示",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 40,
+      "evidence": [
+        "memory_facts:open_loop:40"
+      ],
+      "updated_at": "2026-05-03T07:08:28"
     }
   ],
   "reader_promises": [
@@ -7448,7 +8087,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T06:37:21",
-    "total_items": 418
+    "last_updated": "2026-05-03T07:08:28",
+    "total_items": 454
   }
 }

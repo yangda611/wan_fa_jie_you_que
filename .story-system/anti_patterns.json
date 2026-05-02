@@ -45,11 +45,6 @@
     "source_id": "SP-004"
   },
   {
-    "text": "前面没有忍耐积累，角色突然爆发只像脾气差。",
-    "source_table": "场景写法",
-    "source_id": "SP-055"
-  },
-  {
     "text": "修炼变流水账",
     "source_table": "裁决规则",
     "source_id": "RS-002"
@@ -65,17 +60,10 @@
     "source_id": "RS-002"
   },
   {
-    "text": "已修复。删除第121行'三到五天不是到根基悬空'中的'三到五天'前缀；删除第137行独立成段的'三到五天。'；精简第135行回述段落句式。",
+    "text": "已修复。保留晨检（第5-7行）和给沈崇岳看（第153-154行）两处叙事功能，第三处改为差异化的收束句式。",
     "source_table": "review_extracted",
-    "source_id": "ch0039_issue_3",
+    "source_id": "ch0040_issue_3",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T06:27:35"
-  },
-  {
-    "text": "已修复。第127行现为：'此人知道灰质存在。也知道灰质在漏。'",
-    "source_table": "review_extracted",
-    "source_id": "ch0039_issue_4",
-    "category": "ai_flavor",
-    "added_at": "2026-05-03T06:27:35"
+    "added_at": "2026-05-03T06:57:30"
   }
 ]
