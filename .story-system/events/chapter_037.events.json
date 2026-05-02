@@ -1,0 +1,72 @@
+[
+  {
+    "event_id": "evt_37_001",
+    "chapter": 37,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_002",
+    "chapter": 37,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_003",
+    "chapter": 37,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_004",
+    "chapter": 37,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_005",
+    "chapter": 37,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_erfang_vote_holder",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_006",
+    "chapter": 37,
+    "event_type": "character_state_changed",
+    "subject": "shen_chongyue",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_007",
+    "chapter": 37,
+    "event_type": "relationship_changed",
+    "subject": "shen_qingyuan",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_008",
+    "chapter": 37,
+    "event_type": "open_loop_created",
+    "subject": "forest_watcher",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_009",
+    "chapter": 37,
+    "event_type": "open_loop_created",
+    "subject": "mystic_bell",
+    "payload": {}
+  },
+  {
+    "event_id": "evt_37_010",
+    "chapter": 37,
+    "event_type": "open_loop_created",
+    "subject": "shen_chongyue",
+    "payload": {}
+  }
+]

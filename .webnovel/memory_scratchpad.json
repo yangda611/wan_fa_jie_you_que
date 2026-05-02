@@ -4203,12 +4203,12 @@
       "payload": {
         "old_value": "慢七拍——拇指和食指弯不到底，只有中指能碰到掌心。需左手帮右手才能攥住。灵力平复后退化回原速。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 36,
       "evidence": [
         "state_change:shen_guanlan:physical.手指控制:36"
       ],
-      "updated_at": "2026-05-03T04:55:49"
+      "updated_at": "2026-05-03T05:35:09"
     },
     {
       "id": "mem-character_state-9fc35aabc1a72b1a",
@@ -4237,12 +4237,12 @@
       "payload": {
         "old_value": "只知玄钟被自己敲响后裂开——第九道灵纹上有裂痕。钟鸣触发钟裂。不确定裂痕性质。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 36,
       "evidence": [
         "state_change:shen_guanlan:knowledge.玄钟结构:36"
       ],
-      "updated_at": "2026-05-03T04:55:49"
+      "updated_at": "2026-05-03T05:35:10"
     },
     {
       "id": "mem-character_state-2deac6f01280b56a",
@@ -4357,12 +4357,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 36,
       "evidence": [
         "entity_new:shen_guanlan:36"
       ],
-      "updated_at": "2026-05-03T04:55:50"
+      "updated_at": "2026-05-03T05:35:10"
     },
     {
       "id": "mem-character_state-03c224a174db7709",
@@ -4375,12 +4375,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 36,
       "evidence": [
         "entity_new:shen_qingyuan:36"
       ],
-      "updated_at": "2026-05-03T04:55:50"
+      "updated_at": "2026-05-03T05:35:10"
     },
     {
       "id": "mem-character_state-de18cec6627a73fa",
@@ -4393,12 +4393,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 36,
       "evidence": [
         "entity_new:shen_chongyue:36"
       ],
-      "updated_at": "2026-05-03T04:55:50"
+      "updated_at": "2026-05-03T05:35:10"
     },
     {
       "id": "mem-character_state-1454693a04a4db97",
@@ -4411,12 +4411,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 36,
       "evidence": [
         "entity_new:mystic_bell:36"
       ],
-      "updated_at": "2026-05-03T04:55:50"
+      "updated_at": "2026-05-03T05:35:10"
     },
     {
       "id": "mem-character_state-b7dd989ca9c624ca",
@@ -4429,12 +4429,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 36,
       "evidence": [
         "entity_new:shen_erfang_vote_holder:36"
       ],
-      "updated_at": "2026-05-03T04:55:50"
+      "updated_at": "2026-05-03T05:35:10"
     },
     {
       "id": "mem-character_state-22dc31be0f470647",
@@ -4453,6 +4453,181 @@
         "entity_new:shen_an:36"
       ],
       "updated_at": "2026-05-03T04:55:50"
+    },
+    {
+      "id": "mem-character_state-eb4e91e95fe08e17",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.手指控制",
+      "value": "三次照缺后——拇指弯不到三成，食指动不了",
+      "payload": {
+        "old_value": "晨起恢复至慢五拍"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "state_change:shen_guanlan:physical.手指控制:37"
+      ],
+      "updated_at": "2026-05-03T05:35:09"
+    },
+    {
+      "id": "mem-character_state-576430aca97c907b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.暗斑边缘",
+      "value": "边缘烧灼感——器质性损伤阶段",
+      "payload": {
+        "old_value": "边缘刺痒"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "state_change:shen_guanlan:physical.暗斑边缘:37"
+      ],
+      "updated_at": "2026-05-03T05:35:09"
+    },
+    {
+      "id": "mem-character_state-a91d5e03838a386b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.玄钟结构",
+      "value": "发现内层腔隙灰质填充——完整四阶段生命史",
+      "payload": {
+        "old_value": "已知三层和胎里缺"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.玄钟结构:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-character_state-5b70af66b7f67cec",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.沈家功法篡改",
+      "value": "确认系统性——《青云诀》+沈清源六处疑缺→多处被动手脚",
+      "payload": {
+        "old_value": "仅知《沉渊诀》缺陷"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.沈家功法篡改:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-character_state-f62ff767094d9591",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.二十年前时间线",
+      "value": "三线汇聚——功法驳回+灰质老化=二十年前同一批人",
+      "payload": {
+        "old_value": "时间线未建立"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.二十年前时间线:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-character_state-b560da114289c99f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "entity_new:shen_guanlan:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-character_state-e1147404f79a777e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "shen_chongyue",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "entity_new:shen_chongyue:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-character_state-1245887b702fa1c1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "shen_qingyuan",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "entity_new:shen_qingyuan:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-character_state-e57d7aebeada8023",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "first_seen",
+      "value": "mystic_bell",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "entity_new:mystic_bell:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-character_state-34450b3ac0bb7d8e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_erfang_vote_holder",
+      "field": "first_seen",
+      "value": "shen_erfang_vote_holder",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "entity_new:shen_erfang_vote_holder:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
     }
   ],
   "story_facts": [],
@@ -6048,6 +6223,66 @@
         "memory_facts:open_loop:36"
       ],
       "updated_at": "2026-05-03T04:55:50"
+    },
+    {
+      "id": "mem-open_loop-094d0897405f50ea",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "forest_watcher",
+      "field": "status",
+      "value": "forest_watcher",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 37,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "memory_facts:open_loop:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-open_loop-fe835b11bdcf0db0",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "mystic_bell",
+      "field": "status",
+      "value": "mystic_bell",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 37,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "memory_facts:open_loop:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-open_loop-6bfed559e7b1215a",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "shen_chongyue",
+      "field": "status",
+      "value": "shen_chongyue",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 37,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 37,
+      "evidence": [
+        "memory_facts:open_loop:37"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
     }
   ],
   "reader_promises": [
@@ -6128,7 +6363,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T04:55:50",
-    "total_items": 344
+    "last_updated": "2026-05-03T05:35:10",
+    "total_items": 357
   }
 }
