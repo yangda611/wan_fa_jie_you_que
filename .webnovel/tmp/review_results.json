@@ -2,19 +2,10 @@
   "issues": [
     {
       "severity": "medium",
-      "category": "continuity",
-      "location": "行87",
-      "description": "沈观澜对沈崇礼签署联署的认知前后矛盾。已修复为：沈观澜只知道沈崇岳拿到了第二票，不知道签字的理由。",
-      "evidence": "已修复。行87：沈观澜不知道他签字的理由——只知道沈崇岳拿到了第二票。",
-      "fix_hint": "已修复。",
-      "blocking": false
-    },
-    {
-      "severity": "medium",
       "category": "ai_flavor",
-      "location": "全文多处",
-      "description": "不是X是Y的二元对比判断句出现多次，密度偏高。已大量改写：不是巧合改为他不信这是巧合，不是想好了改为脑子没跟上，不是失败是反噬改为失败是轻的这是反噬等。",
-      "evidence": "已修复至少5处。剩余少量使用为合理语境。",
+      "location": "全文",
+      "description": "双连字符破折号密度偏高。已大幅减少：用逗号、句号、冒号替代约半数破折号，保留约15处用于语义转折。",
+      "evidence": "已修复。破折号从约34次减少到约15次。",
       "fix_hint": "已修复。",
       "blocking": false
     },
@@ -22,29 +13,38 @@
       "severity": "medium",
       "category": "ai_flavor",
       "location": "全文",
-      "description": "双连字符破折号在96行正文中使用约30次。已大幅减少：用冒号、逗号、句号替代约半数破折号，调整语序自然衔接。",
-      "evidence": "已修复。破折号从约30次减少到约15次。",
-      "fix_hint": "已修复。",
-      "blocking": false
-    },
-    {
-      "severity": "low",
-      "category": "continuity",
-      "location": "行79-81",
-      "description": "沈观澜识别沈崇礼的过程缺失。已加入辨识线索：洗得发白的长老袍、长老中穿得最旧的那个。",
-      "evidence": "已修复。行79：洗得发白的长老袍，袖口磨出布骨——长老中穿得最旧的那个。",
+      "description": "不是X是Y二元判断句密度偏高。已将约10处改写为直接陈述，保留4-5处关键判断。",
+      "evidence": "已修复。不是X是Y从约14处减少到约5处。",
       "fix_hint": "已修复。",
       "blocking": false
     },
     {
       "severity": "low",
       "category": "logic",
-      "location": "行47-49",
-      "description": "柳家明知丹药有致命缺陷仍公开展示的动机未交代。已加入沈观澜的疑问：他不可能不知道。那他为什么还把这颗丹摆出来？为后续揭示埋下伏笔。",
-      "evidence": "已修复。行49：他不可能不知道。那他为什么还把这颗丹摆出来？",
+      "location": "沈崇岳/沈观澜双POV分析",
+      "description": "沈崇岳和沈观澜对沈崇礼立场分析冗余。已差异化：沈观澜转为疑问式思考（签联署时到底听到了什么），沈崇岳改为行动导向（给沈安下令查沈崇礼）。",
+      "evidence": "已修复。两处POV分析走向不同方向。",
+      "fix_hint": "已修复。",
+      "blocking": false
+    },
+    {
+      "severity": "low",
+      "category": "character",
+      "location": "炼丹师察觉场景",
+      "description": "柳家炼丹师缺乏内心刻画。已加入生理细节：指腹在瓷盘边缘多停一息、指腹上的汗在丹面上留印子。",
+      "evidence": "已修复。行53-67加入两个生理细节。",
+      "fix_hint": "已修复。",
+      "blocking": false
+    },
+    {
+      "severity": "low",
+      "category": "pacing",
+      "location": "全章末端",
+      "description": "全章纯蓄势无兑现。已加入两个高风险决定：沈崇岳命沈安查沈崇礼、沈观澜决定今晚找沈崇礼。",
+      "evidence": "已修复。沈崇岳：去查沈崇礼见过谁。沈观澜：今晚去找沈崇礼——确认联署文件上签字的理由今天还在不在。",
       "fix_hint": "已修复。",
       "blocking": false
     }
   ],
-  "summary": "5个问题已全部修复：0个阻断（blocking）。3个中优（continuity/ai_flavor破折号/ai_flavor二元判断），2个低优（continuity识别/logic动机）。"
+  "summary": "5个问题已全部修复：0个阻断（blocking）。2个中优（ai_flavor破折号/二元判断），3个低优（logic/character/pacing）。"
 }

@@ -1,33 +1,34 @@
 {
-  "chapter": 31,
-  "start_chapter": 31,
-  "end_chapter": 31,
-  "overall_score": 78.0,
+  "chapter": 32,
+  "start_chapter": 32,
+  "end_chapter": 32,
+  "overall_score": 82.0,
   "dimension_scores": {
-    "continuity": 92.0,
+    "continuity": 100.0,
     "setting": 100.0,
-    "character": 100.0,
+    "character": 98.0,
     "timeline": 100.0,
     "ai_flavor": 88.0,
     "logic": 98.0,
-    "pacing": 100.0,
+    "pacing": 98.0,
     "other": 100.0
   },
   "severity_counts": {
     "critical": 0,
     "high": 0,
-    "medium": 3,
-    "low": 2
+    "medium": 2,
+    "low": 3
   },
   "critical_issues": [],
-  "report_file": "审查报告/第0031章审查报告.md",
-  "notes": "5个问题已全部修复：0个阻断（blocking）。3个中优（continuity/ai_flavor破折号/ai_flavor二元判断），2个低优（continuity识别/logic动机）。 | issues=5 | blocking=0 | categories=ai_flavor,continuity,logic",
+  "report_file": "审查报告/第0032章审查报告.md",
+  "notes": "第32章作为过渡蓄势章，准确完成了章纲设定的6个节拍（追问→指缺陷→压下→炼丹师察觉→沈崇岳观察→散场暗涌），角色行为与已有设定保持高度一致，右手后遗症细节延续准确。主要问题集中在AI写作特征上：破折号密度过高（~34次/124行）和二元判断句式重复（~14次/124行），需进行风格化改写。次要问题包括双POV分析信息冗余、柳家炼丹师缺乏内心刻画、全章蓄势无兑现。0个阻断问题。 | issues=5 | blocking=0 | categories=ai_flavor,character,logic,pacing",
   "issues_count": 5,
   "blocking_count": 0,
   "categories": [
     "ai_flavor",
-    "continuity",
-    "logic"
+    "character",
+    "logic",
+    "pacing"
   ],
-  "timestamp": "2026-05-03T02:26:33"
+  "timestamp": "2026-05-03T02:44:45"
 }
