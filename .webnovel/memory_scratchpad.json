@@ -1735,12 +1735,12 @@
       "payload": {
         "old_value": "小比连胜+月度考核通过"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 25,
       "evidence": [
         "state_change:shen_guanlan:reputation:25"
       ],
-      "updated_at": "2026-05-02T23:33:15"
+      "updated_at": "2026-05-03T01:15:39"
     },
     {
       "id": "mem-character_state-57afab97e2fd113a",
@@ -2241,12 +2241,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 27,
       "evidence": [
         "entity_new:shen_qingyuan:27"
       ],
-      "updated_at": "2026-05-03T00:31:30"
+      "updated_at": "2026-05-03T01:15:39"
     },
     {
       "id": "mem-character_state-071577c5883221c4",
@@ -2329,12 +2329,12 @@
       "payload": {
         "old_value": "右手食指指尖从白转青再转白——长时间照缺使用后血管收缩缺血加重。攥拳比之前慢半息但尚能攥住。三指在凉风中感觉不到冷只感觉到模糊的'凉'像隔油纸"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 28,
       "evidence": [
         "state_change:shen_guanlan:right_hand_status:28"
       ],
-      "updated_at": "2026-05-03T00:56:25"
+      "updated_at": "2026-05-03T01:15:39"
     },
     {
       "id": "mem-character_state-a536e7cf7b9d8bb2",
@@ -2600,6 +2600,179 @@
         "entity_new:chenyuanjue_evidence_papers:28"
       ],
       "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-2968d0cf38fe13ae",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "reputation",
+      "value": "名声实质扩散至全族——管事主动确认、不认识正式弟子下意识让路、长老会议事话题聚焦'那个杂役'。沈观澜认知升级：名声=失去隐身衣，'一个失去隐身衣的人，不会比穿着隐身衣时更安全'。从'名声扩散'进入'名声反噬预警'阶段。",
+      "payload": {
+        "old_value": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_guanlan:reputation:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-7e517b3146e6b54a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "situation_analysis",
+      "value": "四线信息全图绘制完成——1)沈崇岳在长老会推审查动议，用制度工具打压，目前缺第二票联署；2)沈清源持有残卷被撕部分的副本，以'你需要找支持'发出交易信号——价码是支持票换筹码，非援助；3)功法阁守档老人在暗中查功法问题，携带旧纸，目的和阵营不明；4)搜房者在升级手法且仍在暗处，门外偷听者持续存在。沈观澜未做决策——'他现在需要的不是朋友，是看清每条线的走向'。从'被动取证+蓄势待发'进入'战略决策窗口期'。",
+      "payload": {
+        "old_value": "威胁持续性升级且精细化——沈安搜房手法升级（翻被角→放头发），博弈进入'检测警觉度'阶段。沈观澜选择按兵不动等待时机"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_guanlan:situation_analysis:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-400bd67b5c089809",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand_status",
+      "value": "走出沈清源书房时手指在袖子里攥得太久僵了一圈，一根一根掰开——右手三指还是凉的。回房后在床沿坐下，手指慢慢攥起——'慢了不只一拍——比昨天更慢。但最后还是攥住了'。右手恶化斜率在加大：从'慢半拍'→'慢了不只一拍'，但核心判断'攥住了'保持不变——尚未失守，但每章都在逼近临界点。",
+      "payload": {
+        "old_value": "照缺消耗后一夜休息部分恢复——食指青色褪回发白，手指弯曲比昨晚快了半息但仍比正常慢一拍。下午再次恶化——比中午慢了半息，触觉钝到感觉不出砖面粗糙，右手三指比左手凉一截"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand_status:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-4feb04b6591772c7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "relationship_with_shen_guanlan",
+      "value": "主动建立信息传递管道——在二房书房以送柴为借口进行首次单独私谈。透露四件关键信息：旧档缺页、审查动议内容与规则、沈崇岳票数不足、残卷被撕部分有人保留。将'你需要找支持'和'有人留着被撕掉的部分'两句话放在同一对话中排列——'不是随机的'（第72行），构成明确交易信号：功法残卷副本换支持票。不是援助，是价码。同时测试了沈观澜的反应速度——沈观澜问'他那一票是哪一房的'而非'为什么审我'暴露了不同寻常的思维层次。",
+      "payload": {
+        "old_value": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书。在月度考核时念名册——暗中帮过但保持表面距离"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_qingyuan:relationship_with_shen_guanlan:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-5f29bf0c9073211b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "held_bargaining_chips",
+      "value": "持有残卷被撕部分的副本（'被撕掉的部分，不缺，有人留着'——第93行）。该筹码是唯一现存的原版功法完整文本，可证明被撕处的内容。沈清源以此为交易条件——'你需要找支持'暗示只有他愿意站出来。但筹码使用条件未明——是在审查启动后作为保护性证据？还是作为扳倒沈崇岳的武器？",
+      "payload": {
+        "old_value": "未知"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_qingyuan:held_bargaining_chips:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-3f5e41a086abde4d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "strategy",
+      "value": "策略从暗转明——在长老会上正式提审查动议：'杂役弟子跨阶挑战正式弟子，修炼速度异常，建议暂缓一切公开活动，接受功法来源审查'。用制度和程序压制而非暴力——'比拍案下令更危险，因为这一次沈崇岳用的是规则'（第85行）。将自己票放在大房（最小支持面），在保守派长老中寻找第二票联署。敌意从'暗杀型'升级为'制度清除型'——更危险也更有条理。",
+      "payload": {
+        "old_value": "从'调查搜房'→'亲自试探沈观澜'→'下令深查其身世背景'。认定沈观澜为策略性藏拙者后，从'必欲除之'转为'先查后定'"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_chongyue:strategy:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-a8aeb6778f541f1b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shoudang_laoren",
+      "field": "activity",
+      "value": "第29章下午在后山小路经过沈观澜身边，拎着布袋（轮廓像旧纸），看了沈观澜一眼。行为模式确认——老人所做之事避开白天和正式场合（深夜→后山小路），与查功法问题有关。沈观澜判断'他在查什么'但线与线之间尚未连接——老人的目的、阵营、是否与沈清源（'有人留着被撕掉的部分'）重合，均未明。",
+      "payload": {
+        "old_value": "第27章深夜在功法阁旧档室翻阅页边有批注的功法抄本——抄的不是普通注解"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shoudang_laoren:activity:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-5316c96e1eeaca23",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shoudang_laoren",
+      "field": "first_seen",
+      "value": "功法阁守档老人",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "entity_new:shoudang_laoren:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-7f2ce7ea7d38f57f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhanglao_hui",
+      "field": "first_seen",
+      "value": "沈家长老会",
+      "payload": {
+        "tier": "配角",
+        "type": "组织"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "entity_new:zhanglao_hui:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-character_state-dfca89e9b5296df2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "沈清源",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "entity_new:shen_qingyuan:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
     }
   ],
   "story_facts": [],
@@ -3089,6 +3262,24 @@
         "memory_facts:world_rule:28"
       ],
       "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-world_rule-621ff0dac629b0e9",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家族规——长老会的审查与表决规则",
+      "field": "world_rule_revealed",
+      "value": "沈家长老会下设审查机制——针对'修炼速度异常'的子弟可提审查动议，需两位以上长老联署方可启动。启动后被审查者所有修炼成果暂被冻结，审查可持续一个月至半年。各房长老按房支投票——大房（沈崇岳自属）只有一票，需要跨房支持。审查不直接裁决而是冻结——通过时间消耗来瓦解被审查者。",
+      "payload": {
+        "scope": "沈家内部——适用于所有被视为'异常'的修炼者",
+        "rule_text": "沈家长老会下设审查机制——针对'修炼速度异常'的子弟可提审查动议，需两位以上长老联署方可启动。启动后被审查者所有修炼成果暂被冻结，审查可持续一个月至半年。各房长老按房支投票——大房（沈崇岳自属）只有一票，需要跨房支持。审查不直接裁决而是冻结——通过时间消耗来瓦解被审查者。"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "memory_facts:world_rule:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
     }
   ],
   "timeline": [
@@ -3731,6 +3922,66 @@
         "memory_facts:open_loop:28"
       ],
       "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-open_loop-c12792a423ea11fa",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳在长老会上提出对沈观澜的审查动议——'杂役弟子跨阶挑战正式弟子，修炼速度异常，建议暂缓一切公开活动，接受功法来源审查'。审查需两位以上长老联署才可启动，沈崇岳目前只有自己一票。他正在保守派长老中寻找第二票。一旦审查启动，沈观澜所有修炼成果暂时冻结——审查可持续一个月到半年。与此同时，沈清源以'你需要找支持'+'被撕掉的部分有人留着'发出交易信号——用残卷副本换沈观澜将之视为支持者。沈观澜尚未决定接不接受这桩交易。",
+      "field": "status",
+      "value": "沈崇岳在长老会上提出对沈观澜的审查动议——'杂役弟子跨阶挑战正式弟子，修炼速度异常，建议暂缓一切公开活动，接受功法来源审查'。审查需两位以上长老联署才可启动，沈崇岳目前只有自己一票。他正在保守派长老中寻找第二票。一旦审查启动，沈观澜所有修炼成果暂时冻结——审查可持续一个月到半年。与此同时，沈清源以'你需要找支持'+'被撕掉的部分有人留着'发出交易信号——用残卷副本换沈观澜将之视为支持者。沈观澜尚未决定接不接受这桩交易。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 29,
+        "expected_payoff": "审查是否启动、沈观澜如何应对制度性打压——预计3-5章内揭晓",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "memory_facts:open_loop:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-open_loop-457ac674e311fb7a",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈清源手中持有沉渊诀被撕部分的完整副本——'那部被撕掉的功法抄本——被撕掉的部分，不缺，有人留着'。他以这句话作为四件事中的最后一件事说出，在沈观澜走到门口时追加——不在对话正文而在出门瞬间，不是随机的。同时他说'你需要找支持'——两句话拼在一起是明确的交易框架：功法残卷完整文本交换沈观澜接纳他为支持者。但沈清源没说'我可以帮你'——他把话说在可以抵赖的灰色地带。",
+      "field": "status",
+      "value": "沈清源手中持有沉渊诀被撕部分的完整副本——'那部被撕掉的功法抄本——被撕掉的部分，不缺，有人留着'。他以这句话作为四件事中的最后一件事说出，在沈观澜走到门口时追加——不在对话正文而在出门瞬间，不是随机的。同时他说'你需要找支持'——两句话拼在一起是明确的交易框架：功法残卷完整文本交换沈观澜接纳他为支持者。但沈清源没说'我可以帮你'——他把话说在可以抵赖的灰色地带。",
+      "payload": {
+        "urgency": "中高",
+        "planted_chapter": 29,
+        "expected_payoff": "与审查动议线交织——沈清源的态度决定沈观澜在审查博弈中的筹码多寡",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "memory_facts:open_loop:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-open_loop-535f6608de36a275",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "功法阁守档老人第二次出现——下午在后山小路经过沈观澜身边，手拎布袋（轮廓像旧纸），看了沈观澜一眼。沈观澜想起第27章深夜老人在功法阁旧档室翻的功法抄本——页边写满批注，不是普通的注解。'那个老人抄的不是普通的功法注解。他在查什么。'但这条线与沈清源（持有残卷副本）、沈崇岳（撕掉残卷的人？或阻止人查下去的人？）之间的关系尚未连接——'那条线还没连上'。",
+      "field": "status",
+      "value": "功法阁守档老人第二次出现——下午在后山小路经过沈观澜身边，手拎布袋（轮廓像旧纸），看了沈观澜一眼。沈观澜想起第27章深夜老人在功法阁旧档室翻的功法抄本——页边写满批注，不是普通的注解。'那个老人抄的不是普通的功法注解。他在查什么。'但这条线与沈清源（持有残卷副本）、沈崇岳（撕掉残卷的人？或阻止人查下去的人？）之间的关系尚未连接——'那条线还没连上'。",
+      "payload": {
+        "urgency": "中",
+        "planted_chapter": 29,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 29,
+      "evidence": [
+        "memory_facts:open_loop:29"
+      ],
+      "updated_at": "2026-05-03T01:17:41"
     }
   ],
   "reader_promises": [
@@ -3793,7 +4044,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T00:56:25",
-    "total_items": 212
+    "last_updated": "2026-05-03T01:17:41",
+    "total_items": 226
   }
 }
