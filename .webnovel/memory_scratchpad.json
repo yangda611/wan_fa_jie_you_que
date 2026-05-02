@@ -477,12 +477,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 13,
       "evidence": [
         "entity_new:shen_qingyuan:13"
       ],
-      "updated_at": "2026-05-01T23:12:27"
+      "updated_at": "2026-05-03T00:30:09"
     },
     {
       "id": "mem-character_state-e34dcabdd7d1d07c",
@@ -1876,12 +1876,12 @@
       "payload": {
         "old_value": "右手三指触觉钝化，指尖发白血管收缩"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 26,
       "evidence": [
         "state_change:shen_guanlan:right_hand_status:26"
       ],
-      "updated_at": "2026-05-03T00:06:54"
+      "updated_at": "2026-05-03T00:30:09"
     },
     {
       "id": "mem-character_state-7d7823698bd4c191",
@@ -1893,12 +1893,12 @@
       "payload": {
         "old_value": "视野右下暗斑-观察沈峻全程后扩大"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 26,
       "evidence": [
         "state_change:shen_guanlan:zhaoque.dark_spot:26"
       ],
-      "updated_at": "2026-05-03T00:06:54"
+      "updated_at": "2026-05-03T00:30:09"
     },
     {
       "id": "mem-character_state-053e863783ddf60b",
@@ -1978,12 +1978,12 @@
       "payload": {
         "old_value": "修炼场监视+向沈崇岳报告"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 26,
       "evidence": [
         "state_change:shen_an:current_task:26"
       ],
-      "updated_at": "2026-05-03T00:06:54"
+      "updated_at": "2026-05-03T00:30:09"
     },
     {
       "id": "mem-character_state-ce8a5462e997a262",
@@ -1996,12 +1996,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 26,
       "evidence": [
         "entity_new:shen_guanlan:26"
       ],
-      "updated_at": "2026-05-03T00:06:54"
+      "updated_at": "2026-05-03T00:30:09"
     },
     {
       "id": "mem-character_state-cf2cc0ecc1b78b23",
@@ -2032,12 +2032,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 26,
       "evidence": [
         "entity_new:shen_an:26"
       ],
-      "updated_at": "2026-05-03T00:06:54"
+      "updated_at": "2026-05-03T00:30:09"
     },
     {
       "id": "mem-character_state-88033fba2558b862",
@@ -2074,6 +2074,233 @@
         "entity_new:unknown_eavesdropper:26"
       ],
       "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-3b40f4b83803a2f4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge_of_chenyuanjue_defect",
+      "value": "实证阶段——功法阁旧档室三代上百条体检记录确认：沉渊诀从第四重起手三阴经沿线（肩髎、尺泽、曲池、手三里）出现窍穴损伤零星记录，第五重后损伤模式完全一致（经脉壁系统性变薄、窍穴漏气量逐年递增）。判定非自然缺陷，是在创制时就被人蓄意植入的损伤路线。脑中已拼出完整损伤链图谱。",
+      "payload": {
+        "old_value": "推测阶段——怀疑功法有缺陷，残卷被撕处与沈崇岳篡改规避路线对应，但缺乏直接证据"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge_of_chenyuanjue_defect:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-25040c54a966dfda",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand_status",
+      "value": "右手三指食指指尖从白转青再转白——照缺长时间使用后血管收缩后缺血加重。攥拳比之前又慢半息（从慢半拍到更慢），但尚能攥住。在凉风里三指感觉不到冷只感觉到模糊的'凉'像隔了一层油纸。左手触觉完全正常。",
+      "payload": {
+        "old_value": "右手三指触觉钝化加剧——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手完全正常"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand_status:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-b1fe27da0be254f9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.dark_spot",
+      "value": "本章持续开启照缺约半个时辰查阅旧档上百条记录。因旧档室光线本就暗且只有一盏灵石灯调至最弱，暗斑边缘融入阴影无法确认是否扩大。但食指指尖从白转青表明消耗在累积上升——长时间使用的代价比短瞬开启更显著。",
+      "payload": {
+        "old_value": "暗斑未扩大（第26章仅开两瞬可控使用）"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.dark_spot:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-41e8372a729d71c7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "evidence_status",
+      "value": "实证收集完成——已掌握三代上百条体检记录中的系统性损伤模式，包括具体损伤位置（四窍穴）、时间规律（第四重起零星→第五重后全覆盖）、历史案例（含沈问松死因疑点）。脑中已拼出损伤链图谱，下一步需将实证整理成可公开展示的证据形式。",
+      "payload": {
+        "old_value": "推测阶段——手头有残卷（被撕处与损伤路线吻合）+沈崇岳篡改功法规避路线信息，但无第三方可验证证据"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:evidence_status:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-09b8753eda220e66",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "room_security",
+      "value": "杂役房已被秘密搜查——被角被人翻开后反向掖回（褶口翻到另一面）。沈安调查已从信息追查进入实质搜索阶段，行动速度超出预期。",
+      "payload": {
+        "old_value": "杂役房无异常——已知沈崇岳下令调查但尚未见实质行动"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:room_security:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-b5fe00bbfcb20e44",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "personal_threat_assessment",
+      "value": "极高危并升级——沈安已派人秘密搜索杂役房（沈观澜外出期间），调查从'追查历史'进入'监控当下行动'的实质阶段。威胁形态从信息调查升级为空间侵入。沈观澜已察觉但装作无事——将被子重新掖回原方向、斧头挪了半寸作为标记。",
+      "payload": {
+        "old_value": "极高危——沈崇岳从必除转为先查后定，下令深查身世背景及门外偷听者"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:personal_threat_assessment:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-f021ae4b41b83f59",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "current_task",
+      "value": "调查已启动实质搜索——趁沈观澜外出期间派人搜查杂役房（被角被翻过）。调查从历史信息追查扩展到当下行为监控。",
+      "payload": {
+        "old_value": "奉命调查沈观澜入杂役房前全部过往+排查门外方向能听到书房动静的人"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_an:current_task:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-eee1643d240bd2f8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "entity_new:shen_guanlan:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-be8724ecc84ee96c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "first_seen",
+      "value": "沈安",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "entity_new:shen_an:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-debfcf0c85f9dde3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "沈清源",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "entity_new:shen_qingyuan:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-071577c5883221c4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gongfage_laoren",
+      "field": "first_seen",
+      "value": "功法阁守档老人",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "entity_new:gongfage_laoren:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-de50883588861f7a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_wensong",
+      "field": "first_seen",
+      "value": "沈问松",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "entity_new:shen_wensong:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-74b423e42553f67c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gongfa_ge",
+      "field": "first_seen",
+      "value": "功法阁",
+      "payload": {
+        "tier": "普通",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "entity_new:gongfa_ge:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
     }
   ],
   "story_facts": [],
@@ -2509,6 +2736,42 @@
         "memory_facts:world_rule:26"
       ],
       "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-world_rule-02be1189f2fd5188",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沉渊诀功法结构与蓄意破坏",
+      "field": "world_rule_revealed",
+      "value": "沉渊诀被蓄意铸造入系统性损伤路线——功法本身在缓慢毁掉修炼者的窍穴根基。损伤从第四重开始出现零星记录（肩髎穴感应迟钝、尺泽至手三里沿线经脉壁变薄、窍穴漏气），到第五重后损伤模式完全一致：手三阴经沿线肩髎/尺泽/曲池/手三里四个位置的经脉壁系统性变薄，窍穴漏气量逐年递增。不是每个人都在同一时间出问题——有人快有人慢——但所有人最终都落入同一种损伤模式。这不是功法修炼的'缺陷'或'副作用'，而是功法在创制时被人蓄意植入了毁坏路线——功法本身是陷阱。",
+      "payload": {
+        "scope": "沈家核心功法沉渊诀——影响所有修炼该功法的族人",
+        "rule_text": "沉渊诀被蓄意铸造入系统性损伤路线——功法本身在缓慢毁掉修炼者的窍穴根基。损伤从第四重开始出现零星记录（肩髎穴感应迟钝、尺泽至手三里沿线经脉壁变薄、窍穴漏气），到第五重后损伤模式完全一致：手三阴经沿线肩髎/尺泽/曲池/手三里四个位置的经脉壁系统性变薄，窍穴漏气量逐年递增。不是每个人都在同一时间出问题——有人快有人慢——但所有人最终都落入同一种损伤模式。这不是功法修炼的'缺陷'或'副作用'，而是功法在创制时被人蓄意植入了毁坏路线——功法本身是陷阱。"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "memory_facts:world_rule:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-world_rule-710b7b7e1a50b240",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家信息管理与制度漏洞",
+      "field": "world_rule_revealed",
+      "value": "功法阁作为沈家功法管理系统的结构性漏洞：三层门禁森严（仅长老和嫡系弟子可进）但一层旧档室无人看守、常年不锁。功法正本受严格保护，但记录功法缺陷证据的历史档案却被系统性忽视。这种'重正本轻档案'的管理模式为信息不对称提供了操作空间——管控核心知识的同时放任证据散落。",
+      "payload": {
+        "scope": "沈家功法管理模式",
+        "rule_text": "功法阁作为沈家功法管理系统的结构性漏洞：三层门禁森严（仅长老和嫡系弟子可进）但一层旧档室无人看守、常年不锁。功法正本受严格保护，但记录功法缺陷证据的历史档案却被系统性忽视。这种'重正本轻档案'的管理模式为信息不对称提供了操作空间——管控核心知识的同时放任证据散落。"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "memory_facts:world_rule:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
     }
   ],
   "timeline": [
@@ -3051,6 +3314,46 @@
         "memory_facts:open_loop:26"
       ],
       "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-open_loop-d03df7f92d5d59ae",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜已获取沉渊诀系统性损伤的三代实证——脑中拼出了完整损伤链图谱。现在他需要把这些整理成可以被看懂的证据。但公布时机、方式、对象均未决定——在沈安已经开始秘密搜查的情况下，任何公开行动都可能提前引爆冲突。",
+      "field": "status",
+      "value": "沈观澜已获取沉渊诀系统性损伤的三代实证——脑中拼出了完整损伤链图谱。现在他需要把这些整理成可以被看懂的证据。但公布时机、方式、对象均未决定——在沈安已经开始秘密搜查的情况下，任何公开行动都可能提前引爆冲突。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 27,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "memory_facts:open_loop:27"
+      ],
+      "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-open_loop-ba2fe916c543b068",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "功法阁一层旧档室深夜值守的老人身份不明——六旬出头穿褪色灰袍，独自翻阅功法注解旧抄本（页边写满批注）。对沈观澜深夜入档仅问一句便不再关注。是退隐长老？守档杂役？还是与沈观澜目的一致——也在暗中调查什么？",
+      "field": "status",
+      "value": "功法阁一层旧档室深夜值守的老人身份不明——六旬出头穿褪色灰袍，独自翻阅功法注解旧抄本（页边写满批注）。对沈观澜深夜入档仅问一句便不再关注。是退隐长老？守档杂役？还是与沈观澜目的一致——也在暗中调查什么？",
+      "payload": {
+        "urgency": "中",
+        "planted_chapter": 27,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 27,
+      "evidence": [
+        "memory_facts:open_loop:27"
+      ],
+      "updated_at": "2026-05-03T00:31:31"
     }
   ],
   "reader_promises": [
@@ -3113,7 +3416,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T00:06:54",
-    "total_items": 174
+    "last_updated": "2026-05-03T00:31:31",
+    "total_items": 191
   }
 }

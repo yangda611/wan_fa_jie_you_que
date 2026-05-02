@@ -3,7 +3,7 @@
     "schema_version": "story-system/v1",
     "contract_type": "MASTER_SETTING",
     "generator_version": "phase1",
-    "query": "沈崇岳以考核之名单独召见沈观澜，展示一部故意改动过的功法要求分析，沈观澜照缺看穿但故意只指出部分缺陷，沈崇岳半信半疑暂时作罢"
+    "query": "沈观澜潜入功法阁边缘查找记录，找到三代族人窍穴损伤的记录与沉渊诀缺陷吻合，暗中整理证据准备在合适时机公布"
   },
   "route": {
     "primary_genre": "玄幻退婚流",
@@ -187,6 +187,16 @@
       "summary": "完整爽点不是单点爆炸，而是让读者先期待、再满足、再惊喜。",
       "reasoning_rule": "仙侠",
       "priority_rank": 0,
+      "chapter_keyword_score": 0,
+      "combined_rank_score": 0.0,
+      "inject_target": "CHAPTER_BRIEF.writing_guidance"
+    },
+    {
+      "table": "命名规则",
+      "id": "NR-003",
+      "summary": "书名应短、准、能传达卖点，优先保证读者一眼能判断题材和核心吸引点。",
+      "reasoning_rule": "仙侠",
+      "priority_rank": 999,
       "chapter_keyword_score": 0,
       "combined_rank_score": 0.0,
       "inject_target": "CHAPTER_BRIEF.writing_guidance"

@@ -200,3 +200,15 @@
 {"timestamp": "2026-05-03T00:00:07.394983", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T00:00:07.910476", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-03T00:00:22.323597", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 管事"}
+{"timestamp": "2026-05-03T00:13:56.592380", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T00:14:15.119025", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T00:14:15.615149", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T00:14:16.105131", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T00:20:42.654968", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T00:23:12.952179", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T00:23:13.446605", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T00:23:29.883916", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T00:23:47.278450", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T00:23:47.776451", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-03T00:24:24.409429", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T00:24:24.953458", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
