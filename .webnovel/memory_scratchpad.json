@@ -858,12 +858,12 @@
       "payload": {
         "old_value": "小比第二轮再次开启扫描沈逸十二处窍穴，代价显著加重（鼻血+视野发灰+右手迟钝加重）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 17,
       "evidence": [
         "state_change:shen_guanlan:ability.照缺使用状态:17"
       ],
-      "updated_at": "2026-05-02T07:49:34"
+      "updated_at": "2026-05-02T08:23:42"
     },
     {
       "id": "mem-character_state-3b28968f1a44d7bc",
@@ -875,12 +875,12 @@
       "payload": {
         "old_value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 17,
       "evidence": [
         "state_change:shen_guanlan:小比战绩:17"
       ],
-      "updated_at": "2026-05-02T07:49:34"
+      "updated_at": "2026-05-02T08:23:42"
     },
     {
       "id": "mem-character_state-d94df7ad1ef427ee",
@@ -892,12 +892,12 @@
       "payload": {
         "old_value": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 17,
       "evidence": [
         "state_change:shen_guanlan:status:17"
       ],
-      "updated_at": "2026-05-02T07:49:34"
+      "updated_at": "2026-05-02T08:23:42"
     },
     {
       "id": "mem-character_state-d3f63a192053fc64",
@@ -909,12 +909,12 @@
       "payload": {
         "old_value": "仍为杂役身份，但族人态度从嘲讽转为警惕和不确定"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 17,
       "evidence": [
         "state_change:shen_guanlan:social_status:17"
       ],
-      "updated_at": "2026-05-02T07:49:34"
+      "updated_at": "2026-05-02T08:23:42"
     },
     {
       "id": "mem-character_state-ca2100396c2cce2b",
@@ -926,12 +926,12 @@
       "payload": {
         "old_value": "持续关注，说出'两场了'"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 17,
       "evidence": [
         "state_change:shen_chongyue:attitude_toward_guanlan:17"
       ],
-      "updated_at": "2026-05-02T07:49:34"
+      "updated_at": "2026-05-02T08:23:42"
     },
     {
       "id": "mem-character_state-6373bf6f40fa5a6f",
@@ -962,12 +962,149 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 17,
       "evidence": [
         "entity_new:shen_yunting:17"
       ],
-      "updated_at": "2026-05-02T07:49:34"
+      "updated_at": "2026-05-02T08:23:42"
+    },
+    {
+      "id": "mem-character_state-3b1e89e04c214644",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "小比战绩",
+      "value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）+小比半决赛胜（击败沈凌川）+小比决赛败（负于沈云霆，十四招后被击退坐下）",
+      "payload": {
+        "old_value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）+小比半决赛胜（击败沈凌川）——三连胜进入决赛"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_guanlan:小比战绩:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-character_state-286277774f460893",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "小比决赛扫描沈云霆十五处窍穴，代价新台阶（视野从模糊→发暗如灯灭→黑暗→缓慢透光，比半决赛更重；鼻血从左边鼻孔淌下；关闭后黑暗持续更久）",
+      "payload": {
+        "old_value": "小比半决赛全力开动扫描沈凌川十一处窍穴，代价极重（视野从发灰→模糊→光晕→逐渐恢复，鼻血流出，关闭后视野带光晕模糊持续数十息）"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-character_state-e58b0f7ef2a3fe34",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand",
+      "value": "右手手指发凉，触觉比上擂台之前又钝了一分，攥拳速度慢得让人揪心",
+      "payload": {
+        "old_value": "右手迟钝从小臂扩展到整条手臂，指节弯曲速度持续下降，格挡后整条右臂震得发抖"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-character_state-4476946fec54e631",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "status",
+      "value": "小比决赛败北（十四招）——废脉在族中第一人手下撑了十四招，没有被一招打死，每一次被击退都重新站直；看台沉默比前几场都深；族人态度从震惊转为更复杂的东西",
+      "payload": {
+        "old_value": "小比三连胜进入决赛——沉默比前两场更深，'废脉连赢三场闯入决赛超出运气或巧合能解释的范围'，沈崇岳站起来身体前倾判断"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_guanlan:status:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-character_state-ce18b78f4608d3cd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "social_status",
+      "value": "仍为杂役身份，但族人态度进一步变化——'废脉居然没被一招打死'这句话在看台上传来传去，比三场比试加起来都重；等候区没有人挡路，目光追着他走到演武场出口",
+      "payload": {
+        "old_value": "仍为杂役身份，但族人态度从警惕转为更复杂的东西——有人往后缩，有人目光追到出口，没有人说话也没有人挡路"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_guanlan:social_status:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-character_state-02efe7e605ea819d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "attitude_toward_guanlan",
+      "value": "站起来对三房长老说了一句话后转身离开——从判断变为决定性动作（三房长老脸色变了一下）",
+      "payload": {
+        "old_value": "站起来身体前倾判断——从坐着审视变为站立确认，决赛宣布后坐回接茶杯未喝（茶已凉）"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_chongyue:attitude_toward_guanlan:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-character_state-5820558595f03655",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_yunting",
+      "field": "ability.defect",
+      "value": "功法缺陷被照缺看穿——绷到极限的弓弦，丹田下方三寸第十二处窍穴内侧壁为崩解起始点（但沈观澜无力利用）",
+      "payload": {
+        "old_value": "无已知缺陷"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_yunting:ability.defect:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-character_state-f843b117b5f3dbfd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_yunting",
+      "field": "first_seen",
+      "value": "沈云霆",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "entity_new:shen_yunting:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
     }
   ],
   "story_facts": [],
@@ -1163,12 +1300,12 @@
         "scope": "照缺使用",
         "rule_text": "照缺代价递进模式：视野从发灰（眼角往中间蔓延如泼墨）→模糊（轮廓散开，气路变光晕）→光晕（关闭后仍带薄纱般模糊）→逐渐恢复（数十息后光晕淡去，能看清人影→细节）。关闭后世界猛地一暗再慢慢亮回。代价与扫描范围/时间正相关。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 17,
       "evidence": [
         "memory_facts:world_rule:17"
       ],
-      "updated_at": "2026-05-02T07:49:34"
+      "updated_at": "2026-05-02T08:23:42"
     },
     {
       "id": "mem-world_rule-d29c2b5dd3e0716c",
@@ -1181,12 +1318,48 @@
         "scope": "沈云霆一脉功法",
         "rule_text": "沈云霆功法精密到'恰到好处'即'没有余量'。当功法运转到接近极限时，精密结构中没有余量的地方会出现发丝般的缝隙——这不是破绽，是极限本身的代价。沈凌川的打法太凶，八处窍穴同时承受的压力已接近极限。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 17,
       "evidence": [
         "memory_facts:world_rule:17"
       ],
-      "updated_at": "2026-05-02T07:49:34"
+      "updated_at": "2026-05-02T08:23:42"
+    },
+    {
+      "id": "mem-world_rule-426f7999cf11299c",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "功法结构",
+      "field": "world_rule_revealed",
+      "value": "沈云霆功法缺陷——整张结构像一张绷到极限的弓弦，每一个环节都在承压，每一处窍穴都在满负荷运转，行气路径没有一丝松弛。弓弦绷得太紧，只要在正确的位置弹一下，整张弓弦会从那个点开始连锁崩解。崩解起始位置：丹田下方三寸，第十二处窍穴的内侧壁。",
+      "payload": {
+        "scope": "沈云霆功法",
+        "rule_text": "沈云霆功法缺陷——整张结构像一张绷到极限的弓弦，每一个环节都在承压，每一处窍穴都在满负荷运转，行气路径没有一丝松弛。弓弦绷得太紧，只要在正确的位置弹一下，整张弓弦会从那个点开始连锁崩解。崩解起始位置：丹田下方三寸，第十二处窍穴的内侧壁。"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "memory_facts:world_rule:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-world_rule-9cf4c1e0327bff67",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "天赋代价",
+      "field": "world_rule_revealed",
+      "value": "照缺代价递进新模式：视野从模糊→发暗如灯灭（一片一片区域开始发暗，像灯光在一盏盏熄灭）→黑暗（纯粹的黑，没有边界，连自己的身体都看不见）→缓慢透光（先是模糊色块，然后轮廓，然后人影）。比半决赛的'发灰→模糊→光晕→恢复'更重一个台阶。",
+      "payload": {
+        "scope": "照缺使用",
+        "rule_text": "照缺代价递进新模式：视野从模糊→发暗如灯灭（一片一片区域开始发暗，像灯光在一盏盏熄灭）→黑暗（纯粹的黑，没有边界，连自己的身体都看不见）→缓慢透光（先是模糊色块，然后轮廓，然后人影）。比半决赛的'发灰→模糊→光晕→恢复'更重一个台阶。"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "memory_facts:world_rule:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
     }
   ],
   "timeline": [
@@ -1469,6 +1642,46 @@
         "memory_facts:open_loop:17"
       ],
       "updated_at": "2026-05-02T07:49:34"
+    },
+    {
+      "id": "mem-open_loop-11a76304dd8b66f8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈云霆功法缺陷被照缺看穿——绷到极限的弓弦，丹田下方三寸第十二处窍穴内侧壁为崩解起始点。但沈观澜无力利用：需要精确到毫厘的位置、足够的力量产生共振、时机必须在功法全速运转的特定节拍上。他现在右手迟钝、视野一片片暗下去、身体亏欠累积三场消耗。看到了，但够不到。",
+      "field": "status",
+      "value": "沈云霆功法缺陷被照缺看穿——绷到极限的弓弦，丹田下方三寸第十二处窍穴内侧壁为崩解起始点。但沈观澜无力利用：需要精确到毫厘的位置、足够的力量产生共振、时机必须在功法全速运转的特定节拍上。他现在右手迟钝、视野一片片暗下去、身体亏欠累积三场消耗。看到了，但够不到。",
+      "payload": {
+        "urgency": "medium",
+        "planted_chapter": 18,
+        "expected_payoff": "future",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "memory_facts:open_loop:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
+    },
+    {
+      "id": "mem-open_loop-75525dc3d20f5bfe",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳对三房长老说了一句话后转身离开，三房长老脸色变了一下。沈崇岳的态度从'站起来判断'推进到'说话+离开'——决定性动作。他看到了什么？他决定要做什么？",
+      "field": "status",
+      "value": "沈崇岳对三房长老说了一句话后转身离开，三房长老脸色变了一下。沈崇岳的态度从'站起来判断'推进到'说话+离开'——决定性动作。他看到了什么？他决定要做什么？",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 18,
+        "expected_payoff": "next_arc",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 18,
+      "evidence": [
+        "memory_facts:open_loop:18"
+      ],
+      "updated_at": "2026-05-02T08:24:15"
     }
   ],
   "reader_promises": [
@@ -1531,7 +1744,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T07:49:34",
-    "total_items": 85
+    "last_updated": "2026-05-02T08:24:15",
+    "total_items": 97
   }
 }

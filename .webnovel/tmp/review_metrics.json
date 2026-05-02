@@ -1,33 +1,34 @@
 {
-  "chapter": 17,
-  "start_chapter": 17,
-  "end_chapter": 17,
-  "overall_score": 29.0,
+  "chapter": 18,
+  "start_chapter": 18,
+  "end_chapter": 18,
+  "overall_score": 42.0,
   "dimension_scores": {
-    "continuity": 94.0,
-    "setting": 100.0,
+    "continuity": 88.0,
+    "setting": 98.0,
     "character": 94.0,
     "timeline": 100.0,
-    "ai_flavor": 41.0,
+    "ai_flavor": 62.0,
     "logic": 100.0,
     "pacing": 100.0,
     "other": 100.0
   },
   "severity_counts": {
     "critical": 0,
-    "high": 3,
+    "high": 2,
     "medium": 4,
-    "low": 1
+    "low": 2
   },
   "critical_issues": [],
-  "report_file": "审查报告/第17章审查报告.md",
-  "notes": "8个问题：0个阻断，3个高优（AI句式密集[23次\"不是X是Y\"]、对手反应模板化、\"他没有时间了\"重复），4个中优（展示后跟解释、视野一致性矛盾、三战结构同构、沈凌川反应过于被动），1个低优（跨章模板句）。 | issues=8 | blocking=0 | categories=ai_flavor,character,continuity",
+  "report_file": "审查报告/第18章审查报告.md",
+  "notes": "8个问题：0个阻断，2个高优（'不是X是Y'句式密度、展示后跟解释），4个中优（缺陷描写篇幅失衡、第十二拳后视野逻辑、沈云霆台词单薄、CEN与大纲偏离），2个低优（右手描写用词重复、沈云霆境界需确认）。核心CPN2（弓弦缺陷）和CEN（停步+手指动作+沈崇岳离开）均已覆盖，结构打破前三场模式（十四招败北而非一击制胜）已实现，时间线与倒计时D-71正确，照缺代价递进线完整。主要问题集中在AI味层面：'不是X是Y'句式9次出现是本章最突出的AI痕迹。 | issues=8 | blocking=0 | categories=ai_flavor,character,continuity,setting",
   "issues_count": 8,
   "blocking_count": 0,
   "categories": [
     "ai_flavor",
     "character",
-    "continuity"
+    "continuity",
+    "setting"
   ],
-  "timestamp": "2026-05-02T07:41:49"
+  "timestamp": "2026-05-02T08:19:27"
 }

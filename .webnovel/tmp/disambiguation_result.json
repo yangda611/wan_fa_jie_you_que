@@ -1,42 +1,54 @@
 {
-  "chapter": 17,
+  "chapter": 18,
   "disambiguation_results": [
     {
       "entity_id": "shen_guanlan",
       "canonical_name": "沈观澜",
       "aliases_found": ["沈观澜"],
-      "mentions": 38,
+      "mentions": 42,
       "confidence": 0.99,
-      "status": "auto_resolved"
-    },
-    {
-      "entity_id": "shen_lingchuan",
-      "canonical_name": "沈凌川",
-      "aliases_found": ["沈凌川"],
-      "mentions": 22,
-      "confidence": 0.95,
-      "status": "new_entity",
-      "note": "首次出场。启息境六层，沈云霆亲传弟子。战斗风格精准压制，功法'层层嵌套'由沈云霆手把手教导。旧伤：功法极限缝隙（后腰第十一处窍穴后方）。灰衣，袖口收窄，腰间暗色带子。比沈逸高半头，站姿如枪。"
+      "status": "auto_resolved",
+      "note": "主角。本章照缺代价新台阶：视野从模糊→发暗如灯灭→黑暗→缓慢透光（比半决赛更重）。右手状态：手指发凉，触觉减退。十四招后败北但全场见证实力。"
     },
     {
       "entity_id": "shen_yunting",
       "canonical_name": "沈云霆",
       "aliases_found": ["沈云霆"],
-      "mentions": 6,
+      "mentions": 28,
       "confidence": 0.98,
-      "status": "new_entity",
-      "note": "第1章大纲已提及（当众嘲讽），本章正式实体登场。族中年轻一代第一人，沈凌川师父。灰衣剪裁讲究，走路每一步像量好距离。本章末走上擂台宣布'决赛，我来'。"
+      "status": "auto_resolved",
+      "note": "族中年轻一代第一人。本章展示碾压实力（十五处窍穴严丝合缝），功法缺陷被照缺看穿（绷到极限的弓弦，丹田下方三寸第十二处窍穴内侧壁为崩解起始点）。赢后停步看自己右手（手指攥了攥松开）。境界'远在启息境之上'。"
     },
     {
       "entity_id": "shen_chongyue",
       "canonical_name": "沈崇岳",
       "aliases_found": ["沈崇岳"],
-      "mentions": 4,
+      "mentions": 5,
       "confidence": 0.95,
       "status": "auto_resolved",
-      "note": "看台最高处。本章态度变化：从坐着审视变为站起来身体前倾判断（Line 169-170），决赛宣布后坐回接茶杯未喝（Line 207-209）。"
+      "note": "看台最高处。本章态度推进：从站起来判断→对三房长老说了一句话后转身离开（决定性动作）。"
+    },
+    {
+      "entity_id": "shen_lingchuan",
+      "canonical_name": "沈凌川",
+      "aliases_found": ["沈凌川"],
+      "mentions": 2,
+      "confidence": 0.95,
+      "status": "auto_resolved",
+      "note": "仅作为对比出现（沈凌川的拳法是精准压制vs沈云霆的拳法像呼吸一样自然）。"
+    },
+    {
+      "entity_id": "三房长老",
+      "canonical_name": "三房长老",
+      "aliases_found": ["三房长老"],
+      "mentions": 1,
+      "confidence": 0.85,
+      "status": "pending_review",
+      "note": "沈崇岳对其说了一句话后脸色变了一下。未在索引中找到对应实体。"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "三房长老实体未在索引中找到，需确认是否需要创建新实体"
+  ],
   "pending_review": []
 }
