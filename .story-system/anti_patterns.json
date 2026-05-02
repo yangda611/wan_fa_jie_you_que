@@ -50,17 +50,24 @@
     "source_id": "RS-002"
   },
   {
-    "text": "原文：「第3章万卷坑里捡到的残卷」。",
+    "text": "第77行「五根手指都垂着，跟以前一样。但他感觉到了区别」vs 第113行「五根手指垂着，跟以前一样，攥不紧。但攥不紧的原因变了」。",
     "source_table": "review_extracted",
-    "source_id": "ch0020_issue_1",
+    "source_id": "ch0021_issue_1",
     "category": "ai_flavor",
-    "added_at": "2026-05-02T09:29:36"
+    "added_at": "2026-05-02T09:59:41"
   },
   {
-    "text": "「像水顺着河岸流」「像一根手指用力按在皮肤上」「像白蚁蛀木头」「像有人在他的眼眶里泼了一层薄墨」集中在约25行内。",
+    "text": "「他没有慌。他在心里算：麻痹从手腕到指尖...」",
     "source_table": "review_extracted",
-    "source_id": "ch0020_issue_3",
+    "source_id": "ch0021_issue_2",
     "category": "ai_flavor",
-    "added_at": "2026-05-02T09:29:36"
+    "added_at": "2026-05-02T09:59:41"
+  },
+  {
+    "text": "「他试着用左手拿起残卷的边角——拿不住。...原来这就是代价。」",
+    "source_table": "review_extracted",
+    "source_id": "ch0021_issue_3",
+    "category": "ai_flavor",
+    "added_at": "2026-05-02T09:59:41"
   }
 ]

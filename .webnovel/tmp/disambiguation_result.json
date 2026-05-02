@@ -1,5 +1,5 @@
 {
-  "chapter": 20,
+  "chapter": 21,
   "entities_identified": [
     {
       "id": "shen_guanlan",
@@ -14,8 +14,16 @@
       "id": "chenyuan_jue_canjuan",
       "type": "物品",
       "canonical_name": "《沉渊诀》抄本（残缺版）",
-      "mentions": ["《沉渊诀》抄本", "抄本", "残卷", "三片纸页"],
+      "mentions": ["《沉渊诀》残卷", "残卷"],
       "confidence": 0.97,
+      "status": "accepted"
+    },
+    {
+      "id": "wuming_shenqiao",
+      "type": "地点",
+      "canonical_name": "无名深窍",
+      "mentions": ["无名深窍"],
+      "confidence": 0.95,
       "status": "accepted"
     },
     {
@@ -25,36 +33,16 @@
       "mentions": ["沈崇岳"],
       "confidence": 0.95,
       "status": "accepted"
-    },
-    {
-      "id": "shen_an",
-      "type": "角色",
-      "canonical_name": "沈安",
-      "mentions": ["沈安"],
-      "confidence": 0.95,
-      "status": "accepted"
-    },
-    {
-      "id": "shen_yunting",
-      "type": "角色",
-      "canonical_name": "沈云霆",
-      "mentions": ["沈云霆"],
-      "confidence": 0.95,
-      "status": "accepted"
     }
   ],
-  "new_entity_candidates": [
-    {
-      "suggested_id": "wuming_shenqiao",
-      "name": "无名深窍",
-      "type": "地点",
-      "tier": "核心",
-      "description": "丹田下方约两寸的无名窍穴，比丹田更深，为《沉渊诀》第五重行气路径的核心经过点，路径在此处'磨过'而非'绕过'",
-      "confidence": 0.85,
-      "status": "auto_accepted",
-      "reason": "第五重功法关键结构点，位于丹田下方约两寸，路径在此处'磨过'而非'绕过'"
-    }
-  ],
+  "new_entity_candidates": [],
   "pending_disambiguation": [],
-  "warnings": []
+  "warnings": [
+    {
+      "entity_id": "zhaoque",
+      "type": "ability",
+      "message": "'照缺'在本章多次出现（照缺一遍一遍地扫、照缺开了、照缺的视野里、照缺关了），但项目中未注册为独立实体。当前作为shen_guanlan的golden_finger属性追踪，建议后续考虑是否需要独立实体化",
+      "confidence": 0.8
+    }
+  ]
 }

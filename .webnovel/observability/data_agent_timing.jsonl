@@ -115,3 +115,15 @@
 {"timestamp": "2026-05-02T09:31:05.009367", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-02T09:31:16.021862", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-02T09:31:16.637663", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-02T09:47:20.475215", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-02T09:49:29.307991", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T15:49:44.209892", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-02T15:49:44.866073", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-02T15:51:44.625409", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T15:51:45.209346", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T15:51:45.835820", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-02T15:51:46.435421", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T15:51:47.021426", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T15:51:47.643397", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 照缺"}
+{"timestamp": "2026-05-02T15:51:54.959479", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沉渊诀"}
+{"timestamp": "2026-05-02T15:51:55.559335", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 缺债"}

@@ -1,0 +1,295 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 21,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_021.json",
+    "review": "chapter_021.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "issues": [
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第77-80行 与 第113-114行",
+        "description": "同一模板句式在章节内重复使用两次。两处均采用「五根手指...跟以前一样。但...变了」的结构。建议保留第一处，第二处改用不同感官切入。",
+        "evidence": "第77行「五根手指都垂着，跟以前一样。但他感觉到了区别」vs 第113行「五根手指垂着，跟以前一样，攥不紧。但攥不紧的原因变了」。",
+        "fix_hint": "两处保留一处即可，第二处改用不同结构。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第85行",
+        "description": "情绪标签化。「他没有慌」直接标注情绪状态，但紧接其后的计算行为已展示冷静与理性，标签句多余。",
+        "evidence": "「他没有慌。他在心里算：麻痹从手腕到指尖...」",
+        "fix_hint": "删除「他没有慌」，直接从缺债描写跳到计算行为。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第117行",
+        "description": "展示后紧跟总结。前文已通过大量感官细节展示代价，「原来这就是代价」作为总结句重复了已传达的信息。",
+        "evidence": "「他试着用左手拿起残卷的边角——拿不住。...原来这就是代价。」",
+        "fix_hint": "删除「原来这就是代价」，以行为代替总结。",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "ai_flavor",
+        "location": "第111行",
+        "description": "主题总结句。「补缺不是免费的」是对前文的显性概括，降低了信息冲击力。",
+        "evidence": "「每一次震荡都会加重缺债。补缺不是免费的。」",
+        "fix_hint": "改为更贴近角色思维的具体困境表达。",
+        "blocking": false
+      }
+    ],
+    "summary": "4个问题：0个阻断，0个高优，3个中优，1个低优。"
+  },
+  "fulfillment_result": {
+    "chapter": 21,
+    "outline_ref": "大纲/第1卷-详细大纲.md#第21章：尝试修正",
+    "coverage": {
+      "must_cover_nodes": [
+        {
+          "id": "CPN2",
+          "description": "修正成功，但缺债首次显现——左手经脉麻痹",
+          "status": "covered",
+          "evidence": "路径从'压过去'变成了'擦过去'，偏了不到半寸；左手从手腕到指尖经脉沉坠，缺债沉进左手经脉里——不是表面的伤，是经脉本身的衰败",
+          "confidence": 0.95
+        },
+        {
+          "id": "CPN3",
+          "description": "沈观澜意识到补缺不是免费的",
+          "status": "covered",
+          "evidence": "缺债——之前是视野暗斑，是右手触觉钝化。现在缺债沉进了左手的经脉里——不是表面的伤，是经脉本身的衰败。暗斑，手钝，经脉衰败。下一次呢？",
+          "confidence": 0.9
+        },
+        {
+          "id": "CEN",
+          "description": "沈观澜看着麻痹的左手——'原来……这就是代价'",
+          "status": "partial",
+          "evidence": "章末沈观澜低头看着左手，攥不紧，手指碰上去是凉的，凉到骨头里，经脉在往下坠。情绪到位但未出现大纲指定的内心独白原句",
+          "confidence": 0.75
+        }
+      ],
+      "coverage_rate": 0.83
+    },
+    "prohibited_violations": [],
+    "outline_notes": {
+      "目标": "尝试修正《沉渊诀》第五重缺陷——已覆盖，沈观澜成功推偏第一处磨损点",
+      "阻力": "第五重缺陷更深层，修正难度极大——已覆盖，半息窗口+极高精度要求+经脉震荡",
+      "代价": "修正过程中触发缺债——左手经脉出现短暂麻痹——已覆盖且超出预期，缺债从表面沉入经脉层",
+      "爽点": "缺债首次显现，代价爽（金手指有重量）——已覆盖",
+      "章末未闭合问题": "缺债会越来越重吗？——已覆盖，沈观澜算不出来左手还能撑几次",
+      "本章禁区": "缺债不能太重导致左手无法修炼——未违反，左手经脉衰败但仍可行动（打水、绑腰带）",
+      "Strand": "Quest——修正功法缺陷的主线任务推进",
+      "反派层级": "无——本章无反派出场，沈崇岳仅被提及"
+    },
+    "deviation_notes": [
+      "大纲时间锚点为春初·第21日，正文为第26-28日——与上章间隔合理（第20章为小比决赛后第25日）",
+      "正文扩展了修正的技术细节（三条支线、磨损点机制、偏移巩固周期三天），大纲未要求具体技术描写",
+      "正文新增暗斑扩大（视野四分之一）和右手触觉钝化的缺债累积描写，大纲仅提及左手麻痹"
+    ]
+  },
+  "disambiguation_result": {
+    "chapter": 21,
+    "entities_identified": [
+      {
+        "id": "shen_guanlan",
+        "type": "角色",
+        "canonical_name": "沈观澜",
+        "mentions": [
+          "沈观澜",
+          "他"
+        ],
+        "confidence": 0.98,
+        "status": "accepted",
+        "is_protagonist": true
+      },
+      {
+        "id": "chenyuan_jue_canjuan",
+        "type": "物品",
+        "canonical_name": "《沉渊诀》抄本（残缺版）",
+        "mentions": [
+          "《沉渊诀》残卷",
+          "残卷"
+        ],
+        "confidence": 0.97,
+        "status": "accepted"
+      },
+      {
+        "id": "wuming_shenqiao",
+        "type": "地点",
+        "canonical_name": "无名深窍",
+        "mentions": [
+          "无名深窍"
+        ],
+        "confidence": 0.95,
+        "status": "accepted"
+      },
+      {
+        "id": "shen_chongyue",
+        "type": "角色",
+        "canonical_name": "沈崇岳",
+        "mentions": [
+          "沈崇岳"
+        ],
+        "confidence": 0.95,
+        "status": "accepted"
+      }
+    ],
+    "new_entity_candidates": [],
+    "pending_disambiguation": [],
+    "warnings": [
+      {
+        "entity_id": "zhaoque",
+        "type": "ability",
+        "message": "'照缺'在本章多次出现（照缺一遍一遍地扫、照缺开了、照缺的视野里、照缺关了），但项目中未注册为独立实体。当前作为shen_guanlan的golden_finger属性追踪，建议后续考虑是否需要独立实体化",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0021_e001",
+      "event_type": "power_breakthrough",
+      "subject": "shen_guanlan",
+      "confidence": 0.92,
+      "payload": {
+        "field": "沉渊诀第五重修正",
+        "old": "第五重第一处磨损点路径'压过'——四处凹痕",
+        "new": "第一处磨损点路径偏移半寸，从'压过去'变为'擦过去'——力度从四处凹痕降到勉强蹭过。偏移需三天内巩固，否则惯性会拉回原方向",
+        "breakthrough_type": "功法修正",
+        "detail": "沈观澜用玄息在路径到达第一处磨损点的半息窗口内推偏半寸，经脉剧烈震荡三遍后偏移稳定。但偏移非永久，需三天内反复巩固"
+      }
+    },
+    {
+      "event_id": "ch0021_e002",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.95,
+      "payload": {
+        "field": "左手状态",
+        "old": "依旧毫无知觉，出门前用腰带固定在身侧",
+        "new": "左手从手腕到指尖经脉沉坠——缺债沉进经脉层，从'棉花'麻木变为'朽木'麻木再到'湿沙'麻木，知觉沉到更深的地方。手指凉到骨头里，攥不紧，拿不住残卷边角",
+        "previous_state": "依旧毫无知觉，出门前用腰带固定在身侧",
+        "new_state": "经脉沉坠，缺债沉入经脉层，手指凉到骨头里攥不紧"
+      }
+    },
+    {
+      "event_id": "ch0021_e003",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.95,
+      "payload": {
+        "field": "照缺使用代价",
+        "old": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分",
+        "new": "暗斑从眼角扩到视野四分之一；右手手指发凉触觉钝得像隔着一层布；左手经脉衰败——缺债从表面伤沉入经脉层",
+        "previous_state": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分",
+        "new_state": "暗斑扩至视野四分之一，右手触觉钝如隔布，左手经脉衰败——缺债沉入经脉层"
+      }
+    },
+    {
+      "event_id": "ch0021_e004",
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "confidence": 0.9,
+      "payload": {
+        "rule_content": "照缺修正功法缺陷的代价机制：修正过程触发经脉震荡，震荡波及相邻经脉分支产生附带损伤。附带损伤会恢复（非永久），但每次修正都会加重缺债累积。缺债累积顺序：视野暗斑→右手触觉钝化→左手经脉衰败→？。主角无法预判下一次缺债的具体表现。",
+        "rule_category": "金手指代价机制",
+        "domain": "修炼体系",
+        "scope": "照缺·缺债"
+      }
+    },
+    {
+      "event_id": "ch0021_e005",
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "confidence": 0.88,
+      "payload": {
+        "content": "缺债持续累积——暗斑、手钝、经脉衰败，下一次会是什么？沈观澜算不出来左手还能撑几次修正。第五重还有三处磨损点待修正，每次修正都会触发新的经脉震荡和缺债。修正四处磨损点=四次震荡=缺债叠加——他必须在缺债吞噬身体之前完成全部修正，或者找到降低缺债的方法。",
+        "loop_type": "生存压力",
+        "unanswered_question": "缺债的上限在哪里？能否找到降低缺债的方法？",
+        "urgency": "high",
+        "planted_chapter": 21
+      }
+    },
+    {
+      "event_id": "ch0021_e006",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.93,
+      "payload": {
+        "field": "沉渊诀第五重修正进度",
+        "old": "0/4 处磨损点已修正",
+        "new": "1/4 处磨损点已修正（第一处，偏移不稳定需三天巩固）",
+        "previous_state": "尚未尝试修正",
+        "new_state": "第一处磨损点偏移半寸，需三天内巩固否则回弹"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "左手状态",
+      "old": "依旧毫无知觉，出门前用腰带固定在身侧",
+      "new": "左手经脉沉坠——缺债沉入经脉层，从表面麻木变为经脉衰败。手指凉到骨头里，攥不紧，拿不住东西。质变：'棉花'→'朽木'→'湿沙'"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "照缺使用代价",
+      "old": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分——持续恶化中",
+      "new": "暗斑从眼角扩到视野四分之一；右手触觉钝如隔布；左手经脉衰败（缺债从表面沉入经脉层）。缺债三级：暗斑+手钝+经脉衰败"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "right_hand",
+      "old": "右手手指发凉，触觉比早上又钝了一分——持续恶化中",
+      "new": "右手手指发凉，触觉钝得像隔着一层布"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "沉渊诀第五重修正进度",
+      "old": "0/4 处磨损点已修正",
+      "new": "1/4 处磨损点已修正（第一处偏移半寸，需三天巩固否则回弹）"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "old": "第25日调用照缺分析残卷——视野暗斑从眼角往中间扩了一圈",
+      "new": "第26-27日连续使用照缺修正功法——暗斑扩至视野四分之一，右手触觉钝如隔布，左手经脉衰败。缺债从表面伤质变为经脉层损伤"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "power.修为松动",
+      "old": "启息境巅峰（修为松动）",
+      "new": "启息境巅峰（修为松动，第五重修正进行中——1/4磨损点已修正）"
+    }
+  ],
+  "entity_deltas": [],
+  "summary_text": "---\nchapter: 0021\ntime: \"春初·第26-28日\"\nlocation: \"沈家·东院杂役房\"\ncharacters: [\"沈观澜\"]\nstate_changes: [\"沈观澜: 成功修正沉渊诀第五重第一处磨损点（偏移半寸）\", \"缺债质变: 暗斑+手钝→左手经脉沉坠衰败\", \"左手: 从毫无知觉变为经脉沉坠，手指凉到骨头里攥不紧\"]\nhook_type: \"代价钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n春初第26日，沈观澜闭门一天研究《沉渊诀》第五重修正方案——三处磨损点中第一处只需推偏半寸，窗口仅半息。第27日夜，他用照缺引导玄息进入下焦无名深窍，在路径到达磨损点的瞬间推了半寸。经脉从丹田到下焦剧烈震荡三遍，偏移成功但非永久，需三天巩固。代价随即显现：暗斑扩至视野四分之一，右手触觉钝如隔布，更关键的是左手经脉出现沉坠感——缺债从表面伤沉入经脉层。第28日他确认偏移在缓慢回弹，左手更凉，意识到每次修正都会加重缺债，四处修正四次震荡，算不出左手还能撑几次。\n## 伏笔\n- [推进] 缺债三级累积（暗斑→手钝→经脉衰败），下一次缺债表现未知\n- [推进] 第五重还有三处磨损点待修正，每次修正都会加重缺债\n## 承接点\n缺债已沉入经脉层，沈观澜必须在三天内巩固偏移同时面对左手持续恶化。",
+  "projection_status": {
+    "state": "done",
+    "index": "skipped",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}

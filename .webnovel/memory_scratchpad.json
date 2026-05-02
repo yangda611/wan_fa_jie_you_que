@@ -425,12 +425,12 @@
       "payload": {
         "old_value": "完全失去知觉"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 13,
       "evidence": [
         "state_change:shen_guanlan:左手状态:13"
       ],
-      "updated_at": "2026-05-01T23:12:27"
+      "updated_at": "2026-05-02T15:57:54"
     },
     {
       "id": "mem-character_state-5e3d7c38bf87fd79",
@@ -1133,12 +1133,12 @@
       "payload": {
         "old_value": "小比决赛扫描沈云霆十五处窍穴，代价新台阶（视野从模糊→发暗如灯灭→黑暗→缓慢透光，比半决赛更重；鼻血从左边鼻孔淌下；关闭后黑暗持续更久）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 19,
       "evidence": [
         "state_change:shen_guanlan:ability.照缺使用状态:19"
       ],
-      "updated_at": "2026-05-02T09:00:11"
+      "updated_at": "2026-05-02T15:57:54"
     },
     {
       "id": "mem-character_state-1e551befaae70367",
@@ -1254,12 +1254,12 @@
       "payload": {
         "old_value": "右手发凉触觉持续钝化，攥拳速度慢"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 20,
       "evidence": [
         "state_change:shen_guanlan:right_hand:20"
       ],
-      "updated_at": "2026-05-02T09:35:41"
+      "updated_at": "2026-05-02T15:57:54"
     },
     {
       "id": "mem-character_state-8cbcc897fe353f41",
@@ -1312,6 +1312,108 @@
         "entity_new:wuming_shenqiao:20"
       ],
       "updated_at": "2026-05-02T09:35:41"
+    },
+    {
+      "id": "mem-character_state-6cdf30116c476899",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "左手状态",
+      "value": "左手经脉沉坠——缺债沉入经脉层，从表面麻木变为经脉衰败。手指凉到骨头里，攥不紧，拿不住东西。质变：'棉花'→'朽木'→'湿沙'",
+      "payload": {
+        "old_value": "依旧毫无知觉，出门前用腰带固定在身侧"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:左手状态:21"
+      ],
+      "updated_at": "2026-05-02T15:59:30"
+    },
+    {
+      "id": "mem-character_state-1d72835794f66e5c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "照缺使用代价",
+      "value": "暗斑从眼角扩到视野四分之一；右手触觉钝如隔布；左手经脉衰败（缺债从表面沉入经脉层）。缺债三级：暗斑+手钝+经脉衰败",
+      "payload": {
+        "old_value": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分——持续恶化中"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:照缺使用代价:21"
+      ],
+      "updated_at": "2026-05-02T15:59:30"
+    },
+    {
+      "id": "mem-character_state-50cabed86464a57c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand",
+      "value": "右手手指发凉，触觉钝得像隔着一层布",
+      "payload": {
+        "old_value": "右手手指发凉，触觉比早上又钝了一分——持续恶化中"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand:21"
+      ],
+      "updated_at": "2026-05-02T15:59:30"
+    },
+    {
+      "id": "mem-character_state-a89d68e0af571c50",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "沉渊诀第五重修正进度",
+      "value": "1/4 处磨损点已修正（第一处偏移半寸，需三天巩固否则回弹）",
+      "payload": {
+        "old_value": "0/4 处磨损点已修正"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:沉渊诀第五重修正进度:21"
+      ],
+      "updated_at": "2026-05-02T15:59:30"
+    },
+    {
+      "id": "mem-character_state-506430e654f049a8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "第26-27日连续使用照缺修正功法——暗斑扩至视野四分之一，右手触觉钝如隔布，左手经脉衰败。缺债从表面伤质变为经脉层损伤",
+      "payload": {
+        "old_value": "第25日调用照缺分析残卷——视野暗斑从眼角往中间扩了一圈"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:21"
+      ],
+      "updated_at": "2026-05-02T15:59:30"
+    },
+    {
+      "id": "mem-character_state-72dce43596cd6703",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "power.修为松动",
+      "value": "启息境巅峰（修为松动，第五重修正进行中——1/4磨损点已修正）",
+      "payload": {
+        "old_value": "启息境巅峰（修为松动）"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:power.修为松动:21"
+      ],
+      "updated_at": "2026-05-02T15:59:30"
     }
   ],
   "story_facts": [],
@@ -1597,12 +1699,12 @@
         "scope": "沈家核心功法",
         "rule_text": "《沉渊诀》第五重'沉渊归寂'的行气路径不是'绕过'窍穴，而是'磨过'——贴着窍穴内壁压过去，一次运转在四处窍穴内壁留下凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空。前三重路径往上走（丹田→手太阴经→肩井穴→拳面），第五重路径往下走（丹田→气海穴→关元穴→下焦→无名深窍），结构完全不同。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 20,
       "evidence": [
         "memory_facts:world_rule:20"
       ],
-      "updated_at": "2026-05-02T09:35:41"
+      "updated_at": "2026-05-02T15:57:54"
     },
     {
       "id": "mem-world_rule-f71d4ad2c4a0579a",
@@ -1621,6 +1723,24 @@
         "memory_facts:world_rule:20"
       ],
       "updated_at": "2026-05-02T09:35:41"
+    },
+    {
+      "id": "mem-world_rule-d3a59eb406b422a6",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "修炼体系",
+      "field": "world_rule_revealed",
+      "value": "照缺修正功法缺陷的代价机制：修正过程触发经脉震荡，震荡波及相邻经脉分支产生附带损伤。附带损伤会恢复（非永久），但每次修正都会加重缺债累积。缺债累积顺序：视野暗斑→右手触觉钝化→左手经脉衰败→？。主角无法预判下一次缺债的具体表现。",
+      "payload": {
+        "scope": "照缺·缺债",
+        "rule_text": "照缺修正功法缺陷的代价机制：修正过程触发经脉震荡，震荡波及相邻经脉分支产生附带损伤。附带损伤会恢复（非永久），但每次修正都会加重缺债累积。缺债累积顺序：视野暗斑→右手触觉钝化→左手经脉衰败→？。主角无法预判下一次缺债的具体表现。"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "memory_facts:world_rule:21"
+      ],
+      "updated_at": "2026-05-02T15:59:30"
     }
   ],
   "timeline": [
@@ -2023,6 +2143,26 @@
         "memory_facts:open_loop:20"
       ],
       "updated_at": "2026-05-02T09:35:41"
+    },
+    {
+      "id": "mem-open_loop-7c029d73d63f44ba",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "缺债持续累积——暗斑、手钝、经脉衰败，下一次会是什么？沈观澜算不出来左手还能撑几次修正。第五重还有三处磨损点待修正，每次修正都会触发新的经脉震荡和缺债。修正四处磨损点=四次震荡=缺债叠加——他必须在缺债吞噬身体之前完成全部修正，或者找到降低缺债的方法。",
+      "field": "status",
+      "value": "缺债持续累积——暗斑、手钝、经脉衰败，下一次会是什么？沈观澜算不出来左手还能撑几次修正。第五重还有三处磨损点待修正，每次修正都会触发新的经脉震荡和缺债。修正四处磨损点=四次震荡=缺债叠加——他必须在缺债吞噬身体之前完成全部修正，或者找到降低缺债的方法。",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 21,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 21,
+      "evidence": [
+        "memory_facts:open_loop:21"
+      ],
+      "updated_at": "2026-05-02T15:59:30"
     }
   ],
   "reader_promises": [
@@ -2085,7 +2225,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T09:35:41",
-    "total_items": 116
+    "last_updated": "2026-05-02T15:59:30",
+    "total_items": 124
   }
 }

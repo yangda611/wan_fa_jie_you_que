@@ -1,0 +1,79 @@
+[
+  {
+    "event_id": "ch0021_e001",
+    "chapter": 21,
+    "event_type": "power_breakthrough",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "沉渊诀第五重修正",
+      "old": "第五重第一处磨损点路径'压过'——四处凹痕",
+      "new": "第一处磨损点路径偏移半寸，从'压过去'变为'擦过去'——力度从四处凹痕降到勉强蹭过。偏移需三天内巩固，否则惯性会拉回原方向",
+      "breakthrough_type": "功法修正",
+      "detail": "沈观澜用玄息在路径到达第一处磨损点的半息窗口内推偏半寸，经脉剧烈震荡三遍后偏移稳定。但偏移非永久，需三天内反复巩固"
+    }
+  },
+  {
+    "event_id": "ch0021_e002",
+    "chapter": 21,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "左手状态",
+      "old": "依旧毫无知觉，出门前用腰带固定在身侧",
+      "new": "左手从手腕到指尖经脉沉坠——缺债沉进经脉层，从'棉花'麻木变为'朽木'麻木再到'湿沙'麻木，知觉沉到更深的地方。手指凉到骨头里，攥不紧，拿不住残卷边角",
+      "previous_state": "依旧毫无知觉，出门前用腰带固定在身侧",
+      "new_state": "经脉沉坠，缺债沉入经脉层，手指凉到骨头里攥不紧"
+    }
+  },
+  {
+    "event_id": "ch0021_e003",
+    "chapter": 21,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "照缺使用代价",
+      "old": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分",
+      "new": "暗斑从眼角扩到视野四分之一；右手手指发凉触觉钝得像隔着一层布；左手经脉衰败——缺债从表面伤沉入经脉层",
+      "previous_state": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分",
+      "new_state": "暗斑扩至视野四分之一，右手触觉钝如隔布，左手经脉衰败——缺债沉入经脉层"
+    }
+  },
+  {
+    "event_id": "ch0021_e004",
+    "chapter": 21,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "照缺修正功法缺陷的代价机制：修正过程触发经脉震荡，震荡波及相邻经脉分支产生附带损伤。附带损伤会恢复（非永久），但每次修正都会加重缺债累积。缺债累积顺序：视野暗斑→右手触觉钝化→左手经脉衰败→？。主角无法预判下一次缺债的具体表现。",
+      "rule_category": "金手指代价机制",
+      "domain": "修炼体系",
+      "scope": "照缺·缺债"
+    }
+  },
+  {
+    "event_id": "ch0021_e005",
+    "chapter": 21,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "缺债持续累积——暗斑、手钝、经脉衰败，下一次会是什么？沈观澜算不出来左手还能撑几次修正。第五重还有三处磨损点待修正，每次修正都会触发新的经脉震荡和缺债。修正四处磨损点=四次震荡=缺债叠加——他必须在缺债吞噬身体之前完成全部修正，或者找到降低缺债的方法。",
+      "loop_type": "生存压力",
+      "unanswered_question": "缺债的上限在哪里？能否找到降低缺债的方法？",
+      "urgency": "high",
+      "planted_chapter": 21
+    }
+  },
+  {
+    "event_id": "ch0021_e006",
+    "chapter": 21,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "沉渊诀第五重修正进度",
+      "old": "0/4 处磨损点已修正",
+      "new": "1/4 处磨损点已修正（第一处，偏移不稳定需三天巩固）",
+      "previous_state": "尚未尝试修正",
+      "new_state": "第一处磨损点偏移半寸，需三天内巩固否则回弹"
+    }
+  }
+]
