@@ -212,3 +212,18 @@
 {"timestamp": "2026-05-03T00:23:47.776451", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 10}
 {"timestamp": "2026-05-03T00:24:24.409429", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
 {"timestamp": "2026-05-03T00:24:24.953458", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T00:37:02.564023", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 24, "error_code": "NOT_FOUND", "error_message": "未找到实体: xu_changan"}
+{"timestamp": "2026-05-03T00:45:14.720513", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 24}
+{"timestamp": "2026-05-03T00:45:15.601520", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T00:48:01.939363", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 23}
+{"timestamp": "2026-05-03T00:48:20.631140", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 23}
+{"timestamp": "2026-05-03T00:48:21.880595", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-03T00:48:22.937533", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T00:48:24.169395", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 26}
+{"timestamp": "2026-05-03T00:48:40.220272", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-03T00:48:41.030167", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-03T00:48:41.738503", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T00:48:42.445774", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T00:48:53.595570", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈守义"}
+{"timestamp": "2026-05-03T00:48:54.210304", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈守和"}
+{"timestamp": "2026-05-03T00:48:54.838689", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到别名: 管事"}

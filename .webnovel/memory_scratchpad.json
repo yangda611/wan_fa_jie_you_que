@@ -2014,12 +2014,12 @@
         "tier": "配角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 26,
       "evidence": [
         "entity_new:shen_chongyue:26"
       ],
-      "updated_at": "2026-05-03T00:06:54"
+      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-db91e479ec16693b",
@@ -2102,12 +2102,12 @@
       "payload": {
         "old_value": "右手三指触觉钝化加剧——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手完全正常"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 27,
       "evidence": [
         "state_change:shen_guanlan:right_hand_status:27"
       ],
-      "updated_at": "2026-05-03T00:31:30"
+      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-b1fe27da0be254f9",
@@ -2136,12 +2136,12 @@
       "payload": {
         "old_value": "推测阶段——手头有残卷（被撕处与损伤路线吻合）+沈崇岳篡改功法规避路线信息，但无第三方可验证证据"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 27,
       "evidence": [
         "state_change:shen_guanlan:evidence_status:27"
       ],
-      "updated_at": "2026-05-03T00:31:30"
+      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-09b8753eda220e66",
@@ -2153,12 +2153,12 @@
       "payload": {
         "old_value": "杂役房无异常——已知沈崇岳下令调查但尚未见实质行动"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 27,
       "evidence": [
         "state_change:shen_guanlan:room_security:27"
       ],
-      "updated_at": "2026-05-03T00:31:30"
+      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-b5fe00bbfcb20e44",
@@ -2170,12 +2170,12 @@
       "payload": {
         "old_value": "极高危——沈崇岳从必除转为先查后定，下令深查身世背景及门外偷听者"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 27,
       "evidence": [
         "state_change:shen_guanlan:personal_threat_assessment:27"
       ],
-      "updated_at": "2026-05-03T00:31:30"
+      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-f021ae4b41b83f59",
@@ -2205,12 +2205,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 27,
       "evidence": [
         "entity_new:shen_guanlan:27"
       ],
-      "updated_at": "2026-05-03T00:31:30"
+      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-be8724ecc84ee96c",
@@ -2223,12 +2223,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 27,
       "evidence": [
         "entity_new:shen_an:27"
       ],
-      "updated_at": "2026-05-03T00:31:30"
+      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-debfcf0c85f9dde3",
@@ -2277,12 +2277,12 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 27,
       "evidence": [
         "entity_new:shen_wensong:27"
       ],
-      "updated_at": "2026-05-03T00:31:30"
+      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-74b423e42553f67c",
@@ -2301,6 +2301,305 @@
         "entity_new:gongfa_ge:27"
       ],
       "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-character_state-99894e8a2afde1a5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "evidence_status",
+      "value": "实证已转录为纸质证据并完成物理隐藏——三张旧纸上逐行抄录23+行旧档记录，形成三道人名线（对应三代人）的完整证据链，含时间节点、损伤位置、死亡/存活案例对照。证据已藏于废弃修炼场墙角石砖后空洞中，设有石子标记。沈观澜脑中有完整证据结构：'三道人名线，对应三代人，每条线从启息巅峰→第四重→第五重的时间节点，损伤出现的精准位置，死亡案例和存活案例的对照'——证据可交叉验证、每一行都能在功法阁旧档室找到原始记录对应。等待时机和公布对象。",
+      "payload": {
+        "old_value": "实证收集完成——脑中已拼出三代损伤链图谱，掌握旧档室上百条记录中的系统性损伤模式（损伤位置、时间规律、沈问松死亡案例），下一步需将实证整理成可公开展示的证据形式"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "state_change:shen_guanlan:evidence_status:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-89bb9aa2dad6eb4d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand_status",
+      "value": "照缺消耗后经一夜休息部分恢复——食指青色褪了回到发白，手指弯曲比昨晚快了半息（但仍比正常慢一拍）。证明'照缺的消耗在休息后会恢复一部分，但恢复不到原来的水平'（第10行）。然而下午再次恶化：比中午慢了半息；触觉钝到用右手撑墙时感觉不出砖面粗糙——只能通过手腕受力判断手确实按在上面；右手三指比左手凉一截——'像血走得慢了'（第63行）。照缺恢复是部分性且暂时的，日常活动即可引发二次消耗。",
+      "payload": {
+        "old_value": "右手食指指尖从白转青再转白——长时间照缺使用后血管收缩缺血加重。攥拳比之前慢半息但尚能攥住。三指在凉风中感觉不到冷只感觉到模糊的'凉'像隔油纸"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand_status:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-a536e7cf7b9d8bb2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.recovery_mechanism",
+      "value": "已揭示——本章首次明确照缺消耗后的恢复规律：休息后右手功能部分恢复（弯曲速度从极慢回到慢一拍），但恢复不到使用前的原始水平。食指青色褪回发白但未完全正常。这意味着每次大量使用照缺都会累积不可逆的消耗——'恢复一部分，但恢复不到原来的水平'。下午日常活动（搬柴、撑墙）后再次恶化，说明当前右手脆弱到连轻微使用都会触发二次退化。",
+      "payload": {
+        "old_value": "未知——前章仅记录消耗加剧（指尖发青、触觉钝化），未涉及恢复机制"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.recovery_mechanism:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-331151f19231ef49",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "room_security",
+      "value": "杂役房遭第二次秘密搜查——搜房手法升级：枕头留下卷发（非沈观澜直发、非沈安身量），被子/枕头/斧头位置未变，但无声息的侵入比第一次更隐蔽。沈观澜判断：1)执行者换人（卷发vs沈安直发）；2)手法升级——第一次翻被角（粗疏可察），第二次放头发（隐蔽测警觉）；3)'下一次可能什么都看不出来'（第84行）——对方在快速学习。沈观澜选择继续装作不知，将头发吹掉，维持门缝两指宽的伪装。核心博弈：对方在测试沈观澜的警觉性，沈观澜在精确控制'表现出的警觉程度'。",
+      "payload": {
+        "old_value": "杂役房已被秘密搜查一次——被角翻过后反向掖回。沈观澜已察觉（发现褶口方向反了）但将一切恢复原状装作无事"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "state_change:shen_guanlan:room_security:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-521660646711fb1b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "counter_surveillance_skill",
+      "value": "反侦察能力在持续提升——1)早上醒来第一动作查门缝/被子/斧头（已成肌肉记忆）；2)能根据刮痕深度和位置推断'用指甲挑石缝'的行为模式；3)能根据头发卷曲度排除沈安并推断执行者换人；4)能分析搜房手法升级趋势（翻被角→放头发→预测'下次可能什么都看不出来'）；5)主动将证据移出杂役房——'证据不在这间房里了'（第67行），在威胁升级前先发制人。此外能通过脚步声辨识来人——已掌握管事的步伐特征（短而平/脚掌先着地）。",
+      "payload": {
+        "old_value": "基础反侦察——出门前设门缝宽度标记、被子褶口标记、斧头轻微挪位标记。能判断是否有人入室及大致搜索方式"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "state_change:shen_guanlan:counter_surveillance_skill:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-8ba6ae00b43fdf18",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "personal_threat_assessment",
+      "value": "威胁持续性升级且精细化——沈安换人执行搜房（卷发者替换原搜索者），搜房手法从粗疏（翻被角）进化到隐蔽（放头发），说明：1)沈安对沈观澜的监控投入在增加（更换更细致的执行者）；2)对方开始测试沈观澜的警觉度——放头发是'检测是否被发现'的探针；3)博弈进入新阶段——沈观澜如果在下一轮搜房前不采取行动，对方会持续升级直到'什么都看不出来'（完全隐匿化）。沈观澜目前选择按兵不动——'他等着'。",
+      "payload": {
+        "old_value": "极高危并升级——沈安已派人秘密搜索杂役房（被角翻过），调查从信息追查进入空间侵入阶段。搜房留有痕迹暗示执行仓促或经验不足"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "state_change:shen_guanlan:personal_threat_assessment:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-9c3037bcb52edbf7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "surveillance_method",
+      "value": "持续性监控升级——1)更换执行者（卷发者替换原搜索者）；2)搜房手法进化：从翻被角（粗疏可察）升级到放头发（隐蔽测试警觉），搜索更仔细但外部痕迹更少；3)可能在尝试判断沈观澜是否已发现被搜——若是，则沈观澜'不动声色'本身就是值得警惕的信号。从单次搜索升级为持续性探测行为——沈安正在'驯化'沈观澜的警觉度。",
+      "payload": {
+        "old_value": "首次秘密搜索——派人在沈观澜外出期间搜查杂役房（翻被角），手法粗疏留有可察痕迹。搜索目标可能是功法相关物品或证据"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "state_change:shen_an:surveillance_method:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-08a0c33aad611298",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:shen_guanlan:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-fe1ba63075984174",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "first_seen",
+      "value": "沈安",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:shen_an:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-0476253759604507",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:shen_chongyue:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-04fcbc3423817d9a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_wensong",
+      "field": "first_seen",
+      "value": "沈问松",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:shen_wensong:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-24d88549086cbfd7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "guanshi",
+      "field": "first_seen",
+      "value": "杂役房管事",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:guanshi:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-2f135799b2b9721a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_shouyi",
+      "field": "first_seen",
+      "value": "沈守义",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:shen_shouyi:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-6b52038097048106",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_shouhe",
+      "field": "first_seen",
+      "value": "沈守和",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:shen_shouhe:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-445ad1fa99228838",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "feiqi_xiulianchang",
+      "field": "first_seen",
+      "value": "废弃修炼场",
+      "payload": {
+        "tier": "普通",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:feiqi_xiulianchang:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-15d4c554ea679ad3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "juanfa_sousuozhe",
+      "field": "first_seen",
+      "value": "卷发搜索者（沈安新手下）",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:juanfa_sousuozhe:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-character_state-2a821a0c7ec0bf9e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuanjue_evidence_papers",
+      "field": "first_seen",
+      "value": "沉渊诀损伤证据（三张旧纸）",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:chenyuanjue_evidence_papers:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
     }
   ],
   "story_facts": [],
@@ -2772,6 +3071,24 @@
         "memory_facts:world_rule:27"
       ],
       "updated_at": "2026-05-03T00:31:30"
+    },
+    {
+      "id": "mem-world_rule-266133072e8f530a",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "照缺能力的代价与恢复机制",
+      "field": "world_rule_revealed",
+      "value": "照缺的消耗在休息后会恢复一部分，但恢复不到原来的水平。每次大量使用照缺都会累积不可逆的消耗余量。日常轻微使用（搬柴、撑墙）即可在恢复后再次触发退化——当前右手脆弱到连正常活动都会导致功能倒退。",
+      "payload": {
+        "scope": "沈观澜的金手指——照缺能力的使用代价系统",
+        "rule_text": "照缺的消耗在休息后会恢复一部分，但恢复不到原来的水平。每次大量使用照缺都会累积不可逆的消耗余量。日常轻微使用（搬柴、撑墙）即可在恢复后再次触发退化——当前右手脆弱到连正常活动都会导致功能倒退。"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "memory_facts:world_rule:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
     }
   ],
   "timeline": [
@@ -3354,6 +3671,66 @@
         "memory_facts:open_loop:27"
       ],
       "updated_at": "2026-05-03T00:31:31"
+    },
+    {
+      "id": "mem-open_loop-2916c9f4626db4ab",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜已将沉渊诀系统性损伤的实证整理为三张纸质证据并藏于废弃修炼场。证据完整可验证——每一行都能在功法阁旧档室找到原始记录对应。但他尚未决定公布时机和对象。在沈安搜房持续升级的情况下，任何公开行动都可能提前引爆冲突。证据是'刀'——他已握刀在手，但亮刀的时机、向谁亮刀、亮刀后连锁反应如何控制，全部未决。",
+      "field": "status",
+      "value": "沈观澜已将沉渊诀系统性损伤的实证整理为三张纸质证据并藏于废弃修炼场。证据完整可验证——每一行都能在功法阁旧档室找到原始记录对应。但他尚未决定公布时机和对象。在沈安搜房持续升级的情况下，任何公开行动都可能提前引爆冲突。证据是'刀'——他已握刀在手，但亮刀的时机、向谁亮刀、亮刀后连锁反应如何控制，全部未决。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 28,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "memory_facts:open_loop:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-open_loop-ca27c442fc93a20e",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "搜房持续升级——第一次翻被角（可察），第二次放头发（隐蔽）。沈安手下换人（卷发替换原搜索者），手法每次比上一次更隐蔽。沈观澜预测下一次搜房可能'什么都看不出来'——完全隐匿化。同时他选择继续装作不知——'门缝还是两指宽'、'他把那根头发放在床沿，吹掉'。博弈进入关键阶段：如果沈观澜在对方完全隐匿化之前不采取行动，他将失去对'对方是否还在搜'的感知能力——监视者和被监视者之间的信息不对称正在逆转。",
+      "field": "status",
+      "value": "搜房持续升级——第一次翻被角（可察），第二次放头发（隐蔽）。沈安手下换人（卷发替换原搜索者），手法每次比上一次更隐蔽。沈观澜预测下一次搜房可能'什么都看不出来'——完全隐匿化。同时他选择继续装作不知——'门缝还是两指宽'、'他把那根头发放在床沿，吹掉'。博弈进入关键阶段：如果沈观澜在对方完全隐匿化之前不采取行动，他将失去对'对方是否还在搜'的感知能力——监视者和被监视者之间的信息不对称正在逆转。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 28,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "memory_facts:open_loop:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
+    },
+    {
+      "id": "mem-open_loop-156b488275939100",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳书房窗下石板上有他人脚印——脚印不大，不是沈安的，是另一个人。此人在沈崇岳书房窗下站过。此人身份未明——可能是卷发搜索者（同时执行搜房和出入书房两项任务），也可能是沈观澜尚未知晓的第三方势力。暗示族群内部存在比已知更复杂的人际网络和权力角力。",
+      "field": "status",
+      "value": "沈崇岳书房窗下石板上有他人脚印——脚印不大，不是沈安的，是另一个人。此人在沈崇岳书房窗下站过。此人身份未明——可能是卷发搜索者（同时执行搜房和出入书房两项任务），也可能是沈观澜尚未知晓的第三方势力。暗示族群内部存在比已知更复杂的人际网络和权力角力。",
+      "payload": {
+        "urgency": "中",
+        "planted_chapter": 28,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 28,
+      "evidence": [
+        "memory_facts:open_loop:28"
+      ],
+      "updated_at": "2026-05-03T00:56:25"
     }
   ],
   "reader_promises": [
@@ -3416,7 +3793,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T00:31:31",
-    "total_items": 191
+    "last_updated": "2026-05-03T00:56:25",
+    "total_items": 212
   }
 }
