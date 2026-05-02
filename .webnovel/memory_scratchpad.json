@@ -10,12 +10,12 @@
       "payload": {
         "old_value": "启息境巅峰"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 1,
       "evidence": [
         "state_change:shen_guanlan:realm:1"
       ],
-      "updated_at": "2026-05-01T12:14:39"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-3c4c262e330507cc",
@@ -306,12 +306,12 @@
       "payload": {
         "old_value": "启息境巅峰（被判定为废脉）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 4,
       "evidence": [
         "state_change:shen_guanlan:power.realm:4"
       ],
-      "updated_at": "2026-05-01T12:57:35"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-ddfd9c67923a51fa",
@@ -1752,12 +1752,12 @@
       "payload": {
         "old_value": "能观察玄息流动路线"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 25,
       "evidence": [
         "state_change:shen_guanlan:zhaoque.capability_confirmed:25"
       ],
-      "updated_at": "2026-05-02T23:33:15"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-b718594778e110ec",
@@ -2432,12 +2432,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 28,
       "evidence": [
         "entity_new:shen_guanlan:28"
       ],
-      "updated_at": "2026-05-03T00:56:25"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-fe1ba63075984174",
@@ -2784,12 +2784,12 @@
       "payload": {
         "old_value": "走出来沈清源书房时手指攥久僵了一圈——右手三指还是凉的。慢不只一拍但最后攥住了"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 30,
       "evidence": [
         "state_change:shen_guanlan:right_hand_status:30"
       ],
-      "updated_at": "2026-05-03T01:41:23"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-9b609b204af38c8c",
@@ -3340,12 +3340,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 32,
       "evidence": [
         "entity_new:liu_alchemist:32"
       ],
-      "updated_at": "2026-05-03T02:53:06"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-12f7a3bd925be6a3",
@@ -3357,12 +3357,12 @@
       "payload": {
         "old_value": "灵药坊市出口→离开坊市返程"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 33,
       "evidence": [
         "state_change:shen_guanlan:location.current:33"
       ],
-      "updated_at": "2026-05-03T03:14:30"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-20023467f94c6bbe",
@@ -3374,12 +3374,12 @@
       "payload": {
         "old_value": "慢了几拍他没数——灰白手指在袖子里弯下去的速度仍严重滞后，但能攥住了（'迟了不止三拍。但贴住了。'）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 33,
       "evidence": [
         "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:33"
       ],
-      "updated_at": "2026-05-03T03:14:30"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-adb5ae26b1f9d4eb",
@@ -3391,12 +3391,12 @@
       "payload": {
         "old_value": "右手触觉在粗糙麻绳上只剩一层极薄触感——像隔了一张油纸在摸东西。持续钝化未恢复"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 33,
       "evidence": [
         "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:33"
       ],
-      "updated_at": "2026-05-03T03:14:30"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-8454b40bc1a74082",
@@ -3408,12 +3408,12 @@
       "payload": {
         "old_value": "从被动应对转向主动确认——复盘沈崇礼三问后意识到'这不对'（沈崇礼跳过'是不是真的'环节），推断沈崇礼立场不稳，决定今晚主动找沈崇礼确认联署签字的理由今天还在不在。关键转变：不再只防沈崇岳的陷阱，开始主动探查关键人的立场"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 33,
       "evidence": [
         "state_change:shen_guanlan:mental_state:33"
       ],
-      "updated_at": "2026-05-03T03:14:30"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-d7176ca65a240e36",
@@ -3596,12 +3596,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 33,
       "evidence": [
         "entity_new:shen_chongli:33"
       ],
-      "updated_at": "2026-05-03T03:14:30"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-ceaff87f04c1cb57",
@@ -3614,12 +3614,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 33,
       "evidence": [
         "entity_new:shen_chongyue:33"
       ],
-      "updated_at": "2026-05-03T03:14:30"
+      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-b67b7eae77dbfc37",
@@ -3674,6 +3674,316 @@
         "entity_new:elder_vote_authorization:33"
       ],
       "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-51fa5359154269f3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "realm",
+      "value": "立窍境",
+      "payload": {
+        "old_value": "启息境巅峰"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:realm:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-08e16002c6d3ada1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "power.realm",
+      "value": "立窍境",
+      "payload": {
+        "old_value": "启息境巅峰"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:power.realm:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-de746024b2217f4f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand_status",
+      "value": "慢七拍——拇指和食指弯不到底，只有中指能碰到掌心。三根灰白手指收不回去——'从弯的姿势往外掰不开'。触觉仍钝但立窍境后短暂恢复（摸养息丹时'指尖直接碰到丹壁凉意，没有那层油纸隔着'）。手指被照缺'定住'——'动不了的手指被照缺留在灰白区域里的位置像是被定住了'",
+      "payload": {
+        "old_value": "慢不止三拍/慢三拍——手指一根一根弯下去慢但每一根都能碰到掌心。触觉钝如隔一张油纸"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand_status:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-e7a11e1b95d4bbc2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "vision_dark_spot",
+      "value": "视野暗斑蔓延至半场——'暗斑是一整片了。不像水渍了。像一个定形的阴影。'（第135段）。第三次照缺开启时暗斑从两条线各自蔓延到中间只剩一小片未盖区域；关闭后弥漫至半个人视野",
+      "payload": {
+        "old_value": "视野下方暗斑约三分之一，边缘水渍状蔓延"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:vision_dark_spot:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-0233ed19777560ef",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.使用记录",
+      "value": "本章今日第三次开启照缺——三次开启中第三次'开得太猛'导致恶化加速：第一次检查丹内断裂（暗斑小幅度蔓延），第二次以灵力架桥修正（暗斑加剧），第三次锁住断口位置完成修正（暗斑弥漫至半场、右手全部弯进去且失控）",
+      "payload": {
+        "old_value": "上一章（第33章）未使用照缺——代价处于暂时稳定期"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.使用记录:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-fd405da9307df20c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.finger_control_delay",
+      "value": "慢七拍——拇指和食指弯不到底，只有中指能碰到掌心。右手三根灰白手指从弯的姿势往外掰不开。照缺第三次开启时手指自主失控——'手指自己攥了，截断了他下的指令'。回到杂役房后用左手帮右手一根一根掰开又弯回去",
+      "payload": {
+        "old_value": "慢了不止三拍——但攥住的速度没有比白天更慢，没有继续恶化。手指一根一根弯下去慢不止三拍但弯下去了"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-936fc8907f49c850",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.touch_sensation",
+      "value": "触觉仍钝——吞丹前'右手三根手指的触觉钝到隔着一张油纸在摸自己的体温'。但立窍境后出现短暂恢复信号——摸养息丹时'指尖直接碰到了丹壁的凉意，没有那层油纸隔着'（第133段）。然而此恢复可能非持久——闭眼后暗斑仍在且定形。代价深层结构已固化",
+      "payload": {
+        "old_value": "触觉还是钝的——隔着一张油纸在感觉自己的体温"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-d1691cfa0cf1b973",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.stabilization_signal",
+      "value": "稳定信号中断——本章照缺三次高强度使用导致代价重新进入恶化通道。右手从慢三拍→慢七拍（质的恶化），视野暗斑从三分之一→半场/整片/定形（结构固化）。照缺代价的'平台-突破'模式被实证：休息可暂时稳定，但再次使用会触发新一轮恶化",
+      "payload": {
+        "old_value": "首次出现稳定信号——攥住的速度没有比白天更慢，没有继续恶化。代价线从持续恶化进入暂时稳定"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.stabilization_signal:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-5de1bc99da255fbb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "杂役房→东院偏厅→围墙边石板路→杂役房",
+      "payload": {
+        "old_value": "杂役房→围墙边石板路→沈崇礼住所（东院长老区北角）→返回杂役房"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-39ac812e5da58ccd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental_state",
+      "value": "从'构建阵营'进入'应对威胁升级'——灵药坊市陷阱捕到了一条公开验证和一颗修正后远超原版的破障丹，但也让沈崇岳看到了修正能力本身。沈观澜意识到：'沈崇岳要看的是修正。是那颗丹在沈观澜手里从有问题变成比原版强的过程中，到底发生了什么。'下一步行动排序发生改变：在见沈清源之前，需要先判断沈崇岳要拿修正能力做什么",
+      "payload": {
+        "old_value": "确认沈崇礼立场且拿到了比预期更多的东西。结论：'他的阵营不再是一个人。'下一步行动已明确：需要见沈清源"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:mental_state:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-040257bf8205e230",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.capability_confirmed",
+      "value": "在'诊断丹药缺陷'基础上新增'修正丹药缺陷'——以灵力架桥重连断裂气路，使破损丹药内部结构恢复并超越原版效果。修正能力已被当众展示——沈崇岳、沈崇礼等多人目击",
+      "payload": {
+        "old_value": "可精确诊断行气路线三处微观缺陷并给出可行修正方案。也可诊断丹药内部结构缺陷"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.capability_confirmed:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-2fd3a8b5c7c35a46",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "liu_alchemist",
+      "field": "credibility",
+      "value": "权威被当众推翻——弟子试服原版后第十一息反噬，炼丹师探脉后'脸从红转白'，将所有丹药推到一边与其他分开。扶弟子离场时'步子没有进来时稳'",
+      "payload": {
+        "old_value": "柳家权威炼丹师——第32章被沈崇礼问及验丹流程时以程序化回答应对，将破障丹从正中挪到边角降低被再提及概率"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:liu_alchemist:credibility:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-ff0f0a4ece7485e8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "stance.public_position",
+      "value": "在公开场合对沈观澜做出第一个'别的'行为——柳家弟子反噬后无声站起，以长老身份结束会议。沈观澜判断：'沈崇礼刚才站起来——在沉默里给柳家炼丹师下了最后一个台阶。这个台阶不需要他的签字。'——这是第33章'规矩没说签了字的人不能做别的'的第一次公开兑现",
+      "payload": {
+        "old_value": "第33章达成沉默的理解——在规则框架内保留独立行动空间。签字理由已死但签字技术上不能撤回"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_chongli:stance.public_position:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-9105952c12f9d39c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "observation_target",
+      "value": "关注点从照缺（看穿缺陷）转向修正（修复缺陷）——全程观察沈观澜取丹、修正、吞丹、突破全过程，将画面'存档'。眼睛'在暗处发亮——计数的亮'——在评估修正能力的战略价值而非单纯收集威胁证据",
+      "payload": {
+        "old_value": "关注沈观澜的照缺能力（看穿缺陷）——已确认沈观澜藏拙且具有策略性信息管理能力"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_chongyue:observation_target:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-f82511baa13c0d57",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "liu_alchemist",
+      "field": "first_seen",
+      "value": "柳家炼丹师",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "entity_new:liu_alchemist:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-bd4f6d391c69ddd3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "first_seen",
+      "value": "沈崇礼",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "entity_new:shen_chongli:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-8677abaf736eb4e7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "entity_new:shen_chongyue:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-character_state-38c81ea8960912ec",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "entity_new:shen_guanlan:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
     }
   ],
   "story_facts": [],
@@ -4235,6 +4545,24 @@
         "memory_facts:world_rule:31"
       ],
       "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-world_rule-a01a9919ad824211",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "丹药修正",
+      "field": "world_rule_revealed",
+      "value": "照缺不仅能看穿万法缺陷，还能修正缺陷——以灵力为桥梁重连断裂的线路（气路/经脉路线），使原本破损的结构恢复功能。修正后的效果可以远超原版——修正破障丹提供的灵力比原版大了一截。修正过程需要三步：1)照缺定位缺陷精确位置；2)以灵力沿本来路径在断裂处'画桥'（细到只够灵力贴地过去）；3)桥接通后结构内部线路重新找到对岸，光从里层透出。此能力已被沈崇岳目击并存档。",
+      "payload": {
+        "scope": "可修正丹心内部气路断裂，修正后效果提升。修正原理可推断适用于功法经脉路线的修正（已通过沉渊诀第五重修正证实）",
+        "rule_text": "照缺不仅能看穿万法缺陷，还能修正缺陷——以灵力为桥梁重连断裂的线路（气路/经脉路线），使原本破损的结构恢复功能。修正后的效果可以远超原版——修正破障丹提供的灵力比原版大了一截。修正过程需要三步：1)照缺定位缺陷精确位置；2)以灵力沿本来路径在断裂处'画桥'（细到只够灵力贴地过去）；3)桥接通后结构内部线路重新找到对岸，光从里层透出。此能力已被沈崇岳目击并存档。"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "memory_facts:world_rule:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
     }
   ],
   "timeline": [
@@ -5057,6 +5385,26 @@
         "memory_facts:open_loop:33"
       ],
       "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-open_loop-9da4281ca8282f16",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳全程观察了沈观澜修正丹药并突破立窍境的全过程。他将画面'存档'，眼睛'计数的亮'——在评估修正能力的战略价值。沈观澜意识到：'沈崇岳要看的是修正。是那颗丹在沈观澜手里从有问题变成比原版强的过程中，到底发生了什么。'这意味着沈崇岳的关注已从照缺（看穿缺陷）转向修正（修复缺陷）——修正能力比看穿能力更具实用价值和稀有性。沈崇岳可能从'消除威胁'策略转向'利用工具'策略。沈观澜将优先判断沈崇岳要拿修正能力做什么——这个判断的优先级被提到见沈清源之前。",
+      "field": "status",
+      "value": "沈崇岳全程观察了沈观澜修正丹药并突破立窍境的全过程。他将画面'存档'，眼睛'计数的亮'——在评估修正能力的战略价值。沈观澜意识到：'沈崇岳要看的是修正。是那颗丹在沈观澜手里从有问题变成比原版强的过程中，到底发生了什么。'这意味着沈崇岳的关注已从照缺（看穿缺陷）转向修正（修复缺陷）——修正能力比看穿能力更具实用价值和稀有性。沈崇岳可能从'消除威胁'策略转向'利用工具'策略。沈观澜将优先判断沈崇岳要拿修正能力做什么——这个判断的优先级被提到见沈清源之前。",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 34,
+        "expected_payoff": "沈崇岳对修正能力的利用方向预计在1-2章内（第35-36章）落实",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 34,
+      "evidence": [
+        "memory_facts:open_loop:34"
+      ],
+      "updated_at": "2026-05-03T03:52:55"
     }
   ],
   "reader_promises": [
@@ -5119,7 +5467,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T03:14:30",
-    "total_items": 287
+    "last_updated": "2026-05-03T03:52:55",
+    "total_items": 307
   }
 }

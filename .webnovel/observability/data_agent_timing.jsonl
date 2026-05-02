@@ -255,3 +255,11 @@
 {"timestamp": "2026-05-03T02:05:24.866979", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T02:07:38.676443", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 管事"}
 {"timestamp": "2026-05-03T02:07:39.163136", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T03:23:23.416932", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T03:23:45.375399", "tool_name": "state_manager:list-entities", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T03:27:35.731036", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T03:35:03.715764", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUAN_LAN"}
+{"timestamp": "2026-05-03T03:35:12.287937", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T03:40:33.031299", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T03:40:33.625307", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T03:40:56.760227", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
