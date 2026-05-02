@@ -1,65 +1,60 @@
 {
-  "chapter": 19,
-  "entities_mentioned": [
+  "chapter": 20,
+  "entities_identified": [
     {
-      "mention": "沈观澜",
-      "resolved_id": "shen_guanlan",
-      "confidence": 0.99,
-      "status": "auto_resolved",
-      "note": "主角。本章状态：右手发凉触觉钝化但震颤消失；视野暗斑仍在但比前天淡；第24日小幅调用照缺（刺痛指尖到手腕）确认缺债持续；察觉被跟踪但未声张"
+      "id": "shen_guanlan",
+      "type": "角色",
+      "canonical_name": "沈观澜",
+      "mentions": ["沈观澜", "他"],
+      "confidence": 0.98,
+      "status": "accepted",
+      "is_protagonist": true
     },
     {
-      "mention": "沈崇岳",
-      "resolved_id": "shen_chongyue",
-      "confidence": 0.99,
-      "status": "auto_resolved",
-      "note": "三房长老。本章从暗中派人监视推进到确认沈观澜有秘密并决定亲自调查。分析能力极强——从恢复速度、攻击精准度、观察模式、夜间活动四条线索交叉验证"
+      "id": "chenyuan_jue_canjuan",
+      "type": "物品",
+      "canonical_name": "《沉渊诀》抄本（残缺版）",
+      "mentions": ["《沉渊诀》抄本", "抄本", "残卷", "三片纸页"],
+      "confidence": 0.97,
+      "status": "accepted"
     },
     {
-      "mention": "沈安",
-      "resolved_id": null,
+      "id": "shen_chongyue",
+      "type": "角色",
+      "canonical_name": "沈崇岳",
+      "mentions": ["沈崇岳"],
       "confidence": 0.95,
-      "status": "new_entity",
-      "suggested_id": "shen_an",
-      "reason": "首次出场。沈崇岳的心腹手下，负责暗中监视沈观澜。汇报精确细致（精确到半柱香/一炷香/两炷香/半个时辰的时间区分），沉默寡言（不说话的时候像一根柱子）"
+      "status": "accepted"
     },
     {
-      "mention": "沈峰",
-      "resolved_id": "shen_feng",
+      "id": "shen_an",
+      "type": "角色",
+      "canonical_name": "沈安",
+      "mentions": ["沈安"],
       "confidence": 0.95,
-      "status": "auto_resolved",
-      "note": "仅在回忆中出现。沈安记录：沈观澜在演武场看沈峰半柱香；擂台上一拳打在右肘内侧第三转气路拐弯处"
+      "status": "accepted"
     },
     {
-      "mention": "沈逸",
-      "resolved_id": "shen_yi",
+      "id": "shen_yunting",
+      "type": "角色",
+      "canonical_name": "沈云霆",
+      "mentions": ["沈云霆"],
       "confidence": 0.95,
-      "status": "auto_resolved",
-      "note": "仅在回忆中出现。沈安记录：沈观澜看沈逸一炷香；擂台上打右腰侧旧伤"
-    },
-    {
-      "mention": "沈凌川",
-      "resolved_id": "shen_lingchuan",
-      "confidence": 0.95,
-      "status": "auto_resolved",
-      "note": "仅在回忆中出现。沈安记录：沈观澜看沈凌川两炷香；擂台上打后腰功法极限缝隙"
-    },
-    {
-      "mention": "沈远",
-      "resolved_id": null,
-      "confidence": 0.92,
-      "status": "new_entity",
-      "suggested_id": "shen_yuan",
-      "reason": "首次提及。旁支弟子，启息境三层，修炼平平。沈观澜在演武场观察时间最长的对象（近半个时辰），比看正式弟子前十的沈峰还长。暗示其功法可能存在沈观澜感兴趣的特殊缺陷"
-    },
-    {
-      "mention": "沈云霆",
-      "resolved_id": "shen_yunting",
-      "confidence": 0.95,
-      "status": "auto_resolved",
-      "note": "仅在沈安回忆中作为擂台对手出现。沈安记录：决赛对手为启息境巅峰"
+      "status": "accepted"
     }
   ],
-  "warnings": [],
-  "pending_manual_review": []
+  "new_entity_candidates": [
+    {
+      "suggested_id": "wuming_shenqiao",
+      "name": "无名深窍",
+      "type": "地点",
+      "tier": "核心",
+      "description": "丹田下方约两寸的无名窍穴，比丹田更深，为《沉渊诀》第五重行气路径的核心经过点，路径在此处'磨过'而非'绕过'",
+      "confidence": 0.85,
+      "status": "auto_accepted",
+      "reason": "第五重功法关键结构点，位于丹田下方约两寸，路径在此处'磨过'而非'绕过'"
+    }
+  ],
+  "pending_disambiguation": [],
+  "warnings": []
 }

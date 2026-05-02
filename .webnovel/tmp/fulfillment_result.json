@@ -1,39 +1,37 @@
 {
-  "chapter": 19,
-  "outline_coverage": {
-    "covered_nodes": [
-      {
-        "node_id": "CPN1",
-        "description": "沈崇岳派人调查沈观澜的一切细节",
-        "status": "covered",
-        "evidence": "沈安连续三日汇报沈观澜作息（辰时出门午时回来午后送水酉时回杂役房）、恢复速度（震伤一天即止抖）、演武场观察行为（看沈峰半柱香/看沈逸一炷香/看沈凌川两炷香/看沈远近半个时辰）、夜间活动（灭灯后窗纸影子反复闭目睁眼手指比划）"
-      },
-      {
-        "node_id": "CPN2",
-        "description": "监视者汇报沈观澜夜间有异常活动",
-        "status": "covered",
-        "evidence": "沈安报告：小比前两夜杂役房灭灯后约半个时辰铺位有响动，窗纸上有影子——反复闭目睁眼中间偶尔有手指比划动作。半决赛后也一样但持续时间更短。决赛后灭灯后安静到天亮什么都没有"
-      },
-      {
-        "node_id": "CPN3",
-        "description": "沈崇岳确认沈观澜有秘密，决定亲自试探",
-        "status": "covered",
-        "evidence": "沈崇岳分析：'他看的不是修为高低，他看的是别的东西'；'那不是修炼，修炼不会反复睁眼，那是某种练习或者某种使用'；'一个废脉连赢三场在族中第一人手下撑了十四招，手臂一天就恢复，他知道对手弱点在哪里，夜间有不明活动'——确认有秘密"
-      },
-      {
-        "node_id": "CEN",
-        "description": "沈崇岳命令'不要打草惊蛇，我亲自来'",
-        "status": "covered",
-        "evidence": "章末第153行：'不要打草惊蛇。'第157行：'我亲自来。'"
-      }
-    ],
-    "missed_nodes": [],
-    "coverage_score": 1.0
+  "chapter": 20,
+  "outline_file": "大纲/第1卷-详细大纲.md",
+  "required_nodes": ["CPN2", "CEN"],
+  "coverage": {
+    "CBN": {
+      "status": "covered",
+      "detail": "沈观澜在杂役房研究《沉渊诀》残卷第五重"
+    },
+    "CPN1": {
+      "status": "covered",
+      "detail": "沈观澜用照缺全力分析第五重功法路径——视野内看到虚线路径、三条支线、'磨过'结构"
+    },
+    "CPN2": {
+      "status": "covered",
+      "detail": "发现运转路径贴着窍穴内壁'磨过'而非'绕过'，一次运转四处凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空——缓慢损伤窍穴根基"
+    },
+    "CPN3": {
+      "status": "covered",
+      "detail": "沈观澜震惊：沈家三代以来无人突破立窍境，沈云霆在启息境巅峰待了三年纹丝不动——原因是功法本身在杀死修炼者的根基"
+    },
+    "CEN": {
+      "status": "covered",
+      "detail": "沈观澜手握残卷，确认'残缺不是自然损耗'——'这不是意外。这是被人动过手脚。'"
+    }
   },
-  "outline_violations": [],
-  "forbidden_zone_check": {
-    "rule": "不能让沈崇岳直接动手",
-    "status": "pass",
-    "evidence": "沈崇岳全程在偏厅分析情报，未直接接触沈观澜，仅决定亲自调查"
-  }
+  "uncovered_required": [],
+  "forbidden_check": {
+    "不能让沈崇岳直接动手": "PASS - 沈崇岳未直接出场，仅通过沈安撤走监视间接暗示其策略变化"
+  },
+  "time_anchor": {
+    "outline": "春初·第25日",
+    "text": "春初·第25日",
+    "match": true
+  },
+  "summary": "所有必须覆盖节点（CPN2+CEN）均已覆盖，无禁区违反。"
 }

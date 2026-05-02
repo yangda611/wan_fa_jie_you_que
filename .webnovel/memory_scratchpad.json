@@ -1116,12 +1116,12 @@
       "payload": {
         "old_value": "右手手指发凉，触觉比上擂台之前又钝了一分，攥拳速度慢得让人揪心"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 19,
       "evidence": [
         "state_change:shen_guanlan:right_hand:19"
       ],
-      "updated_at": "2026-05-02T09:00:11"
+      "updated_at": "2026-05-02T09:34:05"
     },
     {
       "id": "mem-character_state-b62bbcb889d1cfaa",
@@ -1167,12 +1167,12 @@
       "payload": {
         "old_value": null
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 19,
       "evidence": [
         "state_change:shen_guanlan:surveillance_status:19"
       ],
-      "updated_at": "2026-05-02T09:00:11"
+      "updated_at": "2026-05-02T09:34:05"
     },
     {
       "id": "mem-character_state-b1192a6eb726ac42",
@@ -1243,6 +1243,75 @@
         "entity_new:shen_yuan:19"
       ],
       "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-character_state-b1c5ad63fa53e8a8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand",
+      "value": "右手手指发凉，触觉比早上又钝了一分——持续恶化中",
+      "payload": {
+        "old_value": "右手发凉触觉持续钝化，攥拳速度慢"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand:20"
+      ],
+      "updated_at": "2026-05-02T09:35:41"
+    },
+    {
+      "id": "mem-character_state-8cbcc897fe353f41",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "照缺使用状态",
+      "value": "第25日调用照缺分析残卷——视野暗斑从眼角往中间扩了一圈，像泼了一层薄墨；右手手指发凉，触觉又钝了一分；代价持续累积",
+      "payload": {
+        "old_value": "第24日调用照缺时刺痛从指尖蔓延到手腕，暗斑晃了一下后安静下来"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "state_change:shen_guanlan:照缺使用状态:20"
+      ],
+      "updated_at": "2026-05-02T09:35:41"
+    },
+    {
+      "id": "mem-character_state-b5878cd094f570d7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "surveillance_status",
+      "value": "监视正式撤除（第25日确认），沈安眼睛撤走，沈崇岳决定亲自来——策略升级为亲自试探",
+      "payload": {
+        "old_value": "被沈崇岳通过沈安严密监视三日（第22-24日），第24日夜监视突然撤除"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "state_change:shen_guanlan:surveillance_status:20"
+      ],
+      "updated_at": "2026-05-02T09:35:41"
+    },
+    {
+      "id": "mem-character_state-14f073ed9731b899",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "wuming_shenqiao",
+      "field": "first_seen",
+      "value": "无名深窍",
+      "payload": {
+        "tier": "核心",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "entity_new:wuming_shenqiao:20"
+      ],
+      "updated_at": "2026-05-02T09:35:41"
     }
   ],
   "story_facts": [],
@@ -1516,6 +1585,42 @@
         "memory_facts:world_rule:19"
       ],
       "updated_at": "2026-05-02T09:00:11"
+    },
+    {
+      "id": "mem-world_rule-4a35ef9284e698e7",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "修炼体系",
+      "field": "world_rule_revealed",
+      "value": "《沉渊诀》第五重'沉渊归寂'的行气路径不是'绕过'窍穴，而是'磨过'——贴着窍穴内壁压过去，一次运转在四处窍穴内壁留下凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空。前三重路径往上走（丹田→手太阴经→肩井穴→拳面），第五重路径往下走（丹田→气海穴→关元穴→下焦→无名深窍），结构完全不同。",
+      "payload": {
+        "scope": "沈家核心功法",
+        "rule_text": "《沉渊诀》第五重'沉渊归寂'的行气路径不是'绕过'窍穴，而是'磨过'——贴着窍穴内壁压过去，一次运转在四处窍穴内壁留下凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空。前三重路径往上走（丹田→手太阴经→肩井穴→拳面），第五重路径往下走（丹田→气海穴→关元穴→下焦→无名深窍），结构完全不同。"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "memory_facts:world_rule:20"
+      ],
+      "updated_at": "2026-05-02T09:35:41"
+    },
+    {
+      "id": "mem-world_rule-f71d4ad2c4a0579a",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "阴谋/历史",
+      "field": "world_rule_revealed",
+      "value": "《沉渊诀》残卷的残缺不是自然损耗——前三重纸页完好，第四重被撕大半，第五重被撕最狠但极其精准：只撕掉了几处关键转折点（行气路径从'磨过'变为'绕过'的方向转变点），没有碰前三重和第五重总纲。有人知道功法完整结构、知道哪些转折是关键、知道撕掉它们的后果。",
+      "payload": {
+        "scope": "沈家核心功法",
+        "rule_text": "《沉渊诀》残卷的残缺不是自然损耗——前三重纸页完好，第四重被撕大半，第五重被撕最狠但极其精准：只撕掉了几处关键转折点（行气路径从'磨过'变为'绕过'的方向转变点），没有碰前三重和第五重总纲。有人知道功法完整结构、知道哪些转折是关键、知道撕掉它们的后果。"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "memory_facts:world_rule:20"
+      ],
+      "updated_at": "2026-05-02T09:35:41"
     }
   ],
   "timeline": [
@@ -1898,6 +2003,26 @@
         "memory_facts:open_loop:19"
       ],
       "updated_at": "2026-05-02T09:00:12"
+    },
+    {
+      "id": "mem-open_loop-1fc5002edf0194b5",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈家三代以来无人突破立窍境的真正原因——不是机缘不够、不是底蕴不够，是功法本身在杀死修炼者的根基。是谁篡改了《沉渊诀》残卷？为什么？此人知道功法完整结构、知道哪些转折关键、知道撕掉的后果——极可能是沈家内部高层。",
+      "field": "status",
+      "value": "沈家三代以来无人突破立窍境的真正原因——不是机缘不够、不是底蕴不够，是功法本身在杀死修炼者的根基。是谁篡改了《沉渊诀》残卷？为什么？此人知道功法完整结构、知道哪些转折关键、知道撕掉的后果——极可能是沈家内部高层。",
+      "payload": {
+        "urgency": "medium",
+        "planted_chapter": 20,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 20,
+      "evidence": [
+        "memory_facts:open_loop:20"
+      ],
+      "updated_at": "2026-05-02T09:35:41"
     }
   ],
   "reader_promises": [
@@ -1960,7 +2085,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T09:00:12",
-    "total_items": 109
+    "last_updated": "2026-05-02T09:35:41",
+    "total_items": 116
   }
 }

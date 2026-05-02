@@ -1,0 +1,72 @@
+[
+  {
+    "event_id": "ch0020_e001",
+    "chapter": 20,
+    "event_type": "world_rule_revealed",
+    "subject": "chenyuan_jue_canjuan",
+    "payload": {
+      "rule_content": "《沉渊诀》第五重'沉渊归寂'的行气路径不是'绕过'窍穴，而是'磨过'——贴着窍穴内壁压过去，一次运转在四处窍穴内壁留下凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空。前三重路径往上走（丹田→手太阴经→肩井穴→拳面），第五重路径往下走（丹田→气海穴→关元穴→下焦→无名深窍），结构完全不同。",
+      "rule_category": "功法缺陷",
+      "domain": "修炼体系",
+      "scope": "沈家核心功法"
+    }
+  },
+  {
+    "event_id": "ch0020_e002",
+    "chapter": 20,
+    "event_type": "world_rule_revealed",
+    "subject": "chenyuan_jue_canjuan",
+    "payload": {
+      "rule_content": "《沉渊诀》残卷的残缺不是自然损耗——前三重纸页完好，第四重被撕大半，第五重被撕最狠但极其精准：只撕掉了几处关键转折点（行气路径从'磨过'变为'绕过'的方向转变点），没有碰前三重和第五重总纲。有人知道功法完整结构、知道哪些转折是关键、知道撕掉它们的后果。",
+      "rule_category": "人为篡改",
+      "domain": "阴谋/历史",
+      "scope": "沈家核心功法"
+    }
+  },
+  {
+    "event_id": "ch0020_e003",
+    "chapter": 20,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈家三代以来无人突破立窍境的真正原因——不是机缘不够、不是底蕴不够，是功法本身在杀死修炼者的根基。是谁篡改了《沉渊诀》残卷？为什么？此人知道功法完整结构、知道哪些转折关键、知道撕掉的后果——极可能是沈家内部高层。",
+      "loop_type": "核心悬念",
+      "unanswered_question": "篡改《沉渊诀》残卷的人是谁？动机是什么？",
+      "urgency": "medium",
+      "planted_chapter": 20
+    }
+  },
+  {
+    "event_id": "ch0020_e004",
+    "chapter": 20,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "照缺使用代价",
+      "old": "视野暗斑稳定、右手发凉触觉钝化",
+      "new": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分——持续恶化中"
+    }
+  },
+  {
+    "event_id": "ch0020_e005",
+    "chapter": 20,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "surveillance_status",
+      "old": "被沈安严密监视三日（巷子脚印/井台管事打量）",
+      "new": "监视撤除——沈安的眼睛撤走了，但沈崇岳决定'亲自来'，刀还在鞘里"
+    }
+  },
+  {
+    "event_id": "ch0020_e006",
+    "chapter": 20,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "沉渊诀认知",
+      "old": "已分析前三重结构、第四重残缺未深究",
+      "new": "已掌握第五重'沉渊归寂'的完整行气路径结构（三条支线、'磨过'机制、四处磨损点），确认功法缺陷为人为篡改所致"
+    }
+  }
+]

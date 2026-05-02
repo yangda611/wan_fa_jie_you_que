@@ -101,3 +101,17 @@
 {"timestamp": "2026-05-02T08:56:47.794087", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈远"}
 {"timestamp": "2026-05-02T08:56:57.170434", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-02T08:56:57.742360", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T09:14:12.276549", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T09:14:20.700802", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T09:14:21.195006", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到实体: 照缺"}
+{"timestamp": "2026-05-02T09:14:21.689066", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到章节: 19"}
+{"timestamp": "2026-05-02T09:14:22.180870", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到章节: 20"}
+{"timestamp": "2026-05-02T09:18:15.427937", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到章节: 18"}
+{"timestamp": "2026-05-02T09:30:50.167147", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-02T09:30:50.867043", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-02T09:31:03.195413", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T09:31:03.799308", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T09:31:04.423781", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T09:31:05.009367", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T09:31:16.021862", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T09:31:16.637663", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 10}

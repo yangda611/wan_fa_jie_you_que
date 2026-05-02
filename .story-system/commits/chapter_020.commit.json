@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 20,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_020.json",
+    "review": "chapter_020.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "issues": [
+      {
+        "severity": "high",
+        "category": "ai_flavor",
+        "location": "第27行",
+        "description": "叙述正文中嵌入了章节编号元引用。「第3章万卷坑里捡到的残卷」中的「第3章」是对小说自身第3章的跨元引用，打破了叙事的第四面墙。",
+        "evidence": "原文：「第3章万卷坑里捡到的残卷」。",
+        "fix_hint": "将「第3章万卷坑里捡到的残卷」改为「万卷坑里翻出来的残卷」。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "setting",
+        "location": "第145-148行",
+        "description": "沈云霆的境界描述与第18章存在歧义。第18章描写沈云霆的玄息为「远在启息境之上」，暗示已超越启息境；但本章写「在启息境巅峰待了三年」，即仍在启息境内。",
+        "evidence": "第18章：「远在启息境之上的玄息浓得像水」vs 本章：「在启息境巅峰待了三年，纹丝不动」。",
+        "fix_hint": "将第18章的「远在启息境之上」改为「启息境巅峰的玄息」或「远超同境的玄息」。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第91-115行",
+        "description": "比喻密度过高。在约500字的区间内出现4个明喻，超过「500字内3次以上」的AI味警戒线。",
+        "evidence": "「像水顺着河岸流」「像一根手指用力按在皮肤上」「像白蚁蛀木头」「像有人在他的眼眶里泼了一层薄墨」集中在约25行内。",
+        "fix_hint": "保留最核心的比喻（白蚁蛀木头、手指按皮肤），将其余改为直接描写。",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "ai_flavor",
+        "location": "全章结构",
+        "description": "全章遵循高度统一的「观察→分析→结论」三段式分析节奏，每个段落节均以一句简短的判断句收束，分析节拍过于匀速。",
+        "evidence": "段落收束模式：「不是放松。是另一种紧。」→「路径残缺不全。」→「残缺不是自然损耗。」→「这不是意外。这是被人动过手脚。」",
+        "fix_hint": "可在分析过程中插入外部干扰打破匀速节奏，如咳嗽声后的短暂中断。",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "ai_flavor",
+        "location": "第109-119行",
+        "description": "展示后紧跟解释的模式。第109行展示角色反应后，第117-119行以叙述者视角总结了前面已详细展示过的内容。",
+        "evidence": "第83-107行已通过照缺视野详细展示了「磨过」机制。第117-119行又用叙述语言总结。",
+        "fix_hint": "删除总结复述，让读者自行回忆前面的展示内容。",
+        "blocking": false
+      }
+    ],
+    "summary": "5个问题：0个阻断，1个高优，2个中优，2个低优。"
+  },
+  "fulfillment_result": {
+    "chapter": 20,
+    "outline_file": "大纲/第1卷-详细大纲.md",
+    "required_nodes": [
+      "CPN2",
+      "CEN"
+    ],
+    "coverage": {
+      "CBN": {
+        "status": "covered",
+        "detail": "沈观澜在杂役房研究《沉渊诀》残卷第五重"
+      },
+      "CPN1": {
+        "status": "covered",
+        "detail": "沈观澜用照缺全力分析第五重功法路径——视野内看到虚线路径、三条支线、'磨过'结构"
+      },
+      "CPN2": {
+        "status": "covered",
+        "detail": "发现运转路径贴着窍穴内壁'磨过'而非'绕过'，一次运转四处凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空——缓慢损伤窍穴根基"
+      },
+      "CPN3": {
+        "status": "covered",
+        "detail": "沈观澜震惊：沈家三代以来无人突破立窍境，沈云霆在启息境巅峰待了三年纹丝不动——原因是功法本身在杀死修炼者的根基"
+      },
+      "CEN": {
+        "status": "covered",
+        "detail": "沈观澜手握残卷，确认'残缺不是自然损耗'——'这不是意外。这是被人动过手脚。'"
+      }
+    },
+    "uncovered_required": [],
+    "forbidden_check": {
+      "不能让沈崇岳直接动手": "PASS - 沈崇岳未直接出场，仅通过沈安撤走监视间接暗示其策略变化"
+    },
+    "time_anchor": {
+      "outline": "春初·第25日",
+      "text": "春初·第25日",
+      "match": true
+    },
+    "summary": "所有必须覆盖节点（CPN2+CEN）均已覆盖，无禁区违反。"
+  },
+  "disambiguation_result": {
+    "chapter": 20,
+    "entities_identified": [
+      {
+        "id": "shen_guanlan",
+        "type": "角色",
+        "canonical_name": "沈观澜",
+        "mentions": [
+          "沈观澜",
+          "他"
+        ],
+        "confidence": 0.98,
+        "status": "accepted",
+        "is_protagonist": true
+      },
+      {
+        "id": "chenyuan_jue_canjuan",
+        "type": "物品",
+        "canonical_name": "《沉渊诀》抄本（残缺版）",
+        "mentions": [
+          "《沉渊诀》抄本",
+          "抄本",
+          "残卷",
+          "三片纸页"
+        ],
+        "confidence": 0.97,
+        "status": "accepted"
+      },
+      {
+        "id": "shen_chongyue",
+        "type": "角色",
+        "canonical_name": "沈崇岳",
+        "mentions": [
+          "沈崇岳"
+        ],
+        "confidence": 0.95,
+        "status": "accepted"
+      },
+      {
+        "id": "shen_an",
+        "type": "角色",
+        "canonical_name": "沈安",
+        "mentions": [
+          "沈安"
+        ],
+        "confidence": 0.95,
+        "status": "accepted"
+      },
+      {
+        "id": "shen_yunting",
+        "type": "角色",
+        "canonical_name": "沈云霆",
+        "mentions": [
+          "沈云霆"
+        ],
+        "confidence": 0.95,
+        "status": "accepted"
+      }
+    ],
+    "new_entity_candidates": [
+      {
+        "suggested_id": "wuming_shenqiao",
+        "name": "无名深窍",
+        "type": "地点",
+        "tier": "核心",
+        "description": "丹田下方约两寸的无名窍穴，比丹田更深，为《沉渊诀》第五重行气路径的核心经过点，路径在此处'磨过'而非'绕过'",
+        "confidence": 0.85,
+        "status": "auto_accepted",
+        "reason": "第五重功法关键结构点，位于丹田下方约两寸，路径在此处'磨过'而非'绕过'"
+      }
+    ],
+    "pending_disambiguation": [],
+    "warnings": []
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0020_e001",
+      "event_type": "world_rule_revealed",
+      "subject": "chenyuan_jue_canjuan",
+      "confidence": 0.97,
+      "payload": {
+        "rule_content": "《沉渊诀》第五重'沉渊归寂'的行气路径不是'绕过'窍穴，而是'磨过'——贴着窍穴内壁压过去，一次运转在四处窍穴内壁留下凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空。前三重路径往上走（丹田→手太阴经→肩井穴→拳面），第五重路径往下走（丹田→气海穴→关元穴→下焦→无名深窍），结构完全不同。",
+        "rule_category": "功法缺陷",
+        "domain": "修炼体系",
+        "scope": "沈家核心功法"
+      }
+    },
+    {
+      "event_id": "ch0020_e002",
+      "event_type": "world_rule_revealed",
+      "subject": "chenyuan_jue_canjuan",
+      "confidence": 0.96,
+      "payload": {
+        "rule_content": "《沉渊诀》残卷的残缺不是自然损耗——前三重纸页完好，第四重被撕大半，第五重被撕最狠但极其精准：只撕掉了几处关键转折点（行气路径从'磨过'变为'绕过'的方向转变点），没有碰前三重和第五重总纲。有人知道功法完整结构、知道哪些转折是关键、知道撕掉它们的后果。",
+        "rule_category": "人为篡改",
+        "domain": "阴谋/历史",
+        "scope": "沈家核心功法"
+      }
+    },
+    {
+      "event_id": "ch0020_e003",
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "confidence": 0.95,
+      "payload": {
+        "content": "沈家三代以来无人突破立窍境的真正原因——不是机缘不够、不是底蕴不够，是功法本身在杀死修炼者的根基。是谁篡改了《沉渊诀》残卷？为什么？此人知道功法完整结构、知道哪些转折关键、知道撕掉的后果——极可能是沈家内部高层。",
+        "loop_type": "核心悬念",
+        "unanswered_question": "篡改《沉渊诀》残卷的人是谁？动机是什么？",
+        "urgency": "medium",
+        "planted_chapter": 20
+      }
+    },
+    {
+      "event_id": "ch0020_e004",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.95,
+      "payload": {
+        "field": "照缺使用代价",
+        "old": "视野暗斑稳定、右手发凉触觉钝化",
+        "new": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分——持续恶化中"
+      }
+    },
+    {
+      "event_id": "ch0020_e005",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.94,
+      "payload": {
+        "field": "surveillance_status",
+        "old": "被沈安严密监视三日（巷子脚印/井台管事打量）",
+        "new": "监视撤除——沈安的眼睛撤走了，但沈崇岳决定'亲自来'，刀还在鞘里"
+      }
+    },
+    {
+      "event_id": "ch0020_e006",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.93,
+      "payload": {
+        "field": "沉渊诀认知",
+        "old": "已分析前三重结构、第四重残缺未深究",
+        "new": "已掌握第五重'沉渊归寂'的完整行气路径结构（三条支线、'磨过'机制、四处磨损点），确认功法缺陷为人为篡改所致"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "right_hand",
+      "old": "右手发凉触觉持续钝化，攥拳速度慢",
+      "new": "右手手指发凉，触觉比早上又钝了一分——持续恶化中"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "照缺使用状态",
+      "old": "第24日调用照缺时刺痛从指尖蔓延到手腕，暗斑晃了一下后安静下来",
+      "new": "第25日调用照缺分析残卷——视野暗斑从眼角往中间扩了一圈，像泼了一层薄墨；右手手指发凉，触觉又钝了一分；代价持续累积"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "surveillance_status",
+      "old": "被沈崇岳通过沈安严密监视三日（第22-24日），第24日夜监视突然撤除",
+      "new": "监视正式撤除（第25日确认），沈安眼睛撤走，沈崇岳决定亲自来——策略升级为亲自试探"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "wuming_shenqiao",
+      "action": "upsert",
+      "entity_type": "地点",
+      "tier": "核心",
+      "is_protagonist": false,
+      "payload": {
+        "name": "无名深窍",
+        "description": "丹田下方约两寸的无名窍穴，比丹田更深，为《沉渊诀》第五重行气路径'磨过'的核心经过点"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0020\ntime: \"春初·第25日\"\nlocation: \"沈家·东院杂役房\"\ncharacters: [\"沈观澜\"]\nstate_changes: [\"沈观澜: 发现沉渊诀第五重'磨过'机制——功法缓慢损耗修炼者根基\", \"沈观澜: 确认残卷被人为篡改——撕掉关键转折点\", \"照缺代价: 视野暗斑扩大+触觉持续钝化\"]\nhook_type: \"真相钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n春初第25日，沈观澜确认监视撤除后在杂役房用照缺分析《沉渊诀》第五重残卷。他发现第五重'沉渊归寂'的行气路径往下走，经气海、关元入下焦，经过一处无名深窍时不是'绕过'而是'磨过'——贴着窍穴内壁压过去，一次运转四处凹痕，百次千次运转后根基被掏空。更关键的是，残卷被撕掉的部分恰好是让路径安全转折的关键节点，撕痕精准，前三重完好无损——这不是自然损耗，是有人故意篡改。沈家三代无人突破立窍境的真正原因找到了。\n## 伏笔\n- [埋设] 篡改《沉渊诀》残卷的人是谁？动机是什么？此人知道功法完整结构、知道哪些转折关键、知道撕掉的后果——极可能是沈家内部高层\n## 承接点\n沈观澜手握残卷确认功法被人动过手脚，下章将尝试修正第五重缺陷。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}
