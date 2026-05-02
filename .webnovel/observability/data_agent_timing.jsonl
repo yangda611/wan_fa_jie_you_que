@@ -186,3 +186,17 @@
 {"timestamp": "2026-05-02T23:27:58.686313", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-02T23:27:59.238267", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-02T23:28:35.065208", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T23:48:22.996841", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "未找到实体: shen_guanyuan"}
+{"timestamp": "2026-05-02T23:48:49.897851", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-02T23:48:59.548538", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T23:49:00.154038", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T23:49:14.372435", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-02T23:59:05.671067", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T23:59:06.175068", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T23:59:45.376460", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T23:59:45.886311", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-02T23:59:46.384370", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T00:00:06.896839", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T00:00:07.394983", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T00:00:07.910476", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T00:00:22.323597", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 管事"}

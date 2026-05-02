@@ -1684,12 +1684,12 @@
       "payload": {
         "old_value": "视野右下暗斑存在"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 25,
       "evidence": [
         "state_change:shen_guanlan:zhaoque.dark_spot:25"
       ],
-      "updated_at": "2026-05-02T23:33:15"
+      "updated_at": "2026-05-03T00:06:02"
     },
     {
       "id": "mem-character_state-325b5828a3f62775",
@@ -1718,12 +1718,12 @@
       "payload": {
         "old_value": "中高-被沈崇岳公开质疑修炼速度"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 25,
       "evidence": [
         "state_change:shen_guanlan:suspicion_level:25"
       ],
-      "updated_at": "2026-05-02T23:33:15"
+      "updated_at": "2026-05-03T00:06:02"
     },
     {
       "id": "mem-character_state-7883b5ac090532dd",
@@ -1769,12 +1769,12 @@
       "payload": {
         "old_value": "公开质疑修炼速度"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 25,
       "evidence": [
         "state_change:shen_chongyue:intent_toward_guanlan:25"
       ],
-      "updated_at": "2026-05-02T23:33:15"
+      "updated_at": "2026-05-03T00:06:02"
     },
     {
       "id": "mem-character_state-1f2d56516d99ad15",
@@ -1823,12 +1823,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 25,
       "evidence": [
         "entity_new:shen_guanlan:25"
       ],
-      "updated_at": "2026-05-02T23:33:15"
+      "updated_at": "2026-05-03T00:06:02"
     },
     {
       "id": "mem-character_state-d2798faf0774908d",
@@ -1841,12 +1841,12 @@
         "tier": "配角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 25,
       "evidence": [
         "entity_new:shen_chongyue:25"
       ],
-      "updated_at": "2026-05-02T23:33:15"
+      "updated_at": "2026-05-03T00:06:02"
     },
     {
       "id": "mem-character_state-68f9bb34f8eac4dd",
@@ -1859,12 +1859,221 @@
         "tier": "装饰",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 25,
       "evidence": [
         "entity_new:shen_an:25"
       ],
-      "updated_at": "2026-05-02T23:33:15"
+      "updated_at": "2026-05-03T00:06:02"
+    },
+    {
+      "id": "mem-character_state-56c71156ca89f57f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand_status",
+      "value": "右手三指血管收缩后触觉钝得更厉害——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手触觉正常。",
+      "payload": {
+        "old_value": "右手三指触觉钝化，指尖发白血管收缩"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand_status:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-7d7823698bd4c191",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.dark_spot",
+      "value": "本章仅开启照缺两瞬（每瞬覆盖一页），暗斑未扩大。可控型使用。",
+      "payload": {
+        "old_value": "视野右下暗斑-观察沈峻全程后扩大"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.dark_spot:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-053e863783ddf60b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "theory_assessment",
+      "value": "通过沈崇岳单独补考——以信息管理策略（选一遮一藏一）通过。",
+      "payload": {
+        "old_value": "功法理论考核为空（杂役弟子不考）"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "state_change:shen_guanlan:theory_assessment:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-3a75556033cd0102",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "suspicion_level",
+      "value": "极高危-沈崇岳确信藏拙+看穿信息策略，下令调查入杂役房前全部过往，定性为'这不是眼力是判断力'",
+      "payload": {
+        "old_value": "高危-沈崇岳下令必除"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "state_change:shen_guanlan:suspicion_level:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-bc86009f01e1077e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "assessment_of_guanlan",
+      "value": "策略性藏拙者-知道比说出来的多-在即时评估对手意图后量刑输出信息。定性升级：'这不是眼力是判断力'。",
+      "payload": {
+        "old_value": "异类杂役弟子-修炼速度异常需尽快处理"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "state_change:shen_chongyue:assessment_of_guanlan:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-5862cfb4bdd66357",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "intent_toward_guanlan",
+      "value": "先查后定-下令调查背景。从'消除威胁'转为'理解威胁来源'，敌意未减但审慎度升高。",
+      "payload": {
+        "old_value": "必欲除之-拍案下令处理"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "state_change:shen_chongyue:intent_toward_guanlan:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-03973e35fbe5de63",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "current_task",
+      "value": "奉命调查沈观澜入杂役房前全部过往——每一天每件事每个见过他的人。同时排查门外方向能听到书房动静的人。",
+      "payload": {
+        "old_value": "修炼场监视+向沈崇岳报告"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "state_change:shen_an:current_task:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-ce8a5462e997a262",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "entity_new:shen_guanlan:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-cf2cc0ecc1b78b23",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "entity_new:shen_chongyue:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-db91e479ec16693b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "first_seen",
+      "value": "沈安",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "entity_new:shen_an:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-88033fba2558b862",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zayifang_guanshi",
+      "field": "first_seen",
+      "value": "杂役房管事",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "entity_new:zayifang_guanshi:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-character_state-fa32682b85a0845d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "unknown_eavesdropper",
+      "field": "first_seen",
+      "value": "门外偷听者（身份未明）",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "entity_new:unknown_eavesdropper:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
     }
   ],
   "story_facts": [],
@@ -2282,6 +2491,24 @@
         "memory_facts:world_rule:25"
       ],
       "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-world_rule-403956d88c8976f6",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "功法篡改与经脉损害",
+      "field": "world_rule_revealed",
+      "value": "沉渊诀基础行气原理为'引而不发、敛而不急'——所有从沉渊诀分化出来的沈家功法收势都应该是缓的。故意篡改功法可通过三类手法实现隐蔽破坏：1)行气路线微偏移（如尺泽导曲池绕手三里，累积逆行节点）；2)收势原则反转（如'敛而不急'改为'去而不留'，三月后窍穴漏气）；3)关键窍穴处理反向（如肩髎多加'宜放不宜收'，短期气感反馈增强但三月后肩前窍穴漏气蔓延整条经脉）。三处改动叠加可在三个月内废掉修炼者整条手三阴经。改动者需具备远高于立窍境的功法造诣。",
+      "payload": {
+        "scope": "沈家功法通用原理",
+        "rule_text": "沉渊诀基础行气原理为'引而不发、敛而不急'——所有从沉渊诀分化出来的沈家功法收势都应该是缓的。故意篡改功法可通过三类手法实现隐蔽破坏：1)行气路线微偏移（如尺泽导曲池绕手三里，累积逆行节点）；2)收势原则反转（如'敛而不急'改为'去而不留'，三月后窍穴漏气）；3)关键窍穴处理反向（如肩髎多加'宜放不宜收'，短期气感反馈增强但三月后肩前窍穴漏气蔓延整条经脉）。三处改动叠加可在三个月内废掉修炼者整条手三阴经。改动者需具备远高于立窍境的功法造诣。"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "memory_facts:world_rule:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
     }
   ],
   "timeline": [
@@ -2784,6 +3011,46 @@
         "memory_facts:open_loop:25"
       ],
       "updated_at": "2026-05-02T23:33:15"
+    },
+    {
+      "id": "mem-open_loop-e964a5e8e0a599a6",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳下令沈安调查沈观澜入杂役房前的全部过往——每一天、每一件事、每一个见过他的人。他那个眼力不是启息境能有的——要么他藏着什么，要么他这辈子都在藏。",
+      "field": "status",
+      "value": "沈崇岳下令沈安调查沈观澜入杂役房前的全部过往——每一天、每一件事、每一个见过他的人。他那个眼力不是启息境能有的——要么他藏着什么，要么他这辈子都在藏。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 26,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "memory_facts:open_loop:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
+    },
+    {
+      "id": "mem-open_loop-b82e7bf293a41f34",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳命沈安排查门外方向能听到书房动静的人，逐个找。同时沈观澜离场走到回廊尽头时有人影一晃——不深，像风吹动树枝投在墙上的影——沈观澜没有停步。门外偷听者/跟踪者的身份成谜。",
+      "field": "status",
+      "value": "沈崇岳命沈安排查门外方向能听到书房动静的人，逐个找。同时沈观澜离场走到回廊尽头时有人影一晃——不深，像风吹动树枝投在墙上的影——沈观澜没有停步。门外偷听者/跟踪者的身份成谜。",
+      "payload": {
+        "urgency": "中高",
+        "planted_chapter": 25,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 26,
+      "evidence": [
+        "memory_facts:open_loop:26"
+      ],
+      "updated_at": "2026-05-03T00:06:54"
     }
   ],
   "reader_promises": [
@@ -2846,7 +3113,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T23:33:15",
-    "total_items": 159
+    "last_updated": "2026-05-03T00:06:54",
+    "total_items": 174
   }
 }

@@ -32,9 +32,9 @@
     "cultivation_subtiers": "前五境修自身后五境触天地"
   },
   "progress": {
-    "current_chapter": 25,
-    "total_words": 58821,
-    "last_updated": "2026-05-02 23:33:15",
+    "current_chapter": 26,
+    "total_words": 62353,
+    "last_updated": "2026-05-03 00:06:02",
     "volumes_completed": [],
     "current_volume": 1,
     "volumes_planned": [
@@ -97,7 +97,8 @@
       "22": "chapter_committed",
       "23": "chapter_committed",
       "24": "chapter_committed",
-      "25": "chapter_committed"
+      "25": "chapter_committed",
+      "26": "chapter_committed"
     }
   },
   "protagonist_state": {
@@ -123,19 +124,23 @@
     "talent": "万法皆有缺（感知缺陷）",
     "monthly_exam": "通过",
     "combat_ability": "小比连赢三场+月度考核击败立窍境初期对手",
-    "suspicion_level": "高危-沈崇岳拍案下令'必须尽快处理这个废物'",
+    "suspicion_level": "极高危-沈崇岳确信藏拙+看穿信息策略，下令调查入杂役房前全部过往，定性为'这不是眼力是判断力'",
     "right_hand_finger_numbness": "触觉钝化持续-右手三根手指攥拳弯曲速度慢半拍",
     "monthly_exam_result": "通过",
     "combat_level": "可击败立窍境初期对手",
     "vision_dark_spot": "暗斑存在-视野右下方影响观察沈崇岳表情",
     "zhaoque": {
-      "dark_spot": "暗斑扩大-观察沈峻全程后扩张，但室外光线充足处不明显",
+      "dark_spot": "本章仅开启照缺两瞬（每瞬覆盖一页），暗斑未扩大。可控型使用。",
       "finger_numbness": "指尖发白血管收缩，攥拳张开动作慢半拍",
       "capability_confirmed": "可精确诊断行气路线三处微观缺陷并给出可行修正方案"
     },
     "reputation": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族",
     "zhaoque_consumption": "暗斑扩大-手指指尖发白血管收缩-照缺消耗累积加速",
-    "threat_and_reputation": "被沈崇岳下令必除+全族震动级声誉"
+    "threat_and_reputation": "被沈崇岳下令必除+全族震动级声誉",
+    "right_hand_status": "右手三指血管收缩后触觉钝得更厉害——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手触觉正常。",
+    "theory_assessment": "通过沈崇岳单独补考——以信息管理策略（选一遮一藏一）通过。",
+    "right_hand_deterioration": "触觉钝化加剧——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手完全正常。",
+    "assessment_status": "通过沈崇岳单独补考——以信息管理策略应对：从三处故意缺陷中全说一处（肩髎改向）、半遮一处（路线偏移说成笔误）、全藏一处（收势反转）。"
   },
   "relationships": {},
   "disambiguation_warnings": [],
@@ -226,19 +231,23 @@
       },
       "monthly_exam": "通过",
       "combat_ability": "小比连赢三场+月度考核击败立窍境初期对手",
-      "suspicion_level": "高危-沈崇岳拍案下令'必须尽快处理这个废物'",
+      "suspicion_level": "极高危-沈崇岳确信藏拙+看穿信息策略，下令调查入杂役房前全部过往，定性为'这不是眼力是判断力'",
       "right_hand_finger_numbness": "触觉钝化持续-右手三根手指攥拳弯曲速度慢半拍",
       "monthly_exam_result": "通过",
       "combat_level": "可击败立窍境初期对手",
       "vision_dark_spot": "暗斑存在-视野右下方影响观察沈崇岳表情",
       "zhaoque": {
-        "dark_spot": "暗斑扩大-观察沈峻全程后扩张，但室外光线充足处不明显",
+        "dark_spot": "本章仅开启照缺两瞬（每瞬覆盖一页），暗斑未扩大。可控型使用。",
         "finger_numbness": "指尖发白血管收缩，攥拳张开动作慢半拍",
         "capability_confirmed": "可精确诊断行气路线三处微观缺陷并给出可行修正方案"
       },
       "reputation": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族",
       "zhaoque_consumption": "暗斑扩大-手指指尖发白血管收缩-照缺消耗累积加速",
-      "threat_and_reputation": "被沈崇岳下令必除+全族震动级声誉"
+      "threat_and_reputation": "被沈崇岳下令必除+全族震动级声誉",
+      "right_hand_status": "右手三指血管收缩后触觉钝得更厉害——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手触觉正常。",
+      "theory_assessment": "通过沈崇岳单独补考——以信息管理策略（选一遮一藏一）通过。",
+      "right_hand_deterioration": "触觉钝化加剧——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手完全正常。",
+      "assessment_status": "通过沈崇岳单独补考——以信息管理策略应对：从三处故意缺陷中全说一处（肩髎改向）、半遮一处（路线偏移说成笔误）、全藏一处（收势反转）。"
     },
     "mystic_bell": {
       "status": "破碎"
@@ -259,7 +268,9 @@
     "shen_chongyue": {
       "attitude_toward_guanlan": "通过三日调查确认沈观澜有特殊能力（精准找弱点+异常恢复+非常规观察+夜间活动），决定亲自调查，命令'不要打草惊蛇，我亲自来'",
       "investigation_progress": "已通过沈安完成三日详细调查（作息规律、恢复速度异常、擂台攻击均为提前算好的精准打击、演武场观察模式不按修为排序、夜间有不明活动），掌握多项异常证据，进入亲自试探阶段",
-      "intent_toward_guanlan": "必欲除之-拍案下令处理"
+      "intent_toward_guanlan": "先查后定-下令调查背景。从'消除威胁'转为'理解威胁来源'，敌意未减但审慎度升高。",
+      "assessment_of_guanlan": "策略性藏拙者-知道比说出来的多-在即时评估对手意图后量刑输出信息。定性升级：'这不是眼力是判断力'。",
+      "assessment_and_intent": "认定沈观澜为策略性藏拙者——'知道的比说出来的多''他在计量''这不是眼力是判断力'。从'必欲除之'转为'先查后定'，下令深查其身世背景。"
     },
     "shen_yunting": {
       "ability": {
@@ -268,6 +279,9 @@
     },
     "shen_jun": {
       "realm": "突破瓶颈-丹田震颤灵光散开"
+    },
+    "shen_an": {
+      "current_task": "奉命调查沈观澜入杂役房前全部过往——每一天每件事每个见过他的人。同时排查门外方向能听到书房动静的人。"
     }
   },
   "_migrated_to_sqlite": true

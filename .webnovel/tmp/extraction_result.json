@@ -1,5 +1,5 @@
 {
-  "chapter": 25,
+  "chapter": 26,
   "entities_appeared": [
     {
       "id": "shen_guanlan",
@@ -8,21 +8,9 @@
       "confidence": 0.99
     },
     {
-      "id": "shen_jun",
-      "type": "角色",
-      "mentions": ["沈峻"],
-      "confidence": 0.95
-    },
-    {
-      "id": "shen_heng",
-      "type": "角色",
-      "mentions": ["沈衡"],
-      "confidence": 0.95
-    },
-    {
       "id": "shen_chongyue",
       "type": "角色",
-      "mentions": ["沈崇岳"],
+      "mentions": ["沈崇岳", "三房长老"],
       "confidence": 0.99
     },
     {
@@ -30,89 +18,75 @@
       "type": "角色",
       "mentions": ["沈安"],
       "confidence": 0.95
+    },
+    {
+      "id": "zayifang_guanshi",
+      "type": "角色",
+      "mentions": ["管事"],
+      "confidence": 0.70
     }
   ],
   "entities_new": [
     {
-      "suggested_id": "shen_jun",
-      "name": "沈峻",
+      "suggested_id": "zayifang_guanshi",
+      "name": "杂役房管事",
       "type": "角色",
       "tier": "装饰",
-      "desc": "三房弟子，二十出头，启息境巅峰卡两个月瓶颈。本章被沈观澜指出行气路线三处缺陷（肘弯走弧、肩髎过宽、回收过快）后当场突破。此前从未发现自己的行气路线偏离了功法原文。"
+      "desc": "杂役房管事，负责传话调度。本章通知沈观澜前往东院偏厅接受沈崇岳的单独考核。功能性角色，仅出场两句。"
     },
     {
-      "suggested_id": "shen_heng",
-      "name": "沈衡",
+      "suggested_id": "unknown_eavesdropper",
+      "name": "门外偷听者",
       "type": "角色",
       "tier": "装饰",
-      "desc": "沈家族中功法教授长老，负责在修炼场指导弟子集体修炼。教了沈峻半年，纠正过姿态但从未发现其行气路线偏离。本章被杂役弟子沈观澜在其专业领域内当众超越，脸色铁青沉默离场——未发一言，但权威已被事实架空。"
+      "desc": "身份不明者，首次出现在第25章沈崇岳书房外偷听'必须尽快处理这个废物'。本章沈崇岳下令排查门外方向能听到书房动静的人，沈观澜离场时回廊尽头有人影一晃。疑为第三方势力耳目或沈族其他长老眼线。"
     }
   ],
   "state_deltas": [
     {
       "entity_id": "shen_guanlan",
-      "field": "zhaoque.dark_spot",
-      "old": "视野右下暗斑存在",
-      "new": "暗斑扩大-观察沈峻全程后扩张，但室外光线充足处不明显"
+      "field": "right_hand_status",
+      "old": "右手三指触觉钝化，指尖发白血管收缩",
+      "new": "右手三指血管收缩后触觉钝得更厉害——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手触觉正常。"
     },
     {
       "entity_id": "shen_guanlan",
-      "field": "zhaoque.finger_numbness",
-      "old": "右手三指触觉钝化",
-      "new": "指尖发白血管收缩，攥拳张开动作慢半拍"
+      "field": "zhaoque.dark_spot",
+      "old": "视野右下暗斑-观察沈峻全程后扩大",
+      "new": "本章仅开启照缺两瞬（每瞬覆盖一页），暗斑未扩大。可控型使用。"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "theory_assessment",
+      "old": "功法理论考核为空（杂役弟子不考）",
+      "new": "通过沈崇岳单独补考——以信息管理策略（选一遮一藏一）通过。"
     },
     {
       "entity_id": "shen_guanlan",
       "field": "suspicion_level",
-      "old": "中高-被沈崇岳公开质疑修炼速度",
-      "new": "高危-沈崇岳拍案下令'必须尽快处理这个废物'"
+      "old": "高危-沈崇岳下令必除",
+      "new": "极高危-沈崇岳确信藏拙+看穿信息策略，下令调查入杂役房前全部过往，定性为'这不是眼力是判断力'"
     },
     {
-      "entity_id": "shen_guanlan",
-      "field": "reputation",
-      "old": "小比连胜+月度考核通过",
-      "new": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族"
-    },
-    {
-      "entity_id": "shen_guanlan",
-      "field": "zhaoque.capability_confirmed",
-      "old": "能观察玄息流动路线",
-      "new": "可精确诊断行气路线三处微观缺陷并给出可行修正方案"
+      "entity_id": "shen_chongyue",
+      "field": "assessment_of_guanlan",
+      "old": "异类杂役弟子-修炼速度异常需尽快处理",
+      "new": "策略性藏拙者-知道比说出来的多-在即时评估对手意图后量刑输出信息。定性升级：'这不是眼力是判断力'。"
     },
     {
       "entity_id": "shen_chongyue",
       "field": "intent_toward_guanlan",
-      "old": "公开质疑修炼速度",
-      "new": "必欲除之-拍案下令处理"
+      "old": "必欲除之-拍案下令处理",
+      "new": "先查后定-下令调查背景。从'消除威胁'转为'理解威胁来源'，敌意未减但审慎度升高。"
+    },
+    {
+      "entity_id": "shen_an",
+      "field": "current_task",
+      "old": "修炼场监视+向沈崇岳报告",
+      "new": "奉命调查沈观澜入杂役房前全部过往——每一天每件事每个见过他的人。同时排查门外方向能听到书房动静的人。"
     }
   ],
   "entity_deltas": [
-    {
-      "entity_id": "shen_jun",
-      "action": "upsert",
-      "entity_type": "角色",
-      "tier": "装饰",
-      "payload": {
-        "name": "沈峻",
-        "faction": "三房",
-        "realm": "启息境巅峰→刚突破",
-        "defect_history": "肘弯行气走弧线非直走尺泽到手三里、肩髎穴过宽致玄息发散、回收速度过快浪费积蓄玄息",
-        "first_appearance_chapter": 25
-      }
-    },
-    {
-      "entity_id": "shen_heng",
-      "action": "upsert",
-      "entity_type": "角色",
-      "tier": "装饰",
-      "payload": {
-        "name": "沈衡",
-        "role": "功法教授长老",
-        "responsibility": "修炼场集体修炼指导",
-        "first_appearance_chapter": 25,
-        "note": "教授沈峻半年未发现其三处行气缺陷，被杂役弟子沈观澜当众超越，权威受挫"
-      }
-    },
     {
       "entity_id": "shen_guanlan",
       "action": "upsert",
@@ -121,10 +95,11 @@
       "is_protagonist": true,
       "payload": {
         "name": "沈观澜",
-        "zhaoque_dark_spot": "暗斑扩大但室外可控",
-        "right_hand_status": "三指指尖发白血管收缩，动作慢半拍",
-        "reputation_update": "指点同辈突破-全族震动",
-        "threat_level": "沈崇岳已下令处理"
+        "right_hand_deterioration": "右手三指触觉持续钝化，血管收缩后指尖发白，动作慢半拍但尚能攥紧。左手完全正常。",
+        "zhaoque_status": "暗斑存在但本次使用仅开两瞬未扩大，证明可按需控制消耗。",
+        "assessment_record": "通过沈崇岳单独功法理论补考，以信息管理策略完成——从三处故意改动中选一处全说、一处淡化、一处全藏。",
+        "current_threat": "沈崇岳已从'必除'转为'深查'，下令调查其入杂役房前全部过往。",
+        "chapter_26_note": "首次展示信息管理策略面对权威试探，用'敢说多少'而非'能看多少'控制暴露面。"
       }
     },
     {
@@ -134,8 +109,11 @@
       "tier": "配角",
       "payload": {
         "name": "沈崇岳",
-        "current_intent": "必须尽快处理沈观澜",
-        "emotional_state": "震怒-拍案泄墨"
+        "role": "三房长老",
+        "current_assessment": "沈观澜知道比说出来的多——在计量——不是眼力是判断力——即时评估对手意图后量刑输出信息。",
+        "current_intent": "先查后定：命沈安调查沈观澜入杂役房前一切过往，同时排查门外方向能听到书房动静的人。",
+        "method": "以功法理论补考之名出示篡改功法——三处故意改动（路线偏移/收势反转/肩髎改向）——实则测试沈观澜的信息管理策略而非单纯眼力。",
+        "chapter_26_note": "从第25章的'拍案必除'转为'查明再决'，审慎度升高但敌意未减。看穿了沈观澜的'谈条件'姿态。"
       }
     },
     {
@@ -145,111 +123,151 @@
       "tier": "装饰",
       "payload": {
         "name": "沈安",
-        "role": "沈崇岳眼线/情报传递",
-        "note": "修炼场监视未直接现身，下午向沈崇岳报告沈峻突破事件"
+        "role": "沈崇岳助手/执行者",
+        "new_task": "调查沈观澜入杂役房前全部过往——每一天每件事每个见过他的人。同时排查门外能听到书房动静的人。",
+        "chapter_26_note": "从第25章的角落监视者升级为调查执行者，角色功能深化。"
+      }
+    },
+    {
+      "entity_id": "zayifang_guanshi",
+      "action": "create",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "杂役房管事",
+        "role": "杂役房事务管理/传话",
+        "first_appearance_chapter": 26,
+        "note": "功能性角色，出场仅两句传话。若后续无戏份可不维护。"
+      }
+    },
+    {
+      "entity_id": "unknown_eavesdropper",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "装饰",
+      "payload": {
+        "name": "门外偷听者（身份未明）",
+        "known_info": "第25章沈崇岳下令时门外停步偷听；第26章沈崇岳直言'门外面那个人也查'且沈观澜离场时回廊有人影一晃。已知能接近东院偏厅/书房方向听到谈话内容。",
+        "first_appearance_chapter": 25,
+        "note": "身份未明，疑为沈族其他长老眼线或第三方势力耳目。"
       }
     }
   ],
   "accepted_events": [
     {
-      "event_id": "evt_25_001",
+      "event_id": "evt_26_001",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "chapter": 26,
+      "confidence": 0.95,
+      "payload": {
+        "field": "right_hand_deterioration",
+        "old": "右手三指触觉钝化，指尖发白血管收缩",
+        "new": "触觉钝化加剧——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手完全正常。",
+        "description": "沈观澜在杂物房劈柴时斧刃偏了，右手三指指尖发白血管收缩后触觉钝得更厉害。走到回廊拐角时在袖子里试着攥手——比昨天慢了半息但还能攥紧。左手翻书时触觉正常。"
+      }
+    },
+    {
+      "event_id": "evt_26_002",
       "event_type": "world_rule_revealed",
       "subject": "shen_guanlan",
-      "chapter": 25,
+      "chapter": 26,
       "confidence": 0.92,
       "payload": {
-        "rule_content": "行气路线的微观偏差（肘弯走弧而非直走尺泽到手三里、窍穴开合不当、回收节奏偏差）会在日常修炼中累积放大，导致修炼效率损失三成以上甚至瓶颈期为零。功法原文写的是理想路线，修炼者实际走的路线可能已偏离而不自知。三处缺陷叠加可在两个月内使修炼效果归零。",
+        "rule_content": "沉渊诀基础行气原理为'引而不发、敛而不急'——所有从沉渊诀分化出来的沈家功法收势都应该是缓的。故意篡改功法可通过三类手法实现隐蔽破坏：1)行气路线微偏移（如尺泽导曲池绕手三里，累积逆行节点）；2)收势原则反转（如'敛而不急'改为'去而不留'，三月后窍穴漏气）；3)关键窍穴处理反向（如肩髎多加'宜放不宜收'，短期气感反馈增强但三月后肩前窍穴漏气蔓延整条经脉）。三处改动叠加可在三个月内废掉修炼者整条手三阴经。改动者需具备远高于立窍境的功法造诣。",
         "rule_category": "修炼体系",
-        "domain": "行气路线与瓶颈",
-        "scope": "通用修炼原理"
+        "domain": "功法篡改与经脉损害",
+        "scope": "沈家功法通用原理"
       }
     },
     {
-      "event_id": "evt_25_002",
-      "event_type": "power_breakthrough",
-      "subject": "shen_jun",
-      "chapter": 25,
-      "confidence": 0.95,
-      "payload": {
-        "field": "realm",
-        "old": "启息境巅峰-卡两个月瓶颈",
-        "new": "突破瓶颈-丹田震颤灵光散开",
-        "description": "沈峻按沈观澜指出的三处修正（直走尺泽到手三里、收住肩髎穴、放慢半拍回收）行气两遍，当场丹田震颤灵光散开蒲团周边草被压伏，围观众弟子为之震动"
-      }
-    },
-    {
-      "event_id": "evt_25_003",
+      "event_id": "evt_26_003",
       "event_type": "character_state_changed",
       "subject": "shen_guanlan",
-      "chapter": 25,
-      "confidence": 0.88,
+      "chapter": 26,
+      "confidence": 0.90,
       "payload": {
-        "field": "zhaoque_consumption",
-        "old": "暗斑存在+手指触觉钝化",
-        "new": "暗斑扩大-手指指尖发白血管收缩-照缺消耗累积加速",
-        "description": "观察沈峻三处缺陷的全程让视野右下暗斑扩大，右手三指指尖发白血管收缩，攥拳张开动作比昨天慢半拍。照缺的消耗正在往上累积。"
+        "field": "assessment_status",
+        "old": "月度考核通过但功法理论部分空置",
+        "new": "通过沈崇岳单独补考——以信息管理策略应对：从三处故意缺陷中全说一处（肩髎改向）、半遮一处（路线偏移说成笔误）、全藏一处（收势反转）。",
+        "description": "沈观澜面对沈崇岳出示的被篡改功法，用照缺看穿全部三处人为缺陷，但选择只透露肩髎改向全貌，将路线偏移淡化为'可能是笔误'，对收势反转绝口不提，以'不敢确定'收束。沈崇岳判定通过。"
       }
     },
     {
-      "event_id": "evt_25_004",
+      "event_id": "evt_26_004",
+      "event_type": "character_state_changed",
+      "subject": "shen_chongyue",
+      "chapter": 26,
+      "confidence": 0.90,
+      "payload": {
+        "field": "assessment_and_intent",
+        "old": "认定沈观澜为需尽快处理的异类杂役",
+        "new": "认定沈观澜为策略性藏拙者——'知道的比说出来的多''他在计量''这不是眼力是判断力'。从'必欲除之'转为'先查后定'，下令深查其身世背景。",
+        "description": "沈观澜离开后沈崇岳向沈安复盘：功法上三处改动沈观澜只认一处遮一处藏一处，是在'谈条件'。认定沈观澜在即时评估对手意图后才量刑输出信息——这是判断力而非眼力。下令沈安调查沈观澜入杂役房前全部过往，同时排查门外能听到书房动静的人。"
+      }
+    },
+    {
+      "event_id": "evt_26_005",
       "event_type": "open_loop_created",
       "subject": "shen_chongyue",
-      "chapter": 25,
-      "confidence": 0.95,
+      "chapter": 26,
+      "confidence": 0.92,
       "payload": {
-        "content": "沈崇岳在书房拍案，墨汁溅污沈观澜的考核记录，低沉而咬字极准地说'必须尽快处理这个废物'。与此同时门外有人经过，脚步声在门槛外停了一下然后退一步消失。沈崇岳抬头往门口看了一眼但没有让沈安去追。",
-        "loop_type": "危机-必欲除之",
-        "unanswered_question": "沈崇岳会采取什么手段处理沈观澜？门外偷听的人是谁？偷听者会站在哪一边？",
+        "content": "沈崇岳下令沈安调查沈观澜入杂役房前的全部过往——每一天、每一件事、每一个见过他的人。他那个眼力不是启息境能有的——要么他藏着什么，要么他这辈子都在藏。",
+        "loop_type": "调查-身世之谜",
+        "unanswered_question": "沈观澜入杂役房前是什么身份？他的'眼力/判断力'从何而来？调查会发现什么？",
         "urgency": "高",
-        "planted_chapter": 25
+        "planted_chapter": 26
       }
     },
     {
-      "event_id": "evt_25_005",
-      "event_type": "relationship_changed",
-      "subject": "shen_guanlan",
-      "chapter": 25,
-      "confidence": 0.90,
+      "event_id": "evt_26_006",
+      "event_type": "open_loop_created",
+      "subject": "shen_chongyue",
+      "chapter": 26,
+      "confidence": 0.85,
       "payload": {
-        "to_entity": "shen_heng",
-        "relationship_type": "超越-被超越",
-        "description": "杂役弟子沈观澜在修炼场上公开指出同辈功法缺陷并助其当场突破，功法教授长老沈衡教了沈峻半年未发现问题，被事实架空权威。沈衡未发一言沉默离场——两人未直接对话，但专业能力上的高低已在众目睽睽下形成对比。"
+        "content": "沈崇岳命沈安排查门外方向能听到书房动静的人，逐个找。同时沈观澜离场走到回廊尽头时有人影一晃——不深，像风吹动树枝投在墙上的影——沈观澜没有停步。门外偷听者/跟踪者的身份成谜。",
+        "loop_type": "悬疑-第三方耳目",
+        "unanswered_question": "门外偷听者和回廊人影是否为同一人？属于哪方势力？是沈族内其他长老、外部敌对势力、还是与沈观澜有关联的暗中保护者/监视者？",
+        "urgency": "中高",
+        "planted_chapter": 25,
+        "note": "第25章首次出现门外偷听，第26章沈崇岳下令调查+沈观澜目击回廊人影，悬念从单线升级为双线——沈崇岳在查、沈观澜已察觉。"
       }
     },
     {
-      "event_id": "evt_25_006",
-      "event_type": "character_state_changed",
-      "subject": "shen_guanlan",
-      "chapter": 25,
-      "confidence": 0.90,
-      "payload": {
-        "field": "threat_and_reputation",
-        "old": "被沈崇岳公开质疑+小有名气",
-        "new": "被沈崇岳下令必除+全族震动级声誉",
-        "description": "沈观澜的名声从小比和考核层面的'异类杂役'升级为能指点正式弟子突破的'奇人'，同时沈崇岳的敌意从公开质疑升级为必欲除之。能力暴露与威胁升级同步发生。"
-      }
-    },
-    {
-      "event_id": "evt_25_007",
+      "event_id": "evt_26_007",
       "event_type": "relationship_changed",
       "subject": "shen_chongyue",
-      "chapter": 25,
+      "chapter": 26,
       "confidence": 0.90,
       "payload": {
         "to_entity": "shen_guanlan",
-        "relationship_type": "必除-被必除",
-        "description": "沈崇岳对沈观澜的态度从'公开质疑修炼速度'升级为'必须尽快处理'，拍案下令表明已从观察/质疑阶段进入预备行动阶段。同时门外有人偷听，暗示三方势力可能介入。"
+        "relationship_type": "审慎敌意-先查后定",
+        "description": "沈崇岳对沈观澜的态度从第25章的'拍案必除'升级为更深层的审慎敌意——已知对方藏拙且懂得信息管理，不再仅视为需清理的威胁，而是先查明其背景来源再决定处置方式。敌意未减但认知深度大幅提升。同时沈崇岳看穿了沈观澜的'谈条件'策略——沈观澜在说每一句话前已在脑中过了一遍对手意图。"
+      }
+    },
+    {
+      "event_id": "evt_26_008",
+      "event_type": "relationship_changed",
+      "subject": "shen_an",
+      "chapter": 26,
+      "confidence": 0.85,
+      "payload": {
+        "to_entity": "shen_guanlan",
+        "relationship_type": "调查者-被调查者",
+        "description": "沈安从第25章的被动监视者（在修炼场观察）升级为主动调查者——奉命挖掘沈观澜入杂役房前的全部历史。沈安与沈观澜之间未直接对话，但关系已从'单向监视'转为'追查与防范'。"
       }
     }
   ],
-  "summary_text": "---\nchapter: 0025\ntime: \"仲春第二天\"\nlocation: \"修炼场→沈崇岳书房\"\ncharacters: [\"沈观澜\", \"沈峻\", \"沈衡\", \"沈崇岳\", \"沈安\"]\nstate_changes: [\"沈观澜: 照缺消耗加剧→暗斑扩大手指钝化\", \"沈峻: 启息境巅峰→突破瓶颈\", \"沈衡: 教授权威→被杂役弟子超越\", \"沈崇岳: 公开质疑→下令必除\"]\nhook_type: \"危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n月度考核第二天沈观澜到修炼场用照缺观察弟子行气。发现三房弟子沈峻（启息境巅峰卡了两个月瓶颈）行气路线存在三处缺陷：肘弯走弧、肩髎过宽、回收过快。沈观澜以请教之名逐一点破，沈峻按修正直走尺泽、收肩髎、慢回收，当场丹田震颤突破瓶颈。功法教授长老沈衡教了半年未发现任何问题，脸色铁青沉默离场。下午沈安报告沈崇岳，沈崇岳拍案下令\"必须尽快处理这个废物\"，门外有人偷听。\n## 伏笔\n- [埋设] 沈崇岳下令必除沈观澜，门外偷听者身份不明\n- [延续] 照缺暗斑扩大手指触觉持续钝化\n- [延续] 沈安作为沈崇岳眼线持续监视\n## 承接点\n沈崇岳拍案必除+门外偷听者悬念，危机逼近。",
-  "scenes_chunked": 5,
+  "summary_text": "---\nchapter: 0026\ntime: \"白昼\"\nlocation: \"杂物房→东院偏厅\"\ncharacters: [\"沈观澜\", \"沈崇岳\", \"沈安\", \"管事\"]\nstate_changes: [\"沈观澜: 右手三指触觉持续恶化→能动但慢半拍\", \"沈观澜: 功法理论补考→通过(信息管理策略)\", \"沈崇岳: 必欲除之→先查后定\", \"沈安: 被动监视→主动追查执行者\"]\nhook_type: \"悬念钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n沈崇岳以功法理论补考之名单独召见沈观澜，出示一部暗中改动了三处的基础功法——路线偏移、收势反转、肩髎改向——均会在三月后导致经脉废损。沈观澜开启照缺仅两瞬便看穿全部三处，但面对提问只全说肩髎一处，将路线偏移淡化为笔误，对收势反转完全沉默。沈崇岳通过考核后断定沈观澜'知道的比说出来的多'，认定此非眼力而是判断力，下令沈安深查沈观澜入杂役房前全部过往及门外偷听之人。\n## 伏笔\n- [埋设] 沈崇岳下令深查沈观澜身世背景——启息境不该有此眼力\n- [埋设] 门外偷听者线索双线化——沈崇岳在查、沈观澜回廊目击人影\n- [延续] 照缺暗斑未扩大但手指触觉持续恶化\n- [延续] 沉渊诀'引而不发、敛而不急'原理首次文本确认\n## 承接点\n沈崇岳从必除转为深查，危机未解但形态升级——身世调查+第三方耳目双悬念。",
+  "scenes_chunked": 4,
   "timing_ms": {
-    "load": 98,
-    "disambiguation": 72,
-    "extraction": 245,
-    "summary": 110,
-    "total": 525
+    "load": 85,
+    "disambiguation": 65,
+    "extraction": 280,
+    "summary": 120,
+    "total": 550
   },
   "bottlenecks_top3": []
 }
