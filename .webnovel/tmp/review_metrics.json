@@ -1,32 +1,36 @@
 {
-  "chapter": 29,
-  "start_chapter": 29,
-  "end_chapter": 29,
-  "overall_score": 78.0,
+  "chapter": 30,
+  "start_chapter": 30,
+  "end_chapter": 30,
+  "overall_score": 40.0,
   "dimension_scores": {
-    "continuity": 96.0,
+    "continuity": 98.0,
     "setting": 100.0,
-    "character": 100.0,
-    "timeline": 100.0,
-    "ai_flavor": 82.0,
+    "character": 65.0,
+    "timeline": 98.0,
+    "ai_flavor": 79.0,
     "logic": 100.0,
     "pacing": 100.0,
     "other": 100.0
   },
   "severity_counts": {
-    "critical": 0,
-    "high": 0,
-    "medium": 3,
+    "critical": 1,
+    "high": 1,
+    "medium": 1,
     "low": 2
   },
-  "critical_issues": [],
-  "report_file": "审查报告/第29章审查报告.md",
-  "notes": "5个问题：0个阻断（critical），3个高/中优（3个medium），2个低优（low）。本章冷硬算计风格保持稳定，无词汇层AI味（无'缓缓/淡淡/微微'簇、无神态模板），无情绪标签化，无戏剧性反讽提示，无信息宣讲式对话。主要改进方向：缩减'不是……而是……'对比句构密度（8次→4-5次），精简展示后紧跟解释的段落，维持搜房悬念线的存在感。章末«所有的线在收紧»非安全着陆，节奏保持压迫感。 | issues=5 | blocking=0 | categories=ai_flavor,continuity",
+  "critical_issues": [
+    "对话归属疑似错误。沈崇礼提问后，回答'他本来就是杂役。杂役不需要修炼成果。他只需要干活。'被描写为'沈崇礼的声音没有起伏'，但从对话逻辑看，该回答应出自沈崇岳。若确为沈崇礼自言自语，则缺乏必要的叙述标记以区分，导致读者困惑。"
+  ],
+  "report_file": "审查报告/第30章审查报告.md",
+  "notes": "5个问题：1个阻断（对话归属疑似错误），1个高优（信息重复解释），2个中优（展示后解释/过渡缺失），1个低优（傍晚月光时序） | issues=5 | blocking=1 | categories=ai_flavor,character,continuity,timeline",
   "issues_count": 5,
-  "blocking_count": 0,
+  "blocking_count": 1,
   "categories": [
     "ai_flavor",
-    "continuity"
+    "character",
+    "continuity",
+    "timeline"
   ],
-  "timestamp": "2026-05-03T01:08:19"
+  "timestamp": "2026-05-03T01:31:41"
 }

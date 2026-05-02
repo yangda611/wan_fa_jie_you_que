@@ -234,3 +234,12 @@
 {"timestamp": "2026-05-03T01:09:45.369730", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 14}
 {"timestamp": "2026-05-03T01:10:51.348384", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "shoudang_laoren 没有别名"}
 {"timestamp": "2026-05-03T01:10:51.989447", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 守档老人"}
+{"timestamp": "2026-05-03T01:24:30.781239", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: shen_guanyuan"}
+{"timestamp": "2026-05-03T01:24:46.969581", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T01:24:47.367791", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-03T01:24:47.765837", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T01:33:06.162179", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T01:33:06.952365", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T01:33:29.314695", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈崇礼"}
+{"timestamp": "2026-05-03T01:33:29.958663", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T01:33:30.665411", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}

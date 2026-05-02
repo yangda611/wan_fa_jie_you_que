@@ -2628,12 +2628,12 @@
       "payload": {
         "old_value": "威胁持续性升级且精细化——沈安搜房手法升级（翻被角→放头发），博弈进入'检测警觉度'阶段。沈观澜选择按兵不动等待时机"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 29,
       "evidence": [
         "state_change:shen_guanlan:situation_analysis:29"
       ],
-      "updated_at": "2026-05-03T01:17:41"
+      "updated_at": "2026-05-03T01:39:38"
     },
     {
       "id": "mem-character_state-400bd67b5c089809",
@@ -2645,12 +2645,12 @@
       "payload": {
         "old_value": "照缺消耗后一夜休息部分恢复——食指青色褪回发白，手指弯曲比昨晚快了半息但仍比正常慢一拍。下午再次恶化——比中午慢了半息，触觉钝到感觉不出砖面粗糙，右手三指比左手凉一截"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 29,
       "evidence": [
         "state_change:shen_guanlan:right_hand_status:29"
       ],
-      "updated_at": "2026-05-03T01:17:41"
+      "updated_at": "2026-05-03T01:39:38"
     },
     {
       "id": "mem-character_state-4feb04b6591772c7",
@@ -2662,12 +2662,12 @@
       "payload": {
         "old_value": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书。在月度考核时念名册——暗中帮过但保持表面距离"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 29,
       "evidence": [
         "state_change:shen_qingyuan:relationship_with_shen_guanlan:29"
       ],
-      "updated_at": "2026-05-03T01:17:41"
+      "updated_at": "2026-05-03T01:39:38"
     },
     {
       "id": "mem-character_state-5f29bf0c9073211b",
@@ -2696,12 +2696,12 @@
       "payload": {
         "old_value": "从'调查搜房'→'亲自试探沈观澜'→'下令深查其身世背景'。认定沈观澜为策略性藏拙者后，从'必欲除之'转为'先查后定'"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 29,
       "evidence": [
         "state_change:shen_chongyue:strategy:29"
       ],
-      "updated_at": "2026-05-03T01:17:41"
+      "updated_at": "2026-05-03T01:39:38"
     },
     {
       "id": "mem-character_state-a8aeb6778f541f1b",
@@ -2767,12 +2767,187 @@
         "tier": "配角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 29,
       "evidence": [
         "entity_new:shen_qingyuan:29"
       ],
-      "updated_at": "2026-05-03T01:17:41"
+      "updated_at": "2026-05-03T01:39:38"
+    },
+    {
+      "id": "mem-character_state-c7153d41bc0c781c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand_status",
+      "value": "手指青色淡了——不是恢复，是青转成了更深的灰白。弯曲慢了不只两拍。手指根部发僵。但最后一根手指还是贴住了掌心——'他把右手的手指一根一根弯回去。慢了不只两拍。但最后一根手指还是贴住了掌心'（第183行）。恶化斜率加大：从'慢一拍'到'慢不只一拍'到'慢不只两拍'，颜色从'青色'→'发白'→'灰白'。核心判定'攥住了'仍成立但越来越勉强——正在逼近临界点",
+      "payload": {
+        "old_value": "走出来沈清源书房时手指攥久僵了一圈——右手三指还是凉的。慢不只一拍但最后攥住了"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand_status:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-9b609b204af38c8c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "situation_analysis",
+      "value": "五线信息更新——1)审查联署已完成（沈崇礼签名，审查启动）；2)沈清源交易升级——沈观澜将条件从'要副本'升维为'要撕毁者身份'，沈清源承认知道但未给出；3)搜房升级——撬门尝试，从'搜集证据'质变为'测试门能否进'；4)灵药坊市陷阱——沈崇岳新增的平行布局，以公开场合诱沈观澜暴露能力；5)守档老人（本章未出现，线仍悬置）。沈观澜判断核心威胁已从'审查待启动'变为'审查已启动+陷阱已布设'——从'等待'进入'应对'阶段。但沈观澜尚不知道灵药坊市的具体计划——他的推理仅覆盖到联署完成",
+      "payload": {
+        "old_value": "四线信息全图——1)审查动议（缺第二票）；2)沈清源交易（残卷副本/要价支持票）；3)守档老人独立查证；4)搜房偷听持续。处于'战略决策窗口期'——在看清每条线走向前不做选择"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "state_change:shen_guanlan:situation_analysis:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-1afe8e6dbe11a517",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "relationship_with_shen_guanlan",
+      "value": "交易条件被买方升级——沈观澜不问'副本在哪'而问'谁撕了功法'。沈清源的回应'我知道'是不完整的——承认持有信息但不交付。沈观澜的判断（第75-82行）揭示了新框架：'副本是一件事，知道撕毁者的身份是另一件事。沈清源给前者可以是交易，给后者意味着站队'。沈清源面对的分岔：若只给副本——筹码减半，交易对价不对等；若同时给出撕毁者身份——则完全站队，不再能以弃权者身份自保。沈清源被推入比沈观澜更难的决策位置",
+      "payload": {
+        "old_value": "以交易框架示人——用功法残卷副本交换沈观澜将之视为支持者。沈观澜不正面回应——转而问'他那一票是哪一房的'暴露思维深度"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "state_change:shen_qingyuan:relationship_with_shen_guanlan:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-36eb26e8c4fd7c6b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "strategy",
+      "value": "第二票到手（沈崇礼签名）+ 双层陷阱布局完成。第一层：审查联署已完成——私下签名生效，审查启动，沈观澜修炼成果被冻结。第二层：灵药坊市陷阱——安排丹药观摩+以杂役搬货名义派沈观澜前往，利用柳家坊市的公开环境诱其当众暴露看穿缺陷能力。逻辑为'如果展示→审查有公开依据；如果不展示→审查也在进行中有时间查清'——无论沈观澜做不做都会落进网里。策略从'单线制度打压'升级为'囚徒困境式双轨围猎'",
+      "payload": {
+        "old_value": "从暗转明——在长老会正式提审查动议，用制度工具取代暗杀调查。将票放在大房，在保守派长老中寻找第二票联署"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "state_change:shen_chongyue:strategy:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-599be301d1fcb88b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "stance",
+      "value": "在联署文件上签字支持对沈观澜的审查动议。被沈崇岳以'功法缺陷洞察者会知道所有沈家弟子功法的缺陷'为核心理由说服签字。签字前反复犹豫——问了三房反应、审查后果、清白后如何处理。签字后被沈崇岳告知灵药坊市陷阱——沈崇礼认识到沈崇岳的真实意图（'你是想让坊市替你完成审查'）但已签完字无退路。从'中立'转为'被动卷入打压阵营'——签字行为无可撤销",
+      "payload": {
+        "old_value": "（新出场）保守派中立长老——从不表态，认为规矩够用就行"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "state_change:shen_chongli:stance:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-9cbba0c669cfd193",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "first_seen",
+      "value": "沈崇礼",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "entity_new:shen_chongli:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-a657e486af12202f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "liu_jia",
+      "field": "first_seen",
+      "value": "柳家",
+      "payload": {
+        "tier": "装饰",
+        "type": "组织"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "entity_new:liu_jia:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-6aee4baf6873b8fc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "lingyao_fangshi",
+      "field": "first_seen",
+      "value": "灵药坊市",
+      "payload": {
+        "tier": "配角",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "entity_new:lingyao_fangshi:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-40267b1a0caab1d3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "soufangzhe",
+      "field": "first_seen",
+      "value": "搜房者（身份未明）",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "entity_new:soufangzhe:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-6774d16410dfaa5b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "沈清源",
+      "payload": {
+        "tier": "配角",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "entity_new:shen_qingyuan:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
     }
   ],
   "story_facts": [],
@@ -3280,6 +3455,42 @@
         "memory_facts:world_rule:29"
       ],
       "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-world_rule-a466286a3564eb7a",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家族规——长老会审查动议的联署与表决机制",
+      "field": "world_rule_revealed",
+      "value": "长老会审查动议的联署机制：审查需两位以上长老在审查文件上签字（联署），联署是私下进行的——不需要公开表决，不需要在议事厅里喊赞成。两条签过字的名字放在同一份文件上，审查就启动了。与公开表决不同——表决需开会、需投票、需公开站队；联署只需私下见面签字即可完成——长老会开会之前就能启动审查。联署启动后，被审查者的修炼成果被冻结，审查可持续一个月到半年。",
+      "payload": {
+        "scope": "沈家内部——适用于所有审查动议",
+        "rule_text": "长老会审查动议的联署机制：审查需两位以上长老在审查文件上签字（联署），联署是私下进行的——不需要公开表决，不需要在议事厅里喊赞成。两条签过字的名字放在同一份文件上，审查就启动了。与公开表决不同——表决需开会、需投票、需公开站队；联署只需私下见面签字即可完成——长老会开会之前就能启动审查。联署启动后，被审查者的修炼成果被冻结，审查可持续一个月到半年。"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "memory_facts:world_rule:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-world_rule-38529b5b51e94dcb",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "灵药坊市——柳家的公开丹药交易平台",
+      "field": "world_rule_revealed",
+      "value": "灵药坊市——柳家主办的丹药交易展示场所，每旬有炼丹师展示新丹药。沈家及其他家族子弟可前往观摩——看丹药、比眼力、试效果。坊市为公开空间——外部家族在场、人员不可控、事件不可私下处理。沈崇岳计划利用坊市的公开性作为审查陷阱——在公开场合沈观澜若展现能力则必被众目见证，无法像在族内修炼场那样被选择性忽视或压制消息。",
+      "payload": {
+        "scope": "区域——多家族参与的公开坊市",
+        "rule_text": "灵药坊市——柳家主办的丹药交易展示场所，每旬有炼丹师展示新丹药。沈家及其他家族子弟可前往观摩——看丹药、比眼力、试效果。坊市为公开空间——外部家族在场、人员不可控、事件不可私下处理。沈崇岳计划利用坊市的公开性作为审查陷阱——在公开场合沈观澜若展现能力则必被众目见证，无法像在族内修炼场那样被选择性忽视或压制消息。"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "memory_facts:world_rule:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
     }
   ],
   "timeline": [
@@ -3982,6 +4193,66 @@
         "memory_facts:open_loop:29"
       ],
       "updated_at": "2026-05-03T01:17:41"
+    },
+    {
+      "id": "mem-open_loop-42c0af200604d99b",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "审查动议联署已完成——沈崇岳和沈崇礼的签名已落在同一份文件上。根据族规，联署是私下进行的，长老会开会之前就能完成。两条签过字的名字放在同一份文件上，审查就启动了——不需要公开表决，不需要站队。与此同时，沈崇岳在灵药坊市设下第二层陷阱——安排丹药观摩并以杂役搬货名义派沈观澜前往，诱其在公开场合展示看穿缺陷能力。若展示——审查有公开依据；若不展示——审查也已在冻结中进行。沈观澜目前仅知联署完成，尚不知坊市陷阱。",
+      "field": "status",
+      "value": "审查动议联署已完成——沈崇岳和沈崇礼的签名已落在同一份文件上。根据族规，联署是私下进行的，长老会开会之前就能完成。两条签过字的名字放在同一份文件上，审查就启动了——不需要公开表决，不需要站队。与此同时，沈崇岳在灵药坊市设下第二层陷阱——安排丹药观摩并以杂役搬货名义派沈观澜前往，诱其在公开场合展示看穿缺陷能力。若展示——审查有公开依据；若不展示——审查也已在冻结中进行。沈观澜目前仅知联署完成，尚不知坊市陷阱。",
+      "payload": {
+        "urgency": "极高",
+        "planted_chapter": 30,
+        "expected_payoff": "审查启动后的首次应对预计1-2章（第31-32章），灵药坊市陷阱兑现预计2-4章内",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "memory_facts:open_loop:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-open_loop-69f3df9cd4526ed8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈清源面对沈观澜升级后的交易条件——不是要副本，而是要撕毁功法者的身份。沈清源说'我知道'但没有告知具体名字。这意味着沈清源手中握有两个层次的筹码：1)残卷被撕部分的副本（可证明功法原貌）；2)撕毁正本者的身份（揭示功法缺陷的源头和掩盖链）。给出前者是交易，给出后者是站队。沈清源必须在两个选择之间做出决定——给一半则筹码贬值（沈观澜已明示这是'不完整的筹码'），给全部则彻底绑死在沈观澜的船上。同时沈清源的弃权策略面临被联署机制架空的风险——他可能还不知道沈崇礼已签字。",
+      "field": "status",
+      "value": "沈清源面对沈观澜升级后的交易条件——不是要副本，而是要撕毁功法者的身份。沈清源说'我知道'但没有告知具体名字。这意味着沈清源手中握有两个层次的筹码：1)残卷被撕部分的副本（可证明功法原貌）；2)撕毁正本者的身份（揭示功法缺陷的源头和掩盖链）。给出前者是交易，给出后者是站队。沈清源必须在两个选择之间做出决定——给一半则筹码贬值（沈观澜已明示这是'不完整的筹码'），给全部则彻底绑死在沈观澜的船上。同时沈清源的弃权策略面临被联署机制架空的风险——他可能还不知道沈崇礼已签字。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 30,
+        "expected_payoff": "沈清源的角色定位（交易方/盟友/旁观者）将在审查线和坊市线的压力下被逼出明确立场",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "memory_facts:open_loop:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-open_loop-b478db0f8e89f3a5",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "搜房者第三次升级手法——从翻被角留褶口（第27章）到门上放头发（第28章）到本章撬门。门框外侧石缝离地三寸处留下细而短的白印——刀尖或金属薄片划过痕迹。门未被撬开——可能因门闩太紧或听到脚步声。沈观澜判断搜房目的已质变——'不是在搜集证据，是在测试容不容易进去。如果哪次门没有闩，下次就不会只搜房'。从信息刺探升级为潜在的人身威胁——搜房者想知道什么时候可以进入房间而不仅仅是看里面有什么。",
+      "field": "status",
+      "value": "搜房者第三次升级手法——从翻被角留褶口（第27章）到门上放头发（第28章）到本章撬门。门框外侧石缝离地三寸处留下细而短的白印——刀尖或金属薄片划过痕迹。门未被撬开——可能因门闩太紧或听到脚步声。沈观澜判断搜房目的已质变——'不是在搜集证据，是在测试容不容易进去。如果哪次门没有闩，下次就不会只搜房'。从信息刺探升级为潜在的人身威胁——搜房者想知道什么时候可以进入房间而不仅仅是看里面有什么。",
+      "payload": {
+        "urgency": "高",
+        "planted_chapter": 30,
+        "expected_payoff": "搜房者身份及目的的揭示将在后续审查/坊市线中交汇",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 30,
+      "evidence": [
+        "memory_facts:open_loop:30"
+      ],
+      "updated_at": "2026-05-03T01:41:23"
     }
   ],
   "reader_promises": [
@@ -4044,7 +4315,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T01:17:41",
-    "total_items": 226
+    "last_updated": "2026-05-03T01:41:23",
+    "total_items": 241
   }
 }
