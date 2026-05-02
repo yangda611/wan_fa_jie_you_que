@@ -134,3 +134,22 @@
 {"timestamp": "2026-05-02T18:47:08.428134", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-02T18:47:09.046221", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沉渊诀"}
 {"timestamp": "2026-05-02T18:47:56.984480", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T18:58:27.231407", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T18:58:27.833398", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-02T18:58:48.844249", "tool_name": "index_manager:get-relationships", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T18:58:49.414078", "tool_name": "state_manager:list-entities", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-02T19:12:01.650577", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T19:12:41.881806", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 49}
+{"timestamp": "2026-05-02T19:12:42.483636", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T19:12:53.848040", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T19:12:54.430044", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T19:12:55.067973", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T19:13:03.302405", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T19:13:03.896257", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T19:13:04.492626", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-02T19:13:05.086298", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 测灵石"}
+{"timestamp": "2026-05-02T19:13:14.030505", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沉渊诀"}
+{"timestamp": "2026-05-02T19:14:31.634906", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T19:14:32.232801", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-02T19:14:32.812857", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-02T19:14:33.422784", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}

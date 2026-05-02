@@ -1,0 +1,76 @@
+[
+  {
+    "event_id": "ch0023_e001",
+    "chapter": 23,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "power.displayed_realm",
+      "old": "未被外部测试",
+      "new": "启息境初期（伪装）——实际启息境巅峰，故意在肘弯处卡住玄息流速，走一段停一段，只让测灵石泛薄光",
+      "detail": "沈观澜在测灵石测试中成功伪装修为。关键操作：玄息从丹田引出后在肘弯处故意停顿再慢慢放出，模拟刚学会引气的状态。薄光维持三息后收手。沈崇岳确认'确实是初期'。"
+    }
+  },
+  {
+    "event_id": "ch0023_e002",
+    "chapter": 23,
+    "event_type": "relationship_changed",
+    "subject": "shen_chongyue",
+    "payload": {
+      "to_entity": "shen_guanlan",
+      "relationship_type": "怀疑",
+      "old": "普通关注——小比三连胜后注意到沈观澜",
+      "new": "深度怀疑——测灵石确认启息境初期，但观察力与修为严重不匹配。沈崇岳明确指出'一个只有启息境初期的人不该有这种眼力'，判断'在藏拙'。选择放线钓鱼而非当场拆穿。",
+      "detail": "沈崇岳的判断比'半信半疑'更精准——他已经看穿矛盾，但选择不追究，可能在等待更好的时机或证据。"
+    }
+  },
+  {
+    "event_id": "ch0023_e003",
+    "chapter": 23,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈崇岳已看穿沈观澜的观察力与启息境初期修为不匹配，判断'这小子在藏拙'。他选择放行而非当场拆穿——可能在等待更好的时机或更多证据。沈安在场旁观全程，可能作为后续监视的执行者。沈崇岳下一步会怎么做？",
+      "loop_type": "悬疑钩",
+      "unanswered_question": "沈崇岳会如何进一步试探沈观澜？沈安是否会被安排监视？",
+      "urgency": "high",
+      "planted_chapter": 23
+    }
+  },
+  {
+    "event_id": "ch0023_e004",
+    "chapter": 23,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "body.right_hand",
+      "old": "右手三根手指触觉钝化（第22章：握不紧柄，力道传不准）",
+      "new": "右手三根手指触觉钝化 + 控制玄息后三指肌肉发颤。握测灵石时用蛮力弥补触觉钝化，过度控制玄息流速导致后遗症加剧。",
+      "detail": "触觉钝化的基线未变，但在需要精确控制玄息的任务中，触觉钝化迫使沈观澜用蛮力弥补，导致肌肉疲劳和发颤。说明触觉钝化不仅影响日常操作，在修炼相关操作中也会造成额外代价。"
+    }
+  },
+  {
+    "event_id": "ch0023_e005",
+    "chapter": 23,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "测灵石：族中考核用具。注入玄息后根据玄息的量和质发出不同亮度的光。启息境初期泛薄光，启息境巅峰亮到发白。表面纹路为玄息导引槽，引导玄息沿纹路扩散发光。可通过控制玄息流速伪造较低修为的读数。",
+      "rule_category": "修炼器具",
+      "domain": "修炼体系",
+      "scope": "测灵石机制"
+    }
+  },
+  {
+    "event_id": "ch0023_e006",
+    "chapter": 23,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "沈观澜将事后复盘伪装成事中判断的技术策略：沈峰右肩比左肩高半寸（重心偏移）、沈逸出腿膝盖内扣、沈凌川步法第三步与第四步之间有半息间隔——三个技术细节均为真实观察，但沈观澜是在事后复盘时才注意到的，他将其伪装成战斗中实时判断。",
+      "rule_category": "伪装策略",
+      "domain": "主角能力边界",
+      "scope": "沈观澜的解释策略"
+    }
+  }
+]

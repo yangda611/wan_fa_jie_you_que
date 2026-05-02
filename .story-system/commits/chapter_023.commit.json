@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 23,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_023.json",
+    "review": "chapter_023.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "issues": [
+      {
+        "severity": "medium",
+        "category": "timeline",
+        "location": "第5行",
+        "description": "\"三天前\"时间标注与第21/22章时间线不一致。第21章明确左手经脉衰败在春初·第28日首次出现（\"不是慢慢变的——是一瞬间的事\"），第22章标注为\"缺债第三天\"。第23章若紧接第22章，应为缺债第四天（春初·第31日），\"三天前\"指向第28日，与首次出现日期吻合；但若第22章是春初·第30日（缺债第三天），则第23章为第31日，\"三天前\"指向第28日，正确。然而第21章第28日早上的叙述表明问题是\"一瞬间\"出现的，而第23章说\"从三天前开始\"暗示是渐变过程，与第21章\"一瞬间\"的描写存在措辞矛盾。",
+        "evidence": "第23章第5行：\"右手三根手指的触觉钝了，握不紧柄，力道传不准\"+\"这个毛病从三天前开始，到现在还没好全\" vs 第21章第71-75行：\"左手从手腕到指尖，原本的麻木像一层冻住的壳，现在壳底下有什么东西在碎\"（瞬间变化）",
+        "fix_hint": "将\"从三天前开始\"改为更模糊的表述如\"这几天一直没好全\"，或将第21章的\"一瞬间\"改为渐变描写以保持一致",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "continuity",
+        "location": "大纲CPN3 vs 正文",
+        "description": "大纲CPN3要求\"沈崇岳半信半疑暂时放沈观澜离开\"，但正文第175行沈崇岳明确指出\"一个只有启息境初期的人，不该有这种眼力\"——这不是\"半信半疑\"，而是看出了矛盾但选择暂时不追究。处理方式比大纲更高级（沈崇岳的判断更精准），但与大纲CPN3的预期状态不同。",
+        "evidence": "大纲CPN3：\"沈崇岳 | 半信半疑 | 暂时放沈观澜离开\" vs 正文第175行：\"一个只有启息境初期的人，不该有这种眼力\" + 第183行：\"行了，你回去吧\"",
+        "fix_hint": "如正文处理更优可保留，但需在后续章节承接沈崇岳的精准判断（他已看穿矛盾但选择放线钓鱼）；或调整第171-175行让沈崇岳的语气更试探而非断言",
+        "blocking": false
+      },
+      {
+        "severity": "low",
+        "category": "character",
+        "location": "第25行",
+        "description": "\"和上次在演武场看到的一样\"——沈安此前主要出现在偏厅场景（第19章）。若\"上次\"指小比期间在演武场看到沈安，需前文有铺垫。当前正文中沈安在演武场的出现未见前文明确交代。",
+        "evidence": "第23章第25行：\"沈安站在角落里，和上次在演武场看到的一样\" vs 第19章：沈安仅出现在偏厅（\"沈安站在偏厅角落的阴影里\"）",
+        "fix_hint": "若\"上次\"指小比期间，可在第23章改为\"和之前在偏厅看到的一样\"以与第19章呼应；或在小比相关章节补一笔沈安在演武场的出现",
+        "blocking": false
+      }
+    ],
+    "coverage_check": {
+      "CPN2": {
+        "status": "covered",
+        "detail": "第121-136行：沈观澜故意控制玄息在肘弯处停顿，只让测灵石泛薄光，成功伪装为启息境初期"
+      },
+      "CEN": {
+        "status": "covered",
+        "detail": "第209行：\"这小子，\"沈崇岳说，声音很轻，\"在藏拙。\""
+      },
+      "forbidden_zone": {
+        "status": "clear",
+        "detail": "全章未暴露照缺能力。沈观澜用技术性观察（重心偏移/膝盖内扣/步法间隔）解释战力，伪装成事后复盘而非事中洞察"
+      }
+    },
+    "anti_ai_check": {
+      "emotion_labels": "PASS——无\"感到愤怒/紧张/震惊\"等标签化描写。情绪通过行为传达：心跳快了一拍（第63行）、手指在抖（第192行）、舌头顶着上颚（第178行）",
+      "theme_summary_sentences": "PASS——章末无总结句或感悟句。CEN以沈崇岳的\"在藏拙\"三字收束，是角色判断而非主题升华",
+      "paragraph_ending_on_thought": "PASS——段末均以动作/对话/观察收束，无\"他明白了/他终于懂了\"等思考型结尾",
+      "dialogue_exposition": "PASS——对话围绕试探与应对展开，含真实冲突意图（沈崇岳逐层追问、沈观澜逐层防守），非信息宣讲",
+      "template_phrases": "PASS——无\"瞳孔微缩/心中一凛/眸中闪过\"等高频AI神态模板"
+    },
+    "continuity_check": {
+      "left_hand_baseline": "PASS——第17行\"手指弯曲的速度比右手慢了一拍\"、第83行手指攥起\"动作不快，但没有停顿\"，延续第22章左手基线下移状态",
+      "right_hand_tactile": "PASS——第5行\"右手三根手指的触觉钝了，握不紧柄\"、第119行\"他感觉到触觉钝化的那层隔膜\"，延续第22章右手触觉钝化",
+      "vision_dark_spots": "PASS——第177行\"视野右下方的暗斑让他看不清那个角度的表情\"，延续暗斑存在"
+    },
+    "node_coverage_pass": true,
+    "forbidden_zone_clear": true,
+    "summary": "3个问题：0个阻断，0个高优，2个中等，1个低优。CPN2（故意示弱启息境初期）和CEN（\"在藏拙\"）均已覆盖。照缺禁区未触碰。与第22章三项缺债症状（左手基线下移、右手触觉钝化、视野暗斑）连续性完整。对话含真实冲突意图。anti-AI五项均通过。"
+  },
+  "fulfillment_result": {
+    "chapter": 23,
+    "outline_ref": "大纲/第1卷-详细大纲.md#第23章：沈崇岳试探",
+    "coverage": {
+      "must_cover_nodes": [
+        {
+          "id": "CPN2",
+          "description": "沈观澜故意示弱只展示启息境初期实力",
+          "status": "covered",
+          "evidence": "第121-136行：沈观澜将玄息从丹田引出，在肘弯处故意停顿，让玄息走一段停一段像刚学会引气的人。注入测灵石后只泛薄光，维持三息后收手。'确实是初期'——沈崇岳确认。",
+          "confidence": 0.98
+        },
+        {
+          "id": "CEN",
+          "description": "沈崇岳看着沈观澜背影'这小子……在藏拙'",
+          "status": "covered",
+          "evidence": "第199-209行：沈崇岳坐在椅子上看着门口沈观澜消失的方向，手指在桌面上慢慢敲着。拿测灵石看了一眼——石头已暗。'这小子，在藏拙。'",
+          "confidence": 0.99
+        }
+      ],
+      "coverage_rate": 1.0
+    },
+    "prohibited_violations": [],
+    "outline_notes": {
+      "CBN": "沈崇岳以指导之名召见沈观澜——已覆盖，第6-11行管事传话'沈崇岳长老，在东院偏厅等你。说是指导后辈修炼'",
+      "CPN1": "沈崇岳让沈观澜展示修炼成果——已覆盖，第111-136行测灵石测试",
+      "CPN2": "沈观澜故意示弱只展示启息境初期——已覆盖，肘弯处卡住玄息流速，走一段停一段",
+      "CPN3": "沈崇岳半信半疑暂时放沈观澜离开——已覆盖但升级：第171-175行沈崇岳明确指出'一个只有启息境初期的人不该有这种眼力'，看穿矛盾但选择放行，比'半信半疑'更精准",
+      "CEN": "'在藏拙'——已覆盖，第209行",
+      "禁区": "不能暴露照缺能力——未违反。沈观澜用重心偏移（第152行）、膝盖内扣（第157行）、步法间隔（第161行）三个技术细节解释，均为事后复盘伪装成事中判断",
+      "Strand": "Quest——沈崇岳的试探构成外部压力，沈观澜的隐藏策略面临信任危机"
+    },
+    "deviation_notes": [
+      "大纲CPN3'半信半疑'在正文升级为'看穿矛盾但放线钓鱼'——沈崇岳明确指出观察力与修为不匹配，处理更精准",
+      "正文新增大量试探细节：手部检查（第59-91行）、测灵石测试的具体操作（肘弯处卡住玄息）、三个对手破绽的技术性回答",
+      "正文新增沈安在场（第24-25行），大纲未提及"
+    ]
+  },
+  "disambiguation_result": {
+    "chapter": 23,
+    "entities_identified": [
+      {
+        "id": "shen_guanlan",
+        "type": "角色",
+        "canonical_name": "沈观澜",
+        "mentions": [
+          "沈观澜",
+          "他"
+        ],
+        "confidence": 0.99,
+        "status": "accepted",
+        "is_protagonist": true,
+        "note": "主角。本章确认实际修为启息境巅峰（第35-36行），对外伪装启息境初期"
+      },
+      {
+        "id": "shen_chongyue",
+        "type": "角色",
+        "canonical_name": "沈崇岳",
+        "mentions": [
+          "沈崇岳",
+          "沈崇岳长老"
+        ],
+        "confidence": 0.99,
+        "status": "accepted",
+        "note": "三房长老。本章以指导之名试探沈观澜，最终判断'在藏拙'"
+      },
+      {
+        "id": "shen_an",
+        "type": "角色",
+        "canonical_name": "沈安",
+        "mentions": [
+          "沈安"
+        ],
+        "confidence": 0.97,
+        "status": "accepted",
+        "note": "沈崇岳身边的人，本章在偏厅角落站立旁观（第24-25行），未发言"
+      },
+      {
+        "id": "shen_feng",
+        "type": "角色",
+        "canonical_name": "沈峰",
+        "mentions": [
+          "沈峰"
+        ],
+        "confidence": 0.95,
+        "status": "accepted",
+        "note": "仅在对话中被提及——小比对手，右肩比左肩高半寸（第143-152行）"
+      },
+      {
+        "id": "shen_yi",
+        "type": "角色",
+        "canonical_name": "沈逸",
+        "mentions": [
+          "沈逸"
+        ],
+        "confidence": 0.95,
+        "status": "accepted",
+        "note": "仅在对话中被提及——小比对手，出腿时膝盖内扣（第157行）"
+      },
+      {
+        "id": "shen_lingchuan",
+        "type": "角色",
+        "canonical_name": "沈凌川",
+        "mentions": [
+          "沈凌川"
+        ],
+        "confidence": 0.95,
+        "status": "accepted",
+        "note": "仅在对话中被提及——小比对手，步法第三步和第四步之间有半息间隔（第161行）"
+      }
+    ],
+    "background_characters": [
+      {
+        "description": "管事",
+        "context": "第3-15行：来后院传话，通知沈观澜去东院偏厅见沈崇岳",
+        "confidence": 0.7,
+        "status": "background",
+        "note": "杂役房管事，非首次出场，本章仅传话"
+      }
+    ],
+    "new_entity_candidates": [
+      {
+        "suggested_id": "celing_shi",
+        "name": "测灵石",
+        "type": "物品",
+        "tier": "装饰",
+        "confidence": 0.95,
+        "context": "第29-33行：拳头大灰白色石头，表面有细密纹路（玄息导引槽）。注入玄息后根据量质发出不同亮度的光——启息境初期泛薄光，启息境巅峰亮到发白。族中考核用具。第111-136行沈崇岳用来测试沈观澜修为。"
+      }
+    ],
+    "pending_disambiguation": [],
+    "warnings": [
+      {
+        "entity_id": "zhaoque",
+        "type": "ability",
+        "message": "'照缺'能力在本章未被直接使用或提及，但沈观澜故意压制玄息的行为动机源于保护照缺秘密。禁区检查通过——未暴露。",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "ch0023_e001",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.97,
+      "payload": {
+        "field": "power.displayed_realm",
+        "old": "未被外部测试",
+        "new": "启息境初期（伪装）——实际启息境巅峰，故意在肘弯处卡住玄息流速，走一段停一段，只让测灵石泛薄光",
+        "detail": "沈观澜在测灵石测试中成功伪装修为。关键操作：玄息从丹田引出后在肘弯处故意停顿再慢慢放出，模拟刚学会引气的状态。薄光维持三息后收手。沈崇岳确认'确实是初期'。"
+      }
+    },
+    {
+      "event_id": "ch0023_e002",
+      "event_type": "relationship_changed",
+      "subject": "shen_chongyue",
+      "confidence": 0.95,
+      "payload": {
+        "to_entity": "shen_guanlan",
+        "relationship_type": "怀疑",
+        "old": "普通关注——小比三连胜后注意到沈观澜",
+        "new": "深度怀疑——测灵石确认启息境初期，但观察力与修为严重不匹配。沈崇岳明确指出'一个只有启息境初期的人不该有这种眼力'，判断'在藏拙'。选择放线钓鱼而非当场拆穿。",
+        "detail": "沈崇岳的判断比'半信半疑'更精准——他已经看穿矛盾，但选择不追究，可能在等待更好的时机或证据。"
+      }
+    },
+    {
+      "event_id": "ch0023_e003",
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "confidence": 0.92,
+      "payload": {
+        "content": "沈崇岳已看穿沈观澜的观察力与启息境初期修为不匹配，判断'这小子在藏拙'。他选择放行而非当场拆穿——可能在等待更好的时机或更多证据。沈安在场旁观全程，可能作为后续监视的执行者。沈崇岳下一步会怎么做？",
+        "loop_type": "悬疑钩",
+        "unanswered_question": "沈崇岳会如何进一步试探沈观澜？沈安是否会被安排监视？",
+        "urgency": "high",
+        "planted_chapter": 23
+      }
+    },
+    {
+      "event_id": "ch0023_e004",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.9,
+      "payload": {
+        "field": "body.right_hand",
+        "old": "右手三根手指触觉钝化（第22章：握不紧柄，力道传不准）",
+        "new": "右手三根手指触觉钝化 + 控制玄息后三指肌肉发颤。握测灵石时用蛮力弥补触觉钝化，过度控制玄息流速导致后遗症加剧。",
+        "detail": "触觉钝化的基线未变，但在需要精确控制玄息的任务中，触觉钝化迫使沈观澜用蛮力弥补，导致肌肉疲劳和发颤。说明触觉钝化不仅影响日常操作，在修炼相关操作中也会造成额外代价。"
+      }
+    },
+    {
+      "event_id": "ch0023_e005",
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "confidence": 0.88,
+      "payload": {
+        "rule_content": "测灵石：族中考核用具。注入玄息后根据玄息的量和质发出不同亮度的光。启息境初期泛薄光，启息境巅峰亮到发白。表面纹路为玄息导引槽，引导玄息沿纹路扩散发光。可通过控制玄息流速伪造较低修为的读数。",
+        "rule_category": "修炼器具",
+        "domain": "修炼体系",
+        "scope": "测灵石机制"
+      }
+    },
+    {
+      "event_id": "ch0023_e006",
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "confidence": 0.85,
+      "payload": {
+        "rule_content": "沈观澜将事后复盘伪装成事中判断的技术策略：沈峰右肩比左肩高半寸（重心偏移）、沈逸出腿膝盖内扣、沈凌川步法第三步与第四步之间有半息间隔——三个技术细节均为真实观察，但沈观澜是在事后复盘时才注意到的，他将其伪装成战斗中实时判断。",
+        "rule_category": "伪装策略",
+        "domain": "主角能力边界",
+        "scope": "沈观澜的解释策略"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "body.right_hand",
+      "old": "右手三根手指触觉钝化，握不紧柄，力道传不准。日常操作可掩饰。",
+      "new": "右手三根手指触觉钝化 + 控制玄息后三指肌肉发颤。触觉钝化在精确控制玄息的任务中造成额外代价——迫使蛮力弥补导致肌肉疲劳。"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "external_perception.沈崇岳",
+      "old": "沈崇岳因小比三连胜注意到沈观澜，态度为普通关注",
+      "new": "沈崇岳深度怀疑——已看穿观察力与修为的矛盾，判断'在藏拙'。选择放线钓鱼而非当场拆穿。"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "celing_shi",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "装饰",
+      "payload": {
+        "name": "测灵石",
+        "description": "族中考核用具。拳头大灰白色石头，表面有细密纹路（玄息导引槽）。注入玄息后根据量质发出不同亮度的光——启息境初期泛薄光，启息境巅峰亮到发白。可被玄息流速控制伪造读数。"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0023\ntime: \"小比之后\"\nlocation: \"东院偏厅\"\ncharacters: [\"沈观澜\", \"沈崇岳\", \"沈安\"]\nstate_changes: [\"沈崇岳判断沈观澜在藏拙\", \"沈观澜右手控制玄息后三指发颤\"]\nhook_type: \"悬疑钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n沈崇岳以指导修炼为名在东院偏厅召见沈观澜，先检查手部状况，再用测灵石测试修为。沈观澜故意在肘弯处卡住玄息流速，走一段停一段，只让石头泛薄光伪装启息境初期。沈崇岳追问小比中如何看穿三个对手破绽，沈观澜用右肩偏高、膝盖内扣、步法间隔三个技术细节回答。沈崇岳指出'一个只有启息境初期的人不该有这种眼力'，但放他离开。沈观澜走后右手三指因控制玄息发抖。沈崇岳判断'这小子在藏拙'。\n## 伏笔\n- [埋设] 沈崇岳已看穿矛盾选择放线钓鱼——下一步试探方式未知\n- [埋设] 沈安全程旁观——可能被安排监视沈观澜\n- [延续] 右手触觉钝化在精确控制任务中造成额外代价\n## 承接点\n沈崇岳的怀疑构成持续外部压力，随时可能再次试探。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}
