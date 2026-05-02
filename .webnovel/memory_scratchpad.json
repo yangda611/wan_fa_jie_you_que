@@ -4012,12 +4012,12 @@
       "payload": {
         "old_value": "先判断沈崇岳要拿今天看到的修正能力做什么，之后再按原计划见沈清源确认二房第三票情况。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 35,
       "evidence": [
         "state_change:shen_guanlan:strategy.next_action:35"
       ],
-      "updated_at": "2026-05-03T04:17:59"
+      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-58368a93a6ddd0b5",
@@ -4690,12 +4690,12 @@
       "payload": {
         "old_value": "杂役房"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 38,
       "evidence": [
         "state_change:shen_guanlan:location.current:38"
       ],
-      "updated_at": "2026-05-03T06:08:30"
+      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-c70bd9d7ccda80d8",
@@ -5279,12 +5279,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 39,
       "evidence": [
         "entity_new:forest_watcher:39"
       ],
-      "updated_at": "2026-05-03T06:37:21"
+      "updated_at": "2026-05-03T07:32:49"
     },
     {
       "id": "mem-character_state-9433c81eb4a7946c",
@@ -5457,12 +5457,12 @@
       "payload": {
         "old_value": "烧灼从'烫'升级为'灼'——像东西在视野边缘一寸一寸往里吃。面积比昨日大了一圈。闭眼时眼皮后红色范围扩大"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "state_change:shen_guanlan:physical.暗斑状态:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-4ef6419f30d5687f",
@@ -5559,12 +5559,12 @@
       "payload": {
         "old_value": "硬性倒计时——三到五天内必须拿到第三票。灰质根基三到五天内消失"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "state_change:shen_guanlan:strategy.时间压力:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-f7d48d7ac428b673",
@@ -5593,12 +5593,12 @@
       "payload": {
         "old_value": "保护性管控——给予偏厅案和厢房，禁止开照缺修复。提供沈清源撕页。安排沈观澜专心分析沉渊诀"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "state_change:shen_chongyue:strategy.协助沈观澜进度:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-c5a564da1cf7f2c8",
@@ -5610,12 +5610,12 @@
       "payload": {
         "old_value": "灰质根基三到五天内完全消失——粉末每日泄漏"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "state_change:mystic_bell:status.灰质倒计时:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-afce14f0fc6f67bd",
@@ -5680,12 +5680,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "entity_new:shen_chongyue:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T07:32:49"
     },
     {
       "id": "mem-character_state-c4cf12ca0161b2c0",
@@ -5956,6 +5956,265 @@
         "entity_new:spirit_inscription_9:40"
       ],
       "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-character_state-d1e65e48c4d02b0b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.右手恶化",
+      "value": "拇指弯不到一成半，食指纹丝不动，无名指节涩住无法压下——关节像被东西卡住。恶化从已伤手指加速并扩展到新手指。疼倒不疼——信号送不过去了",
+      "payload": {
+        "old_value": "拇指弯不到一成半，食指纹丝不动，无名指开始发涩"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_guanlan:physical.右手恶化:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-9272e46f2c19f79f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.暗斑状态",
+      "value": "暗斑边缘烧灼——锯齿状边缘比昨天更长。闭眼时眼皮后红色面积继续扩大。一到三天——又过了一夜",
+      "payload": {
+        "old_value": "边缘锯齿状在视野下方烧，眼皮后红色扩大"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_guanlan:physical.暗斑状态:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-d86b7d77a15d327c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.时间压力",
+      "value": "一到三天——又过了一夜，倒计时继续推进",
+      "payload": {
+        "old_value": "剩二到四天——又过了一夜"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.时间压力:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-bfecb7da574fe892",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.铸钟匠师真相",
+      "value": "执票人=铸钟匠师——灰白头发，匠人袖，手腕环状旧疤。二十年前配灰质材料——配方比例原预设十五年失效，他改为二十年但保留了双方向形变。以为在修补玄钟——实际替别人完成预设失效。二十年每天站在石台上看裂缝——不是监控是认",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.铸钟匠师真相:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-7177a51d1f2b0a03",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.配方线索",
+      "value": "灰质配方原件（含被篡改的比例）存档于功法阁。配方上的比例是证明给配方之人设局的唯一证据。沈崇岳同意今夜去功法阁取配方",
+      "payload": {
+        "old_value": null
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.配方线索:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-a0e52574e81d2b03",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.第三票状态",
+      "value": "执票人同意签第三票——但签票日期填后天（评判大会前一天）。签票前提：找到给配方之人或配方证据。签票后还要回答一个问题（内容未揭晓）",
+      "payload": {
+        "old_value": "需约见二房执票人并说服签票"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.第三票状态:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-8d01f53f65ba1809",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.next_action",
+      "value": "在东院厢房等沈崇岳夜间从功法阁带回配方。拿到配方后推动执票人后天签票。时间窗口一到三天",
+      "payload": {
+        "old_value": "见沈清源拿撕页后去测试广场看玄钟"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.next_action:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-21d76a80c85e00ae",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "东院厢房（从西院执票人居所返回后）",
+      "payload": {
+        "old_value": "东院厢房"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-2b7b533895afe546",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "strategy.协助沈观澜进度",
+      "value": "升级为亲自行动——今夜去功法阁取配方原件。从信息通道转为主动执行者。白天功法阁有人只能夜里去",
+      "payload": {
+        "old_value": "升级为主动协助获取第三票——同意明天去约二房执票人"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_chongyue:strategy.协助沈观澜进度:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-9f967128db9a6c13",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "knowledge.执票人真相",
+      "value": "得知执票人全部真相——是铸钟匠师，被利用二十年配灰质材料。手腕有捆痕。每天站在石台上认自己配的材料在漏",
+      "payload": {
+        "old_value": "只知执票人签票逻辑和三次接触历史，不知其玄钟铸造背景"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:shen_chongyue:knowledge.执票人真相:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-b4d282d32f410862",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "status.灰质倒计时",
+      "value": "一到三天——又过了一夜，灰质持续往外漏不快但均匀",
+      "payload": {
+        "old_value": "剩二到四天——又过一夜"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "state_change:mystic_bell:status.灰质倒计时:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-42921f1e549759b8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bell_craftsman",
+      "field": "first_seen",
+      "value": "铸钟匠师（执票人）",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "entity_new:bell_craftsman:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-e00038f41dd071ff",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "formula_giver",
+      "field": "first_seen",
+      "value": "给配方之人",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "entity_new:formula_giver:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-257c59f4008b5068",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "shen_chongyue",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "entity_new:shen_chongyue:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-ae35a3db7c766771",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "forest_watcher",
+      "field": "first_seen",
+      "value": "铸钟匠师（执票人）",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "entity_new:forest_watcher:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
     }
   ],
   "story_facts": [],
@@ -6763,12 +7022,12 @@
         "scope": "二房执票人的身份、权力来源、信息掌握程度和联系方式",
         "rule_text": "二房执票人（第三票持有者）的身份设定：非长老组成员，不受功法阁管辖，不在沈家任何一张权力表上——但其票在评判大会上与任何一张长老票同等效力。不接受绕过沈崇岳的接触——沈崇岳是唯一信息通道。沈崇岳与他三次接触：第一次——功法阁缺页事件，他来问沈崇岳查到什么；第二次——有人试图绕过沈崇岳直接找他，他让那人在门外等了一个时辰后没见；第三次——去年他主动找沈崇岳，给了《沉渊诀》第四重以前运转路线简图，标注的损伤点与官方记录对不上——说明他比沈崇岳更早知道功法有系统性缺陷。沈崇岳选择不存档——存档等于公开矛盾。此人手中的简图只到第四重以前——不知道第五重的归寂陷阱。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "memory_facts:world_rule:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T07:32:49"
     },
     {
       "id": "mem-world_rule-4755d23afb09bd6d",
@@ -6787,6 +7046,42 @@
         "memory_facts:world_rule:40"
       ],
       "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-world_rule-eff61dca760647af",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家内部权力暗线",
+      "field": "world_rule_revealed",
+      "value": "灰质配方由主持修补的长老提供——配方比例被预设为十五年提前失效。铸钟匠师改比例延至二十年——但保留了双方向形变预设。灰质失效模式在二十年前灌入时已写入材料成分。长老利用匠师完成预设失效装置植入——二十年后钟裂查不到他头上，查到的是配材料的人。配方原件存档于功法阁——配方上的比例是唯一证据",
+      "payload": {
+        "scope": "揭示灰质预设失效的完整人事链——配方→调配→灌入→二十年后失效。锁定证据位置在功法阁",
+        "rule_text": "灰质配方由主持修补的长老提供——配方比例被预设为十五年提前失效。铸钟匠师改比例延至二十年——但保留了双方向形变预设。灰质失效模式在二十年前灌入时已写入材料成分。长老利用匠师完成预设失效装置植入——二十年后钟裂查不到他头上，查到的是配材料的人。配方原件存档于功法阁——配方上的比例是唯一证据"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "memory_facts:world_rule:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-world_rule-da8bc5c2a0430acb",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家评判体系",
+      "field": "world_rule_revealed",
+      "value": "执票人的签票逻辑：不看结果看逻辑。二十年前沈清源来找老者签票——拿了一页纸列出《沉渊诀》系统性损伤规律（症状记录）——但被拒。原因：'签票要有功法理解——他拿出来的只是症状记录。窍穴壁变薄、漏气量递增——这些是症状。他没有解释这些症状为什么只在第四重以后出现、为什么沿手三阴经分布、为什么漏出去的玄息不走别的经。他能看到结果——看不到设计逻辑。签票不看结果——看逻辑。'",
+      "payload": {
+        "scope": "执票人签票的唯一依据——功法理解深度即设计逻辑而非症状罗列",
+        "rule_text": "执票人的签票逻辑：不看结果看逻辑。二十年前沈清源来找老者签票——拿了一页纸列出《沉渊诀》系统性损伤规律（症状记录）——但被拒。原因：'签票要有功法理解——他拿出来的只是症状记录。窍穴壁变薄、漏气量递增——这些是症状。他没有解释这些症状为什么只在第四重以后出现、为什么沿手三阴经分布、为什么漏出去的玄息不走别的经。他能看到结果——看不到设计逻辑。签票不看结果——看逻辑。'"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "memory_facts:world_rule:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
     }
   ],
   "timeline": [
@@ -7989,6 +8284,26 @@
         "memory_facts:open_loop:40"
       ],
       "updated_at": "2026-05-03T07:08:28"
+    },
+    {
+      "id": "mem-open_loop-63581b391259a60e",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳今夜去功法阁取灰质配方原件（含被篡改的比例）——配方能证明给配方之人预设了失效时间。拿到配方是执票人后天签票的关键前提。灰质倒计时一到三天",
+      "field": "status",
+      "value": "沈崇岳今夜去功法阁取灰质配方原件（含被篡改的比例）——配方能证明给配方之人预设了失效时间。拿到配方是执票人后天签票的关键前提。灰质倒计时一到三天",
+      "payload": {
+        "urgency": "极高——灰质倒计时一到三天，签票前提需在后天前满足",
+        "planted_chapter": 41,
+        "expected_payoff": "第42章",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "memory_facts:open_loop:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
     }
   ],
   "reader_promises": [
@@ -8063,6 +8378,42 @@
         "memory_facts:reader_promise:38"
       ],
       "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-reader_promise-9678236bedbb23eb",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "执票人同意签第三票——签票日期填后天（评判大会前一天）。签票前提：沈观澜在签票前找到给配方之人或配方证据。签票后要回答一个问题",
+      "field": "promise",
+      "value": "执票人同意签第三票——签票日期填后天（评判大会前一天）。签票前提：沈观澜在签票前找到给配方之人或配方证据。签票后要回答一个问题",
+      "payload": {
+        "promise_type": "promise_created",
+        "target": "bell_craftsman"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "memory_facts:reader_promise:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-reader_promise-1305592a200c4e07",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "沈崇岳答应今夜去功法阁取灰质配方原件",
+      "field": "promise",
+      "value": "沈崇岳答应今夜去功法阁取灰质配方原件",
+      "payload": {
+        "promise_type": "promise_created",
+        "target": "shen_chongyue"
+      },
+      "status": "active",
+      "source_chapter": 41,
+      "evidence": [
+        "memory_facts:reader_promise:41"
+      ],
+      "updated_at": "2026-05-03T07:33:38"
     }
   ],
   "relationships": [
@@ -8087,7 +8438,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T07:08:28",
-    "total_items": 454
+    "last_updated": "2026-05-03T07:33:38",
+    "total_items": 474
   }
 }

@@ -1,27 +1,29 @@
 {
-  "chapter": 40,
-  "start_chapter": 40,
-  "end_chapter": 40,
-  "overall_score": 86.0,
+  "chapter": 41,
+  "start_chapter": 41,
+  "end_chapter": 41,
+  "overall_score": 57.0,
   "dimension_scores": {
     "continuity": 98.0,
     "setting": 100.0,
     "character": 100.0,
-    "timeline": 94.0,
+    "timeline": 65.0,
     "ai_flavor": 94.0,
     "logic": 100.0,
     "pacing": 100.0,
     "other": 100.0
   },
   "severity_counts": {
-    "critical": 0,
+    "critical": 1,
     "high": 0,
-    "medium": 2,
+    "medium": 1,
     "low": 1
   },
-  "critical_issues": [],
-  "report_file": "审查报告/第40章审查报告.md",
-  "notes": "3个问题全部修复：0个阻断。设定/角色/逻辑无发现矛盾。 | issues=3 | blocking=0 | categories=ai_flavor,continuity,timeline",
+  "critical_issues": [
+    "灰质倒计时已修复——三处'二到四天'全部更正为'一到三天'，正确体现又过一夜后的窗口收窄。"
+  ],
+  "report_file": "审查报告/第41章审查报告.md",
+  "notes": "3个问题全部修复：0个阻断。 | issues=3 | blocking=0 | categories=ai_flavor,continuity,timeline",
   "issues_count": 3,
   "blocking_count": 0,
   "categories": [
@@ -29,5 +31,5 @@
     "continuity",
     "timeline"
   ],
-  "timestamp": "2026-05-03T06:57:30"
+  "timestamp": "2026-05-03T07:21:44"
 }

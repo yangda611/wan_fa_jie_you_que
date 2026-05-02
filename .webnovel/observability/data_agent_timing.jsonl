@@ -345,3 +345,16 @@
 {"timestamp": "2026-05-03T06:58:31.553884", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T06:58:32.335916", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-03T06:58:32.920061", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 第二房"}
+{"timestamp": "2026-05-03T07:15:44.548216", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T07:15:45.228303", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到实体: shen-chongyue"}
+{"timestamp": "2026-05-03T07:15:56.522632", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T07:16:05.767058", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T07:21:57.043031", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T07:21:57.650954", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T07:22:49.398270", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T07:22:50.008497", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-03T07:22:50.642313", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 老者"}
+{"timestamp": "2026-05-03T07:22:51.286821", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 45, "error_code": "NOT_FOUND", "error_message": "未找到别名: 铸钟匠师"}
+{"timestamp": "2026-05-03T07:23:07.786783", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T07:23:08.405041", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T07:23:09.017336", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 10}

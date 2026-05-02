@@ -1,0 +1,108 @@
+[
+  {
+    "event_id": "evt_041_001",
+    "chapter": 41,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.右手恶化",
+      "new": "拇指弯不到一成半，食指纹丝不动，无名指节涩住无法压下——恶化从已伤手指扩展到新手指。疼倒不疼——信号送不过去了",
+      "old": "拇指弯不到一成半，食指纹丝不动，无名指开始发涩"
+    }
+  },
+  {
+    "event_id": "evt_041_002",
+    "chapter": 41,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.暗斑状态",
+      "new": "暗斑边缘烧灼——锯齿状边缘比昨天更长，眼皮后红色面积继续扩大。倒计时一到三天",
+      "old": "边缘锯齿状在视野下方烧，眼皮后红色扩大"
+    }
+  },
+  {
+    "event_id": "evt_041_003",
+    "chapter": 41,
+    "event_type": "relationship_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "to_entity": "bell_craftsman",
+      "relationship_type": "技术验证后建立的尊重与信任——执票人承认沈观澜将症状穿成因果链的分析超越二十年来任何人，同意签第三票",
+      "trigger": "沈观澜将三样材料摊在青石案上——沈清源撕页+损伤路线图+灰质分析记录。老者检验后确认沈观澜看到了设计逻辑而非仅症状：'第四重削薄窍穴壁——是为第五重归寂中的不可逆坍塌做准备。归寂不是意外——是触发条件。这层逻辑沈清源没看到——功法阁审查组没看到——我也没看到。'"
+    }
+  },
+  {
+    "event_id": "evt_041_004",
+    "chapter": 41,
+    "event_type": "world_rule_revealed",
+    "subject": "bell_craftsman",
+    "payload": {
+      "rule_content": "灰质配方由主持修补的长老提供——配方比例被预设为十五年提前失效。铸钟匠师改比例延至二十年——但保留了双方向形变预设。灰质失效模式在二十年前灌入时已写入材料成分。长老利用匠师完成预设失效装置植入——二十年后钟裂查不到他头上，查到的是配材料的人。配方原件存档于功法阁——配方上的比例是唯一证据",
+      "rule_category": "玄钟铸造历史",
+      "domain": "沈家内部权力暗线",
+      "scope": "揭示灰质预设失效的完整人事链——配方→调配→灌入→二十年后失效。锁定证据位置在功法阁"
+    }
+  },
+  {
+    "event_id": "evt_041_005",
+    "chapter": 41,
+    "event_type": "world_rule_revealed",
+    "subject": "bell_craftsman",
+    "payload": {
+      "rule_content": "执票人的签票逻辑：不看结果看逻辑。二十年前沈清源来找老者签票——拿了一页纸列出《沉渊诀》系统性损伤规律（症状记录）——但被拒。原因：'签票要有功法理解——他拿出来的只是症状记录。窍穴壁变薄、漏气量递增——这些是症状。他没有解释这些症状为什么只在第四重以后出现、为什么沿手三阴经分布、为什么漏出去的玄息不走别的经。他能看到结果——看不到设计逻辑。签票不看结果——看逻辑。'",
+      "rule_category": "执票人判断标准",
+      "domain": "沈家评判体系",
+      "scope": "执票人签票的唯一依据——功法理解深度即设计逻辑而非症状罗列"
+    }
+  },
+  {
+    "event_id": "evt_041_006",
+    "chapter": 41,
+    "event_type": "promise_created",
+    "subject": "bell_craftsman",
+    "payload": {
+      "content": "执票人同意签第三票——签票日期填后天（评判大会前一天）。签票前提：沈观澜在签票前找到给配方之人或配方证据。签票后要回答一个问题",
+      "from_entity": "bell_craftsman",
+      "to_entity": "shen_guanlan",
+      "deadline": "后天"
+    }
+  },
+  {
+    "event_id": "evt_041_007",
+    "chapter": 41,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈崇岳今夜去功法阁取灰质配方原件（含被篡改的比例）——配方能证明给配方之人预设了失效时间。拿到配方是执票人后天签票的关键前提。灰质倒计时一到三天",
+      "loop_type": "任务钩",
+      "unanswered_question": "沈崇岳能否在天亮前从功法阁取回配方？取配方过程中是否会暴露或遭遇阻碍？配方上能否找到给配方之人的身份？",
+      "urgency": "极高——灰质倒计时一到三天，签票前提需在后天前满足",
+      "planted_chapter": 41,
+      "expected_payoff": "第42章"
+    }
+  },
+  {
+    "event_id": "evt_041_008",
+    "chapter": 41,
+    "event_type": "promise_created",
+    "subject": "shen_chongyue",
+    "payload": {
+      "content": "沈崇岳答应今夜去功法阁取灰质配方原件",
+      "from_entity": "shen_chongyue",
+      "to_entity": "shen_guanlan",
+      "deadline": "今夜"
+    }
+  },
+  {
+    "event_id": "evt_041_009",
+    "chapter": 41,
+    "event_type": "character_state_changed",
+    "subject": "shen_chongyue",
+    "payload": {
+      "field": "knowledge.执票人与玄钟铸造关系",
+      "new": "得知执票人就是铸钟匠师——二十年前配灰质材料的人。从来不说二十年前的事。每次签票前去测试广场站一刻钟——以为他在看裂缝，实际上在看自己配的材料在漏",
+      "old": "只知道执票人签票逻辑和三次接触历史，对其背景不知情"
+    }
+  }
+]
