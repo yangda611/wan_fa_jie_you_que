@@ -1,0 +1,158 @@
+[
+  {
+    "event_id": "evt_39_001",
+    "chapter": 39,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.手指控制",
+      "old": "拇指弯不到两成，食指纹丝不动，中指触心慢得不再计数",
+      "new": "拇指弯不到两成——也许只剩一成半，食指纹丝不动，中指碰到掌心但慢——触感比昨天更钝"
+    }
+  },
+  {
+    "event_id": "evt_39_002",
+    "chapter": 39,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.暗斑与触觉",
+      "old": "暗斑边缘烧灼感——闭眼时眼皮后红色小片，触觉钝感加厚一层",
+      "new": "烧灼从'烫'升级为'灼'——像东西在视野边缘一寸一寸往里吃。照缺深度使用后暗斑面积比开照缺前大一圈。闭眼时眼皮后红色范围扩大。触觉反馈继续减弱"
+    }
+  },
+  {
+    "event_id": "evt_39_003",
+    "chapter": 39,
+    "event_type": "world_rule_revealed",
+    "subject": "gray_material",
+    "payload": {
+      "rule_content": "玄钟内部灰质二十年前灌入时即为预设失效模式。灰质在腔隙侧因灵纹玄息长期渗透而收缩（后退约四成，厚度仅剩三成不到），在铸造裂缝侧因无灵纹覆盖与空气反应而膨胀（将裂缝向外撑开）。同一种材料在同一时间向两个方向形变——这不可能是自然老化，是预设好的失效模式。",
+      "rule_category": "预设失效机制",
+      "domain": "玄钟内部构造",
+      "scope": "玄钟寿命与灰质关联"
+    }
+  },
+  {
+    "event_id": "evt_39_004",
+    "chapter": 39,
+    "event_type": "world_rule_revealed",
+    "subject": "mystic_bell",
+    "payload": {
+      "rule_content": "第九道灵纹的根基嵌在灰质中——不是嵌在铜壁里。灰质往里缩一寸，灵纹根基往外松一寸。灵纹根基并非直接附着在铜壁上，而是通过灰质层间接传递约束力。灰质崩毁→根基悬空→灵纹失去约束→震动从约束变自由振荡。",
+      "rule_category": "灵纹根基结构",
+      "domain": "玄钟灵纹体系",
+      "scope": "第九道灵纹及下游灵纹连锁失效"
+    }
+  },
+  {
+    "event_id": "evt_39_005",
+    "chapter": 39,
+    "event_type": "world_rule_revealed",
+    "subject": "mystic_bell",
+    "payload": {
+      "rule_content": "敲钟导致裂缝重现的真实原因不是外力敲裂——而是灰质在铸造裂缝中膨胀将裂缝从内部往外顶，铜壁被从内部撑开后剩余抗力只够顶住日常温度变化而不够顶住钟声振动。不是沈观澜把钟敲裂了。",
+      "rule_category": "裂缝扩展机制",
+      "domain": "玄钟结构力学",
+      "scope": "玄钟裂缝原因分析"
+    }
+  },
+  {
+    "event_id": "evt_39_006",
+    "chapter": 39,
+    "event_type": "world_rule_revealed",
+    "subject": "gray_material",
+    "payload": {
+      "rule_content": "灰质不止在腔隙里老化——是在往外掉。玄钟底部与石台接触处每日落一层深灰色粉末，集中在第九道灵纹裂痕正下方位置。粉末掉够一定量之后，灰质在第九道灵纹根基下的厚度撑不住一次正常灵纹微振动。不用敲钟——灵纹运转本身就有微振动，在灰质薄到一定程度之后就是一台磨。",
+      "rule_category": "灰质泄漏机制",
+      "domain": "玄钟损耗模式",
+      "scope": "灰质持续消耗加速灵纹失效"
+    }
+  },
+  {
+    "event_id": "evt_39_007",
+    "chapter": 39,
+    "event_type": "open_loop_created",
+    "subject": "mystic_bell",
+    "payload": {
+      "content": "灰质厚度仅剩三成不到。第九道灵纹根基正下方灰质薄得可透见腔隙底部铜面——颜色从深灰变浅灰，灰质从表面一颗一颗分解。颗粒脱离速度约在五到七天之间——根基正下方灰质将在三到五天内完全消失。根基失去灰质支撑后灵纹不会立刻全断——但弓弦拆了弓身，张力还在约束没了。第九道灵纹约束的是玄钟最深层震动——灰质崩了、根基悬空、灵纹失去约束、震动从约束变成自由振荡、裂缝从第九道往第八道第七道蔓延——一道一道地撕。",
+      "loop_type": "危机倒计时",
+      "unanswered_question": "三到五天内能否在灰质根基消失前拿到第三票？若拿不到，玄钟崩溃的连锁后果是什么——裂缝蔓延到第八道第七道后玄钟会怎样？",
+      "urgency": "critical",
+      "planted_chapter": 39,
+      "expected_payoff": "三到五天内——灰质根基消失前必须解决第三票问题"
+    }
+  },
+  {
+    "event_id": "evt_39_008",
+    "chapter": 39,
+    "event_type": "character_state_changed",
+    "subject": "mystic_bell",
+    "payload": {
+      "field": "status.灰质临界状态",
+      "old": "灰质在老化——裂缝已扩展，第九道灵纹光闪烁不均匀",
+      "new": "灰质厚度仅剩三成不到，腔隙后退约四成。表面干泥状细密裂纹——最深在第九道灵纹正下方。根基正下方灰质薄至可透见铜面。粉末每日从底部泄漏——集中在第九道灵纹裂痕正下方。第九道灵纹裂痕铜茬新鲜——刚撕开的断面。灵纹断三处——约束力衰减约四成"
+    }
+  },
+  {
+    "event_id": "evt_39_009",
+    "chapter": 39,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "knowledge.灰质与灵纹体系全貌",
+      "old": "灰质在老化，裂缝已扩展，需要验证扩展深度",
+      "new": "灰质是预设失效材料——腔隙缩裂缝胀双方向同时进行。灵纹根基嵌在灰质而非铜壁——灰质崩则灵纹失。灰质粉末每日泄漏——微振动持续磨损。崩溃倒计时：三到五天。敲钟裂缝重现的真正原因：内部膨胀而非外部敲击。完整因果链已建立"
+    }
+  },
+  {
+    "event_id": "evt_39_010",
+    "chapter": 39,
+    "event_type": "character_state_changed",
+    "subject": "forest_watcher",
+    "payload": {
+      "field": "identity.clues",
+      "old": "肩背挺直，深灰长袍，步速均匀——每次裂缝异动时在场。身份完全不明",
+      "new": "匠人袖（袖口收紧贴手腕——沈家内外门袖口皆散）。深灰长袍。站姿与石台浅窝间距吻合——可能曾长期站此位置（踩出浅窝）。主动指玄钟基座——知道灰质存在且知道灰质在漏。非语言传递关键情报。倾向中立或帮助"
+    }
+  },
+  {
+    "event_id": "evt_39_011",
+    "chapter": 39,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜回东院厢房后精确计算：灰质根基三到五天内完全消失——这个时间窗口内必须拿到第三票。《沉渊诀》分析尚未完成。灰质在往外漏——不快但均匀。第三天到第五天之间第九道灵纹根基金悬空——悬空不是爆炸但爆炸是迟早的。",
+      "loop_type": "目标悬念",
+      "unanswered_question": "三到五天内沈观澜能否完成《沉渊诀》分析并以之说服第三票执票人？时间窗口是否足够？",
+      "urgency": "critical",
+      "planted_chapter": 39,
+      "expected_payoff": "必须在灰质根基消失前——三到五天内拿到第三票"
+    }
+  },
+  {
+    "event_id": "evt_39_012",
+    "chapter": 39,
+    "event_type": "open_loop_created",
+    "subject": "forest_watcher",
+    "payload": {
+      "content": "神秘人匠人袖出现在晨光树林边——距离比昨晚近了至少一半（二十几步空地）。逆光中可见袖口收紧贴手腕——沈家不论内门外门袖口都是散的。此人站立的位置角度正对第九道灵纹裂痕。沉默二十几步后抬起右手指向玄钟底部基座——不是铜壁裂缝，而是玄钟和石台接触的位置。然后转身走入树林——每一步在同一个间隔落地。沈观澜未追。随后蹲下发现：石台上玄钟底部有一层淡得几乎看不见的深灰色粉末——集中在第九道灵纹裂痕正下方。灰质在从底部漏出来。此人知道灰质存在——也知道灰质在漏。",
+      "loop_type": "身份谜团",
+      "unanswered_question": "匠人袖神秘人真实身份——是第三票执票人（二房技术判断者）还是造钟匠人？为何每次裂缝异动时都在场？踩出石台浅窝说明此人曾长期立于此位——与玄钟有何关系？主动指基座是帮助还是测试？",
+      "urgency": "high",
+      "planted_chapter": 39
+    }
+  },
+  {
+    "event_id": "evt_39_013",
+    "chapter": 39,
+    "event_type": "world_rule_revealed",
+    "subject": "gray_material",
+    "payload": {
+      "rule_content": "灰质灌进铸造裂缝的部分和灌进腔隙的部分是同一批材料——但裂缝里的灰质老化物和腔隙里的不同。腔隙里的灰质在收缩，裂缝里的灰质在膨胀。这不是同一方向的形变。天然老化的材料不会在同一时间往两个方向形变——灰质是被两种不同环境条件同时作用的。预设好的失效模式。",
+      "rule_category": "灰质预设失效设计",
+      "domain": "玄钟内部材料科学",
+      "scope": "二十年前灌入时就已设计好失效时间表——两个环境条件（灵纹玄息+空气反应）各司其职"
+    }
+  }
+]

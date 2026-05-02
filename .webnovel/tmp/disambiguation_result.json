@@ -1,28 +1,29 @@
 {
-  "chapter": 38,
+  "chapter": 39,
   "disambiguation_log": [
     {"mention": "沈观澜", "resolved_to": "shen_guanlan", "confidence": 0.99},
     {"mention": "沈崇岳", "resolved_to": "shen_chongyue", "confidence": 0.99},
-    {"mention": "沈清源", "resolved_to": "shen_qingyuan", "confidence": 0.98},
-    {"mention": "沉渊诀", "resolved_to": "chenyuan_jue", "confidence": 0.98},
     {"mention": "玄钟", "resolved_to": "mystic_bell", "confidence": 0.99},
-    {"mention": "青云诀", "resolved_to": "qingyun_jue", "confidence": 0.97},
-    {"mention": "灵纹", "resolved_to": "spirit_inscription_9", "confidence": 0.72, "note": "new entity——第九道灵纹，玄钟上约束裂缝的灵纹"},
-    {"mention": "林中神秘人（人影）", "resolved_to": "forest_watcher", "confidence": 0.68, "note": "ch37首次记录，本场再次出现——裂缝扩展时在测试广场林地边缘聆听"},
-    {"mention": "二房执票人", "resolved_to": "shen_erfang_vote_holder", "confidence": 0.85},
-    {"mention": "东院偏厅", "resolved_to": "dongyuan_pianting", "confidence": 0.94, "note": "new entity——沈崇岳日常办公的东院偏厅"},
-    {"mention": "东院厢房", "resolved_to": "dongyuan_xiangfang", "confidence": 0.92, "note": "new entity——偏厅旁空厢房，沈观澜新居"},
-    {"mention": "杂役房", "resolved_to": "zayifang", "confidence": 0.95, "note": "new entity——沈观澜此前居住的底层杂役房"},
-    {"mention": "测试广场", "resolved_to": "ceshi_guangchang", "confidence": 0.93, "note": "new entity——玄钟所在的测试广场"},
-    {"mention": "撕页", "resolved_to": "chenyuanjue_tearpage", "confidence": 0.88, "note": "new entity——沈清源二十年前从功法阁撕下的《沉渊诀》第五重标注页"},
-    {"mention": "照缺", "resolved_to": "zhaoque_ability", "confidence": 0.98, "note": "new entity——沈观澜的异能，可直视功法运转路径的本源缺陷"}
+    {"mention": "第九道灵纹", "resolved_to": "spirit_inscription_9", "confidence": 0.95, "note": "本章深度揭示灵纹根基嵌在灰质中——裂痕铜茬新鲜且比昨天更长"},
+    {"mention": "照缺", "resolved_to": "zhaoque_ability", "confidence": 0.98, "note": "本章使用至第四层深度——代价加速：暗斑面积扩大、手指进一步失控"},
+    {"mention": "沉渊诀", "resolved_to": "chenyuan_jue", "confidence": 0.98},
+    {"mention": "灰质", "resolved_to": "gray_material", "confidence": 0.95, "note": "new core entity——玄钟内部填充物质，二十年前灌入的预设失效材料。腔隙缩而裂缝胀——同一种材料两种形变方向"},
+    {"mention": "暗斑", "resolved_to": "dark_spot", "confidence": 0.9, "note": "new entity——照缺使用的器质性代价标记，位于视野边缘，面积与烧灼感随照缺使用而增大"},
+    {"mention": "测试广场", "resolved_to": "ceshi_guangchang", "confidence": 0.95, "note": "玄钟所在广场，晨光空荡——玄钟立在中央，石台上有并拢双脚的浅窝"},
+    {"mention": "东院厢房", "resolved_to": "dongyuan_xiangfang", "confidence": 0.95, "note": "沈观澜新居——窗格朝向东南，可望见测试广场玄钟"},
+    {"mention": "林中神秘人/匠人袖", "resolved_to": "forest_watcher", "confidence": 0.88, "note": "ch37/ch38连续出现——本章距离更近（二十几步）、更多细节：深灰长袍、袖口扎紧（匠人袖）、肩背挺直、站姿与石台浅窝吻合。主动指向玄钟基座位置——此人知道灰质存在且知道灰质在漏。"},
+    {"mention": "灰质粉末", "resolved_to": "gray_material", "confidence": 0.92, "note": "灰质从玄钟底部漏出的粉末——集中在第九道灵纹裂痕正下方石台上"},
+    {"mention": "胎里缺铸造裂缝", "resolved_to": "mystic_bell", "confidence": 0.93, "note": "玄钟铸造时形成的内部裂缝——灰质灌入后填充，现灰质膨胀将其向外撑开"},
+    {"mention": "第八道灵纹/第七道灵纹", "resolved_to": "spirit_inscription_9", "confidence": 0.7, "note": "间接提及——裂缝蔓延的下游方向，未直接出现"},
+    {"mention": "石台", "resolved_to": "ceshi_guangchang", "confidence": 0.85, "note": "玄钟下方石台——有两个并拢双脚踩出的浅窝，底部有灰质粉末沉积"}
   ],
   "ambiguous_mentions": [
-    {"mention": "林中神秘人身份——是第三票执票人还是第三方观察者？每次裂缝异动时出现"},
-    {"mention": "'沉渊归寂'核心定义是否为陷阱——沈清源二十年前已怀疑但未敢明说"},
-    {"mention": "沈崇岳态度的真实原因——是真心保护照缺余量，还是在为某种更大的安排做准备"},
-    {"mention": "第九道灵纹裂缝扩展速度——距离临界还有多久"},
-    {"mention": "玄钟'深水翻动'的声音——裂缝扩展的伴生现象？还是灰质层内部某种机制被触发？"}
+    {"mention": "神秘人身份——匠人袖特征是造钟匠人还是沈家特殊人物？袖口收紧与沈家散袖截然不同"},
+    {"mention": "灰质预设失效的意图——是谁在二十年前预设了灰质的双方向失效模式？与沈清源修改《沉渊诀》是否同一条线？"},
+    {"mention": "神秘人指基座的动作含义——是帮助沈观澜发现决定性证据，还是在验证沈观澜能否自己发现？"},
+    {"mention": "三到五天倒计时——时间窗口内拿到第三票是否可能？若拿不到，玄钟崩溃后的代价是什么？"},
+    {"mention": "灵纹根基嵌在灰质中——这是玄钟设计的固有缺陷还是灰质失效后才暴露的弱点？"},
+    {"mention": "灰质漏粉的速度是否恒定——粉末每日掉落量是否会因为根基下方厚度变薄而加速？"}
   ],
-  "overall_confidence": 0.91
+  "overall_confidence": 0.93
 }
