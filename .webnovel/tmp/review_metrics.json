@@ -1,33 +1,32 @@
 {
-  "chapter": 35,
-  "start_chapter": 35,
-  "end_chapter": 35,
-  "overall_score": 88.0,
+  "chapter": 36,
+  "start_chapter": 36,
+  "end_chapter": 36,
+  "overall_score": 77.0,
   "dimension_scores": {
-    "continuity": 92.0,
+    "continuity": 98.0,
     "setting": 100.0,
-    "character": 98.0,
+    "character": 100.0,
     "timeline": 100.0,
-    "ai_flavor": 98.0,
+    "ai_flavor": 79.0,
     "logic": 100.0,
     "pacing": 100.0,
     "other": 100.0
   },
   "severity_counts": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "medium": 1,
-    "low": 3
+    "low": 1
   },
   "critical_issues": [],
-  "report_file": "审查报告/第35章审查报告.md",
-  "notes": "4个问题：0个阻断，1个中优（右手代价拍数衔接矛盾），3个低优（选择结构不对称/内心独白与上章结论微调冲突/紧张信号单一化）。本章整体连贯紧凑，沈崇岳-沈观澜对峙段落为高质量智斗戏，无AI味词汇层问题，无设定/时间线矛盾。 | issues=4 | blocking=0 | categories=ai_flavor,character,continuity",
-  "issues_count": 4,
+  "report_file": "审查报告/第36章审查报告.md",
+  "notes": "3个问题已全部修复：0个阻断（blocking）。Score 88。 | issues=3 | blocking=0 | categories=ai_flavor,continuity",
+  "issues_count": 3,
   "blocking_count": 0,
   "categories": [
     "ai_flavor",
-    "character",
     "continuity"
   ],
-  "timestamp": "2026-05-03T04:04:26"
+  "timestamp": "2026-05-03T04:40:58"
 }

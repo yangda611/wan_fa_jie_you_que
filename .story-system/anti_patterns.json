@@ -58,5 +58,33 @@
     "text": "感悟靠顿悟标签",
     "source_table": "裁决规则",
     "source_id": "RS-002"
+  },
+  {
+    "text": "原文第33行：\"这也是为什么沈观澜在第30章找他要功法副本的时候找得到他。\"；原文第103行：\"第1章沈观澜敲响它的时候——这条线是他看到的最后一样东西...\"",
+    "source_table": "review_extracted",
+    "source_id": "ch0036_issue_1",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T04:39:04"
+  },
+  {
+    "text": "原文第195-197行：\"今天表面退了一步——他给了沈崇岳照缺'看'的解释。给的是真的——但不全是真的...画里没有照缺的来源...\"；原文第212-213行：\"表面退一步。底下往前挖一尺。\"；原文第215-216行：\"今天——他没赢。但在他自己的棋盘上，他往下多走了一步。\"",
+    "source_table": "review_extracted",
+    "source_id": "ch0036_issue_3",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T04:39:04"
+  },
+  {
+    "text": "已修复。第33行：'这也是为什么沈观澜之前找他要功法副本的时候找得到他。' 第103行：'当初沈观澜敲响它的时候——'",
+    "source_table": "review_extracted",
+    "source_id": "ch0036_issue_1",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T04:40:58"
+  },
+  {
+    "text": "已修复。章末从'他走在石板路上...'直接过渡到回杂役房、整理线索、计划明天，以'明天这一趟——表面是退。但退的路上他还要多挖一尺。'收尾，无重复总结。",
+    "source_table": "review_extracted",
+    "source_id": "ch0036_issue_3",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T04:40:58"
   }
 ]

@@ -269,3 +269,21 @@
 {"timestamp": "2026-05-03T03:54:35.646047", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T03:54:36.256333", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T03:54:36.828112", "tool_name": "index_manager:get-entities-by-type", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T04:30:17.654829", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T04:30:18.280920", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T04:30:18.890939", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到章节: 35"}
+{"timestamp": "2026-05-03T04:30:19.513085", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T04:30:36.595362", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T04:30:37.273512", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到章节: 34"}
+{"timestamp": "2026-05-03T04:30:52.423751", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T04:30:53.045812", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 25"}
+{"timestamp": "2026-05-03T04:31:06.314171", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T04:40:55.877051", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T04:40:56.355211", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T04:42:00.623780", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T04:42:01.020007", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T04:42:01.429868", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T04:42:01.823877", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T04:43:07.583732", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T04:43:08.073933", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T04:43:08.548021", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 测试广场"}
