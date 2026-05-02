@@ -263,3 +263,9 @@
 {"timestamp": "2026-05-03T03:40:33.031299", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T03:40:33.625307", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T03:40:56.760227", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T03:54:07.753392", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN"}
+{"timestamp": "2026-05-03T03:54:19.961663", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T03:54:20.623689", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T03:54:35.646047", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T03:54:36.256333", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T03:54:36.828112", "tool_name": "index_manager:get-entities-by-type", "success": true, "elapsed_ms": 11}

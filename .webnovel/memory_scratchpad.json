@@ -3770,12 +3770,12 @@
       "payload": {
         "old_value": "慢了不止三拍——但攥住的速度没有比白天更慢，没有继续恶化。手指一根一根弯下去慢不止三拍但弯下去了"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 34,
       "evidence": [
         "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:34"
       ],
-      "updated_at": "2026-05-03T03:52:55"
+      "updated_at": "2026-05-03T04:17:59"
     },
     {
       "id": "mem-character_state-936fc8907f49c850",
@@ -3821,12 +3821,12 @@
       "payload": {
         "old_value": "杂役房→围墙边石板路→沈崇礼住所（东院长老区北角）→返回杂役房"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 34,
       "evidence": [
         "state_change:shen_guanlan:location.current:34"
       ],
-      "updated_at": "2026-05-03T03:52:55"
+      "updated_at": "2026-05-03T04:17:59"
     },
     {
       "id": "mem-character_state-39ac812e5da58ccd",
@@ -3838,12 +3838,12 @@
       "payload": {
         "old_value": "确认沈崇礼立场且拿到了比预期更多的东西。结论：'他的阵营不再是一个人。'下一步行动已明确：需要见沈清源"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 34,
       "evidence": [
         "state_change:shen_guanlan:mental_state:34"
       ],
-      "updated_at": "2026-05-03T03:52:55"
+      "updated_at": "2026-05-03T04:17:59"
     },
     {
       "id": "mem-character_state-040257bf8205e230",
@@ -3942,12 +3942,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 34,
       "evidence": [
         "entity_new:shen_chongli:34"
       ],
-      "updated_at": "2026-05-03T03:52:55"
+      "updated_at": "2026-05-03T04:17:59"
     },
     {
       "id": "mem-character_state-8677abaf736eb4e7",
@@ -3960,12 +3960,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 34,
       "evidence": [
         "entity_new:shen_chongyue:34"
       ],
-      "updated_at": "2026-05-03T03:52:55"
+      "updated_at": "2026-05-03T04:17:59"
     },
     {
       "id": "mem-character_state-38c81ea8960912ec",
@@ -3978,12 +3978,220 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 34,
       "evidence": [
         "entity_new:shen_guanlan:34"
       ],
-      "updated_at": "2026-05-03T03:52:55"
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-84e517276b862136",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental_state",
+      "value": "在沈崇岳的棋盘上走出一手反棋——打出功法牌将沈崇岳将了一军，争取到一天时间。认知实现决定性突破：真正的目标不是沈崇岳个人，而是沈家评判修炼者的规则体系。将评判大会定性为'让规则本身站上审判台'。态度从被动应对转为战略性主动——'在别人的规则里翻盘——只能证明对方的规则是错的。'但明确知道优势是暂时的——沈崇岳查完功法阁后会有新筹码。",
+      "payload": {
+        "old_value": "从'构建阵营'进入'应对威胁升级'——灵药坊市陷阱捕到了公开验证和修正丹药，但沈崇岳看到了修正能力。下一步优先级：先判断沈崇岳意图→再见沈清源。"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_guanlan:mental_state:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-69637e5e9dce4e4a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.next_action",
+      "value": "三步计划——今晚休息恢复右手（慢七拍到至少慢五拍）；明天见沈清源查清二房第三票由谁执掌；后天早上赴东院见沈崇岳（届时沈崇岳已查完功法阁记录，会有新选项）。目标从'应对沈崇岳个人'升级为'在评判大会上让规则本身站上审判台'。",
+      "payload": {
+        "old_value": "先判断沈崇岳要拿今天看到的修正能力做什么，之后再按原计划见沈清源确认二房第三票情况。"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.next_action:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-58368a93a6ddd0b5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.finger_control_delay",
+      "value": "掌控时间线更精确——突破当晚攥拳松手后慢三拍（未恶化），但今日三次开照缺后恶化至慢七拍。立窍境突破灵力充盈暂时将延迟从慢七拍拉回慢四拍——但明确这是'灵力平复前'的临时效果，灵力平复后会退回原有速度。章末灵力快平了——右手在被子下需左手帮攥，迟七拍。证实立窍境突破不能根治照缺代价——只提供暂时的神经通道'撑开'效应。",
+      "payload": {
+        "old_value": "慢七拍——拇指和食指弯不到底，只有中指能碰到掌心。立窍境突破后出现短暂恢复信号（触觉直接感受养息丹凉意），但暗斑已定形为整片阴影——代价结构固化。"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-3065149830f21007",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.surge_mask_understanding",
+      "value": "突破灵力充盈的'缓释效应'被实证为临时性——'灵力快平了'后延迟重新恶化至慢七拍。沈观澜明确理解：'灵力平复之前手指的动作快了回来。但这不是恢复。'他设定今晚目标是从慢七拍恢复到慢五拍——暗示通过休息可以部分回调，但无法回到慢三拍的基线。照缺代价存在'使用-恶化-休息-部分回调-再使用-更严重恶化'的阶梯模型。",
+      "payload": {
+        "old_value": "立窍境后触觉短暂恢复（摸养息丹直接感受凉意）——但未明确恢复是否持久。沈观澜自己不确定'还能不能把手指松开'。"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.surge_mask_understanding:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-a95f50c12a652283",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "东院偏厅外侧门过道→偏厅侧门外石板路→杂役房",
+      "payload": {
+        "old_value": "杂役房→东院偏厅→围墙边石板路→杂役房（第34章路线）"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-2506e1293f918d3a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "stance.strategy",
+      "value": "从观察者升级为直接要挟者——在过道单独堵住沈观澜给出两个选择（等第三票/交出照缺秘密）。但被沈观澜反提案将了一军——'一个习惯了在暗处打算盘的人，手里的珠子自己被人拨了一下。'（第107段）。快速调整策略：接受功法阁查证作为时间窗口（'你的提议我考虑'），同时主动透露二房第三票不受自己控制——既是信息让步也是对自身权力局限的承认。新方向：通过功法阁记录获取新筹码——'查完之后他会有新的筹码。'",
+      "payload": {
+        "old_value": "策略型观察者——从关注照缺转向评估修正能力的战略价值。眼睛'计数的亮'在计算修正能力的应用场景。从'消除威胁'策略转向潜在的'利用工具'策略。"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_chongyue:stance.strategy:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-7d51ad9487caca93",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "revealed_info.second_fang_power",
+      "value": "沈崇岳明确承认二房第三票的执掌者不是他控制的人——'是另一个人'。这揭示了大房（沈崇岳）与二房之间存在权力分立——第三票的最终落定权存在独立变量。沈崇岳警告沈观澜'知道越多越危险'——暗示此人危险度极高或身份敏感。",
+      "payload": {
+        "old_value": "未揭示——沈观澜从沈崇礼处得知第三票在二房，但不知二房内部权力格局。"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_chongyue:revealed_info.second_fang_power:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-f0476bd49588a6a4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "stance.ally_status",
+      "value": "从身体语言支持升级为主动情报传递——在偏厅外石板路上主动告知沈观澜两件事：1)沈崇岳不会等到明天、今晚就会去功法阁；2)沈观澜在第一长老点头时动了情绪被沈崇岳看到。'沈崇岳不会给你一天——他今天晚上就会去功法阁。你在功法阁里的底牌是什么——你自己知道。'后半句不是提醒——是问：你的底牌够不够。沈崇礼从'沉默理解者'变成了'主动赋能者'。",
+      "payload": {
+        "old_value": "从'沉默的理解'进入'公开的身体语言支持'——第34章在柳家弟子反噬后无声站起结束会议。在沈观澜看来这是'别的'的第一次公开兑现。"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_chongli:stance.ally_status:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-2e423d3ec9a4783d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "entity_new:shen_guanlan:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-f7816794fd4e2810",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "entity_new:shen_chongyue:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-f38a3f6b97b7827e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "first_seen",
+      "value": "沈崇礼",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "entity_new:shen_chongli:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-7d94c335ccee3300",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_third_fang_elders",
+      "field": "first_seen",
+      "value": "三房长老",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "entity_new:shen_third_fang_elders:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
     }
   ],
   "story_facts": [],
@@ -4563,6 +4771,24 @@
         "memory_facts:world_rule:34"
       ],
       "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-world_rule-11d03b632c1b3c74",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家权力架构",
+      "field": "world_rule_revealed",
+      "value": "沈家权力结构存在独立于沈崇岳（大房）的平行权力节点——二房执掌第三票审查权，控制者非沈崇岳所能约束。此三人审查机制（三房各一票）存在制衡设计——大房沈崇岳不能单方面决定审查结果。但制衡的具体机制（二房执票者是谁、投票规则如何）仍不完整。同时披露：审查如进一步升级——'不止是冻结修炼。你脑子里的一切都会被掀开。'——暗示存在某种强行读取记忆或探查识海的手段。",
+      "payload": {
+        "scope": "审查机制——三房三票制，大房沈崇岳已签第一票，三房沈崇礼已签第二票（但签字理由已死），二房神秘人执第三票。第三票的决定权是大房和二房之间的制衡节点。",
+        "rule_text": "沈家权力结构存在独立于沈崇岳（大房）的平行权力节点——二房执掌第三票审查权，控制者非沈崇岳所能约束。此三人审查机制（三房各一票）存在制衡设计——大房沈崇岳不能单方面决定审查结果。但制衡的具体机制（二房执票者是谁、投票规则如何）仍不完整。同时披露：审查如进一步升级——'不止是冻结修炼。你脑子里的一切都会被掀开。'——暗示存在某种强行读取记忆或探查识海的手段。"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "memory_facts:world_rule:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
     }
   ],
   "timeline": [
@@ -5405,6 +5631,46 @@
         "memory_facts:open_loop:34"
       ],
       "updated_at": "2026-05-03T03:52:55"
+    },
+    {
+      "id": "mem-open_loop-81b41946e3ebcf75",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "二房第三票由一位沈崇岳无法控制的沈家人执掌。此人不隶属于大房（沈崇岳）的权力网络——是一个独立于沈崇岳的审查变量。沈崇岳警告沈观澜'你不知道他的名字。但这件事你知道越多越危险。'——暗示此人身份敏感或行事风格危险。沈观澜计划明天通过沈清源查明此人身份。这构成了第35章最关键的新悬念——沈观澜能否在第三票落定前找到并影响这个神秘人？",
+      "field": "status",
+      "value": "二房第三票由一位沈崇岳无法控制的沈家人执掌。此人不隶属于大房（沈崇岳）的权力网络——是一个独立于沈崇岳的审查变量。沈崇岳警告沈观澜'你不知道他的名字。但这件事你知道越多越危险。'——暗示此人身份敏感或行事风格危险。沈观澜计划明天通过沈清源查明此人身份。这构成了第35章最关键的新悬念——沈观澜能否在第三票落定前找到并影响这个神秘人？",
+      "payload": {
+        "urgency": "high——沈崇岳已给一天期限，但沈崇礼警告沈崇岳今晚就会去功法阁。时间比沈观澜预期的更短。第三票的落定窗口正在收窄。",
+        "planted_chapter": 35,
+        "expected_payoff": "预计在第36-37章通过沈清源揭示或接触此二房神秘人",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "memory_facts:open_loop:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-open_loop-5f9033814924475c",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈崇岳将于今晚前往功法阁查阅三代人修炼《沉渊诀》的修炼记录——经脉损伤的类型和频率。沈观澜建议他以此验证功法是否存在系统性缺陷。但沈崇礼警告沈崇岳今晚就会去——不会给一天时间。沈崇岳查完记录后将获得新筹码——他可能证据证实沈观澜的判断（功法确有缺陷→沈观澜的判断力被进一步证实→修正能力的可信度提升），也可能找到反证（缺陷是个人修炼失误→削弱沈观澜的主张）。无论哪种结果——沈崇岳都会把新信息转化为对沈观澜施压的筹码。",
+      "field": "status",
+      "value": "沈崇岳将于今晚前往功法阁查阅三代人修炼《沉渊诀》的修炼记录——经脉损伤的类型和频率。沈观澜建议他以此验证功法是否存在系统性缺陷。但沈崇礼警告沈崇岳今晚就会去——不会给一天时间。沈崇岳查完记录后将获得新筹码——他可能证据证实沈观澜的判断（功法确有缺陷→沈观澜的判断力被进一步证实→修正能力的可信度提升），也可能找到反证（缺陷是个人修炼失误→削弱沈观澜的主张）。无论哪种结果——沈崇岳都会把新信息转化为对沈观澜施压的筹码。",
+      "payload": {
+        "urgency": "critical——沈崇岳今晚就会查，沈观澜没有时间在功法阁里补充或隐藏任何证据。后天早上的东院见面将是一场筹码不对等的博弈。",
+        "planted_chapter": 35,
+        "expected_payoff": "预计在第36-37章沈崇岳带着功法阁查证结果向东院见沈观澜时兑现",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "memory_facts:open_loop:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
     }
   ],
   "reader_promises": [
@@ -5443,6 +5709,24 @@
         "memory_facts:reader_promise:15"
       ],
       "updated_at": "2026-05-02T03:20:26"
+    },
+    {
+      "id": "mem-reader_promise-5abada1d0227200c",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "沈观澜向沈崇岳提出：在评判大会上当众解析《沉渊诀》的缺陷——'公开修。不是私下修。让全族看到功法的问题在哪。'此提案将个人审查转化为公开的功法论证——论证赢了审查清，论证输了无需第三票。沈崇岳接受了将此纳入考虑范围——'你的提议——我考虑。我给你一天。'但沈崇岳没说一定会接受——只说'考虑'。",
+      "field": "promise",
+      "value": "沈观澜向沈崇岳提出：在评判大会上当众解析《沉渊诀》的缺陷——'公开修。不是私下修。让全族看到功法的问题在哪。'此提案将个人审查转化为公开的功法论证——论证赢了审查清，论证输了无需第三票。沈崇岳接受了将此纳入考虑范围——'你的提议——我考虑。我给你一天。'但沈崇岳没说一定会接受——只说'考虑'。",
+      "payload": {
+        "promise_type": "promise_created",
+        "target": "shen_guanlan"
+      },
+      "status": "active",
+      "source_chapter": 35,
+      "evidence": [
+        "memory_facts:reader_promise:35"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
     }
   ],
   "relationships": [
@@ -5467,7 +5751,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T03:52:55",
-    "total_items": 307
+    "last_updated": "2026-05-03T04:17:59",
+    "total_items": 323
   }
 }
