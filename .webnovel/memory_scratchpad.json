@@ -202,12 +202,12 @@
         "tier": "基础",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 2,
       "evidence": [
         "entity_new:chenyuan_jue:2"
       ],
-      "updated_at": "2026-05-01T12:27:28"
+      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-b2221fe5c1a853e5",
@@ -4271,12 +4271,12 @@
       "payload": {
         "old_value": "杂役房（第35章末）"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 36,
       "evidence": [
         "state_change:shen_guanlan:location.current:36"
       ],
-      "updated_at": "2026-05-03T04:55:49"
+      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-039211672daa8073",
@@ -4464,12 +4464,12 @@
       "payload": {
         "old_value": "晨起恢复至慢五拍"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 37,
       "evidence": [
         "state_change:shen_guanlan:physical.手指控制:37"
       ],
-      "updated_at": "2026-05-03T05:35:09"
+      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-576430aca97c907b",
@@ -4550,12 +4550,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 37,
       "evidence": [
         "entity_new:shen_guanlan:37"
       ],
-      "updated_at": "2026-05-03T05:35:10"
+      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-e1147404f79a777e",
@@ -4568,12 +4568,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 37,
       "evidence": [
         "entity_new:shen_chongyue:37"
       ],
-      "updated_at": "2026-05-03T05:35:10"
+      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-1245887b702fa1c1",
@@ -4586,12 +4586,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 37,
       "evidence": [
         "entity_new:shen_qingyuan:37"
       ],
-      "updated_at": "2026-05-03T05:35:10"
+      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-e57d7aebeada8023",
@@ -4604,12 +4604,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 37,
       "evidence": [
         "entity_new:mystic_bell:37"
       ],
-      "updated_at": "2026-05-03T05:35:10"
+      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-34450b3ac0bb7d8e",
@@ -4622,12 +4622,377 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 37,
       "evidence": [
         "entity_new:shen_erfang_vote_holder:37"
       ],
-      "updated_at": "2026-05-03T05:35:10"
+      "updated_at": "2026-05-03T06:05:59"
+    },
+    {
+      "id": "mem-character_state-a26a528f966b71de",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.手指控制",
+      "value": "进一步恶化——拇指弯不到两成，食指纹丝不动，中指触心慢得不再计数",
+      "payload": {
+        "old_value": "三次照缺后——拇指弯不到三成，食指动不了"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:physical.手指控制:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-4cbe4180cf9a8822",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.触觉",
+      "value": "油纸厚度比昨天厚一层——钝感变厚，神经末梢信号持续减弱",
+      "payload": {
+        "old_value": "右手触觉尚存"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:physical.触觉:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-f9dabc752db71d38",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.暗斑状态",
+      "value": "烧灼感比昨天更清楚，刺痒→烧，器质性损伤继续推进",
+      "payload": {
+        "old_value": "边缘烧灼感，闭眼时眼皮后红一小片"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:physical.暗斑状态:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-1da35f5cbc94147e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "东院厢房",
+      "payload": {
+        "old_value": "杂役房"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-c70bd9d7ccda80d8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "privilege.偏厅案使用权",
+      "value": "东院偏厅白天随时可用案查阅功法副本",
+      "payload": {
+        "old_value": "无——被禁止进入功法阁"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:privilege.偏厅案使用权:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-b0f20013015b5606",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "privilege.照缺使用权限",
+      "value": "被沈崇岳明确禁止开照缺修复——'分析完《沉渊诀》之前不让你开照缺修任何东西'",
+      "payload": {
+        "old_value": "自行决定是否使用"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:privilege.照缺使用权限:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-cd1ddec9fb622b32",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.青云诀八条支路",
+      "value": "完整掌握八条支路设计逻辑——第一条安全优先绕过中庭、第二条切换顺序反常规先重后轻、第四条安全网未预留第三条出错空间、第五条分流被改中枢缓冲断、第六七八条正常",
+      "payload": {
+        "old_value": "已知两条（第三条、第五条）有缺陷"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.青云诀八条支路:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-d3c6861924b2bb29",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.沈清源真实立场",
+      "value": "沈清源二十年前已知'沉渊归寂'核心定义可能是陷阱——但选择将'功法否定'软化为'功法补充'以求通过。驳回者不在乎他软不软。",
+      "payload": {
+        "old_value": "沈清源二十年前提交功法补充被驳回"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.沈清源真实立场:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-6da87904573e471f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.玄钟裂缝状态",
+      "value": "裂缝已扩展——第九道灵纹光闪烁节奏不均匀，'深水翻动'伴生声响",
+      "payload": {
+        "old_value": "灰质老化临界——裂缝即将再扩展"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.玄钟裂缝状态:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-4080cb9e015bcc93",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.反打路径",
+      "value": "明确反打方向——在技术上让沈崇岳算出来'这个人的价值毁不起'。第一步已兑现。",
+      "payload": {
+        "old_value": "表面配合积攒筹码"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.反打路径:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-89aaef7878924b92",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "knowledge.沈观澜能力评估",
+      "value": "确认沈观澜不是背答案——是从设计逻辑层面理解功法。功法阁记录无人做到过。'沉渊诀的缺陷——你能分析到同样的程度。'（陈述句不是问句）",
+      "payload": {
+        "old_value": "确认沈观澜有照缺能力，但不确定其分析深度"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_chongyue:knowledge.沈观澜能力评估:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-62932e2024e1fab1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "strategy.沈观澜处置方针",
+      "value": "保护性管控——给予偏厅案使用权和厢房居住权，禁止开照缺修复以保护余量。从威胁评估者转向资产保护者。",
+      "payload": {
+        "old_value": "审查/测试/控制——评估照缺的威胁和价值"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_chongyue:strategy.沈观澜处置方针:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-16d312ef2f756e8d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "attitude.算盘方向",
+      "value": "'我需要重新算了'——沈观澜的价值核算被彻底重构",
+      "payload": {
+        "old_value": "前两次——'我收到了'"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_chongyue:attitude.算盘方向:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-6cec5c5d7ece1ccc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:shen_guanlan:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-24e4a3c900d99a84",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:shen_chongyue:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-70a63ba116c7de7a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "沈清源",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:shen_qingyuan:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-ef32a8dc4a4f05c6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "first_seen",
+      "value": "玄钟",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:mystic_bell:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-89d1c29d3836f842",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_erfang_vote_holder",
+      "field": "first_seen",
+      "value": "二房执票人",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:shen_erfang_vote_holder:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-3dec062ebccc72b0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "forest_watcher",
+      "field": "first_seen",
+      "value": "林中神秘人",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:forest_watcher:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-36362da908d8a109",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "qingyun_jue",
+      "field": "first_seen",
+      "value": "青云诀",
+      "payload": {
+        "tier": "次要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:qingyun_jue:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-character_state-078f4591fe6c7b3e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuan_jue",
+      "field": "first_seen",
+      "value": "沉渊诀",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:chenyuan_jue:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
     }
   ],
   "story_facts": [],
@@ -5261,6 +5626,42 @@
         "memory_facts:world_rule:36"
       ],
       "updated_at": "2026-05-03T04:55:50"
+    },
+    {
+      "id": "mem-world_rule-17a4a559f5e35354",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "功法分析",
+      "field": "world_rule_revealed",
+      "value": "功法安全网的拓扑依赖——《青云诀》各支路参数相互耦合，第四条安全设计未预留第三条出错的空间，第五条未预留第四条超载空间。功法层数越多，支路间耦合越精密，单点篡改可导致全安全网计算前提坍塌。",
+      "payload": {
+        "scope": "沈家功法体系",
+        "rule_text": "功法安全网的拓扑依赖——《青云诀》各支路参数相互耦合，第四条安全设计未预留第三条出错的空间，第五条未预留第四条超载空间。功法层数越多，支路间耦合越精密，单点篡改可导致全安全网计算前提坍塌。"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "memory_facts:world_rule:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-world_rule-4d0834530f180bb4",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沉渊诀",
+      "field": "world_rule_revealed",
+      "value": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。",
+      "payload": {
+        "scope": "沈家功法体系",
+        "rule_text": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "memory_facts:world_rule:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
     }
   ],
   "timeline": [
@@ -6283,6 +6684,86 @@
         "memory_facts:open_loop:37"
       ],
       "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-open_loop-c76d28090d41d1f8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "傍晚玄钟传来低沉短促的声音——'像深水里有东西翻了身'。第九道灵纹裂缝位置灰白色光闪烁节奏不均匀——裂缝再次扩展。沈观澜决定明天去看裂缝扩展了多深。",
+      "field": "status",
+      "value": "傍晚玄钟传来低沉短促的声音——'像深水里有东西翻了身'。第九道灵纹裂缝位置灰白色光闪烁节奏不均匀——裂缝再次扩展。沈观澜决定明天去看裂缝扩展了多深。",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 38,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "memory_facts:open_loop:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-open_loop-a5ed13eaea43b9e8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "测试广场东边树林边缘出现一个人影——站姿肩背挺直，一动不动。裂缝声音停了之后转身走进树林，每一步都在同一个间隔里落地。沈观澜没有追。此人每次玄钟裂缝异动时都在场。",
+      "field": "status",
+      "value": "测试广场东边树林边缘出现一个人影——站姿肩背挺直，一动不动。裂缝声音停了之后转身走进树林，每一步都在同一个间隔里落地。沈观澜没有追。此人每次玄钟裂缝异动时都在场。",
+      "payload": {
+        "urgency": "medium",
+        "planted_chapter": 38,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "memory_facts:open_loop:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-open_loop-feabbd2a052a455c",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第三票还在二房那个人手里——其签票逻辑是技术判断。沈崇岳可以被技术说服，神秘人也可以——但需要比沈崇岳更深的功法理解。神秘人见过的《沉渊诀》缺陷比沈观澜目前发现的还多。沈观澜需要积累更多弹药。",
+      "field": "status",
+      "value": "第三票还在二房那个人手里——其签票逻辑是技术判断。沈崇岳可以被技术说服，神秘人也可以——但需要比沈崇岳更深的功法理解。神秘人见过的《沉渊诀》缺陷比沈观澜目前发现的还多。沈观澜需要积累更多弹药。",
+      "payload": {
+        "urgency": "medium",
+        "planted_chapter": 38,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "memory_facts:open_loop:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
+    },
+    {
+      "id": "mem-open_loop-af72c941f0e699fe",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "撕页背面沈清源的指甲压痕揭示：'归寂'可能是功法的核心陷阱而非功能。修炼者损伤的是窍穴根基不是经脉——修炼《沉渊诀》越深，根基损伤越不可逆。沈观澜需要验证'归寂'功能的真实意图。",
+      "field": "status",
+      "value": "撕页背面沈清源的指甲压痕揭示：'归寂'可能是功法的核心陷阱而非功能。修炼者损伤的是窍穴根基不是经脉——修炼《沉渊诀》越深，根基损伤越不可逆。沈观澜需要验证'归寂'功能的真实意图。",
+      "payload": {
+        "urgency": "high",
+        "planted_chapter": 38,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "memory_facts:open_loop:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
     }
   ],
   "reader_promises": [
@@ -6339,6 +6820,24 @@
         "memory_facts:reader_promise:35"
       ],
       "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-reader_promise-f293cd10bee3745f",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "沈崇岳承诺'先不修。先把《沉渊诀》的分析做完'——在分析完成前不要求沈观澜开照缺修复任何东西",
+      "field": "promise",
+      "value": "沈崇岳承诺'先不修。先把《沉渊诀》的分析做完'——在分析完成前不要求沈观澜开照缺修复任何东西",
+      "payload": {
+        "promise_type": "promise_created",
+        "target": "shen_chongyue"
+      },
+      "status": "active",
+      "source_chapter": 38,
+      "evidence": [
+        "memory_facts:reader_promise:38"
+      ],
+      "updated_at": "2026-05-03T06:08:30"
     }
   ],
   "relationships": [
@@ -6363,7 +6862,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T05:35:10",
-    "total_items": 357
+    "last_updated": "2026-05-03T06:08:30",
+    "total_items": 385
   }
 }

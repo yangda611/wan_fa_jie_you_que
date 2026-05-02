@@ -1,24 +1,28 @@
 {
-  "chapter": 37,
+  "chapter": 38,
   "disambiguation_log": [
     {"mention": "沈观澜", "resolved_to": "shen_guanlan", "confidence": 0.99},
     {"mention": "沈崇岳", "resolved_to": "shen_chongyue", "confidence": 0.99},
     {"mention": "沈清源", "resolved_to": "shen_qingyuan", "confidence": 0.98},
-    {"mention": "玄钟", "resolved_to": "mystic_bell", "confidence": 0.99},
-    {"mention": "第三票执票人", "resolved_to": "shen_erfang_vote_holder", "confidence": 0.82},
-    {"mention": "青云诀", "resolved_to": "qingyun_jue", "confidence": 0.95, "note": "new entity"},
-    {"mention": "灰质填充物", "resolved_to": "gray_filler_mystic_bell", "confidence": 0.92, "note": "new entity"},
     {"mention": "沉渊诀", "resolved_to": "chenyuan_jue", "confidence": 0.98},
-    {"mention": "沈安", "resolved_to": "shen_an", "confidence": 0.85},
-    {"mention": "第三任传功长老", "resolved_to": "chuangong_elder_3", "confidence": 0.88, "note": "new entity"},
-    {"mention": "林中神秘人", "resolved_to": "forest_watcher", "confidence": 0.65, "note": "new entity"}
+    {"mention": "玄钟", "resolved_to": "mystic_bell", "confidence": 0.99},
+    {"mention": "青云诀", "resolved_to": "qingyun_jue", "confidence": 0.97},
+    {"mention": "灵纹", "resolved_to": "spirit_inscription_9", "confidence": 0.72, "note": "new entity——第九道灵纹，玄钟上约束裂缝的灵纹"},
+    {"mention": "林中神秘人（人影）", "resolved_to": "forest_watcher", "confidence": 0.68, "note": "ch37首次记录，本场再次出现——裂缝扩展时在测试广场林地边缘聆听"},
+    {"mention": "二房执票人", "resolved_to": "shen_erfang_vote_holder", "confidence": 0.85},
+    {"mention": "东院偏厅", "resolved_to": "dongyuan_pianting", "confidence": 0.94, "note": "new entity——沈崇岳日常办公的东院偏厅"},
+    {"mention": "东院厢房", "resolved_to": "dongyuan_xiangfang", "confidence": 0.92, "note": "new entity——偏厅旁空厢房，沈观澜新居"},
+    {"mention": "杂役房", "resolved_to": "zayifang", "confidence": 0.95, "note": "new entity——沈观澜此前居住的底层杂役房"},
+    {"mention": "测试广场", "resolved_to": "ceshi_guangchang", "confidence": 0.93, "note": "new entity——玄钟所在的测试广场"},
+    {"mention": "撕页", "resolved_to": "chenyuanjue_tearpage", "confidence": 0.88, "note": "new entity——沈清源二十年前从功法阁撕下的《沉渊诀》第五重标注页"},
+    {"mention": "照缺", "resolved_to": "zhaoque_ability", "confidence": 0.98, "note": "new entity——沈观澜的异能，可直视功法运转路径的本源缺陷"}
   ],
   "ambiguous_mentions": [
-    {"mention": "林中神秘人身份——第三票执票人还是另一个观察者？站姿相同但位置不同"},
-    {"mention": "灰质材质与来源——谁灌的？什么材料？"},
-    {"mention": "沈崇岳真实意图——分享功法历史是否意味他在调查沈家功法篡改？"},
-    {"mention": "两代传功长老关系——已死时任传功长老与第三任传功长老"},
-    {"mention": "照缺预热机制原理——预热降低门槛但不减损伤的机制"}
+    {"mention": "林中神秘人身份——是第三票执票人还是第三方观察者？每次裂缝异动时出现"},
+    {"mention": "'沉渊归寂'核心定义是否为陷阱——沈清源二十年前已怀疑但未敢明说"},
+    {"mention": "沈崇岳态度的真实原因——是真心保护照缺余量，还是在为某种更大的安排做准备"},
+    {"mention": "第九道灵纹裂缝扩展速度——距离临界还有多久"},
+    {"mention": "玄钟'深水翻动'的声音——裂缝扩展的伴生现象？还是灰质层内部某种机制被触发？"}
   ],
-  "overall_confidence": 0.90
+  "overall_confidence": 0.91
 }

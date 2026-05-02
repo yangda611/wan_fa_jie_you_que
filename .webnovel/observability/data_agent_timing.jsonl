@@ -295,3 +295,25 @@
 {"timestamp": "2026-05-03T05:05:25.976694", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T05:05:26.703012", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T05:05:27.320718", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T05:37:57.552326", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T05:43:34.345971", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "未找到实体: 所有"}
+{"timestamp": "2026-05-03T05:43:55.765009", "tool_name": "state_manager:list-entities", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-03T05:43:56.362590", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T05:44:11.041037", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T05:44:11.635028", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T05:44:44.719592", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 33}
+{"timestamp": "2026-05-03T05:44:45.436860", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T05:56:39.044329", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T05:56:59.450614", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T05:57:00.094749", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T05:57:00.725050", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T05:57:10.824287", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T05:57:21.103219", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T05:57:21.785418", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 二房"}
+{"timestamp": "2026-05-03T05:57:35.755821", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 测试广场"}
+{"timestamp": "2026-05-03T05:57:36.329889", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 杂役房"}
+{"timestamp": "2026-05-03T05:57:47.728201", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 东院偏厅"}
+{"timestamp": "2026-05-03T05:57:48.328486", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 14, "error_code": "NOT_FOUND", "error_message": "未找到别名: 灵纹"}
+{"timestamp": "2026-05-03T05:59:02.818274", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T05:59:03.438271", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T05:59:04.030321", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: forest_watcher"}

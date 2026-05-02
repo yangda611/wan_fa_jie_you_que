@@ -1,0 +1,145 @@
+[
+  {
+    "event_id": "evt_38_001",
+    "chapter": 38,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.手指控制",
+      "old": "拇指弯不到三成，食指动不了",
+      "new": "拇指弯不到两成，食指纹丝不动，中指触心更慢——不再计数"
+    }
+  },
+  {
+    "event_id": "evt_38_002",
+    "chapter": 38,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.触觉与暗斑",
+      "old": "油纸厚度正常，暗斑边缘烧灼感",
+      "new": "钝感变厚——神经末梢信号持续减弱。暗斑边缘烧灼更清楚，闭眼时眼皮后红色更明显"
+    }
+  },
+  {
+    "event_id": "evt_38_003",
+    "chapter": 38,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "《青云诀》第一条支路故意不走中庭穴而走膻中穴——创制者是安全优先派，宁愿让修炼者入门慢一点也不让初学者被中庭气压反冲。功法设计存在'设计哲学'层面的选择，不是所有非标准做法都是缺陷。",
+      "rule_category": "功法设计原则",
+      "domain": "功法分析",
+      "scope": "沈家功法体系"
+    }
+  },
+  {
+    "event_id": "evt_38_004",
+    "chapter": 38,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "功法安全网的拓扑依赖——《青云诀》各支路参数相互耦合，第四条安全设计未预留第三条出错的空间，第五条未预留第四条超载空间。功法层数越多，支路间耦合越精密，单点篡改可导致全安全网计算前提坍塌。",
+      "rule_category": "功法安全网拓扑",
+      "domain": "功法分析",
+      "scope": "沈家功法体系"
+    }
+  },
+  {
+    "event_id": "evt_38_005",
+    "chapter": 38,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_qingyuan",
+    "payload": {
+      "rule_content": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。",
+      "rule_category": "功法核心定义",
+      "domain": "沉渊诀",
+      "scope": "沈家功法体系"
+    }
+  },
+  {
+    "event_id": "evt_38_006",
+    "chapter": 38,
+    "event_type": "character_state_changed",
+    "subject": "shen_chongyue",
+    "payload": {
+      "field": "strategy.沈观澜处置方针",
+      "old": "审查与测试",
+      "new": "保护性管控——给予偏厅案使用权和厢房居住权，禁止开照缺以保护余量"
+    }
+  },
+  {
+    "event_id": "evt_38_007",
+    "chapter": 38,
+    "event_type": "relationship_changed",
+    "subject": "shen_chongyue",
+    "payload": {
+      "to_entity": "shen_guanlan",
+      "relationship_type": "从审查者到保护者",
+      "evidence": "给予偏厅案使用权+厢房居住权+禁止开照缺修复——嘴上说'不是优待是控制'，动作在把沈观澜从底层提出来"
+    }
+  },
+  {
+    "event_id": "evt_38_008",
+    "chapter": 38,
+    "event_type": "promise_created",
+    "subject": "shen_chongyue",
+    "payload": {
+      "content": "沈崇岳承诺'先不修。先把《沉渊诀》的分析做完'——在分析完成前不要求沈观澜开照缺修复任何东西",
+      "promise_target": "shen_guanlan",
+      "urgency": "medium"
+    }
+  },
+  {
+    "event_id": "evt_38_009",
+    "chapter": 38,
+    "event_type": "open_loop_created",
+    "subject": "mystic_bell",
+    "payload": {
+      "content": "傍晚玄钟传来低沉短促的声音——'像深水里有东西翻了身'。第九道灵纹裂缝位置灰白色光闪烁节奏不均匀——裂缝再次扩展。沈观澜决定明天去看裂缝扩展了多深。",
+      "loop_type": "危机倒计时",
+      "unanswered_question": "裂缝扩展到什么程度？距离临界还有多久？灰质层内部发生了什么？",
+      "urgency": "high",
+      "planted_chapter": 38
+    }
+  },
+  {
+    "event_id": "evt_38_010",
+    "chapter": 38,
+    "event_type": "open_loop_created",
+    "subject": "forest_watcher",
+    "payload": {
+      "content": "测试广场东边树林边缘出现一个人影——站姿肩背挺直，一动不动。裂缝声音停了之后转身走进树林，每一步都在同一个间隔里落地。沈观澜没有追。此人每次玄钟裂缝异动时都在场。",
+      "loop_type": "身份谜团",
+      "unanswered_question": "林中神秘人是第三票执票人还是第三方观察者？为何每次裂缝异动时都在场？",
+      "urgency": "medium",
+      "planted_chapter": 38
+    }
+  },
+  {
+    "event_id": "evt_38_011",
+    "chapter": 38,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "第三票还在二房那个人手里——其签票逻辑是技术判断。沈崇岳可以被技术说服，神秘人也可以——但需要比沈崇岳更深的功法理解。神秘人见过的《沉渊诀》缺陷比沈观澜目前发现的还多。沈观澜需要积累更多弹药。",
+      "loop_type": "目标悬念",
+      "unanswered_question": "二房执票人真实身份是谁？见过哪些沈观澜还没发现的缺陷？如何获得比他更深的理解？",
+      "urgency": "medium",
+      "planted_chapter": 38
+    }
+  },
+  {
+    "event_id": "evt_38_012",
+    "chapter": 38,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "撕页背面沈清源的指甲压痕揭示：'归寂'可能是功法的核心陷阱而非功能。修炼者损伤的是窍穴根基不是经脉——修炼《沉渊诀》越深，根基损伤越不可逆。沈观澜需要验证'归寂'功能的真实意图。",
+      "loop_type": "核心谜团",
+      "unanswered_question": "沉渊诀的'归寂'功能是否从一开始就是陷阱？是谁设计的？目的是什么？",
+      "urgency": "high",
+      "planted_chapter": 38
+    }
+  }
+]

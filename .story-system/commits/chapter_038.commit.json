@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 38,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_038.json",
+    "review": "chapter_038.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [],
+    "covered_nodes": [],
+    "missed_nodes": [],
+    "extra_nodes": []
+  },
+  "review_result": {
+    "issues": [
+      {
+        "severity": "high",
+        "category": "ai_flavor",
+        "location": "全章",
+        "description": "句式层——\"不是X，是Y\"同构句从约18-20次降至约10-12次（对话中保留5处+关键分析保留4处+叙事中保留1处），描述层\"不是X是Y\"已半数以上改为直接陈述或复合对比。",
+        "evidence": "已修复。7处叙事层\"不是X是Y\"改为直接陈述（第7/9/17/75/143/165/167/171段），对话中5处保留（\"不是问句。是陈述\"/\"不是来见我\"/\"不是优待。是控制\"/\"你不是在背答案\"/\"你不是在告诉我\"），分析中4处保留（第137/145段关键分析）。",
+        "fix_hint": "已修复。",
+        "blocking": false
+      },
+      {
+        "severity": "high",
+        "category": "ai_flavor",
+        "location": "第99-104段、第119-123段",
+        "description": "叙事层——展示后紧跟解释已大幅精简：第99-104段从原6句解码压缩为2句（\"案的使用权。厢房的居住权。两样东西——沈崇岳嘴上说是控制，动作本身在把他从杂役房的底层提出来。这个人不能按原来的方式处理了。）；第119-123段删除了完整的\"表面/底层\"解码+反打定性段落，保留一句\"他在保护照缺余量。开始算这些余量该怎么用了。\"",
+        "evidence": "已修复。",
+        "fix_hint": "已修复。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第13-14段、第103-104段、第121-123段、第155-157段、第181段",
+        "description": "\"反打兑现\"重复已修复：保留第13-14段和第103段两处关键位置的表述，删除第121-123段、第155-157段、第181段三处重复。每处措辞已做差异化处理。",
+        "evidence": "已修复。第13-14段保留\"反打不在武力...在让沈崇岳自己算出来\"；第103段保留\"两样东西...这个人不能按原来的方式处理了。\"；删除第121-123段完整反打定性；第155-157段删除\"反打兑现了——...战略级转移\"；第181段删除\"反打兑现了。沈崇岳在重新算账。\"",
+        "fix_hint": "已修复。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第177-181段（章末）",
+        "description": "章末安全着陆已修复——删除三句排比收束（\"反打兑现了。沈崇岳在重新算账。但裂缝也在重新裂。他的时间窗口比昨天更窄。\"），改为开放结尾：空行分段后仅保留\"暗斑边缘在烧。\"和\"明天去看裂缝扩展了多深。也许还会看见那个人。也许不会。\"两条线悬置，时间压力通过暗斑燃烧暗示而非陈述。",
+        "evidence": "已修复。",
+        "fix_hint": "已修复。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第161-175段（黄昏钟裂）",
+        "description": "节奏匀速已修复——黄昏钟裂段大幅减少内心解读：删除\"不是从厢房里传来的。是外面\"、删除\"不是灯，是灵纹\"、删除\"不是站在钟前——是站在树林边\"、删除\"不是在等——是听\"、删除\"他是在听钟声\"。改为纯外景+动作推进，仅保留\"裂缝扩展了\"和\"林中那个人听到了\"两处感知判断。",
+        "evidence": "已修复。",
+        "fix_hint": "已修复。",
+        "blocking": false
+      },
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第47段、第121段",
+        "description": "\"表面X，底层Y\"解码模板已修复——第47段\"表面看是...底层是...\"改为\"第三条造成的络脉断裂只是表层，根隙在第四条的安全设计...\"；第121段删除完整\"表面/底层\"模板，改为直接陈述。",
+        "evidence": "已修复。",
+        "fix_hint": "已修复。",
+        "blocking": false
+      }
+    ],
+    "summary": "6个问题全部修复：0个阻断。设定/时间线/角色/叙事连贯无发现矛盾。"
+  },
+  "fulfillment_result": {
+    "chapter": 38,
+    "chapter_title": "支路解说",
+    "plan_source": "chapter_038.json override_allowed.chapter_focus",
+    "nodes": [
+      {
+        "id": "N001",
+        "description": "沈观澜在沈崇岳面前完成《青云诀》全部八条支路的精确解说",
+        "status": "covered",
+        "confidence": 0.98,
+        "evidence": "东院偏厅：沈崇岳要求说余下六条。沈观澜不开照缺，纯凭已有知识和逻辑，逐条解说第一条（故意不走中庭/安全优先）、第二条（先足后手/反常规但不代表错）、第四条（安全网设计未预留第三条出错空间）、第五条（分流路线被改/中枢缓冲断裂）、第六七八条（三条正常）。沈崇岳确认功法阁记录里从无人从设计逻辑角度分析过这部功法。"
+      },
+      {
+        "id": "N002",
+        "description": "以碾压级技术理解力让沈崇岳意识到照缺价值远超威胁，重新核算处置策略",
+        "status": "covered",
+        "confidence": 0.96,
+        "evidence": "沈崇岳从'你不是在背答案'到'你在告诉我创制者当初为什么这么设计'，主动给予偏厅案使用权和东院厢房居住权，并明确禁止沈观澜开照缺修复任何东西——'先不修。先把《沉渊诀》的分析做完——你分析完之前，我不让你开照缺修任何东西。'这是在保护照缺余量，说明他已从'照缺是威胁'切换到'照缺是资产需要保护'。"
+      },
+      {
+        "id": "N003",
+        "description": "通过撕页深化对《沉渊诀》缺陷的理解，为反打积攒理论弹药",
+        "status": "covered",
+        "confidence": 0.94,
+        "evidence": "下午厢房：沈观澜将沈清源撕页上六处疑缺与自身已发现缺陷比对——三处重合、两处未看、第六处沈清源圈了功法名称'沉渊归寂'本身。撕页背面发现沈清源指甲压痕——'若功法之本义为缺——则补之已非功法，或为破法。'沈观澜推断沈清源二十年前已知功法本身可能是陷阱，但选择软化表达。获得核心理论弹药：不是修正功法而是否定功法核心定义。"
+      },
+      {
+        "id": "N004",
+        "description": "玄钟裂缝扩展观测——灰质老化进程推进",
+        "status": "covered",
+        "confidence": 0.95,
+        "evidence": "傍晚厢房：沈观澜听到测试广场方向传来低沉短促的声音——'像深水里有东西翻了身'。第九道灵纹裂缝位置有灰白色光在闪，节奏不均匀。沈观澜判断'裂缝扩展了'。广场东边树林边缘出现一人影——站姿肩背挺直，在声音停后转身走入树林，步速均匀。沈观澜未追，决定明天去看裂缝扩展深度。"
+      }
+    ],
+    "extra_coverage": [
+      "沈崇岳策略转变——从审查者/威胁评估者转向资产保护者",
+      "撕页深层解读——沈清源二十年前自我审查：将功法否定软化为功法补充",
+      "照缺使用被禁止——沈崇岳明确限制照缺使用以保护余量",
+      "林中神秘人再次出现——在裂缝扩展时到场聆听",
+      "第三票执票人情报更新——需要比沈崇岳更深的功法理解才能说服，为下一章埋线"
+    ],
+    "score": 92
+  },
+  "disambiguation_result": {
+    "chapter": 38,
+    "disambiguation_log": [
+      {
+        "mention": "沈观澜",
+        "resolved_to": "shen_guanlan",
+        "confidence": 0.99
+      },
+      {
+        "mention": "沈崇岳",
+        "resolved_to": "shen_chongyue",
+        "confidence": 0.99
+      },
+      {
+        "mention": "沈清源",
+        "resolved_to": "shen_qingyuan",
+        "confidence": 0.98
+      },
+      {
+        "mention": "沉渊诀",
+        "resolved_to": "chenyuan_jue",
+        "confidence": 0.98
+      },
+      {
+        "mention": "玄钟",
+        "resolved_to": "mystic_bell",
+        "confidence": 0.99
+      },
+      {
+        "mention": "青云诀",
+        "resolved_to": "qingyun_jue",
+        "confidence": 0.97
+      },
+      {
+        "mention": "灵纹",
+        "resolved_to": "spirit_inscription_9",
+        "confidence": 0.72,
+        "note": "new entity——第九道灵纹，玄钟上约束裂缝的灵纹"
+      },
+      {
+        "mention": "林中神秘人（人影）",
+        "resolved_to": "forest_watcher",
+        "confidence": 0.68,
+        "note": "ch37首次记录，本场再次出现——裂缝扩展时在测试广场林地边缘聆听"
+      },
+      {
+        "mention": "二房执票人",
+        "resolved_to": "shen_erfang_vote_holder",
+        "confidence": 0.85
+      },
+      {
+        "mention": "东院偏厅",
+        "resolved_to": "dongyuan_pianting",
+        "confidence": 0.94,
+        "note": "new entity——沈崇岳日常办公的东院偏厅"
+      },
+      {
+        "mention": "东院厢房",
+        "resolved_to": "dongyuan_xiangfang",
+        "confidence": 0.92,
+        "note": "new entity——偏厅旁空厢房，沈观澜新居"
+      },
+      {
+        "mention": "杂役房",
+        "resolved_to": "zayifang",
+        "confidence": 0.95,
+        "note": "new entity——沈观澜此前居住的底层杂役房"
+      },
+      {
+        "mention": "测试广场",
+        "resolved_to": "ceshi_guangchang",
+        "confidence": 0.93,
+        "note": "new entity——玄钟所在的测试广场"
+      },
+      {
+        "mention": "撕页",
+        "resolved_to": "chenyuanjue_tearpage",
+        "confidence": 0.88,
+        "note": "new entity——沈清源二十年前从功法阁撕下的《沉渊诀》第五重标注页"
+      },
+      {
+        "mention": "照缺",
+        "resolved_to": "zhaoque_ability",
+        "confidence": 0.98,
+        "note": "new entity——沈观澜的异能，可直视功法运转路径的本源缺陷"
+      }
+    ],
+    "ambiguous_mentions": [
+      {
+        "mention": "林中神秘人身份——是第三票执票人还是第三方观察者？每次裂缝异动时出现"
+      },
+      {
+        "mention": "'沉渊归寂'核心定义是否为陷阱——沈清源二十年前已怀疑但未敢明说"
+      },
+      {
+        "mention": "沈崇岳态度的真实原因——是真心保护照缺余量，还是在为某种更大的安排做准备"
+      },
+      {
+        "mention": "第九道灵纹裂缝扩展速度——距离临界还有多久"
+      },
+      {
+        "mention": "玄钟'深水翻动'的声音——裂缝扩展的伴生现象？还是灰质层内部某种机制被触发？"
+      }
+    ],
+    "overall_confidence": 0.91
+  },
+  "accepted_events": [
+    {
+      "event_id": "evt_38_001",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.95,
+      "payload": {
+        "field": "physical.手指控制",
+        "old": "拇指弯不到三成，食指动不了",
+        "new": "拇指弯不到两成，食指纹丝不动，中指触心更慢——不再计数"
+      }
+    },
+    {
+      "event_id": "evt_38_002",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.93,
+      "payload": {
+        "field": "physical.触觉与暗斑",
+        "old": "油纸厚度正常，暗斑边缘烧灼感",
+        "new": "钝感变厚——神经末梢信号持续减弱。暗斑边缘烧灼更清楚，闭眼时眼皮后红色更明显"
+      }
+    },
+    {
+      "event_id": "evt_38_003",
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "confidence": 0.96,
+      "payload": {
+        "rule_content": "《青云诀》第一条支路故意不走中庭穴而走膻中穴——创制者是安全优先派，宁愿让修炼者入门慢一点也不让初学者被中庭气压反冲。功法设计存在'设计哲学'层面的选择，不是所有非标准做法都是缺陷。",
+        "rule_category": "功法设计原则",
+        "domain": "功法分析",
+        "scope": "沈家功法体系"
+      }
+    },
+    {
+      "event_id": "evt_38_004",
+      "event_type": "world_rule_revealed",
+      "subject": "shen_guanlan",
+      "confidence": 0.97,
+      "payload": {
+        "rule_content": "功法安全网的拓扑依赖——《青云诀》各支路参数相互耦合，第四条安全设计未预留第三条出错的空间，第五条未预留第四条超载空间。功法层数越多，支路间耦合越精密，单点篡改可导致全安全网计算前提坍塌。",
+        "rule_category": "功法安全网拓扑",
+        "domain": "功法分析",
+        "scope": "沈家功法体系"
+      }
+    },
+    {
+      "event_id": "evt_38_005",
+      "event_type": "world_rule_revealed",
+      "subject": "shen_qingyuan",
+      "confidence": 0.94,
+      "payload": {
+        "rule_content": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。",
+        "rule_category": "功法核心定义",
+        "domain": "沉渊诀",
+        "scope": "沈家功法体系"
+      }
+    },
+    {
+      "event_id": "evt_38_006",
+      "event_type": "character_state_changed",
+      "subject": "shen_chongyue",
+      "confidence": 0.95,
+      "payload": {
+        "field": "strategy.沈观澜处置方针",
+        "old": "审查与测试",
+        "new": "保护性管控——给予偏厅案使用权和厢房居住权，禁止开照缺以保护余量"
+      }
+    },
+    {
+      "event_id": "evt_38_007",
+      "event_type": "relationship_changed",
+      "subject": "shen_chongyue",
+      "confidence": 0.92,
+      "payload": {
+        "to_entity": "shen_guanlan",
+        "relationship_type": "从审查者到保护者",
+        "evidence": "给予偏厅案使用权+厢房居住权+禁止开照缺修复——嘴上说'不是优待是控制'，动作在把沈观澜从底层提出来"
+      }
+    },
+    {
+      "event_id": "evt_38_008",
+      "event_type": "promise_created",
+      "subject": "shen_chongyue",
+      "confidence": 0.9,
+      "payload": {
+        "content": "沈崇岳承诺'先不修。先把《沉渊诀》的分析做完'——在分析完成前不要求沈观澜开照缺修复任何东西",
+        "promise_target": "shen_guanlan",
+        "urgency": "medium"
+      }
+    },
+    {
+      "event_id": "evt_38_009",
+      "event_type": "open_loop_created",
+      "subject": "mystic_bell",
+      "confidence": 0.91,
+      "payload": {
+        "content": "傍晚玄钟传来低沉短促的声音——'像深水里有东西翻了身'。第九道灵纹裂缝位置灰白色光闪烁节奏不均匀——裂缝再次扩展。沈观澜决定明天去看裂缝扩展了多深。",
+        "loop_type": "危机倒计时",
+        "unanswered_question": "裂缝扩展到什么程度？距离临界还有多久？灰质层内部发生了什么？",
+        "urgency": "high",
+        "planted_chapter": 38
+      }
+    },
+    {
+      "event_id": "evt_38_010",
+      "event_type": "open_loop_created",
+      "subject": "forest_watcher",
+      "confidence": 0.72,
+      "payload": {
+        "content": "测试广场东边树林边缘出现一个人影——站姿肩背挺直，一动不动。裂缝声音停了之后转身走进树林，每一步都在同一个间隔里落地。沈观澜没有追。此人每次玄钟裂缝异动时都在场。",
+        "loop_type": "身份谜团",
+        "unanswered_question": "林中神秘人是第三票执票人还是第三方观察者？为何每次裂缝异动时都在场？",
+        "urgency": "medium",
+        "planted_chapter": 38
+      }
+    },
+    {
+      "event_id": "evt_38_011",
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "confidence": 0.88,
+      "payload": {
+        "content": "第三票还在二房那个人手里——其签票逻辑是技术判断。沈崇岳可以被技术说服，神秘人也可以——但需要比沈崇岳更深的功法理解。神秘人见过的《沉渊诀》缺陷比沈观澜目前发现的还多。沈观澜需要积累更多弹药。",
+        "loop_type": "目标悬念",
+        "unanswered_question": "二房执票人真实身份是谁？见过哪些沈观澜还没发现的缺陷？如何获得比他更深的理解？",
+        "urgency": "medium",
+        "planted_chapter": 38
+      }
+    },
+    {
+      "event_id": "evt_38_012",
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "confidence": 0.85,
+      "payload": {
+        "content": "撕页背面沈清源的指甲压痕揭示：'归寂'可能是功法的核心陷阱而非功能。修炼者损伤的是窍穴根基不是经脉——修炼《沉渊诀》越深，根基损伤越不可逆。沈观澜需要验证'归寂'功能的真实意图。",
+        "loop_type": "核心谜团",
+        "unanswered_question": "沉渊诀的'归寂'功能是否从一开始就是陷阱？是谁设计的？目的是什么？",
+        "urgency": "high",
+        "planted_chapter": 38
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "physical.手指控制",
+      "old": "三次照缺后——拇指弯不到三成，食指动不了",
+      "new": "进一步恶化——拇指弯不到两成，食指纹丝不动，中指触心慢得不再计数"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "physical.触觉",
+      "old": "右手触觉尚存",
+      "new": "油纸厚度比昨天厚一层——钝感变厚，神经末梢信号持续减弱"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "physical.暗斑状态",
+      "old": "边缘烧灼感，闭眼时眼皮后红一小片",
+      "new": "烧灼感比昨天更清楚，刺痒→烧，器质性损伤继续推进"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "location.current",
+      "old": "杂役房",
+      "new": "东院厢房"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "privilege.偏厅案使用权",
+      "old": "无——被禁止进入功法阁",
+      "new": "东院偏厅白天随时可用案查阅功法副本"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "privilege.照缺使用权限",
+      "old": "自行决定是否使用",
+      "new": "被沈崇岳明确禁止开照缺修复——'分析完《沉渊诀》之前不让你开照缺修任何东西'"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "knowledge.青云诀八条支路",
+      "old": "已知两条（第三条、第五条）有缺陷",
+      "new": "完整掌握八条支路设计逻辑——第一条安全优先绕过中庭、第二条切换顺序反常规先重后轻、第四条安全网未预留第三条出错空间、第五条分流被改中枢缓冲断、第六七八条正常"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "knowledge.沈清源真实立场",
+      "old": "沈清源二十年前提交功法补充被驳回",
+      "new": "沈清源二十年前已知'沉渊归寂'核心定义可能是陷阱——但选择将'功法否定'软化为'功法补充'以求通过。驳回者不在乎他软不软。"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "knowledge.玄钟裂缝状态",
+      "old": "灰质老化临界——裂缝即将再扩展",
+      "new": "裂缝已扩展——第九道灵纹光闪烁节奏不均匀，'深水翻动'伴生声响"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "strategy.反打路径",
+      "old": "表面配合积攒筹码",
+      "new": "明确反打方向——在技术上让沈崇岳算出来'这个人的价值毁不起'。第一步已兑现。"
+    },
+    {
+      "entity_id": "shen_chongyue",
+      "field": "knowledge.沈观澜能力评估",
+      "old": "确认沈观澜有照缺能力，但不确定其分析深度",
+      "new": "确认沈观澜不是背答案——是从设计逻辑层面理解功法。功法阁记录无人做到过。'沉渊诀的缺陷——你能分析到同样的程度。'（陈述句不是问句）"
+    },
+    {
+      "entity_id": "shen_chongyue",
+      "field": "strategy.沈观澜处置方针",
+      "old": "审查/测试/控制——评估照缺的威胁和价值",
+      "new": "保护性管控——给予偏厅案使用权和厢房居住权，禁止开照缺修复以保护余量。从威胁评估者转向资产保护者。"
+    },
+    {
+      "entity_id": "shen_chongyue",
+      "field": "attitude.算盘方向",
+      "old": "前两次——'我收到了'",
+      "new": "'我需要重新算了'——沈观澜的价值核算被彻底重构"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "主要",
+      "is_protagonist": true,
+      "payload": {
+        "name": "沈观澜"
+      }
+    },
+    {
+      "entity_id": "shen_chongyue",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "主要",
+      "payload": {
+        "name": "沈崇岳"
+      }
+    },
+    {
+      "entity_id": "shen_qingyuan",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "次要",
+      "payload": {
+        "name": "沈清源"
+      }
+    },
+    {
+      "entity_id": "mystic_bell",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "核心",
+      "payload": {
+        "name": "玄钟"
+      }
+    },
+    {
+      "entity_id": "shen_erfang_vote_holder",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "次要",
+      "payload": {
+        "name": "二房执票人"
+      }
+    },
+    {
+      "entity_id": "forest_watcher",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "次要",
+      "payload": {
+        "name": "林中神秘人"
+      }
+    },
+    {
+      "entity_id": "qingyun_jue",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "次要",
+      "payload": {
+        "name": "青云诀"
+      }
+    },
+    {
+      "entity_id": "chenyuan_jue",
+      "action": "upsert",
+      "entity_type": "物品",
+      "tier": "核心",
+      "payload": {
+        "name": "沉渊诀"
+      }
+    }
+  ],
+  "summary_text": "晨起右手恶化（拇指不到两成、食指不动、触觉减弱）。东院解说青云诀八条支路——设计逻辑级分析让沈崇岳转从审查者为保护者，获偏厅案使用权与厢房居住权，但被禁开照缺。午后研读沈清源撕页——发现沉渊归寂核心定义可能是陷阱。傍晚玄钟第九灵纹裂缝扩展，发出深水翻动般声响，林地边缘神秘人再次出现。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}
