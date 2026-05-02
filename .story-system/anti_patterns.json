@@ -1,56 +1,46 @@
 [
   {
-    "text": "打脸不能软收尾",
+    "text": "境界突破无代价",
     "source_table": "题材与调性推理",
-    "source_id": "GR-001"
+    "source_id": "GR-011"
   },
   {
-    "text": "主角还没兑现就被配角代打",
+    "text": "闭关流水账",
     "source_table": "题材与调性推理",
-    "source_id": "GR-001"
+    "source_id": "GR-011"
   },
   {
-    "text": "全书只有一种爽法",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-044"
+    "text": "因果规则失效",
+    "source_table": "题材与调性推理",
+    "source_id": "GR-011"
   },
   {
-    "text": "换挡过猛丢掉主卖点",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-044"
+    "text": "物件名膨胀",
+    "source_table": "命名规则",
+    "source_id": "NR-077"
   },
   {
-    "text": "为了换而换却不服务主线",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-044"
+    "text": "只会嘲讽主角",
+    "source_table": "人设与关系",
+    "source_id": "CH-072"
   },
   {
-    "text": "没有铺垫直接爆",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-061"
+    "text": "失败后立刻消失",
+    "source_table": "人设与关系",
+    "source_id": "CH-072"
   },
   {
-    "text": "兑现不改局面",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-061"
+    "text": "天才身份没有任何压力",
+    "source_table": "人设与关系",
+    "source_id": "CH-072"
   },
   {
-    "text": "微反转和前文无关",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-061"
-  },
-  {
-    "text": "刚被嘲讽完立刻无代价开挂秒杀，全程没有铺垫和反转支点",
+    "text": "两人互相说大道至理，旁人不停惊叹但读者不知道赢在哪里。",
     "source_table": "场景写法",
-    "source_id": "SP-004"
+    "source_id": "SP-087"
   },
   {
     "text": "修炼变流水账",
-    "source_table": "裁决规则",
-    "source_id": "RS-002"
-  },
-  {
-    "text": "境界突破无代价",
     "source_table": "裁决规则",
     "source_id": "RS-002"
   },
@@ -60,17 +50,17 @@
     "source_id": "RS-002"
   },
   {
-    "text": "早晨（第74-76行）：'沈观澜这句话不是在问...他是在问...这个问题把交易条件往前推了一步——不是...而是...沈清源的副本是在功法残缺之后保留的——保留副本的人不可能不知道毁了功法正本的人是谁。如果沈清源给的是副本而隐瞒了撕毁者的身份，那他给的就是不完整的筹码。' 傍晚（第178-181行）：'他在问：撕掉功法的人是谁。这个问题把沈清源的筹码一分为二。副本是一件事，知道撕毁者的身份是另一",
+    "text": "已修复至少5处。剩余少量使用为合理语境。",
     "source_table": "review_extracted",
-    "source_id": "ch0030_issue_2",
+    "source_id": "ch0031_issue_2",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T01:31:41"
+    "added_at": "2026-05-03T02:26:33"
   },
   {
-    "text": "第35行：'沈观澜听出来了。这不是闲聊——沈清源在用沈崇岳的口径复述。沈清源是二房的，不可能和大房口径一致。他在转述——可能是有人在场旁听...' 第74行：'沈观澜这句话不是在问'你有副本吗'。他是在问'你知道撕掉的人是谁'。这个问题把交易条件往前推了一步...' 两处均在人物说完话后立即由叙述者完整解释含义，信息密度过高且不给读者留推理空间。",
+    "text": "已修复。破折号从约30次减少到约15次。",
     "source_table": "review_extracted",
-    "source_id": "ch0030_issue_3",
+    "source_id": "ch0031_issue_3",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T01:31:41"
+    "added_at": "2026-05-03T02:26:33"
   }
 ]

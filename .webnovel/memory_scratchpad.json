@@ -219,12 +219,12 @@
       "payload": {
         "old_value": "生存压力"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 3,
       "evidence": [
         "state_change:shen_guanlan:mental_state:3"
       ],
-      "updated_at": "2026-05-01T12:45:58"
+      "updated_at": "2026-05-03T02:24:29"
     },
     {
       "id": "mem-character_state-91afe8b6b626446d",
@@ -1493,12 +1493,12 @@
       "payload": {
         "old_value": "沈家·东院杂役房"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 22,
       "evidence": [
         "state_change:shen_guanlan:location.current:22"
       ],
-      "updated_at": "2026-05-02T18:51:05"
+      "updated_at": "2026-05-03T02:24:29"
     },
     {
       "id": "mem-character_state-da4c068658f0ba3b",
@@ -2870,12 +2870,12 @@
         "tier": "配角",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 30,
       "evidence": [
         "entity_new:shen_chongli:30"
       ],
-      "updated_at": "2026-05-03T01:41:23"
+      "updated_at": "2026-05-03T02:24:29"
     },
     {
       "id": "mem-character_state-a657e486af12202f",
@@ -2948,6 +2948,179 @@
         "entity_new:shen_qingyuan:30"
       ],
       "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-character_state-77d7bbe60262ab6e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "灵药坊市（柳家摊位侧后方）",
+      "payload": {
+        "old_value": "杂役房"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-f80f87529b0046be",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.finger_grey_spread",
+      "value": "灰白区域往指根方向推了半粒米宽度——比昨日加速扩散",
+      "payload": {
+        "old_value": "手指灰白"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.finger_grey_spread:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-df11b86e380689ac",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.finger_control_delay",
+      "value": "慢不只三拍——拇指和食指拢了三次才夹住麻绳；灰白三根手指贴住掌心迟了三拍",
+      "payload": {
+        "old_value": "慢不只两拍"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-8195e41a655ef29b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.touch_sensation",
+      "value": "严重钝化——几乎感觉不到自己拇指在捏什么，像在捏别人的手指；右手接不住麻绳的粗糙",
+      "payload": {
+        "old_value": "轻度迟钝"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-fa505c1ee601113f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.vision_dark_spot",
+      "value": "照缺关闭后暗斑残留不退——边缘焦黑没有扩大但也没有立刻消退",
+      "payload": {
+        "old_value": "照缺关闭后消退"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.vision_dark_spot:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-d8e7e2a6c7267de6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental_state",
+      "value": "决断——经历'自保vs救人'挣扎后，身体先于大脑行动，选择向沈崇礼说出真相",
+      "payload": {
+        "old_value": "警觉戒备——等待沈崇岳的下一步"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "state_change:shen_guanlan:mental_state:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-ba34ed10bd3b807e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "situation_analysis.peer_into_trap_awareness",
+      "value": "到达坊市后确认陷阱已触发——'沈崇岳为什么安排他来这里？是想让他“看”，还是让他“被看”？'；判断若当众指出缺陷则正中下怀——'沈崇岳拿到了联署，缺的就是公开依据'",
+      "payload": {
+        "old_value": "知道沈崇岳设了灵药坊市陷阱（第30章沈清源传信），但不知具体形式"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "state_change:shen_guanlan:situation_analysis.peer_into_trap_awareness:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-3269e38cd90747e0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "liu_alchemist",
+      "field": "first_seen",
+      "value": "柳家炼丹师（中年人）",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "entity_new:liu_alchemist:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-5efdbca7d86ac092",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "pozhang_dan",
+      "field": "first_seen",
+      "value": "破障丹",
+      "payload": {
+        "tier": "次要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "entity_new:pozhang_dan:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
+    },
+    {
+      "id": "mem-character_state-841e139cb664b08c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "first_seen",
+      "value": "沈崇礼",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "entity_new:shen_chongli:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
     }
   ],
   "story_facts": [],
@@ -3491,6 +3664,24 @@
         "memory_facts:world_rule:30"
       ],
       "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-world_rule-26709eb66817563b",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "照缺能力从功法缺陷延伸至丹药内部气路——能力适用域扩大",
+      "field": "world_rule_revealed",
+      "value": "照缺视野可在丹药上展开——穿透丹壁看穿内部药性灵气在凝丹时走通的气路路径。成品丹气路应如细密网从头到尾一致，所有线最终汇聚丹心形成完整循环。缺陷表现为气路断裂——断裂区域被烧成死灰色，末端卷曲发黑，线头回缩形成微小缺口，断口四周有细微裂纹往外延伸。此缺陷无法从外部品相（丹壁光润度、丹晕流转）检测——丹晕和丹壁是外部表征，不影响内部气路。缺陷类型可区分：系统性失误（控温失当或药性灵气纯度不足致全炉同位置断裂）vs 微不可查的裂痕。服丹后果可预测：灵力冲击到缺口走不通回头涌——回涌力道比冲上去更大，轻则经脉受损退境，重则丹心炸裂。",
+      "payload": {
+        "scope": "沈观澜独有能力——看穿万法之缺，包括功法脉络和丹药气路",
+        "rule_text": "照缺视野可在丹药上展开——穿透丹壁看穿内部药性灵气在凝丹时走通的气路路径。成品丹气路应如细密网从头到尾一致，所有线最终汇聚丹心形成完整循环。缺陷表现为气路断裂——断裂区域被烧成死灰色，末端卷曲发黑，线头回缩形成微小缺口，断口四周有细微裂纹往外延伸。此缺陷无法从外部品相（丹壁光润度、丹晕流转）检测——丹晕和丹壁是外部表征，不影响内部气路。缺陷类型可区分：系统性失误（控温失当或药性灵气纯度不足致全炉同位置断裂）vs 微不可查的裂痕。服丹后果可预测：灵力冲击到缺口走不通回头涌——回涌力道比冲上去更大，轻则经脉受损退境，重则丹心炸裂。"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "memory_facts:world_rule:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
     }
   ],
   "timeline": [
@@ -4253,6 +4444,26 @@
         "memory_facts:open_loop:30"
       ],
       "updated_at": "2026-05-03T01:41:23"
+    },
+    {
+      "id": "mem-open_loop-0980e8ea2734183b",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜在灵药坊市对长老沈崇礼说出了'这丹有问题'。沈崇礼尚未回应——他的目光从沈观澜的脸缓缓移向了那颗丹。与此同时，柳家炼丹师正在向围观弟子解释玄息试探的方法，一名沈家弟子的手已伸向破障丹。沈观澜的话淹没在坊市的嘈杂声中——炼丹师在说'气感反馈均匀则丹心完好'，弟子在说'让我试试'，街上有人报另一味药材的价格。沈崇礼的回应、坊市众人的反应、柳家炼丹师的应对、沈崇岳是否在场或即将出现——全部悬置。沈观澜已经打破了沉默——但话出口后会发生什么，完全未知。",
+      "field": "status",
+      "value": "沈观澜在灵药坊市对长老沈崇礼说出了'这丹有问题'。沈崇礼尚未回应——他的目光从沈观澜的脸缓缓移向了那颗丹。与此同时，柳家炼丹师正在向围观弟子解释玄息试探的方法，一名沈家弟子的手已伸向破障丹。沈观澜的话淹没在坊市的嘈杂声中——炼丹师在说'气感反馈均匀则丹心完好'，弟子在说'让我试试'，街上有人报另一味药材的价格。沈崇礼的回应、坊市众人的反应、柳家炼丹师的应对、沈崇岳是否在场或即将出现——全部悬置。沈观澜已经打破了沉默——但话出口后会发生什么，完全未知。",
+      "payload": {
+        "urgency": "极高",
+        "planted_chapter": 31,
+        "expected_payoff": "沈崇礼的回应和坊市后果预计在1-2章内（第32-33章）兑现",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 31,
+      "evidence": [
+        "memory_facts:open_loop:31"
+      ],
+      "updated_at": "2026-05-03T02:26:50"
     }
   ],
   "reader_promises": [
@@ -4315,7 +4526,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T01:41:23",
-    "total_items": 241
+    "last_updated": "2026-05-03T02:26:50",
+    "total_items": 253
   }
 }

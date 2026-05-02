@@ -1,36 +1,33 @@
 {
-  "chapter": 30,
-  "start_chapter": 30,
-  "end_chapter": 30,
-  "overall_score": 40.0,
+  "chapter": 31,
+  "start_chapter": 31,
+  "end_chapter": 31,
+  "overall_score": 78.0,
   "dimension_scores": {
-    "continuity": 98.0,
+    "continuity": 92.0,
     "setting": 100.0,
-    "character": 65.0,
-    "timeline": 98.0,
-    "ai_flavor": 79.0,
-    "logic": 100.0,
+    "character": 100.0,
+    "timeline": 100.0,
+    "ai_flavor": 88.0,
+    "logic": 98.0,
     "pacing": 100.0,
     "other": 100.0
   },
   "severity_counts": {
-    "critical": 1,
-    "high": 1,
-    "medium": 1,
+    "critical": 0,
+    "high": 0,
+    "medium": 3,
     "low": 2
   },
-  "critical_issues": [
-    "对话归属疑似错误。沈崇礼提问后，回答'他本来就是杂役。杂役不需要修炼成果。他只需要干活。'被描写为'沈崇礼的声音没有起伏'，但从对话逻辑看，该回答应出自沈崇岳。若确为沈崇礼自言自语，则缺乏必要的叙述标记以区分，导致读者困惑。"
-  ],
-  "report_file": "审查报告/第30章审查报告.md",
-  "notes": "5个问题：1个阻断（对话归属疑似错误），1个高优（信息重复解释），2个中优（展示后解释/过渡缺失），1个低优（傍晚月光时序） | issues=5 | blocking=1 | categories=ai_flavor,character,continuity,timeline",
+  "critical_issues": [],
+  "report_file": "审查报告/第0031章审查报告.md",
+  "notes": "5个问题已全部修复：0个阻断（blocking）。3个中优（continuity/ai_flavor破折号/ai_flavor二元判断），2个低优（continuity识别/logic动机）。 | issues=5 | blocking=0 | categories=ai_flavor,continuity,logic",
   "issues_count": 5,
-  "blocking_count": 1,
+  "blocking_count": 0,
   "categories": [
     "ai_flavor",
-    "character",
     "continuity",
-    "timeline"
+    "logic"
   ],
-  "timestamp": "2026-05-03T01:31:41"
+  "timestamp": "2026-05-03T02:26:33"
 }

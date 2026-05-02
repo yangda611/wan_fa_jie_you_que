@@ -243,3 +243,15 @@
 {"timestamp": "2026-05-03T01:33:29.314695", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈崇礼"}
 {"timestamp": "2026-05-03T01:33:29.958663", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-03T01:33:30.665411", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T01:46:50.844010", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-03T01:47:10.501246", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T02:03:51.162495", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T02:03:51.660577", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T02:04:10.260984", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T02:04:10.740977", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T02:04:11.229423", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T02:05:23.883126", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "liu_family 没有别名"}
+{"timestamp": "2026-05-03T02:05:24.367301", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T02:05:24.866979", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T02:07:38.676443", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 管事"}
+{"timestamp": "2026-05-03T02:07:39.163136", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
