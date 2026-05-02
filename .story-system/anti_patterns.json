@@ -50,24 +50,10 @@
     "source_id": "RS-002"
   },
   {
-    "text": "第77行「五根手指都垂着，跟以前一样。但他感觉到了区别」vs 第113行「五根手指垂着，跟以前一样，攥不紧。但攥不紧的原因变了」。",
+    "text": "第57行：'他在心里列了一张表。' 第59-65行：'第一次用照缺——...代价：...' / '第二次——...代价：...' / '第三次——...代价：...' / '第四次——...代价：...' 第75行：'缺陷越大，缺债越重。' 第77行：'他把这个结论在心里翻来覆去地验算了一遍。'",
     "source_table": "review_extracted",
-    "source_id": "ch0021_issue_1",
+    "source_id": "ch0022_issue_2",
     "category": "ai_flavor",
-    "added_at": "2026-05-02T09:59:41"
-  },
-  {
-    "text": "「他没有慌。他在心里算：麻痹从手腕到指尖...」",
-    "source_table": "review_extracted",
-    "source_id": "ch0021_issue_2",
-    "category": "ai_flavor",
-    "added_at": "2026-05-02T09:59:41"
-  },
-  {
-    "text": "「他试着用左手拿起残卷的边角——拿不住。...原来这就是代价。」",
-    "source_table": "review_extracted",
-    "source_id": "ch0021_issue_3",
-    "category": "ai_flavor",
-    "added_at": "2026-05-02T09:59:41"
+    "added_at": "2026-05-02T18:39:03"
   }
 ]

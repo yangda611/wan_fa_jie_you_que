@@ -1,5 +1,5 @@
 {
-  "chapter": 21,
+  "chapter": 22,
   "entities_identified": [
     {
       "id": "shen_guanlan",
@@ -14,25 +14,25 @@
       "id": "chenyuan_jue_canjuan",
       "type": "物品",
       "canonical_name": "《沉渊诀》抄本（残缺版）",
-      "mentions": ["《沉渊诀》残卷", "残卷"],
+      "mentions": ["残卷", "《沉渊诀》残卷"],
       "confidence": 0.97,
       "status": "accepted"
+    }
+  ],
+  "background_characters": [
+    {
+      "description": "管事",
+      "context": "第27-33行：杂役房管事，端着碗稀粥，看了沈观澜一眼，说了句'打个水打这么久'",
+      "confidence": 0.7,
+      "status": "background",
+      "note": "可能为已注册实体，但本章无独特标识，标记为背景角色"
     },
     {
-      "id": "wuming_shenqiao",
-      "type": "地点",
-      "canonical_name": "无名深窍",
-      "mentions": ["无名深窍"],
-      "confidence": 0.95,
-      "status": "accepted"
-    },
-    {
-      "id": "shen_chongyue",
-      "type": "角色",
-      "canonical_name": "沈崇岳",
-      "mentions": ["沈崇岳"],
-      "confidence": 0.95,
-      "status": "accepted"
+      "description": "分饼老妇人",
+      "context": "第35-39行：饭堂分饼的老妇人，笑问'今天怎么这么斯文'",
+      "confidence": 0.7,
+      "status": "background",
+      "note": "首次出场的背景角色，无名称，标记为背景"
     }
   ],
   "new_entity_candidates": [],
@@ -41,7 +41,7 @@
     {
       "entity_id": "zhaoque",
       "type": "ability",
-      "message": "'照缺'在本章多次出现（照缺一遍一遍地扫、照缺开了、照缺的视野里、照缺关了），但项目中未注册为独立实体。当前作为shen_guanlan的golden_finger属性追踪，建议后续考虑是否需要独立实体化",
+      "message": "'照缺'在本章多次被回忆提及（第57-65行四次使用回忆），但未在当前时间线直接使用。项目中作为shen_guanlan的golden_finger属性追踪。",
       "confidence": 0.8
     }
   ]

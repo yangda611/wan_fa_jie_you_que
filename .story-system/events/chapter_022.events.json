@@ -1,0 +1,63 @@
+[
+  {
+    "event_id": "ch0022_e001",
+    "chapter": 22,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "左手状态",
+      "old": "左手从手腕到指尖经脉沉坠——缺债沉进经脉层，从'棉花'麻木变为'朽木'麻木再到'湿沙'麻木",
+      "new": "缺债第三天开始消退：从'湿沙'往回走，经脉里凉意在消退，攥拳阻力减小。但消退后基线比缺债之前更低——手指伸直速度比三天前慢了一截。'左手的坠感还在。比早上轻，但还在。'",
+      "detail": "缺债三级'棉花→朽木→湿沙'在第三天出现消退迹象，但经脉衰败留下后遗症，基线下移不可逆"
+    }
+  },
+  {
+    "event_id": "ch0022_e002",
+    "chapter": 22,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "缺债恢复规律：缺债按'棉花→朽木→湿沙'三阶段递进，第三天开始消退但不完全恢复——消退后的基线比缺债之前更低。经脉层的缺债会留下永久性的基线下移，不随消退而恢复。缺债恢复周期约三天以上。",
+      "rule_category": "金手指代价机制",
+      "domain": "修炼体系",
+      "scope": "照缺·缺债恢复"
+    }
+  },
+  {
+    "event_id": "ch0022_e003",
+    "chapter": 22,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "缺陷越大，缺债越重——代价不是线性递增而是质变。小规模缺陷（分析对手功法）代价为表面症状（手指麻半日）；中等缺陷（翻阅残卷）代价为感官退化（暗斑+触觉钝）；深层缺陷（修正磨损点）代价沉入经脉层（经脉衰败）。代价递增顺序：视野暗斑→右手触觉钝化→左手经脉衰败→未知。",
+      "rule_category": "金手指代价机制",
+      "domain": "修炼体系",
+      "scope": "照缺·缺陷代价对应关系"
+    }
+  },
+  {
+    "event_id": "ch0022_e004",
+    "chapter": 22,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "沉渊诀修正策略",
+      "old": "修正第五重四处磨损点（已修正1/4）",
+      "new": "暂缓修正，等左手基线稳定后再考虑下一步。'剩下三处，不急。先等左手的基线稳下来，再考虑下一步。如果基线继续往下掉——那就要想别的办法。'",
+      "detail": "沈观澜从激进修正转为量力而行。意识到缺债代价递增规律后，决定放缓修正节奏，体现对缺债代价体系的敬畏。"
+    }
+  },
+  {
+    "event_id": "ch0022_e005",
+    "chapter": 22,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "第五重还有三处磨损点待修正，每处都和第一处差不多大。缺债代价递增且经脉层缺债会留下永久基线下移。沈观澜暂缓修正等待左手基线稳定——但如果基线继续往下掉，需要'想别的办法'。左手撑得住吗？有没有降低缺债的方法？",
+      "loop_type": "生存压力",
+      "unanswered_question": "左手基线能否稳定？剩下三处磨损点如何修正？有无降低缺债的方法？",
+      "urgency": "medium",
+      "planted_chapter": 22
+    }
+  }
+]

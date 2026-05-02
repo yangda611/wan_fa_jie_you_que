@@ -650,12 +650,12 @@
       "payload": {
         "old_value": "杂役房"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 15,
       "evidence": [
         "state_change:shen_guanlan:location.current:15"
       ],
-      "updated_at": "2026-05-02T03:20:26"
+      "updated_at": "2026-05-02T18:50:19"
     },
     {
       "id": "mem-character_state-35ba338e129bc160",
@@ -1323,12 +1323,12 @@
       "payload": {
         "old_value": "依旧毫无知觉，出门前用腰带固定在身侧"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 21,
       "evidence": [
         "state_change:shen_guanlan:左手状态:21"
       ],
-      "updated_at": "2026-05-02T15:59:30"
+      "updated_at": "2026-05-02T18:50:19"
     },
     {
       "id": "mem-character_state-1d72835794f66e5c",
@@ -1374,12 +1374,12 @@
       "payload": {
         "old_value": "0/4 处磨损点已修正"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 21,
       "evidence": [
         "state_change:shen_guanlan:沉渊诀第五重修正进度:21"
       ],
-      "updated_at": "2026-05-02T15:59:30"
+      "updated_at": "2026-05-02T18:50:19"
     },
     {
       "id": "mem-character_state-506430e654f049a8",
@@ -1391,12 +1391,12 @@
       "payload": {
         "old_value": "第25日调用照缺分析残卷——视野暗斑从眼角往中间扩了一圈"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 21,
       "evidence": [
         "state_change:shen_guanlan:ability.照缺使用状态:21"
       ],
-      "updated_at": "2026-05-02T15:59:30"
+      "updated_at": "2026-05-02T18:50:19"
     },
     {
       "id": "mem-character_state-72dce43596cd6703",
@@ -1414,6 +1414,91 @@
         "state_change:shen_guanlan:power.修为松动:21"
       ],
       "updated_at": "2026-05-02T15:59:30"
+    },
+    {
+      "id": "mem-character_state-23867df4423d9066",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "左手状态",
+      "value": "缺债第三天开始消退：坠感减轻，经脉凉意消退，攥拳阻力减小。但基线比缺债前更低——手指伸直速度比三天前慢了一截。缺债未完全消失，留有后遗症。",
+      "payload": {
+        "old_value": "左手经脉沉坠——缺债沉入经脉层，从表面麻木变为经脉衰败。手指凉到骨头里，攥不紧，拿不住东西。质变：'棉花'→'朽木'→'湿沙'"
+      },
+      "status": "active",
+      "source_chapter": 22,
+      "evidence": [
+        "state_change:shen_guanlan:左手状态:22"
+      ],
+      "updated_at": "2026-05-02T18:51:05"
+    },
+    {
+      "id": "mem-character_state-21ad3d489c20e0b6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "沉渊诀第五重修正进度",
+      "value": "1/4 处磨损点已修正。偏移已巩固（第三天确认未回弹）。暂缓剩余三处修正，等左手基线稳定。策略从激进修正转为量力而行。",
+      "payload": {
+        "old_value": "1/4 处磨损点已修正（第一处偏移半寸，需三天巩固否则回弹）"
+      },
+      "status": "active",
+      "source_chapter": 22,
+      "evidence": [
+        "state_change:shen_guanlan:沉渊诀第五重修正进度:22"
+      ],
+      "updated_at": "2026-05-02T18:51:05"
+    },
+    {
+      "id": "mem-character_state-1af7d89c98bb9c5b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "沉渊诀修正策略",
+      "value": "量力而行——暂缓修正，等左手基线稳定后再考虑下一步。意识到缺债代价递增规律，对修正代价多了份敬畏。",
+      "payload": {
+        "old_value": "激进修正——连续使用照缺修正第五重磨损点"
+      },
+      "status": "active",
+      "source_chapter": 22,
+      "evidence": [
+        "state_change:shen_guanlan:沉渊诀修正策略:22"
+      ],
+      "updated_at": "2026-05-02T18:51:05"
+    },
+    {
+      "id": "mem-character_state-10742469685c5cac",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "第22章未使用照缺。缺债消退中但未完全恢复。缺债认知深化：缺陷越大缺债越重，经脉层缺债留下永久基线下移。",
+      "payload": {
+        "old_value": "第26-27日连续使用照缺修正功法——暗斑扩至视野四分之一，右手触觉钝如隔布，左手经脉衰败"
+      },
+      "status": "active",
+      "source_chapter": 22,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:22"
+      ],
+      "updated_at": "2026-05-02T18:51:05"
+    },
+    {
+      "id": "mem-character_state-d65c788fd7edc327",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "沈家·东院杂役房",
+      "payload": {
+        "old_value": "沈家·东院杂役房"
+      },
+      "status": "active",
+      "source_chapter": 22,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:22"
+      ],
+      "updated_at": "2026-05-02T18:51:05"
     }
   ],
   "story_facts": [],
@@ -1735,12 +1820,30 @@
         "scope": "照缺·缺债",
         "rule_text": "照缺修正功法缺陷的代价机制：修正过程触发经脉震荡，震荡波及相邻经脉分支产生附带损伤。附带损伤会恢复（非永久），但每次修正都会加重缺债累积。缺债累积顺序：视野暗斑→右手触觉钝化→左手经脉衰败→？。主角无法预判下一次缺债的具体表现。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 21,
       "evidence": [
         "memory_facts:world_rule:21"
       ],
-      "updated_at": "2026-05-02T15:59:30"
+      "updated_at": "2026-05-02T18:50:19"
+    },
+    {
+      "id": "mem-world_rule-94fe7dbd3d712c0c",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "修炼体系",
+      "field": "world_rule_revealed",
+      "value": "缺陷越大，缺债越重——代价不是线性递增而是质变。小规模缺陷（分析对手功法）代价为表面症状（手指麻半日）；中等缺陷（翻阅残卷）代价为感官退化（暗斑+触觉钝）；深层缺陷（修正磨损点）代价沉入经脉层（经脉衰败）。代价递增顺序：视野暗斑→右手触觉钝化→左手经脉衰败→未知。",
+      "payload": {
+        "scope": "照缺·缺陷代价对应关系",
+        "rule_text": "缺陷越大，缺债越重——代价不是线性递增而是质变。小规模缺陷（分析对手功法）代价为表面症状（手指麻半日）；中等缺陷（翻阅残卷）代价为感官退化（暗斑+触觉钝）；深层缺陷（修正磨损点）代价沉入经脉层（经脉衰败）。代价递增顺序：视野暗斑→右手触觉钝化→左手经脉衰败→未知。"
+      },
+      "status": "active",
+      "source_chapter": 22,
+      "evidence": [
+        "memory_facts:world_rule:22"
+      ],
+      "updated_at": "2026-05-02T18:51:05"
     }
   ],
   "timeline": [
@@ -2163,6 +2266,26 @@
         "memory_facts:open_loop:21"
       ],
       "updated_at": "2026-05-02T15:59:30"
+    },
+    {
+      "id": "mem-open_loop-64feaa18b95890b1",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第五重还有三处磨损点待修正，每处都和第一处差不多大。缺债代价递增且经脉层缺债会留下永久基线下移。沈观澜暂缓修正等待左手基线稳定——但如果基线继续往下掉，需要'想别的办法'。左手撑得住吗？有没有降低缺债的方法？",
+      "field": "status",
+      "value": "第五重还有三处磨损点待修正，每处都和第一处差不多大。缺债代价递增且经脉层缺债会留下永久基线下移。沈观澜暂缓修正等待左手基线稳定——但如果基线继续往下掉，需要'想别的办法'。左手撑得住吗？有没有降低缺债的方法？",
+      "payload": {
+        "urgency": "medium",
+        "planted_chapter": 22,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 22,
+      "evidence": [
+        "memory_facts:open_loop:22"
+      ],
+      "updated_at": "2026-05-02T18:51:05"
     }
   ],
   "reader_promises": [
@@ -2225,7 +2348,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-02T15:59:30",
-    "total_items": 124
+    "last_updated": "2026-05-02T18:51:05",
+    "total_items": 131
   }
 }
