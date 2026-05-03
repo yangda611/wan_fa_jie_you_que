@@ -1,35 +1,32 @@
 {
-  "chapter": 61,
-  "start_chapter": 61,
-  "end_chapter": 61,
-  "overall_score": 51.0,
+  "chapter": 62,
+  "start_chapter": 62,
+  "end_chapter": 62,
+  "overall_score": 67.0,
   "dimension_scores": {
     "continuity": 100.0,
-    "setting": 65.0,
+    "setting": 100.0,
     "character": 100.0,
     "timeline": 100.0,
-    "ai_flavor": 92.0,
-    "logic": 94.0,
+    "ai_flavor": 69.0,
+    "logic": 98.0,
     "pacing": 100.0,
     "other": 100.0
   },
   "severity_counts": {
-    "critical": 1,
-    "high": 0,
+    "critical": 0,
+    "high": 1,
     "medium": 2,
-    "low": 1
+    "low": 3
   },
-  "critical_issues": [
-    "内部系统追踪码D-154泄露到叙事正文中。该编码疑似为故事系统中的债务/合同追踪标识符（同模式在第55章末尾出现D-174），不应出现在最终叙事文本中。"
-  ],
-  "report_file": "C:\\Users\\Administrator\\Desktop\\小说\\万法皆有缺/审查报告/第0061章审查报告.md",
-  "notes": "4个问题：1个阻断（D-154代码泄露），2个高优（数值矛盾、解码句式密度），1个低优（展示后解释） | issues=4 | blocking=1 | categories=ai_flavor,logic,setting",
-  "issues_count": 4,
-  "blocking_count": 1,
+  "critical_issues": [],
+  "report_file": "C:\\Users\\Administrator\\Desktop\\小说\\万法皆有缺/审查报告/第0062章审查报告.md",
+  "notes": "6个问题：0个阻断，1个高优（AI味'不是...是...'句式密度约18处/100行），2个中优（展示后紧跟解释+对话信息宣讲），3个低优（数字归类不一致+总结句收尾+信息重复三段）。第62章作为小考余波的功能性过渡章节，叙事功能完成度较高，主要问题集中在AI写作痕迹——'不是...是...'句式密度延续了ch57-60的旧疾，且新增了管事对话中的信息打包式宣讲。无确定的事实矛盾或阻断性问题。 | issues=6 | blocking=0 | categories=ai_flavor,logic",
+  "issues_count": 6,
+  "blocking_count": 0,
   "categories": [
     "ai_flavor",
-    "logic",
-    "setting"
+    "logic"
   ],
-  "timestamp": "2026-05-03T20:28:18"
+  "timestamp": "2026-05-03T20:48:43"
 }

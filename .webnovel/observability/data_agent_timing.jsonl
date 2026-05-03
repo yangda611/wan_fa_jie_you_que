@@ -624,3 +624,4 @@
 {"timestamp": "2026-05-03T20:31:54.222383", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 15}
 {"timestamp": "2026-05-03T20:31:54.616462", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "qinglan_zong 没有别名"}
 {"timestamp": "2026-05-03T20:35:59.926004", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: 许厌"}
+{"timestamp": "2026-05-03T20:58:45.078796", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
