@@ -588,3 +588,11 @@
 {"timestamp": "2026-05-03T18:03:43.182046", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 赵彦"}
 {"timestamp": "2026-05-03T18:03:43.787819", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 10, "error_code": "NOT_FOUND", "error_message": "未找到别名: 韩青峰"}
 {"timestamp": "2026-05-03T18:03:44.371948", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T18:27:26.058152", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T18:32:10.220214", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-03T18:53:29.264732", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T18:53:45.133024", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T18:53:45.766852", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "bing_shiwu 没有别名"}
+{"timestamp": "2026-05-03T18:53:46.440898", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "song_wuji 没有别名"}
+{"timestamp": "2026-05-03T18:54:01.173226", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 宋无极"}
+{"timestamp": "2026-05-03T18:54:01.785534", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 守阁长老"}
