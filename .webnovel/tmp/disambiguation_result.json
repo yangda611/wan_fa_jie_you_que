@@ -1,6 +1,6 @@
 {
-  "chapter": 62,
-  "chapter_title": "余波",
+  "chapter": 63,
+  "chapter_title": "目录室",
   "entity_groups": [
     {
       "resolved_id": "shen_guanlan",
@@ -10,53 +10,42 @@
       "confidence": 0.99
     },
     {
-      "resolved_id": "waiguan_guanshi",
+      "resolved_id": "fang_yu",
       "mentions": [
-        "管事",
-        "外门管事",
-        "袖口三道青线"
+        "方煜"
       ],
-      "confidence": 0.95,
+      "confidence": 0.93,
+      "is_new": true
+    },
+    {
+      "resolved_id": "thin_faced_servant",
+      "mentions": [
+        "瘦脸杂役"
+      ],
+      "confidence": 0.88,
       "is_new": true
     },
     {
       "resolved_id": "song_wuji",
       "mentions": [
         "宋无极",
-        "守阁长老",
-        "宋长老"
+        "守阁长老"
       ],
       "confidence": 0.95
     },
     {
-      "resolved_id": "zhao_yan",
+      "resolved_id": "han_qingfeng",
       "mentions": [
-        "赵彦"
+        "韩青峰"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "resolved_id": "waiguan_guanshi",
+      "mentions": [
+        "管事"
       ],
       "confidence": 0.95
-    },
-    {
-      "resolved_id": "knife_sharpener_bing18",
-      "mentions": [
-        "丙十八磨刀的中年人",
-        "丙十八"
-      ],
-      "confidence": 0.9
-    },
-    {
-      "resolved_id": "tall_thin_man_bing15",
-      "mentions": [
-        "丙十五瘦高个",
-        "丙十五"
-      ],
-      "confidence": 0.88
-    },
-    {
-      "resolved_id": "exam_executor",
-      "mentions": [
-        "执事"
-      ],
-      "confidence": 0.9
     },
     {
       "resolved_id": "duanchao_jue",
@@ -66,9 +55,11 @@
       "confidence": 0.95
     },
     {
-      "resolved_id": "zhaoque_ability",
+      "resolved_id": "haichao_yijuan",
       "mentions": [
-        "照缺"
+        "海潮遗卷",
+        "潮引诀",
+        "汐吞术"
       ],
       "confidence": 0.92
     },
@@ -78,20 +69,6 @@
         "铜盘"
       ],
       "confidence": 0.9
-    },
-    {
-      "resolved_id": "dark_spot",
-      "mentions": [
-        "暗斑"
-      ],
-      "confidence": 0.9
-    },
-    {
-      "resolved_id": "qinglan_zong",
-      "mentions": [
-        "青岚宗"
-      ],
-      "confidence": 0.94
     }
   ],
   "rejected": []
