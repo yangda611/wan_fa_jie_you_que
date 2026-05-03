@@ -3038,12 +3038,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "entity_new:mystic_bell:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T09:10:45"
     },
     {
       "id": "mem-character_state-a9f0e615a851c437",
@@ -3056,12 +3056,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "entity_new:gray_material:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T09:10:45"
     },
     {
       "id": "mem-character_state-79deff65e23c96a4",
@@ -3110,12 +3110,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "entity_new:spirit_inscription_9:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T09:10:45"
     },
     {
       "id": "mem-character_state-d86b7d77a15d327c",
@@ -4703,12 +4703,12 @@
       "payload": {
         "old_value": "等天亮——执票人明天看到沈鹤亭名字后签票。证据已备——配方拓片+传习名单拓片——三样证据交执票人明天签票。"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 43,
       "evidence": [
         "state_change:shen_guanlan:strategy.next_action:43"
       ],
-      "updated_at": "2026-05-03T08:41:10"
+      "updated_at": "2026-05-03T09:10:45"
     },
     {
       "id": "mem-character_state-722c2bef71e8bc95",
@@ -4842,12 +4842,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 43,
       "evidence": [
         "entity_new:bell_craftsman:43"
       ],
-      "updated_at": "2026-05-03T08:41:10"
+      "updated_at": "2026-05-03T09:10:45"
     },
     {
       "id": "mem-character_state-70a09ac2f63e2725",
@@ -4860,12 +4860,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 43,
       "evidence": [
         "entity_new:shen_heting:43"
       ],
-      "updated_at": "2026-05-03T08:41:10"
+      "updated_at": "2026-05-03T09:10:45"
     },
     {
       "id": "mem-character_state-73ce10d822ca4f0c",
@@ -4884,6 +4884,283 @@
         "entity_new:empty_cicada_molt:43"
       ],
       "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-3419f74c4895bd1c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.第九道灵纹起笔人为加深真相",
+      "value": "全面掌握第九道灵纹起笔真相：沈鹤亭在修面前刻第九道灵纹起笔——比常规深三分——从腔隙层穿透到胎体——刻的位置恰好在那处半丝凹陷正上方。修面砂轮走到此处卡住——是因为起笔穿透胎体位置铜质已松。沈鹤亭不准补——不是不忍修——是不能修——补了就要抹掉起笔——重刻深度不够则第九道响应阈值会变。刻深三分不是为省事——是为调低响应阈值。整个测试体系从铸造起就不是公正的。",
+      "payload": {
+        "old_value": "知道第九道灵纹上有发丝细裂痕——在钟裂开之前就存在——知道灰质和空蝉蜕触发机制——但不知道裂痕的起笔被沈鹤亭人为加深过——不知道测试标准的阈值被动过手脚。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.第九道灵纹起笔人为加深真相:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-9f372e89523dbd3e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.灵纹响应阈值与测试标准作弊",
+      "value": "掌握灵纹响应阈值机制全貌：刻越浅阈值越高——只有玄息品质极纯者才能触发响应。刻越深阈值越低——品质一般也能触发。第九道刻深比标准多三分——响应阈值降了——本该只有品质最高者才能触发第九道——现在品质中等偏上也能触发。半个家族年轻人都在第九道拿过优异——他们的玄息品质真的够吗——测试成绩被系统污染。",
+      "payload": {
+        "old_value": "知道玄钟测试依赖九道灵纹逐级响应——从第一道到第九道每道灵纹刻深递增——用来测玄息品质。不知道第九道刻深被人为篡改。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.灵纹响应阈值与测试标准作弊:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-f078c32c277af4fc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.钟裂原因——玄息品质触到被操控阈值之外",
+      "value": "知道第一次敲钟钟只响一声就裂的完整因果：不是因为玄息弱——恰恰相反——是因为玄息品质触到了沈鹤亭所设阈值之外的区域。第九道灵纹承受不住——因为那道灵纹从起笔开始就不是为这种人准备的。沈鹤亭下调了阈值让品质中等偏上者能触发第九道——但沈观澜的品质超出了下调后的阈值上限——触到了灵纹无法承受的范围。钟裂是沈观澜的品质超越作弊体系上限的证明——不是失败——是被设计成失败的检测。",
+      "payload": {
+        "old_value": "从第一天就知道钟不是因为他裂的——照缺让他看见了第九道灵纹上的裂痕——在钟裂开之前就存在。但不知道裂痕的起笔被沈鹤亭人为加深过。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.钟裂原因——玄息品质触到被操控阈值之外:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-8c240ce8ad76f15c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.灰质裂缝二十年慢裂——从灌入灰质那天开始",
+      "value": "明确灰质裂缝不是他敲钟时才裂的——是从灌入灰质那天就开始裂了——只是裂得慢。灰质胀的不是裂缝——是起笔穿透胎体那三分的薄腔隙壁。腔隙壁比正常厚度薄了三分——灰质在薄壁上胀了二十年。裂缝从灌入那天开始——慢裂二十年——等来了沈观澜的玄息作为最终触发点。二十年——不是意外——是设计——只是裂得慢。",
+      "payload": {
+        "old_value": "知道灰质在腔隙里胀——第九道灵纹裂痕在蔓延——灰质从裂缝漏出——知道空蝉蜕两层触发机制——自解从灌入瞬间开始但启动得慢。但不知道裂缝的起始时间点。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.灰质裂缝二十年慢裂——从灌入灰质那天开始:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-5309721e5765ca80",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.next_action",
+      "value": "匠师已兑现承诺说出铸钟真相——从灵纹起笔深度到沈鹤亭那句话——全貌已掌握。匠师承诺后天大会上打破惯例上台作证——签票人再上台作证——大会没有先例但匠师说'规矩他可以坏——我也可以'。三票+匠师亲口证词+沈鹤亭原话——证据链完整闭合。后天审制度——审的是设计被掩盖了二十年每一代人都往上加了一层沉默的制度。暗斑在夜色里烧——后天。",
+      "payload": {
+        "old_value": "今晚去测试广场——匠师要在灰质完全解体前说出铸钟时发生的事。后天评判大会——三票齐备——三票同指沈鹤亭——审的是制度。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.next_action:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-dc6203e80d6ea3fd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bell_craftsman",
+      "field": "knowledge.铸钟秘密全貌揭示完成",
+      "value": "全盘揭示铸钟秘密：沈鹤亭在修面前刻第九道灵纹起笔——比常规深三分——穿透腔隙层至胎体——铜质松动——修面时砂轮卡住——铜面被吃半丝。匠师上报缺陷——沈鹤亭不准补——称是胎记——实为不能补——补了需重刻起笔——深度不够阈值会变。当时沈家除沈鹤亭外无人能刻九级灵纹——设计了一整套无法修复的作弊体系。匠师二十年来每一夜或许都站在石台那两个浅窝上——看钟——知道缺陷——等一个能听懂的人。今天等到了。",
+      "payload": {
+        "old_value": "知道沈鹤亭在铸钟时做了某件事——等了二十年等的就是这件事——约今晚测试广场来说。已签票——已揭露空蝉蜕引子。但铸钟时的那件事——起笔深度作弊——尚未说出。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:bell_craftsman:knowledge.铸钟秘密全貌揭示完成:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-3b640d3881d813ba",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bell_craftsman",
+      "field": "knowledge.沈鹤亭铸钟时那句话",
+      "value": "亲口说出沈鹤亭在铸钟时灌灰质前——用右手手指在腔隙口抹了一圈——看了匠师一眼——说：'这口钟以后测的不是资质——是听话。'匠师等了二十年——等的不是配方上的名字——是这句话——沈鹤亭亲口说的第一手自白——将测试体系定性为忠诚筛选工具。这句话是匠师唯一独有的证据——因为当时只有他和沈鹤亭在场——钟胎还没封口——腔隙口开着。",
+      "payload": {
+        "old_value": "匠师等了二十年等的就是一件事——沈鹤亭在铸钟时说的某句话或做的某件事。具体内容未揭示。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:bell_craftsman:knowledge.沈鹤亭铸钟时那句话:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-50e452feed59ac63",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bell_craftsman",
+      "field": "identity.作证承诺——后天上台打破惯例",
+      "value": "承诺后天评判大会上上台作证——尽管签票人再上台作证——大会没有先例。但匠师明确：'规矩不是沈鹤亭定的。'——'证我可以作。规矩他可以坏——我也可以。'右手手腕环状旧疤在月光里——旧伤颜色——捆伤——被压迫者用压迫者的逻辑反击——'他可以坏规矩——我也可以'。从沉默的被迫害者——到签票的被动追责者——到主动上台直面沈家制度的反抗者——匠师的弧线完成。",
+      "payload": {
+        "old_value": "已签票——日期填明天。从被动等待转为主动追责——签票是起点非终点。但未承诺亲自作证——仅说去测试广场说铸钟的事。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:bell_craftsman:identity.作证承诺——后天上台打破惯例:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-48747c8376af3286",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "knowledge.第九道灵纹作弊体系完整揭示",
+      "value": "完整揭示第九道灵纹从铸造初始就是作弊工具：①沈鹤亭在修面前刻起笔——比常规深三分——穿透腔隙层至胎体——导致修面铜面被吃半丝。②半丝凹陷被谎报为铸造缺陷——沈鹤亭不准补——称是胎记。③起笔深度超标下调了第九道响应阈值——使品质中等偏上者也能触发第九道——测试标准被污染。④整个九级梯度体系因第九道起笔深度而被锁定——当时沈家无第二人能刻九级灵纹——作弊体系无法修复。⑤灰质灌入腔隙——在起笔穿透胎体削薄的腔隙壁上胀了二十年——裂缝从灌入那天就开始。钟从铸造起就不是公正的——'测的不是资质'——是设计。",
+      "payload": {
+        "old_value": "第九道灵纹裂痕——从起笔往下延伸到腔隙层。起笔穿透腔隙层进入胎体——沈鹤亭刻深三分。灰质在腔隙里胀——腔隙壁薄——裂痕蔓延中。已知两层自解机制。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:mystic_bell:knowledge.第九道灵纹作弊体系完整揭示:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-5d60af79a0080ad7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "spirit_inscription_9",
+      "field": "physical.裂痕状态与蔓延",
+      "value": "裂痕继续往下蔓延——当匠师说出沈鹤亭那句话时——裂痕又往下蔓延了一根头发丝的距离。灰质粉末在裂缝口积不住了——往下簌簌落在石板上。裂痕蔓延与沈鹤亭罪行揭露之间似乎存在某种关联——灵纹残余玄息在裂缝里微闪。起笔落点恰好在那块半丝凹陷深色铜面正上方——二十年后裂痕蔓延方向从起笔往下——穿过腔隙层——抵达胎体表面半丝凹陷边缘——因果链几何闭合。",
+      "payload": {
+        "old_value": "Day 3——裂痕未蔓延到第八道——灰质持续漏——裂痕从起笔往下延伸到腔隙层。空蝉蜕两层触发机制已知。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:spirit_inscription_9:physical.裂痕状态与蔓延:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-f43859dcfb47e331",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_heting",
+      "field": "crimes.钟铸造中造假——起笔人为加深",
+      "value": "新增铸造阶段作弊：①修面前刻第九道灵纹起笔——比常规深三分——穿透腔隙层至胎体——铜质松动——修面时铜面被吃半丝。②匠师上报缺陷——不准补——谎称是铸造缺陷——称半丝不叫缺陷叫胎记。③真正原因——不能补——补了需重刻起笔——深度不够则第九道响应阈值会变——当时沈家无人能替代他刻九级灵纹。④通过起笔深度下调第九道响应阈值——使品质中等偏上者也能拿优异——半个家族年轻人的测试成绩被污染——测试体系变成忠诚筛选工具。⑤对匠师说'这口钟以后测的不是资质——是听话'——将测试体系从资质评测篡改为服从性测试——主观恶意证据确凿。沈鹤亭的三层犯罪结构：配方陷阱（灰质层）+腔隙引子（壁面层）+灵纹起笔（测试体系层）——从材料到结构到制度——全覆盖。",
+      "payload": {
+        "old_value": "已确认在配方中加半成空蝉蜕——预设十五年自解。灌灰质前在腔隙壁铺空蝉蜕引子——触发第二层自解。独占配方解释权——隐去匠师名字——'匠人不具名'。配方与功法被同一人操控——沉渊诀第五重归寂陷阱。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "state_change:shen_heting:crimes.钟铸造中造假——起笔人为加深:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-cf1fa112623570d6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bell_craftsman",
+      "field": "first_seen",
+      "value": "bell_craftsman",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "entity_new:bell_craftsman:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-f19302d7b1ca84db",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_heting",
+      "field": "first_seen",
+      "value": "shen_heting",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "entity_new:shen_heting:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-e446c3ff0f66e7c3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "first_seen",
+      "value": "mystic_bell",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "entity_new:mystic_bell:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-b17564c53a84973b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "spirit_inscription_9",
+      "field": "first_seen",
+      "value": "spirit_inscription_9",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "entity_new:spirit_inscription_9:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-character_state-ce22a6e7c605c179",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gray_material",
+      "field": "first_seen",
+      "value": "gray_material",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "entity_new:gray_material:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
     }
   ],
   "story_facts": [],
@@ -5841,6 +6118,60 @@
         "memory_facts:world_rule:43"
       ],
       "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-world_rule-c87094a9c4ca795c",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "玄钟测试机制与沈鹤亭制度作弊",
+      "field": "world_rule_revealed",
+      "value": "灵纹响应阈值机制与沈鹤亭作弊手法。每一道灵纹刻在钟上——刻的深度决定它对灵纹玄息的敏感度。刻得越浅——阈值越高——只有玄息质量极纯的人才能触发响应。刻得越深——阈值越低——玄息质量一般的也能触发。沈家测试靠九道灵纹逐级响应——从第一道到第九道每道刻深递增——用来测修炼者玄息品质。沈鹤亭在铸钟时将第九道灵纹起笔比常规刻深了三分——从腔隙层穿透至胎体——响应阈值被下调——本该只有最高品质玄息才能触发第九道——现在品质中等偏上也能触发——半个家族年轻人在第九道上拿优异的成绩被污染。铜面因起笔穿透胎体在修面时被吃进去半丝——沈鹤亭不准补——谎称是铸造缺陷叫胎记——实为不能补——补了需重刻起笔——深度不够则第九道响应阈值会变——当时沈家无第二人能刻九级灵纹——作弊体系无法修复。",
+      "payload": {
+        "scope": "揭示玄钟九道灵纹测试体系从铸造初始就被沈鹤亭通过起笔深度操纵——第九道响应阈值被下调——测试标准从资质评测变为可控的服从性筛选。沈观澜第一次敲钟钟裂不是因为玄息弱——是玄息品质超出被下调阈值之外——灵纹承受不住——因为从起笔开始就不是为这种人准备的",
+        "rule_text": "灵纹响应阈值机制与沈鹤亭作弊手法。每一道灵纹刻在钟上——刻的深度决定它对灵纹玄息的敏感度。刻得越浅——阈值越高——只有玄息质量极纯的人才能触发响应。刻得越深——阈值越低——玄息质量一般的也能触发。沈家测试靠九道灵纹逐级响应——从第一道到第九道每道刻深递增——用来测修炼者玄息品质。沈鹤亭在铸钟时将第九道灵纹起笔比常规刻深了三分——从腔隙层穿透至胎体——响应阈值被下调——本该只有最高品质玄息才能触发第九道——现在品质中等偏上也能触发——半个家族年轻人在第九道上拿优异的成绩被污染。铜面因起笔穿透胎体在修面时被吃进去半丝——沈鹤亭不准补——谎称是铸造缺陷叫胎记——实为不能补——补了需重刻起笔——深度不够则第九道响应阈值会变——当时沈家无第二人能刻九级灵纹——作弊体系无法修复。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "memory_facts:world_rule:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-world_rule-d23231182f371d12",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家传功制度黑暗面与沈鹤亭设计意图",
+      "field": "world_rule_revealed",
+      "value": "沈鹤亭铸钟时的设计意图——将沈家测试体系从资质评测篡改为服从性筛选。铸钟时钟胎未封口——玄钟内部中空——腔隙口开着。沈鹤亭灌灰质前用右手手指在腔隙口抹了一圈——看着在场匠师——说：'这口钟以后测的不是资质——是听话。'这句话是沈鹤亭主观恶意的最直接证据——不是疏忽——不是笔误——是故意的制度设计——从铸造初始就将测试定性为忠诚筛选工具。二十年后——这句话被匠师带到了测试广场——匠师等了二十年——等的不是配方上的名字——是这句话——沈鹤亭亲口说的第一手自白——匠师是在场唯一听到这句话的人——是独家证人。",
+      "payload": {
+        "scope": "证明沈鹤亭从铸造玄钟起就预谋将测试变成服从性筛选——测试体系被设计为'测听话'——沈鹤亭的三层陷阱（配方灰质+腔隙引子+起笔深度）都服务于同一个目的——控制谁被认定为优异——控制修炼者的评估标准——控制制度本身。'测的不是资质——是听话'——一句话定义了整个沈家传功体系二十年来的运行逻辑",
+        "rule_text": "沈鹤亭铸钟时的设计意图——将沈家测试体系从资质评测篡改为服从性筛选。铸钟时钟胎未封口——玄钟内部中空——腔隙口开着。沈鹤亭灌灰质前用右手手指在腔隙口抹了一圈——看着在场匠师——说：'这口钟以后测的不是资质——是听话。'这句话是沈鹤亭主观恶意的最直接证据——不是疏忽——不是笔误——是故意的制度设计——从铸造初始就将测试定性为忠诚筛选工具。二十年后——这句话被匠师带到了测试广场——匠师等了二十年——等的不是配方上的名字——是这句话——沈鹤亭亲口说的第一手自白——匠师是在场唯一听到这句话的人——是独家证人。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "memory_facts:world_rule:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-world_rule-7664c5df0a024a4b",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "玄钟灰质自解与灵纹起笔深度耦合",
+      "field": "world_rule_revealed",
+      "value": "灰质裂缝二十年慢裂机制。灰质在腔隙里胀——胀的不是裂缝本身——是起笔穿透胎体那三分的薄腔隙壁。腔隙壁比正常厚度薄了三分——灰质在薄壁上胀了二十年——从灌入灰质那天就开始裂了——只是裂得慢。裂缝不是沈观澜敲钟那天才产生的——是二十年持续积累——等来沈观澜的玄息品质作为最终触发点。灰质自解+起笔薄壁——两个慢变量叠加二十年——最终在沈观澜第一次敲钟时快速触发——钟裂。彻底否定此前任何关于钟裂是沈观澜玄息弱或操作失误的说法——钟裂是二十年前就预设好的物理结果。",
+      "payload": {
+        "scope": "揭示灰质裂缝的起始时间从沈观澜敲钟日回溯到灌入灰质那天——裂缝是二十年慢裂不是瞬时事件。灰质胀的不是裂缝——是起笔穿透胎体削薄的腔隙壁——裂缝是壁面不足以承受灰质压力的结果——起笔深度是灰质裂缝的根本原因。两个慢变量：灰质自解（空蝉蜕触发）+腔隙壁薄（起笔深度）——叠加二十年——沈观澜触发最终释放",
+        "rule_text": "灰质裂缝二十年慢裂机制。灰质在腔隙里胀——胀的不是裂缝本身——是起笔穿透胎体那三分的薄腔隙壁。腔隙壁比正常厚度薄了三分——灰质在薄壁上胀了二十年——从灌入灰质那天就开始裂了——只是裂得慢。裂缝不是沈观澜敲钟那天才产生的——是二十年持续积累——等来沈观澜的玄息品质作为最终触发点。灰质自解+起笔薄壁——两个慢变量叠加二十年——最终在沈观澜第一次敲钟时快速触发——钟裂。彻底否定此前任何关于钟裂是沈观澜玄息弱或操作失误的说法——钟裂是二十年前就预设好的物理结果。"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "memory_facts:world_rule:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
     }
   ],
   "timeline": [
@@ -7103,6 +7434,26 @@
         "memory_facts:open_loop:43"
       ],
       "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-open_loop-74e6bbad3b7ca4d3",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "后天评判大会——匠师打破签票人不能作证的惯例——承诺上台作证——将在大会上说出沈鹤亭那句话：'这口钟以后测的不是资质——是听话。'三票同指沈鹤亭——沈清源功法缺陷审查票（第一张）+沈观澜结构缺陷补充票（第二张）+匠师材料与功法交叉缺陷确认票（第三张）+匠师亲口证词——证据链完整——但审的不是死人——是死人建的制度——制度是设计被掩盖了二十年每一代人都往上加了一层沉默。大会能否接受签票人上台作证打破惯例？匠师的证词作为孤立证词能否被大会采信？三票+证词是否足以掀翻沈鹤亭建设运转了二十年的制度？制度审判的具体规则、投票机制、权力格局是什么？暗斑仍在烧——倒计时与大会同步压缩——沈观澜的行动策略是什么？",
+      "field": "status",
+      "value": "后天评判大会——匠师打破签票人不能作证的惯例——承诺上台作证——将在大会上说出沈鹤亭那句话：'这口钟以后测的不是资质——是听话。'三票同指沈鹤亭——沈清源功法缺陷审查票（第一张）+沈观澜结构缺陷补充票（第二张）+匠师材料与功法交叉缺陷确认票（第三张）+匠师亲口证词——证据链完整——但审的不是死人——是死人建的制度——制度是设计被掩盖了二十年每一代人都往上加了一层沉默。大会能否接受签票人上台作证打破惯例？匠师的证词作为孤立证词能否被大会采信？三票+证词是否足以掀翻沈鹤亭建设运转了二十年的制度？制度审判的具体规则、投票机制、权力格局是什么？暗斑仍在烧——倒计时与大会同步压缩——沈观澜的行动策略是什么？",
+      "payload": {
+        "urgency": "极高——后天——暗斑烧——Day 3深夜——时间收窄至最后一天余裕",
+        "planted_chapter": 44,
+        "expected_payoff": "第45章或第46章——评判大会",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "memory_facts:open_loop:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
     }
   ],
   "reader_promises": [
@@ -7267,6 +7618,24 @@
         "memory_facts:reader_promise:43"
       ],
       "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-reader_promise-660bd4ad32736691",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "匠师兑现第43章承诺——今晚测试广场在灰质完全解体前说出铸钟时发生的事。匠师已在石台上等候——站在二十年反复踩出的浅窝上。揭示内容：①沈鹤亭在修面前刻第九道灵纹起笔——比常规深三分穿透腔隙层至胎体——铜质松动——修面砂轮卡住——铜面被吃半丝；②沈鹤亭不准补——称半丝不叫缺陷叫胎记——实为不能补——补了需重刻起笔——深度不够则阈值会变——当时沈家无第二人能刻九级灵纹；③刻深三分是为调低响应阈值——使品质中等偏上也能触发第九道——测试标准被污染；④沈鹤亭灌灰质前用右手手指在腔隙口抹了一圈——看着匠师——说'这口钟以后测的不是资质——是听话'。匠师等了二十年——等的不是配方上的名字——是这句话——沈鹤亭亲口说的第一手自白。",
+      "field": "promise",
+      "value": "匠师兑现第43章承诺——今晚测试广场在灰质完全解体前说出铸钟时发生的事。匠师已在石台上等候——站在二十年反复踩出的浅窝上。揭示内容：①沈鹤亭在修面前刻第九道灵纹起笔——比常规深三分穿透腔隙层至胎体——铜质松动——修面砂轮卡住——铜面被吃半丝；②沈鹤亭不准补——称半丝不叫缺陷叫胎记——实为不能补——补了需重刻起笔——深度不够则阈值会变——当时沈家无第二人能刻九级灵纹；③刻深三分是为调低响应阈值——使品质中等偏上也能触发第九道——测试标准被污染；④沈鹤亭灌灰质前用右手手指在腔隙口抹了一圈——看着匠师——说'这口钟以后测的不是资质——是听话'。匠师等了二十年——等的不是配方上的名字——是这句话——沈鹤亭亲口说的第一手自白。",
+      "payload": {
+        "promise_type": "promise_paid_off",
+        "target": "bell_craftsman"
+      },
+      "status": "active",
+      "source_chapter": 44,
+      "evidence": [
+        "memory_facts:reader_promise:44"
+      ],
+      "updated_at": "2026-05-03T09:11:38"
     }
   ],
   "relationships": [
@@ -7291,7 +7660,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T08:41:10",
-    "total_items": 408
+    "last_updated": "2026-05-03T09:11:38",
+    "total_items": 429
   }
 }

@@ -10,6 +10,21 @@
     "source_id": "GR-001"
   },
   {
+    "text": "质疑太弱没有压迫",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-054"
+  },
+  {
+    "text": "证明过长拖掉爽感",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-054"
+  },
+  {
+    "text": "缺最后一拍导致场面发虚",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-054"
+  },
+  {
     "text": "全书只有一种爽法",
     "source_table": "爽点与节奏",
     "source_id": "PA-044"
@@ -25,45 +40,35 @@
     "source_id": "PA-044"
   },
   {
-    "text": "没有铺垫直接爆",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-061"
-  },
-  {
-    "text": "兑现不改局面",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-061"
-  },
-  {
-    "text": "微反转和前文无关",
-    "source_table": "爽点与节奏",
-    "source_id": "PA-061"
-  },
-  {
     "text": "刚被嘲讽完立刻无代价开挂秒杀，全程没有铺垫和反转支点",
     "source_table": "场景写法",
     "source_id": "SP-004"
   },
   {
-    "text": "修炼变流水账",
-    "source_table": "裁决规则",
-    "source_id": "RS-002"
+    "text": "解说把所有动作都复述一遍，读者比场上观众还先看累。",
+    "source_table": "场景写法",
+    "source_id": "SP-021"
   },
   {
-    "text": "境界突破无代价",
+    "text": "战力体系混乱",
     "source_table": "裁决规则",
-    "source_id": "RS-002"
+    "source_id": "RS-008"
   },
   {
-    "text": "感悟靠顿悟标签",
+    "text": "升级无代价",
     "source_table": "裁决规则",
-    "source_id": "RS-002"
+    "source_id": "RS-008"
   },
   {
-    "text": "空蝉蜕引子独白已拆分为对话推进——沈观澜插入追问('沈鹤亭''不是清洗''配方上的空蝉蜕半成——触发的是灰质内部的自解...')，信息分两到三轮逐步揭示。",
+    "text": "打脸没有补刀",
+    "source_table": "裁决规则",
+    "source_id": "RS-008"
+  },
+  {
+    "text": "因果链冗余复述已修复：删除匠师重复总结（原91-93行）、精简沈观澜反思段（原105-115行合并为3行）、保留匠师首次揭露和沈观澜阈值推演两轮核心展开。",
     "source_table": "review_extracted",
-    "source_id": "ch0043_issue_3",
+    "source_id": "ch0044_issue_1",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T08:30:29"
+    "added_at": "2026-05-03T08:59:59"
   }
 ]

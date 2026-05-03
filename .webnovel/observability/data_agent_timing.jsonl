@@ -383,3 +383,13 @@
 {"timestamp": "2026-05-03T08:32:19.767562", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T08:32:20.441527", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T08:32:21.111498", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T08:45:16.211654", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T09:00:27.950440", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:00:28.652820", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-03T09:00:54.444210", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:00:55.030287", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:01:58.057818", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:01:58.629947", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:03:02.424750", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:03:03.100782", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:03:03.708727", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
