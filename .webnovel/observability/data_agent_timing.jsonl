@@ -554,3 +554,18 @@
 {"timestamp": "2026-05-03T15:37:46.884810", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
 {"timestamp": "2026-05-03T15:46:23.123331", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T15:46:23.876579", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-03T16:26:24.713936", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: shen_guanglan"}
+{"timestamp": "2026-05-03T16:26:55.943443", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: shen_guanglan"}
+{"timestamp": "2026-05-03T16:27:07.088151", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T16:27:32.580591", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T16:27:33.260786", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T16:27:33.906711", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 14, "error_code": "NOT_FOUND", "error_message": "未找到实体: song_wuji"}
+{"timestamp": "2026-05-03T16:27:34.308787", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 14, "error_code": "NOT_FOUND", "error_message": "未找到实体: zhi_shi"}
+{"timestamp": "2026-05-03T16:37:37.493886", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T16:37:38.173845", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T16:38:17.535961", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T16:38:17.942090", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T16:38:18.340087", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 10, "error_code": "NOT_FOUND", "error_message": "qinglan_zong 没有别名"}
+{"timestamp": "2026-05-03T16:38:18.744145", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T16:38:33.856775", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T16:38:34.456531", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}

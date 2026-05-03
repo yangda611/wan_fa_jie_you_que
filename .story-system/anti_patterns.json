@@ -63,5 +63,19 @@
     "text": "打脸没有补刀",
     "source_table": "裁决规则",
     "source_id": "RS-008"
+  },
+  {
+    "text": "执事反应三段递进：“执事握着笔的手指动了一下”→“执事放下了笔”→“笔尖在纸面上停了一下”。三处均为“执事震惊但克制”的变体表达，信息重复。",
+    "source_table": "review_extracted",
+    "source_id": "ch0055_issue_3",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T16:37:23"
+  },
+  {
+    "text": "第99-106行：从睁开眼到“明天”，经历了确认身份→设定倒计时→整理物品→闭目静思→收束的全闭合流程。虽然“外门大比——D-174”引入了新信息，但其倒计时性质被“明天”的平静收束所弱化。",
+    "source_table": "review_extracted",
+    "source_id": "ch0055_issue_4",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T16:37:23"
   }
 ]
