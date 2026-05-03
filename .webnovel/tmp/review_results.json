@@ -1,21 +1,29 @@
 {
   "issues": [
     {
-      "severity": "high",
-      "category": "ai_flavor",
-      "location": "第121-122行",
-      "description": "展示后紧跟解释已修复：删除便条后的四段闭环总结句，以'沈观澜把便条放回卷宗'的动作直接过渡。",
+      "severity": "critical",
+      "category": "continuity",
+      "location": "第46章第31、45行",
+      "description": "第二张票签票人身份矛盾已修复：第31行'沈崇岳'→'沈观澜'，第45行'沈崇岳——签票人是现职功法执事'→'沈观澜——签票依据上有功法执事的认证'，与第45章沈观澜自签票帖一致。",
       "status": "fixed",
       "blocking": false
     },
     {
       "severity": "medium",
       "category": "ai_flavor",
-      "location": "第127-128行",
-      "description": "同一信息重复说已修复：四句近义重复压缩为一句——'沈清源不是被道理击败的——是被疑功法者疑传承也这十个字提前封死的。'",
+      "location": "全文",
+      "description": "'不是A——是B'句式已降低：5处叙述性填充实例改为直接陈述（青石长案、症状移动、手部动作、誊本、方向），保留辩论核心场景必要的区分句。",
+      "status": "fixed",
+      "blocking": false
+    },
+    {
+      "severity": "low",
+      "category": "ai_flavor",
+      "location": "第57、71、175行",
+      "description": "'一息'重复已降低：第57行改为环境细节（晨风擦过案面），第71行改为'停住'，保留第175行对抗性停顿。",
       "status": "fixed",
       "blocking": false
     }
   ],
-  "summary": "2个问题全部修复：展示后解释→删除留白，信息重复→压缩为单句。无阻断项。"
+  "summary": "3个问题全部修复：票帖签票人身份统一为沈观澜，不是A是B句式填充实例改直接陈述，一息重复降低为1处保留。无阻断项。"
 }

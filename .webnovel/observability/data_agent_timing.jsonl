@@ -420,3 +420,29 @@
 {"timestamp": "2026-05-03T09:32:15.793689", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T09:32:30.771946", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T09:32:31.350321", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈清源的便条"}
+{"timestamp": "2026-05-03T09:52:59.815649", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:53:16.586217", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 45"}
+{"timestamp": "2026-05-03T09:53:17.218828", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:53:18.002303", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:53:31.623031", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:53:50.303632", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:53:50.909578", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T09:53:51.523567", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:54:08.355865", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈白启"}
+{"timestamp": "2026-05-03T09:54:08.970038", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:54:09.667906", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T09:54:58.487276", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到章节: 46"}
+{"timestamp": "2026-05-03T10:02:36.129335", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T10:02:36.833403", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T10:03:30.724935", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "shen_baiqi 没有别名"}
+{"timestamp": "2026-05-03T10:03:31.402986", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈白启"}
+{"timestamp": "2026-05-03T10:03:32.179027", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T10:03:32.850946", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T10:03:33.462818", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T10:03:55.595481", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 大房长老"}
+{"timestamp": "2026-05-03T10:03:56.269499", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 匠师"}
+{"timestamp": "2026-05-03T10:03:56.985720", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T10:06:05.697021", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T10:06:06.357482", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T10:06:21.134680", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 青石案"}
+{"timestamp": "2026-05-03T10:06:21.876647", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 禁档柜"}

@@ -65,17 +65,10 @@
     "source_id": "RS-008"
   },
   {
-    "text": "展示后紧跟解释已修复：删除便条后的四段闭环总结句，以'沈观澜把便条放回卷宗'的动作直接过渡。",
+    "text": "'不是A——是B'句式已降低：5处叙述性填充实例改为直接陈述（青石长案、症状移动、手部动作、誊本、方向），保留辩论核心场景必要的区分句。",
     "source_table": "review_extracted",
-    "source_id": "ch0045_issue_1",
+    "source_id": "ch0046_issue_2",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T09:28:15"
-  },
-  {
-    "text": "同一信息重复说已修复：四句近义重复压缩为一句——'沈清源不是被道理击败的——是被疑功法者疑传承也这十个字提前封死的。'",
-    "source_table": "review_extracted",
-    "source_id": "ch0045_issue_2",
-    "category": "ai_flavor",
-    "added_at": "2026-05-03T09:28:15"
+    "added_at": "2026-05-03T10:02:22"
   }
 ]
