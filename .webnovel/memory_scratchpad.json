@@ -1,160 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-1e551befaae70367",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "social_status",
-      "value": "'废脉在族中第一人手下撑了十四招'被族人议论三次；第22-23日被跟踪监视，第23日被管事打量，第24日监视突然撤除",
-      "payload": {
-        "old_value": "仍为杂役身份，但族人态度进一步变化——'废脉居然没被一招打死'这句话在看台上传来传去"
-      },
-      "status": "active",
-      "source_chapter": 19,
-      "evidence": [
-        "state_change:shen_guanlan:social_status:19"
-      ],
-      "updated_at": "2026-05-02T09:00:11"
-    },
-    {
-      "id": "mem-character_state-b1192a6eb726ac42",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "attitude_toward_guanlan",
-      "value": "通过三日调查确认沈观澜有特殊能力（精准找弱点+异常恢复+非常规观察+夜间活动），决定亲自调查，命令'不要打草惊蛇，我亲自来'",
-      "payload": {
-        "old_value": "站起来对三房长老说了一句话后转身离开——从判断变为决定性动作（三房长老脸色变了一下）"
-      },
-      "status": "active",
-      "source_chapter": 19,
-      "evidence": [
-        "state_change:shen_chongyue:attitude_toward_guanlan:19"
-      ],
-      "updated_at": "2026-05-02T09:00:11"
-    },
-    {
-      "id": "mem-character_state-1d4818188e0bfd9f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "investigation_progress",
-      "value": "已通过沈安完成三日详细调查（作息规律、恢复速度异常、擂台攻击均为提前算好的精准打击、演武场观察模式不按修为排序、夜间有不明活动），掌握多项异常证据，进入亲自试探阶段",
-      "payload": {
-        "old_value": null
-      },
-      "status": "active",
-      "source_chapter": 19,
-      "evidence": [
-        "state_change:shen_chongyue:investigation_progress:19"
-      ],
-      "updated_at": "2026-05-02T09:00:11"
-    },
-    {
-      "id": "mem-character_state-8cbcc897fe353f41",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "照缺使用状态",
-      "value": "第25日调用照缺分析残卷——视野暗斑从眼角往中间扩了一圈，像泼了一层薄墨；右手手指发凉，触觉又钝了一分；代价持续累积",
-      "payload": {
-        "old_value": "第24日调用照缺时刺痛从指尖蔓延到手腕，暗斑晃了一下后安静下来"
-      },
-      "status": "active",
-      "source_chapter": 20,
-      "evidence": [
-        "state_change:shen_guanlan:照缺使用状态:20"
-      ],
-      "updated_at": "2026-05-02T09:35:41"
-    },
-    {
-      "id": "mem-character_state-b5878cd094f570d7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "surveillance_status",
-      "value": "监视正式撤除（第25日确认），沈安眼睛撤走，沈崇岳决定亲自来——策略升级为亲自试探",
-      "payload": {
-        "old_value": "被沈崇岳通过沈安严密监视三日（第22-24日），第24日夜监视突然撤除"
-      },
-      "status": "active",
-      "source_chapter": 20,
-      "evidence": [
-        "state_change:shen_guanlan:surveillance_status:20"
-      ],
-      "updated_at": "2026-05-02T09:35:41"
-    },
-    {
-      "id": "mem-character_state-14f073ed9731b899",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "wuming_shenqiao",
-      "field": "first_seen",
-      "value": "无名深窍",
-      "payload": {
-        "tier": "核心",
-        "type": "地点"
-      },
-      "status": "active",
-      "source_chapter": 20,
-      "evidence": [
-        "entity_new:wuming_shenqiao:20"
-      ],
-      "updated_at": "2026-05-02T09:35:41"
-    },
-    {
-      "id": "mem-character_state-1d72835794f66e5c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "照缺使用代价",
-      "value": "暗斑从眼角扩到视野四分之一；右手触觉钝如隔布；左手经脉衰败（缺债从表面沉入经脉层）。缺债三级：暗斑+手钝+经脉衰败",
-      "payload": {
-        "old_value": "视野暗斑从眼角往中间扩了一圈，右手手指触觉比早上又钝了一分——持续恶化中"
-      },
-      "status": "active",
-      "source_chapter": 21,
-      "evidence": [
-        "state_change:shen_guanlan:照缺使用代价:21"
-      ],
-      "updated_at": "2026-05-02T15:59:30"
-    },
-    {
-      "id": "mem-character_state-50cabed86464a57c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand",
-      "value": "右手手指发凉，触觉钝得像隔着一层布",
-      "payload": {
-        "old_value": "右手手指发凉，触觉比早上又钝了一分——持续恶化中"
-      },
-      "status": "active",
-      "source_chapter": 21,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand:21"
-      ],
-      "updated_at": "2026-05-02T15:59:30"
-    },
-    {
-      "id": "mem-character_state-72dce43596cd6703",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "power.修为松动",
-      "value": "启息境巅峰（修为松动，第五重修正进行中——1/4磨损点已修正）",
-      "payload": {
-        "old_value": "启息境巅峰（修为松动）"
-      },
-      "status": "active",
-      "source_chapter": 21,
-      "evidence": [
-        "state_change:shen_guanlan:power.修为松动:21"
-      ],
-      "updated_at": "2026-05-02T15:59:30"
-    },
-    {
       "id": "mem-character_state-23867df4423d9066",
       "layer": "semantic",
       "category": "character_state",
@@ -185,40 +31,6 @@
       "source_chapter": 22,
       "evidence": [
         "state_change:shen_guanlan:沉渊诀第五重修正进度:22"
-      ],
-      "updated_at": "2026-05-02T18:51:05"
-    },
-    {
-      "id": "mem-character_state-1af7d89c98bb9c5b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "沉渊诀修正策略",
-      "value": "量力而行——暂缓修正，等左手基线稳定后再考虑下一步。意识到缺债代价递增规律，对修正代价多了份敬畏。",
-      "payload": {
-        "old_value": "激进修正——连续使用照缺修正第五重磨损点"
-      },
-      "status": "active",
-      "source_chapter": 22,
-      "evidence": [
-        "state_change:shen_guanlan:沉渊诀修正策略:22"
-      ],
-      "updated_at": "2026-05-02T18:51:05"
-    },
-    {
-      "id": "mem-character_state-10742469685c5cac",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.照缺使用状态",
-      "value": "第22章未使用照缺。缺债消退中但未完全恢复。缺债认知深化：缺陷越大缺债越重，经脉层缺债留下永久基线下移。",
-      "payload": {
-        "old_value": "第26-27日连续使用照缺修正功法——暗斑扩至视野四分之一，右手触觉钝如隔布，左手经脉衰败"
-      },
-      "status": "active",
-      "source_chapter": 22,
-      "evidence": [
-        "state_change:shen_guanlan:ability.照缺使用状态:22"
       ],
       "updated_at": "2026-05-02T18:51:05"
     },
@@ -5221,42 +5033,6 @@
       "updated_at": "2026-05-03T16:52:33"
     },
     {
-      "id": "mem-character_state-1ef85dd28facad8e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "dark_spot",
-      "field": "first_seen",
-      "value": "dark_spot",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 55,
-      "evidence": [
-        "entity_new:dark_spot:55"
-      ],
-      "updated_at": "2026-05-03T16:52:33"
-    },
-    {
-      "id": "mem-character_state-6530ff8239ee1e77",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "copper_plate_ashes",
-      "field": "first_seen",
-      "value": "copper_plate_ashes",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 55,
-      "evidence": [
-        "entity_new:copper_plate_ashes:55"
-      ],
-      "updated_at": "2026-05-03T16:52:33"
-    },
-    {
       "id": "mem-character_state-08cb6c09e95003c5",
       "layer": "semantic",
       "category": "character_state",
@@ -5362,23 +5138,6 @@
       "updated_at": "2026-05-03T17:20:38"
     },
     {
-      "id": "mem-character_state-3ec7d00b5cb3b784",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "北七院丙十七——金肃季第九天——旧丹房废料清运已完成（第八天做完）——三排旧丹房十二个人七天清空——废料堆比第一天高半个人——压住后面枯草。沈观澜从连续劳动日转入夜间修炼观察状态——房间被侵入过——碎皮页被翻动——照缺查房——暗流涌动中守住丙十七。",
-      "payload": {
-        "old_value": "北七院丙十七——金肃季第二日末等首日——旧丹房废料清运第一日——一日劳动后归来——夯土路被三十几双脚踩亮"
-      },
-      "status": "active",
-      "source_chapter": 57,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:57"
-      ],
-      "updated_at": "2026-05-03T17:52:15"
-    },
-    {
       "id": "mem-character_state-21e95c14bd6ae108",
       "layer": "semantic",
       "category": "character_state",
@@ -5409,23 +5168,6 @@
       "source_chapter": 57,
       "evidence": [
         "state_change:shen_guanlan:physical.right_hand:57"
-      ],
-      "updated_at": "2026-05-03T17:52:15"
-    },
-    {
-      "id": "mem-character_state-e5d5c831e52aeff3",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.dark_spot",
-      "value": "ch57——第九天晚上——照缺扫描后——暗斑退回炭火层——暗红底不退——与ch54建立的基线一致。窗外没有月光——透气孔外——走廊对面墙上只有黑暗——反弹的是更暗的黑暗——压进透气孔——铺在桌面碎皮页轮廓上——这层黑暗与暗斑的暗红底在视觉上形成了一种叠加——不是暗斑扩了——是房间本身的黑暗在和视野里的暗斑对话。第九天——暗红底仍在——不扩——定着——和凉意一样——是代价完成了定居的信号。",
-      "payload": {
-        "old_value": "ch56——暗斑在视野下方——暗红底铺着——闭了一夜眼之后颜色没有变——不扩不缩——今天没有用照缺——一天没有——但凉意没有退——暗斑也没有退——证实暗斑的暗红底层已进入不依赖使用的独立存在状态"
-      },
-      "status": "active",
-      "source_chapter": 57,
-      "evidence": [
-        "state_change:shen_guanlan:physical.dark_spot:57"
       ],
       "updated_at": "2026-05-03T17:52:15"
     },
@@ -5566,24 +5308,6 @@
       "updated_at": "2026-05-03T17:52:15"
     },
     {
-      "id": "mem-character_state-9ed8f3a71f198057",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 57,
-      "evidence": [
-        "entity_new:shen_guanlan:57"
-      ],
-      "updated_at": "2026-05-03T17:52:15"
-    },
-    {
       "id": "mem-character_state-63c86de0eb61c92f",
       "layer": "semantic",
       "category": "character_state",
@@ -5656,7 +5380,283 @@
       "updated_at": "2026-05-03T17:52:15"
     },
     {
-      "id": "mem-character_state-feb0345f4ce98a0e",
+      "id": "mem-character_state-919dab6e2f24eb32",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "北七院丙十七——金肃季第十一天——第十天平淡过去（北库到西库搬灵材——比废料轻——路更远——来回百趟）。第十一天被赵彦点名——去演武坪展示断潮诀——午后回丙十七——碎皮页位置未变——无人进入。用照缺回溯扫描赵彦功法——发现三处缺陷——确认铜盘沉默——照缺代价未跳升——章末在暮光中闭眼——暗一级变成了正常。",
+      "payload": {
+        "old_value": "北七院丙十七——金肃季第九天——旧丹房废料清运已完成——房间被侵入——晚上用照缺扫描——暗流涌动中守住丙十七"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-129b5ae354c1a7c7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "surveillance_status",
+      "value": "ch58——被韩青峰记名弟子赵彦直接点名接触——从'被标记'升级为'被找'——从'被隔墙观察'升级为'被当面试探'。赵彦在广场上从末等人群中筛出沈观澜——带去演武坪——要求演示断潮诀——识破'往下走'不寻常——预定切磋。监视从远程观察变为近距离接触——从信息收集变为功法比对——从'记'变为'探'——但沈观澜同时完成了对赵彦的反侦察——发现了赵彦的三处功法缺陷——在被监视的被动中——建立了对监视者的信息不对等优势。",
+      "payload": {
+        "old_value": "ch57——被三个中等弟子正式观察标记——丙十八警告'你被记了'——从'被看'升级为'被标记'——信息在中等弟子层已被建档——后续行动待定"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:surveillance_status:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-ce67ec71cc3748e1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.zhao_yan_defects",
+      "value": "ch58——通过照缺外层回溯扫描——发现赵彦日常维持状态下青岚基础功的三处缺陷：①丹田出口缩半分（全力运转时慢半拍——生死差一瞬）；②左肩肩井府窍不进（左手比右手响应慢半拍——打桩永远右侧亮）；③喉下灵纹转换处分岔漏气（灵纹转换效率永久低半成——锁骨方向散掉）。三处缺陷'不是大事'——但每个缺陷在特定场景下可被利用——沈观澜在未来的切磋中——如果被要求完整演示——可以用这些缺陷在不对等关系中建立杠杆：赵彦的左手慢——沈观澜可以往左打；赵云喉下漏气——灵纹转换时可以预判他的施法延迟。",
+      "payload": {
+        "old_value": "ch57——无——沈观澜对中等弟子的个体功法特征无了解——仅通过观察知道三个中等弟子的灵纹状态和站位关系"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.zhao_yan_defects:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-944ede11d3576642",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.zhao_yan_identity",
+      "value": "ch58——确认了第一个有名字的中等弟子对手：赵彦——灰袍完整青灵纹——韩青峰记名弟子——二十出头——中等弟子中的稳定存在（未降级）。同时推断出信息链的更高层：韩青峰（内门长老）——赵彦的试探行为有报功动机——'不是赵彦要——是赵彦背后的人要'。从'无面孔的监视者'到'有名字的试探者'——从'不知道是谁在记'到'知道赵彦在探——韩青峰在等'——信息链的轮廓从暗流中逐渐浮出——底层末等传递→中层执行者检验→高层决策者评估——三级情报架构——沈观澜现在知道了前两级——第三级还在雾里——但雾在变薄。",
+      "payload": {
+        "old_value": "ch57——无——只知道有中等弟子在观察——不知道具体是谁——不知道是谁在收集信息——不知道信息的最终接收方"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.zhao_yan_identity:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-73c8c087ab4aa0df",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.zhaoque_cost",
+      "value": "ch58——第十一天——使用照缺外层扫描回溯赵彦功法后——'炭火层——暗红底——手指四分五——代价没涨——和上次一样——代价基准线锁在了四分五——这次用照缺没有触发跳升——但下一次——他不能确定'。两次使用照缺（ch57第九天+ch58第十一天）——凉意均停在四分五未跳升——证明'基线锁定+临界逼近'模式中的'基线锁定'部分是稳固的——代价确实不再随单次使用微涨——但也同时证明'临界逼近'部分仍然有效——下一次仍可能跳升——不确定性是稳定的——每次使用——都是一次不敢喘气的骰。",
+      "payload": {
+        "old_value": "ch57——第九天使用照缺后——凉意停在四分五——不动了——代价基线锁定——从阶梯累积转为临界逼近——下一次可能直接跳五分进手腕"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:physical.zhaoque_cost:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-287439846d2f83aa",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.dark_spot",
+      "value": "ch58——第十一天照缺扫描后——暗斑退回炭火层——暗红底不退——与ch57一致。新增：章末——'暗红还在视野底下铺着'——沈观澜意识到——'暗一级变成了正常——暗红铺在视野底部——也变成了正常'——暗斑的暗红底层从'异常感知'内化为'正常背景'——身体适应了不应该被适应的东西——适应本身是代价的第六个维度——不是凉——不是暗——不是迟——不是钝——不是不确定——是'觉得这些都很正常'。",
+      "payload": {
+        "old_value": "ch57——第九天照缺扫描后——暗斑退回炭火层——暗红底不退——暗红底层继续存在——不扩——定着——与ch54/56基线一致"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:physical.dark_spot:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-251bf46e04e81499",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque_capability_expansion",
+      "value": "ch58——照缺外层扫描能力扩展至回溯已结束接触的活人气路运转路径：'他把照缺往演武坪方向回溯——不是看赵彦——是看赵彦的功法'——'赵彦在演武坪没有演示功法——但走路的时候——身体里有气路在运转'——'沈观澜在刚才的接触中——用照缺外层扫描捕捉到了赵彦日常维持状态下的青岚基础功运转路径'。前提条件：需要足够的持续接触时长以积累气路数据（赵彦在广场盯了二十息+走到演武坪=够长）。能力边界：仅能回溯日常维持型气路（像基础功的'呼吸式'运转）——对主动修炼的复杂功法——尚未验证——也仅能读取静态路径——不能实时追踪动态变化。这一能力让沈观澜在信息收集博弈中增加了一个'事后复盘'维度——他在接触中保持克制——在接触后开照缺——把来不及看的东西——在气路记忆里——回放——看透。",
+      "payload": {
+        "old_value": "ch57——照缺主要用于静态扫描（木栓灵纹残留、自身断潮诀气路骨架）和功法阁残卷分析——对活人的扫描仅限于用沉渊诀归寂段读取丙十六气路状态"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque_capability_expansion:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-bcdc3780d04973d7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "understanding.external_threat_escalated",
+      "value": "ch58——威胁的具体化——赵彦出手了——方式：温和但不留退路的试探。威胁的升级——韩青峰在暗处——'赵彦不知道同源——他只知道往下走不寻常。但他背后那个人——韩青峰——如果看到碎皮页背面——会知道'——威胁从'匿名的中等'升级为'有名字的对手+内门长老的潜在关注'——威胁的层级从外门中等升到内门长老——制度性风险从'被试探'升级为可能'被全面审查'。同时——威胁的性质从'压迫'变为'博弈'——因为沈观澜现在知道了赵彦的缺陷——知道了赵彦背后的动机——知道了威胁的姓名和层级——在信息不对等中——他拿到了对方不知道的牌——三处缺陷——这张牌不能直接打——但可以握——握着——就有选择——选择在什么时候打——怎么打——打给谁看。",
+      "payload": {
+        "old_value": "ch57——威胁来自三个层面：①末等的信息传递网络（被动暴露）——②中等弟子的标记（被归档）——③碎皮页被翻（同源暴露）。威胁的发动者身份不明——动机不明——处于'不知道谁会出手——什么时候出手'的模糊焦虑中"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:understanding.external_threat_escalated:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-79893e67528cc011",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "identity.adaptation_to_darkness",
+      "value": "ch58——第十一天——'第一天是暗一级——现在他习惯了——暗一级变成了正常——暗红铺在视野底部——也变成了正常'。十一天——沈观澜完成了从'外来者'到'定居者'的感官转化——暗不再暗了——暗是正常——正常不是好事——正常意味着不再警觉——不再警觉意味着容易被暗吃掉。但他意识到了——'意识到'是适应的对冲——他知道自己在适应——知道适应的代价——知道'变成正常'这件事——本身就不正常——所以在'暗红铺在视野底部——也变成了正常'这句话的结尾——沉默——不是安心的沉默——是看穿了适应的沉默——适应了——但没被适应吃掉——因为他在适应上面——留了一只不被适应的眼睛。",
+      "payload": {
+        "old_value": "ch56——第一天——暗一级——不习惯——透气孔外是更暗的夜——玄钟后的新环境——身体在青岚宗的第一夜——所有感官在陌生中紧绷"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:shen_guanlan:identity.adaptation_to_darkness:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-5ee66a732afe8967",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "duanchao_jue",
+      "field": "security_status",
+      "value": "ch58——第十一天——碎皮页在桌上——'第一章到第五章——总纲在最右——和走之前一样——没人进来过'。碎皮页未再被翻——沈观澜在走之前可能已重新排列了碎皮页顺序——本章确认无人进入——碎皮页安全状态恢复。但——'总纲背面那七个字被暗下来的光压住了——但压不住已经被人看过的事实'——物理安全不等于信息安全——已被看过的七个字——在赵彦'往下走'的判断里——在韩青峰可能已看到的信息里——在信息上流网络归档的标记里——七个字不再是碎皮页上被翻出来的字——是已经离开了碎皮页——进入了至少两个人的记忆——其中一个——可能姓韩。",
+      "payload": {
+        "old_value": "ch57——第八天被翻——'此诀底架同沉渊'暴露——碎皮页叠放顺序被改变——总纲页被放在最上面背面朝上——翻页者身份不明——第九天照缺扫描确认无追踪灵纹"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:duanchao_jue:security_status:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-0ec5dd28a9f2e52a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhaoque_ability",
+      "field": "ch58_usage_and_validation",
+      "value": "ch58——第十一天使用——单层扫描（外层回溯）——新能力：回溯已结束接触对象的日常气路——成功捕获赵彦青岚基础功缺陷——代价停在四分五——验证了'基线锁定'的稳固性——未触发跳升——但同时也验证了'临界逼近'的持续压力——下一次不能确定。此次使用比ch57轻（单层vs两层——回溯vs追溯）——轻的使用不触发跳升——强烈暗示代价跳升的可能触发条件与照缺使用层深正相关——越深越危险——外层相对安全——沈观澜在当前阶段——如果没有绝对必要——应该只用外层——不碰追溯——绝不开补全推演——这是代价管理的实际操作策略——以'层深'控制'风险'——以'克制'换取'安全次数'。",
+      "payload": {
+        "old_value": "ch57——第九天使用——两层扫描（外层+替代路径追溯）——确认木栓无灵纹——发现断潮诀替代路径夹角摩擦——代价模式确认转变——基线锁定+临界逼近"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:zhaoque_ability:ch58_usage_and_validation:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-cad6e81bc959dc64",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "silence_meaning",
+      "value": "ch58——沈观澜主动将铜盘放在碎皮页旁边——灰质沉在盘底——沉默。'铜盘只在玄钟那种缺面前动过——灰质认识的是法则级的缺——不是赵彦喉下那个小孔——不是肩井的偏转——不是丹田出口的半线缩——这些东西灰质看不见——太小——不够深'。铜盘的沉默被沈观澜作为衡量赵彦威胁程度的隐性标尺：灰质不动→赵彦的缺陷未达法则级→赵彦的本质威胁有限→沈观澜可以在这个判断上——在心理上——把赵彦从'高不可攀的中等弟子'降级为'一个地基有毛病的体系内执行者'——铜盘的沉默——是底气——不是狂妄的底气——是照缺之下——我看到了你看不到的——你的缺陷——我的灰质甚至不屑于动——这种沉默——比任何语言都更有力地完成了对赵彦的隐性降级。",
+      "payload": {
+        "old_value": "ch57——铜盘在桌上——灰质粉末量没少——侵入者未动——铜盘在沈观澜被监视、房间被侵入的局面中——是最安静的——也是最稳定的"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "state_change:copper_plate_ashes:silence_meaning:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-ce284a40ca3ed689",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "entity_new:shen_guanlan:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-265e0ccba59c2e7c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhao_yan",
+      "field": "first_seen",
+      "value": "赵彦",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "entity_new:zhao_yan:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-27e712285d1c2c56",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "han_qingfeng",
+      "field": "first_seen",
+      "value": "韩青峰",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "entity_new:han_qingfeng:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-995a7f51667e8ae5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "qinglan_basic_technique",
+      "field": "first_seen",
+      "value": "青岚基础功",
+      "payload": {
+        "tier": "次要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "entity_new:qinglan_basic_technique:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-2fb940582f63f8b5",
       "layer": "semantic",
       "category": "character_state",
       "subject": "duanchao_jue",
@@ -5667,14 +5667,14 @@
         "type": "物品"
       },
       "status": "active",
-      "source_chapter": 57,
+      "source_chapter": 58,
       "evidence": [
-        "entity_new:duanchao_jue:57"
+        "entity_new:duanchao_jue:58"
       ],
-      "updated_at": "2026-05-03T17:52:15"
+      "updated_at": "2026-05-03T18:15:25"
     },
     {
-      "id": "mem-character_state-c7a06e7b3315b2bc",
+      "id": "mem-character_state-08c6cfe69104530c",
       "layer": "semantic",
       "category": "character_state",
       "subject": "zhaoque_ability",
@@ -5685,51 +5685,51 @@
         "type": "物品"
       },
       "status": "active",
-      "source_chapter": 57,
+      "source_chapter": 58,
       "evidence": [
-        "entity_new:zhaoque_ability:57"
+        "entity_new:zhaoque_ability:58"
       ],
-      "updated_at": "2026-05-03T17:52:15"
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-fc5424987f91f2b6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "first_seen",
+      "value": "copper_plate_ashes",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "entity_new:copper_plate_ashes:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-character_state-372b67c31490c78c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dark_spot",
+      "field": "first_seen",
+      "value": "dark_spot",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "entity_new:dark_spot:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
     }
   ],
   "story_facts": [],
   "world_rules": [
-    {
-      "id": "mem-world_rule-3d0548c5b4e6ad0a",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "照缺",
-      "field": "world_rule_revealed",
-      "value": "沈崇岳的分析揭示了照缺的一个特性：沈观澜在演武场的观察模式与常规修炼认知不同——看沈峰（启息境四层，正式弟子前十）只用半柱香，看沈远（启息境三层，修炼平平）用了半个时辰。他看的不是修为高低，而是别的东西（功法缺陷/弱点）。这说明照缺的观察维度与修炼等级无关。",
-      "payload": {
-        "scope": "沈崇岳的推理",
-        "rule_text": "沈崇岳的分析揭示了照缺的一个特性：沈观澜在演武场的观察模式与常规修炼认知不同——看沈峰（启息境四层，正式弟子前十）只用半柱香，看沈远（启息境三层，修炼平平）用了半个时辰。他看的不是修为高低，而是别的东西（功法缺陷/弱点）。这说明照缺的观察维度与修炼等级无关。"
-      },
-      "status": "active",
-      "source_chapter": 19,
-      "evidence": [
-        "memory_facts:world_rule:19"
-      ],
-      "updated_at": "2026-05-02T09:00:11"
-    },
-    {
-      "id": "mem-world_rule-f71d4ad2c4a0579a",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "阴谋/历史",
-      "field": "world_rule_revealed",
-      "value": "《沉渊诀》残卷的残缺不是自然损耗——前三重纸页完好，第四重被撕大半，第五重被撕最狠但极其精准：只撕掉了几处关键转折点（行气路径从'磨过'变为'绕过'的方向转变点），没有碰前三重和第五重总纲。有人知道功法完整结构、知道哪些转折是关键、知道撕掉它们的后果。",
-      "payload": {
-        "scope": "沈家核心功法",
-        "rule_text": "《沉渊诀》残卷的残缺不是自然损耗——前三重纸页完好，第四重被撕大半，第五重被撕最狠但极其精准：只撕掉了几处关键转折点（行气路径从'磨过'变为'绕过'的方向转变点），没有碰前三重和第五重总纲。有人知道功法完整结构、知道哪些转折是关键、知道撕掉它们的后果。"
-      },
-      "status": "active",
-      "source_chapter": 20,
-      "evidence": [
-        "memory_facts:world_rule:20"
-      ],
-      "updated_at": "2026-05-02T09:35:41"
-    },
     {
       "id": "mem-world_rule-a6a40dfc35016ca1",
       "layer": "semantic",
@@ -6917,110 +6917,28 @@
         "memory_facts:world_rule:57"
       ],
       "updated_at": "2026-05-03T17:52:16"
+    },
+    {
+      "id": "mem-world_rule-c28c0a426139de1b",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "青岚宗功法体系的底层统一性——所有弟子的共同基石——也是所有人隐藏缺陷的共同位置",
+      "field": "world_rule_revealed",
+      "value": "青岚宗所有弟子修炼青岚基础功——此功法在日常行走坐卧中自动维持最低限度运转——'不需要主动修炼——身体会自动——像呼吸——不需要想——但每一次呼吸都在'。基础功的特征：丹田起手往上走（青岚主流功法方向）——肩井府窍'可过可入'（不进影响左右手均衡）——喉下管灵纹与玄息转换。基础功的'自动运转'不意味完美——每个人在长期修炼中积累的小伤、小习惯、小改造——都会在基础功的气路骨架上留下永久痕迹——这些痕迹对多数人不可见——但照缺可以——基础功是理解青岚弟子修炼质量的'地基图'——地基的缺陷传导到上层——而多数人从未检查过地基",
+      "payload": {
+        "scope": "对沈观澜有直接操作意义——①他可以通过照缺读取任何接触过的青岚弟子的基础功运转路径——识别其地基缺陷——②在切磋/战斗中——可以用对方的缺陷点来建立不对等战术优势——③理解了基础功——就等于理解了青岚宗功法体系的'底层操作系统'——未来在分析任何青岚功法时——可以以基础功为基准——看它往上加了什么——改了哪里——缺在哪个接口。同时——理解基础功的'自动运转'机制——也有助于沈观澜管理自身体内的气路——防止沉渊诀的残留惯性（往上走）在日常中悄悄恢复——因为他现在知道——日常行走坐卧——气路是一直在走的——沉渊诀的往上记忆——可能每天在以基础功的自动运转为媒介——悄悄往回渗",
+        "rule_text": "青岚宗所有弟子修炼青岚基础功——此功法在日常行走坐卧中自动维持最低限度运转——'不需要主动修炼——身体会自动——像呼吸——不需要想——但每一次呼吸都在'。基础功的特征：丹田起手往上走（青岚主流功法方向）——肩井府窍'可过可入'（不进影响左右手均衡）——喉下管灵纹与玄息转换。基础功的'自动运转'不意味完美——每个人在长期修炼中积累的小伤、小习惯、小改造——都会在基础功的气路骨架上留下永久痕迹——这些痕迹对多数人不可见——但照缺可以——基础功是理解青岚弟子修炼质量的'地基图'——地基的缺陷传导到上层——而多数人从未检查过地基"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "memory_facts:world_rule:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
     }
   ],
   "timeline": [],
   "open_loops": [
-    {
-      "id": "mem-open_loop-3b07ff0d77e1d1e1",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈崇岳通过三日详细调查确认沈观澜拥有某种特殊能力：能在擂台上精准找到对手弱点（三场均为提前算好的精准打击）、手臂恢复速度异常（一天止抖）、演武场观察时看的不是修为高低而是别的东西（看沈远半个时辰远超看沈峰半柱香）、夜间有反复闭目睁眼的练习活动。他决定亲自调查，不再通过沈安间接监视。",
-      "field": "status",
-      "value": "沈崇岳通过三日详细调查确认沈观澜拥有某种特殊能力：能在擂台上精准找到对手弱点（三场均为提前算好的精准打击）、手臂恢复速度异常（一天止抖）、演武场观察时看的不是修为高低而是别的东西（看沈远半个时辰远超看沈峰半柱香）、夜间有反复闭目睁眼的练习活动。他决定亲自调查，不再通过沈安间接监视。",
-      "payload": {
-        "urgency": "high",
-        "planted_chapter": 19,
-        "expected_payoff": "next_arc",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 19,
-      "evidence": [
-        "memory_facts:open_loop:19"
-      ],
-      "updated_at": "2026-05-02T09:00:11"
-    },
-    {
-      "id": "mem-open_loop-1b619dcc33386f8e",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈观澜在演武场观察沈远（启息境三层旁支弟子）近半个时辰，远超其他对手。沈远修炼平平，但沈观澜看他的时间最长。暗示沈远的功法可能存在某种特殊缺陷，或沈观澜在沈远身上发现了某种值得深入研究的东西。",
-      "field": "status",
-      "value": "沈观澜在演武场观察沈远（启息境三层旁支弟子）近半个时辰，远超其他对手。沈远修炼平平，但沈观澜看他的时间最长。暗示沈远的功法可能存在某种特殊缺陷，或沈观澜在沈远身上发现了某种值得深入研究的东西。",
-      "payload": {
-        "urgency": "low",
-        "planted_chapter": 19,
-        "expected_payoff": "future",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 19,
-      "evidence": [
-        "memory_facts:open_loop:19"
-      ],
-      "updated_at": "2026-05-02T09:00:12"
-    },
-    {
-      "id": "mem-open_loop-1fc5002edf0194b5",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈家三代以来无人突破立窍境的真正原因——不是机缘不够、不是底蕴不够，是功法本身在杀死修炼者的根基。是谁篡改了《沉渊诀》残卷？为什么？此人知道功法完整结构、知道哪些转折关键、知道撕掉的后果——极可能是沈家内部高层。",
-      "field": "status",
-      "value": "沈家三代以来无人突破立窍境的真正原因——不是机缘不够、不是底蕴不够，是功法本身在杀死修炼者的根基。是谁篡改了《沉渊诀》残卷？为什么？此人知道功法完整结构、知道哪些转折关键、知道撕掉的后果——极可能是沈家内部高层。",
-      "payload": {
-        "urgency": "medium",
-        "planted_chapter": 20,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 20,
-      "evidence": [
-        "memory_facts:open_loop:20"
-      ],
-      "updated_at": "2026-05-02T09:35:41"
-    },
-    {
-      "id": "mem-open_loop-7c029d73d63f44ba",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "缺债持续累积——暗斑、手钝、经脉衰败，下一次会是什么？沈观澜算不出来左手还能撑几次修正。第五重还有三处磨损点待修正，每次修正都会触发新的经脉震荡和缺债。修正四处磨损点=四次震荡=缺债叠加——他必须在缺债吞噬身体之前完成全部修正，或者找到降低缺债的方法。",
-      "field": "status",
-      "value": "缺债持续累积——暗斑、手钝、经脉衰败，下一次会是什么？沈观澜算不出来左手还能撑几次修正。第五重还有三处磨损点待修正，每次修正都会触发新的经脉震荡和缺债。修正四处磨损点=四次震荡=缺债叠加——他必须在缺债吞噬身体之前完成全部修正，或者找到降低缺债的方法。",
-      "payload": {
-        "urgency": "high",
-        "planted_chapter": 21,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 21,
-      "evidence": [
-        "memory_facts:open_loop:21"
-      ],
-      "updated_at": "2026-05-02T15:59:30"
-    },
-    {
-      "id": "mem-open_loop-64feaa18b95890b1",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "第五重还有三处磨损点待修正，每处都和第一处差不多大。缺债代价递增且经脉层缺债会留下永久基线下移。沈观澜暂缓修正等待左手基线稳定——但如果基线继续往下掉，需要'想别的办法'。左手撑得住吗？有没有降低缺债的方法？",
-      "field": "status",
-      "value": "第五重还有三处磨损点待修正，每处都和第一处差不多大。缺债代价递增且经脉层缺债会留下永久基线下移。沈观澜暂缓修正等待左手基线稳定——但如果基线继续往下掉，需要'想别的办法'。左手撑得住吗？有没有降低缺债的方法？",
-      "payload": {
-        "urgency": "medium",
-        "planted_chapter": 22,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 22,
-      "evidence": [
-        "memory_facts:open_loop:22"
-      ],
-      "updated_at": "2026-05-02T18:51:05"
-    },
     {
       "id": "mem-open_loop-9b6f368c75d396b6",
       "layer": "semantic",
@@ -8640,6 +8558,86 @@
         "memory_facts:open_loop:57"
       ],
       "updated_at": "2026-05-03T17:52:16"
+    },
+    {
+      "id": "mem-open_loop-81764e2f32ed3c78",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "赵彦预定切磋——'断潮诀修得不错。改天再来找我——咱们切磋一下。'切磋可以在宗规允许范围内要求沈观澜演示完整功法——包括在演武坪上没展示的半截。沈观澜识别出：'不是切磋。是预定。切磋可以在宗规允许的范围内要求他演示完整功法——包括刚才没演示的那半截。赵彦说这句话的时候语气很平——预定一次切磋和预定一次杂役分派用的是同一种语气。'切磋是对末等的单方面征用——沈观澜不能拒绝——但可以准备——他已经掌握了赵彦的三处缺陷——在切磋中——如何在被动中保持主动——如何在不暴露完整功法的前提下应对赵彦的试探——如何利用赵彦的左手慢和喉下漏气来制造信息不对等——这些是切磋前的准备线。悬念的核心：切磋中沈观澜会暴露多少——赵彦会发现什么——沈观澜会不会被迫使用照缺（代价跳升风险）——切磋后赵彦会把结果报给韩青峰——韩青峰会做什么",
+      "field": "status",
+      "value": "赵彦预定切磋——'断潮诀修得不错。改天再来找我——咱们切磋一下。'切磋可以在宗规允许范围内要求沈观澜演示完整功法——包括在演武坪上没展示的半截。沈观澜识别出：'不是切磋。是预定。切磋可以在宗规允许的范围内要求他演示完整功法——包括刚才没演示的那半截。赵彦说这句话的时候语气很平——预定一次切磋和预定一次杂役分派用的是同一种语气。'切磋是对末等的单方面征用——沈观澜不能拒绝——但可以准备——他已经掌握了赵彦的三处缺陷——在切磋中——如何在被动中保持主动——如何在不暴露完整功法的前提下应对赵彦的试探——如何利用赵彦的左手慢和喉下漏气来制造信息不对等——这些是切磋前的准备线。悬念的核心：切磋中沈观澜会暴露多少——赵彦会发现什么——沈观澜会不会被迫使用照缺（代价跳升风险）——切磋后赵彦会把结果报给韩青峰——韩青峰会做什么",
+      "payload": {
+        "urgency": "高——赵彦已单方面预定——时间未定——但沈观澜不能指望它被遗忘——必须准备应对策略——缓冲期可能只有2-4章",
+        "planted_chapter": 58,
+        "expected_payoff": "第59-62章——切磋发生——沈观澜在限制条件下的博弈——结果将影响赵彦和韩青峰对他的定位",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "memory_facts:open_loop:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-open_loop-4e0cfa4d270a03ad",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "韩青峰——内门长老——赵彦的记名之师——在沈观澜的推理中作为'赵彦背后的人'出现。'不是赵彦要——是赵彦背后的人要。'韩青峰如果看到碎皮页背面'此诀底架同沉渊'——以他的认知层级——会识破同源的深层含义——可能将沈观澜归类为'需要审查的嫌疑'或'值得拉拢的潜力'——这个定位将决定沈观澜在青岚宗接下来数十章的处境。韩青峰目前仍在暗处——未出场——但他的存在已经通过赵彦的行为间接作用于沈观澜——他是信息链的顶层——是目前所有试探行为的最终动机来源——他的出场（或间接介入）将是沈观澜在青岚宗面对的第一个'长老级'变量",
+      "field": "status",
+      "value": "韩青峰——内门长老——赵彦的记名之师——在沈观澜的推理中作为'赵彦背后的人'出现。'不是赵彦要——是赵彦背后的人要。'韩青峰如果看到碎皮页背面'此诀底架同沉渊'——以他的认知层级——会识破同源的深层含义——可能将沈观澜归类为'需要审查的嫌疑'或'值得拉拢的潜力'——这个定位将决定沈观澜在青岚宗接下来数十章的处境。韩青峰目前仍在暗处——未出场——但他的存在已经通过赵彦的行为间接作用于沈观澜——他是信息链的顶层——是目前所有试探行为的最终动机来源——他的出场（或间接介入）将是沈观澜在青岚宗面对的第一个'长老级'变量",
+      "payload": {
+        "urgency": "高——韩青峰随时可能通过赵彦的汇报或直接观察对沈观澜形成判断——判断一旦形成——再改变的成本极高——沈观澜需要在韩青峰形成最终判断前——控制流到他那里的信息——塑造有利于自己的信息画像",
+        "planted_chapter": 58,
+        "expected_payoff": "第59-70章——韩青峰可能间接或直接出场——对沈观澜的定位将决定青岚宗篇中前期的整体方向",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "memory_facts:open_loop:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-open_loop-ff435f5d4f0f384a",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "照缺代价在ch58外层扫描后停在四分五——未跳升——但'这次用照缺没有触发跳升——但下一次——他不能确定'。两次使用后（ch57追溯+ch58外层）均未跳升——这既是好消息（外层相对安全）——也是持续的紧张（临界逼近未解除）。在即将到来的切磋中——如果被赵彦逼到必须用照缺——如果用的不仅仅是外层——如果必须在切磋现场开照缺（危险程度远高于在丙十七关上门后）——代价的跳升风险会在最不利的场景中达到最大——因为切磋现场需要即时反应——代价如果在那时跳升——五分进手腕——凉意扩散到整只手——关节迟——触觉钝——战斗中的半拍延迟——就可能不是看穿缺陷——是被缺陷反噬",
+      "field": "status",
+      "value": "照缺代价在ch58外层扫描后停在四分五——未跳升——但'这次用照缺没有触发跳升——但下一次——他不能确定'。两次使用后（ch57追溯+ch58外层）均未跳升——这既是好消息（外层相对安全）——也是持续的紧张（临界逼近未解除）。在即将到来的切磋中——如果被赵彦逼到必须用照缺——如果用的不仅仅是外层——如果必须在切磋现场开照缺（危险程度远高于在丙十七关上门后）——代价的跳升风险会在最不利的场景中达到最大——因为切磋现场需要即时反应——代价如果在那时跳升——五分进手腕——凉意扩散到整只手——关节迟——触觉钝——战斗中的半拍延迟——就可能不是看穿缺陷——是被缺陷反噬",
+      "payload": {
+        "urgency": "极高——切磋可能在2-4章内发生——如果沈观澜在切磋中被逼使用照缺——那将是代价跳升的最高风险场景——在错误的时间——错误的地点——在别人看着的时候——代价跳了——就不只是身体的代价——是连秘密一起暴露",
+        "planted_chapter": 58,
+        "expected_payoff": "第59-62章——切磋场景中——照缺使用与否——代价跳升与否——将成为这场切磋的关键变量——可能比赵彦的试探本身更影响沈观澜的处境",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "memory_facts:open_loop:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
+    },
+    {
+      "id": "mem-open_loop-1371cf8b29399c10",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "碎皮页同源暴露的后续发酵——'碎皮页在桌上——总纲背面那七个字被暗下来的光压住了——但压不住已经被人看过的事实。赵彦不知道同源——他只知道往下走不寻常。但他背后那个人——韩青峰——如果看到碎皮页背面——会知道。'同源暴露从ch57的'碎皮页被翻'——到ch58的'赵彦识破往下走'——信息在逐步向上流动——距离'韩青峰知道同源'——可能只差赵彦的一次汇报。如果韩青峰知道了同源——如果他知道的不仅是同源——还通过自己的知识库查到了沉渊诀在青岚宗的定位（是否禁法、是否失传、是否曾经引发过什么事件）——那么沈观澜的'末等弟子'身份——可能因为一个功法上的同源线索——被升格为一个制度性问题。信息泄露的连锁反应：碎皮页被翻→赵彦识破方向→韩青峰可能识破同源→如果识破——可能触发功法审查→审查中发现沉渊诀陷阱（归寂）→发现沈观澜曾在沈家用计揭露沉渊诀→沈观澜在青岚宗的整个身份可能被重新定义——不再是'又一个新来的末等'——而是'带着某本敏感功法残迹的外来者'——这个定义——可能比末等更危险——也可能比末等更有价值——取决于韩青峰怎么读",
+      "field": "status",
+      "value": "碎皮页同源暴露的后续发酵——'碎皮页在桌上——总纲背面那七个字被暗下来的光压住了——但压不住已经被人看过的事实。赵彦不知道同源——他只知道往下走不寻常。但他背后那个人——韩青峰——如果看到碎皮页背面——会知道。'同源暴露从ch57的'碎皮页被翻'——到ch58的'赵彦识破往下走'——信息在逐步向上流动——距离'韩青峰知道同源'——可能只差赵彦的一次汇报。如果韩青峰知道了同源——如果他知道的不仅是同源——还通过自己的知识库查到了沉渊诀在青岚宗的定位（是否禁法、是否失传、是否曾经引发过什么事件）——那么沈观澜的'末等弟子'身份——可能因为一个功法上的同源线索——被升格为一个制度性问题。信息泄露的连锁反应：碎皮页被翻→赵彦识破方向→韩青峰可能识破同源→如果识破——可能触发功法审查→审查中发现沉渊诀陷阱（归寂）→发现沈观澜曾在沈家用计揭露沉渊诀→沈观澜在青岚宗的整个身份可能被重新定义——不再是'又一个新来的末等'——而是'带着某本敏感功法残迹的外来者'——这个定义——可能比末等更危险——也可能比末等更有价值——取决于韩青峰怎么读",
+      "payload": {
+        "urgency": "高——赵彦的汇报可能随时发生——一旦韩青峰知道了同源——事件将从'中等弟子的个人试探'升级为'内门长老的正式关注'——沈观澜需要在这个升级发生前——准备好应对——或者——找到方法让赵彦延迟汇报——或者——在汇报前——先塑造一个让韩青峰倾向于正面解读的故事",
+        "planted_chapter": 58,
+        "expected_payoff": "第60-70章——韩青峰得知同源——或翻页人身份揭露——同源暴露的正式后果展开",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 58,
+      "evidence": [
+        "memory_facts:open_loop:58"
+      ],
+      "updated_at": "2026-05-03T18:15:25"
     }
   ],
   "reader_promises": [
@@ -8935,7 +8933,7 @@
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T17:52:16",
+    "last_updated": "2026-05-03T18:15:25",
     "total_items": 500
   }
 }

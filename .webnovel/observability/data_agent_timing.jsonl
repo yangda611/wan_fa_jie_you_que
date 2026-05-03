@@ -580,3 +580,11 @@
 {"timestamp": "2026-05-03T17:33:39.301896", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T17:33:39.917857", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T17:35:03.412345", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T17:54:01.136443", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: zhao_yan"}
+{"timestamp": "2026-05-03T17:54:29.527273", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T17:54:43.253676", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T18:02:32.601940", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T18:02:33.221976", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T18:03:43.182046", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 赵彦"}
+{"timestamp": "2026-05-03T18:03:43.787819", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 10, "error_code": "NOT_FOUND", "error_message": "未找到别名: 韩青峰"}
+{"timestamp": "2026-05-03T18:03:44.371948", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
