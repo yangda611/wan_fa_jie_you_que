@@ -512,3 +512,11 @@
 {"timestamp": "2026-05-03T11:53:55.592957", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "shen_baiqi 没有别名"}
 {"timestamp": "2026-05-03T11:53:55.999176", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈白启"}
 {"timestamp": "2026-05-03T11:54:04.619630", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T13:01:27.954489", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T13:02:14.563653", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T13:08:43.244831", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN"}
+{"timestamp": "2026-05-03T13:08:57.823208", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUAN_LAN"}
+{"timestamp": "2026-05-03T13:09:59.779122", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T13:10:00.385026", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T13:17:23.399810", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T13:17:24.037534", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
