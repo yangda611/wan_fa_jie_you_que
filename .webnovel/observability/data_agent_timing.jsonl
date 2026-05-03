@@ -358,3 +358,15 @@
 {"timestamp": "2026-05-03T07:23:07.786783", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-03T07:23:08.405041", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T07:23:09.017336", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-03T07:41:23.688280", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T07:51:49.459018", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T07:51:50.137223", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T07:52:14.327954", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T07:52:14.937967", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T07:52:15.742070", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 22, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈鹤亭"}
+{"timestamp": "2026-05-03T07:54:33.676520", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 匠师"}
+{"timestamp": "2026-05-03T07:54:34.246821", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T07:54:34.886645", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T07:54:44.789158", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 执票人"}
+{"timestamp": "2026-05-03T07:54:53.733492", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: bell_craftsman"}
+{"timestamp": "2026-05-03T08:06:36.261591", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}

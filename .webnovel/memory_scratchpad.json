@@ -5967,12 +5967,12 @@
       "payload": {
         "old_value": "拇指弯不到一成半，食指纹丝不动，无名指开始发涩"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 41,
       "evidence": [
         "state_change:shen_guanlan:physical.右手恶化:41"
       ],
-      "updated_at": "2026-05-03T07:33:38"
+      "updated_at": "2026-05-03T08:06:14"
     },
     {
       "id": "mem-character_state-9272e46f2c19f79f",
@@ -5984,12 +5984,12 @@
       "payload": {
         "old_value": "边缘锯齿状在视野下方烧，眼皮后红色扩大"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 41,
       "evidence": [
         "state_change:shen_guanlan:physical.暗斑状态:41"
       ],
-      "updated_at": "2026-05-03T07:33:38"
+      "updated_at": "2026-05-03T08:06:14"
     },
     {
       "id": "mem-character_state-d86b7d77a15d327c",
@@ -6069,12 +6069,12 @@
       "payload": {
         "old_value": "见沈清源拿撕页后去测试广场看玄钟"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 41,
       "evidence": [
         "state_change:shen_guanlan:strategy.next_action:41"
       ],
-      "updated_at": "2026-05-03T07:33:38"
+      "updated_at": "2026-05-03T08:06:15"
     },
     {
       "id": "mem-character_state-21d76a80c85e00ae",
@@ -6173,12 +6173,12 @@
         "tier": "次要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 41,
       "evidence": [
         "entity_new:formula_giver:41"
       ],
-      "updated_at": "2026-05-03T07:33:38"
+      "updated_at": "2026-05-03T08:06:15"
     },
     {
       "id": "mem-character_state-257c59f4008b5068",
@@ -6215,6 +6215,249 @@
         "entity_new:forest_watcher:41"
       ],
       "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-character_state-a712f118e4c0cb99",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.右手恶化",
+      "value": "拇指弯不到一成半，食指纹丝不动，无名指关节垫物感——从傍晚开始不只是涩，关节里像垫了一层东西，弯的时候能感觉到阻力在皮下移动。按下去指节动半程停住。恶化形态从涩住升级为关节内阻力移动——内部结构异变加剧。",
+      "payload": {
+        "old_value": "拇指弯不到一成半，食指纹丝不动，无名指节涩住无法压下——恶化从已伤手指扩展到新手指。疼倒不疼——信号送不过去了"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:physical.右手恶化:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-314bdb6eb9e8621f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.暗斑状态",
+      "value": "暗斑在视野下方持续烧灼——锯齿状边缘在暗处更清楚，闭眼时锯齿形状在眼皮后烫出对应光痕。已过子时——倒计时又往前推了几个时辰。灯光下锯齿边缘也不退——恶化不因照明环境改变而缓解。",
+      "payload": {
+        "old_value": "暗斑边缘烧灼——锯齿状边缘比昨天更长，眼皮后红色面积继续扩大。倒计时一到三天"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:physical.暗斑状态:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-82f846dca6ddb1e8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.沈鹤亭身份确认",
+      "value": "确认沈鹤亭=第十七代传功长老=灰质配方设计者（预设十五年自解）=沉渊诀传习名单标注者（缺/已殁）=驳回沈清源功法补充者=描改《青云诀》分流路线者。三个动作同一人——灰质陷阱与功法陷阱同源。朱笔字迹特征：细而尖、喜欢在结论旁边再加一笔。",
+      "payload": {
+        "old_value": "听过沈鹤亭名字但未见过——不知其与灰质、功法的关联"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.沈鹤亭身份确认:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-4bf2c45105277644",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.匠师被迫害推导",
+      "value": "推导完整——匠人手腕环状旧疤被沈鹤亭捆过。令其'独立调配'但配比已写好。匠师改比例延至二十年——但自解在空蝉蜕双响应特性里改不了。名字被卷宗隐去——'匠人不具名'——沈鹤亭独占配方解释权。匠师不是同谋是被迫的工具——等了二十年等的就是沈鹤亭这个名字。",
+      "payload": {
+        "old_value": "知道执票人是铸钟匠师——被迫配灰质材料。不知被迫程度和施害者身份"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.匠师被迫害推导:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-d9bfc7c382cf4803",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.证据状态",
+      "value": "配方拓片（两页）和传习名单拓片（一页）已到手——三样证据齐全且互相印证。配方签章+传习名单朱笔——同一人笔迹同一逻辑。执票人明天签票的前提已满足。",
+      "payload": {
+        "old_value": "配方证据位置已知（功法阁旧档室）——等待沈崇岳取回"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.证据状态:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-bac8a47a62324831",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.next_action",
+      "value": "等天亮——执票人明天看到沈鹤亭名字后签票。证据已备——配方拓片+传习名单拓片——三样证据交执票人明天签票",
+      "payload": {
+        "old_value": "在东院厢房等沈崇岳夜间从功法阁带回配方——推动执票人后天签票"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.next_action:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-5f17381bad418b02",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "knowledge.已取得证据",
+      "value": "成功拓回配方页（材料配伍表+朱笔标注+沈鹤亭签章）+传习名单页（七人名单缺/已殁朱笔）。发现近期有人翻过旧档室——架上灰层条痕和名单纸面干净。确认沈鹤亭字迹——与功法阁正本区批注简本一致。确认三样证据齐全互证。",
+      "payload": {
+        "old_value": "仅知道配方存在于功法阁旧档室——知道配方上有给配方之人的名字。承诺今夜去取"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_chongyue:knowledge.已取得证据:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-5ec675f7bcc3eb88",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "knowledge.证据指向与执票人签票预判",
+      "value": "确认执票人等沈鹤亭这个名字等了二十年——看到名字就会签。'等了二十年等的不是投票权——等的就是这个名字。'签的票不仅针对配方——是针对功法阁、传功体系、还在运转的沈家制度。沈鹤亭死了制度还在。",
+      "payload": {
+        "old_value": "知道执票人明天签票需要配方证据——配方设计者身份待确认"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_chongyue:knowledge.证据指向与执票人签票预判:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-fc4ad3dad46a7c32",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "status.倒计时推进",
+      "value": "已过子时——天亮之后又少了一天。灰质仍在往外漏——不快但均匀。玄钟在测试广场中央——灰质在暗处继续漏。一到三天窗口持续收窄——明天是执票人签票日。",
+      "payload": {
+        "old_value": "灰质一到三天窗口——粉末持续每日泄漏。又过了一夜"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:mystic_bell:status.倒计时推进:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-19b90bb239fa4bc2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_heting",
+      "field": "first_seen",
+      "value": "沈鹤亭",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "entity_new:shen_heting:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-872e20bc113acf07",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "empty_cicada_molt",
+      "field": "first_seen",
+      "value": "空蝉蜕",
+      "payload": {
+        "tier": "普通",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "entity_new:empty_cicada_molt:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-8619fb1234704893",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "formula_rubbing_evidence",
+      "field": "first_seen",
+      "value": "灰质配方拓片",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "entity_new:formula_rubbing_evidence:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-3474b80105af8f91",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "transmission_list_evidence",
+      "field": "first_seen",
+      "value": "沉渊诀第五重传习名单拓片",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "entity_new:transmission_list_evidence:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-46d1708b09656408",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "formula_giver",
+      "field": "first_seen",
+      "value": "formula_giver",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "entity_new:formula_giver:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
     }
   ],
   "story_facts": [],
@@ -7082,6 +7325,78 @@
         "memory_facts:world_rule:41"
       ],
       "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-world_rule-f7082165acb56a13",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "玄钟构造与沈家内部权力",
+      "field": "world_rule_revealed",
+      "value": "灰质配方完整成分与触发机制：基料玄岩粉七成、辅料灵砂两成、固化剂银线藤胶半成、触发剂空蝉蜕半成。空蝉蜕双响应特性——遇灵纹玄息则缩，遇空气则胀。两种方向形变累积至临界——灰质整体解体。配方设计者沈鹤亭在配方上朱笔标注'十五年。此后自解。'——灰质从灌入钟壁那一刻起即被预设十五年后自动分解。'此后自解'不是'此后失效'——自解=材料自己会解开，是预设的主动分解而非被动老化。匠师改比例延至二十年——但空蝉蜕的双响应特性是材料固有属性——改不了触发机制，自解是迟早的事。",
+      "payload": {
+        "scope": "完整揭示灰质配方成分、比例、触发机制、设计者身份和预设失效时间线",
+        "rule_text": "灰质配方完整成分与触发机制：基料玄岩粉七成、辅料灵砂两成、固化剂银线藤胶半成、触发剂空蝉蜕半成。空蝉蜕双响应特性——遇灵纹玄息则缩，遇空气则胀。两种方向形变累积至临界——灰质整体解体。配方设计者沈鹤亭在配方上朱笔标注'十五年。此后自解。'——灰质从灌入钟壁那一刻起即被预设十五年后自动分解。'此后自解'不是'此后失效'——自解=材料自己会解开，是预设的主动分解而非被动老化。匠师改比例延至二十年——但空蝉蜕的双响应特性是材料固有属性——改不了触发机制，自解是迟早的事。"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "memory_facts:world_rule:42"
+      ],
+      "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-world_rule-bb9fb510c2e3c1cb",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家传功体系黑暗面",
+      "field": "world_rule_revealed",
+      "value": "沈鹤亭——沈家第十七代传功长老，第三任传功长老之后唯一同时管过功法和材料的传功长老。三个锁定动作同一人：1)设计灰质配方并以空蝉蜕双响应特性预设十五年自解——配方签章标注'独立拟定若有差池一力承担'——独占解释权、隐去匠师名字（'匠人不具名'）；2)驳回沈清源功法补充——'与族传功法相悖，不得再议'——压制功法缺陷审查；3)在《沉渊诀》第五重传习名单上朱笔标注——七人中四人'缺'、三人'已殁'——用修炼者命运验证陷阱效果。字迹特征：细而尖的朱笔，喜欢在结论旁边再加一行小字补注——从配方朱笔到传习名单到功法阁正本区批注简本完全一致。已死——但配方在、签名在、传习名单在。",
+      "payload": {
+        "scope": "锁定灰质陷阱与功法陷阱的共同设计者——连接玄钟和沉渊诀两条核心阴谋线。确立沈鹤亭为关键枢纽人物",
+        "rule_text": "沈鹤亭——沈家第十七代传功长老，第三任传功长老之后唯一同时管过功法和材料的传功长老。三个锁定动作同一人：1)设计灰质配方并以空蝉蜕双响应特性预设十五年自解——配方签章标注'独立拟定若有差池一力承担'——独占解释权、隐去匠师名字（'匠人不具名'）；2)驳回沈清源功法补充——'与族传功法相悖，不得再议'——压制功法缺陷审查；3)在《沉渊诀》第五重传习名单上朱笔标注——七人中四人'缺'、三人'已殁'——用修炼者命运验证陷阱效果。字迹特征：细而尖的朱笔，喜欢在结论旁边再加一行小字补注——从配方朱笔到传习名单到功法阁正本区批注简本完全一致。已死——但配方在、签名在、传习名单在。"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "memory_facts:world_rule:42"
+      ],
+      "updated_at": "2026-05-03T08:07:07"
+    },
+    {
+      "id": "mem-world_rule-32751c02a4c2f16e",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家功法审查暗面",
+      "field": "world_rule_revealed",
+      "value": "功法阁旧档室存档《沉渊诀》第五重传习名单——记录沈鹤亭任内七名修炼达第五重的修炼者。四人朱笔标'缺'——三人加标'已殁'（已死）。字迹与配方上沈鹤亭朱笔一致——证明沈鹤亭不仅设计了功法陷阱和灰质陷阱，还系统性追踪了受害者的命运，用'缺'和'已殁'作为陷阱效果的验证标注。近期有人翻过这份名单——架上灰层有擦拭条痕，名单纸面干净。",
+      "payload": {
+        "scope": "揭示沉渊诀陷阱有受害者名单——四人受伤三人死亡——沈鹤亭知情并系统记录。传习名单与灰质配方同出一人之手——交叉锁定",
+        "rule_text": "功法阁旧档室存档《沉渊诀》第五重传习名单——记录沈鹤亭任内七名修炼达第五重的修炼者。四人朱笔标'缺'——三人加标'已殁'（已死）。字迹与配方上沈鹤亭朱笔一致——证明沈鹤亭不仅设计了功法陷阱和灰质陷阱，还系统性追踪了受害者的命运，用'缺'和'已殁'作为陷阱效果的验证标注。近期有人翻过这份名单——架上灰层有擦拭条痕，名单纸面干净。"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "memory_facts:world_rule:42"
+      ],
+      "updated_at": "2026-05-03T08:07:07"
+    },
+    {
+      "id": "mem-world_rule-3c43edd13573f49b",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "执票人背景",
+      "field": "world_rule_revealed",
+      "value": "匠师（执票人/铸钟匠师）是被沈鹤亭逼迫的工具而非同谋。手腕环状旧疤——被沈鹤亭捆过。沈鹤亭给配方时让他'独立调配'——但配比已写好。匠师改比例延至二十年以为能补救——但自解机制在空蝉蜕双响应特性中改不了。匠师名字被卷宗隐去——'匠人不具名'——沈鹤亭独占配方解释权。二十年后钟裂查卷宗查到签章人而非匠师——签章人早就不在了——完美脱罪设计。匠师等了二十年——等的不是投票权——等的就是沈鹤亭这个名字。",
+      "payload": {
+        "scope": "揭示执票人与沈鹤亭的被迫害关系——匠师是工具而非同谋。为明天签票提供情感驱动力",
+        "rule_text": "匠师（执票人/铸钟匠师）是被沈鹤亭逼迫的工具而非同谋。手腕环状旧疤——被沈鹤亭捆过。沈鹤亭给配方时让他'独立调配'——但配比已写好。匠师改比例延至二十年以为能补救——但自解机制在空蝉蜕双响应特性中改不了。匠师名字被卷宗隐去——'匠人不具名'——沈鹤亭独占配方解释权。二十年后钟裂查卷宗查到签章人而非匠师——签章人早就不在了——完美脱罪设计。匠师等了二十年——等的不是投票权——等的就是沈鹤亭这个名字。"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "memory_facts:world_rule:42"
+      ],
+      "updated_at": "2026-05-03T08:07:07"
     }
   ],
   "timeline": [
@@ -8304,6 +8619,26 @@
         "memory_facts:open_loop:41"
       ],
       "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-open_loop-02c4a75bd6fb8bf8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "证据齐全——配方拓片含沈鹤亭签章、传习名单拓片含朱笔缺/已殁标注——明天执票人将签票。沈崇岳预判：执票人等沈鹤亭这个名字等了二十年——看到名字就会签。但签的票不仅是针对配方个人——是针对功法阁、传功体系、还在运转的沈家制度。沈鹤亭死了但制度还在——执票人明天签票后将引爆什么连锁反应？签票能否在灰质倒计时（一到三天，已过子时）归零前阻止玄钟崩溃？",
+      "field": "status",
+      "value": "证据齐全——配方拓片含沈鹤亭签章、传习名单拓片含朱笔缺/已殁标注——明天执票人将签票。沈崇岳预判：执票人等沈鹤亭这个名字等了二十年——看到名字就会签。但签的票不仅是针对配方个人——是针对功法阁、传功体系、还在运转的沈家制度。沈鹤亭死了但制度还在——执票人明天签票后将引爆什么连锁反应？签票能否在灰质倒计时（一到三天，已过子时）归零前阻止玄钟崩溃？",
+      "payload": {
+        "urgency": "极高——明天签票日，灰质倒计时一到三天已过子时",
+        "planted_chapter": 42,
+        "expected_payoff": "第43章——签票日",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "memory_facts:open_loop:42"
+      ],
+      "updated_at": "2026-05-03T08:07:07"
     }
   ],
   "reader_promises": [
@@ -8414,6 +8749,24 @@
         "memory_facts:reader_promise:41"
       ],
       "updated_at": "2026-05-03T07:33:38"
+    },
+    {
+      "id": "mem-reader_promise-1ca0e20933ce9765",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "沈崇岳兑现今夜去功法阁取灰质配方原件的承诺——成功拓回配方页和签章页。额外发现并拓回《沉渊诀》第五重传习名单。子时后返回东院厢房——将两张帛摊在案上交付沈观澜。",
+      "field": "promise",
+      "value": "沈崇岳兑现今夜去功法阁取灰质配方原件的承诺——成功拓回配方页和签章页。额外发现并拓回《沉渊诀》第五重传习名单。子时后返回东院厢房——将两张帛摊在案上交付沈观澜。",
+      "payload": {
+        "promise_type": "promise_paid_off",
+        "target": "shen_chongyue"
+      },
+      "status": "active",
+      "source_chapter": 42,
+      "evidence": [
+        "memory_facts:reader_promise:42"
+      ],
+      "updated_at": "2026-05-03T08:07:07"
     }
   ],
   "relationships": [
@@ -8438,7 +8791,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T07:33:38",
-    "total_items": 474
+    "last_updated": "2026-05-03T08:07:07",
+    "total_items": 494
   }
 }

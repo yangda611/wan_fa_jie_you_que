@@ -60,10 +60,17 @@
     "source_id": "RS-002"
   },
   {
-    "text": "已修复。第2段改为'疼倒不疼——信号送不过去了。'；第117段改为'沈家的人灌不了。灰质是材料工艺——功法阁不存材料配方。'；第157段改为'人找不到了。配方还在——配方上有比例...'。",
+    "text": "已修复。沈崇岳的对话简化为身份告知和朱笔字迹的确认（'缺和已殁——也是朱笔'），不作深度解读。",
     "source_table": "review_extracted",
-    "source_id": "ch0041_issue_2",
+    "source_id": "ch0042_issue_2",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T07:21:44"
+    "added_at": "2026-05-03T07:51:23"
+  },
+  {
+    "text": "已修复。叙事不再重述'预设失效'和'验收标准'等已在拓片证据中自明的结论。",
+    "source_table": "review_extracted",
+    "source_id": "ch0042_issue_3",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T07:51:23"
   }
 ]
