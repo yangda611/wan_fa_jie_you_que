@@ -70,5 +70,12 @@
     "source_id": "ch0048_issue_2",
     "category": "ai_flavor",
     "added_at": "2026-05-03T10:54:23"
+  },
+  {
+    "text": "第54段原文：「回到东院的时候匠师已经站在走廊里了。肩背挺直。匠人袖收口贴腕。」；第71段原文：「匠师站在走廊尽头——没有过来。肩背挺直。匠人袖收口贴腕。他点了一下头。」",
+    "source_table": "review_extracted",
+    "source_id": "ch0049_issue_1",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T12:35:06"
   }
 ]

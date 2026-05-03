@@ -1,0 +1,32 @@
+{
+  "chapter": 50,
+  "start_chapter": 50,
+  "end_chapter": 50,
+  "overall_score": 86.0,
+  "dimension_scores": {
+    "continuity": 92.0,
+    "setting": 100.0,
+    "character": 100.0,
+    "timeline": 100.0,
+    "ai_flavor": 100.0,
+    "logic": 94.0,
+    "pacing": 100.0,
+    "other": 100.0
+  },
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 2,
+    "low": 1
+  },
+  "critical_issues": [],
+  "report_file": "审查报告/第0050章审查报告.md",
+  "notes": "3个问题：0个阻断，2个高优(medium)，1个低优(low)。整体质量较高，无设定矛盾、无AI味密集命中、无时间线断裂。散修角色的信息边界和沈白启投票动机的绝对化解读是主要关注点。 | issues=3 | blocking=0 | categories=continuity,logic",
+  "issues_count": 3,
+  "blocking_count": 0,
+  "categories": [
+    "continuity",
+    "logic"
+  ],
+  "timestamp": "2026-05-03T11:51:27"
+}

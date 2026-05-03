@@ -468,3 +468,47 @@
 {"timestamp": "2026-05-03T10:55:51.312923", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T10:55:51.972808", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T10:59:20.661520", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 青岚宗"}
+{"timestamp": "2026-05-03T11:17:42.367770", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T11:17:57.324304", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:17:58.021422", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 23}
+{"timestamp": "2026-05-03T11:18:29.017251", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:18:29.727270", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T11:18:30.345428", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:18:30.965269", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:31:27.990021", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T11:31:33.478117", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 30, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN"}
+{"timestamp": "2026-05-03T11:31:50.950633", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUAN_LAN"}
+{"timestamp": "2026-05-03T11:31:52.690726", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T11:31:53.302723", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "未找到实体: sanxiu"}
+{"timestamp": "2026-05-03T11:32:07.839189", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:32:08.633243", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T11:32:29.909510", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T11:32:31.885767", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T11:32:54.162318", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:32:54.820393", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T11:32:55.404491", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T11:32:56.024452", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T11:32:56.650320", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T11:33:45.783146", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: jiangshi"}
+{"timestamp": "2026-05-03T11:38:45.967406", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T11:42:13.245940", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T11:42:26.100507", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:42:51.845195", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:42:52.433392", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈白启"}
+{"timestamp": "2026-05-03T11:42:53.067148", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T11:42:53.707288", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T11:43:09.843794", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 散修"}
+{"timestamp": "2026-05-03T11:44:19.465770", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T11:44:49.354539", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T11:51:41.934189", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T11:51:43.811584", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T11:52:19.977857", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到别名: 散修"}
+{"timestamp": "2026-05-03T11:52:20.987382", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T11:52:22.043871", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "shen_baiqi 没有别名"}
+{"timestamp": "2026-05-03T11:52:22.657886", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈白启"}
+{"timestamp": "2026-05-03T11:52:23.645801", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T11:52:38.516743", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T11:52:39.650725", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T11:53:55.592957", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "shen_baiqi 没有别名"}
+{"timestamp": "2026-05-03T11:53:55.999176", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈白启"}
+{"timestamp": "2026-05-03T11:54:04.619630", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
