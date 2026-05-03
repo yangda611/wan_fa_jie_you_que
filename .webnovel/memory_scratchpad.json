@@ -1,112 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-5b02dd7d69921bbe",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "status.rank",
-      "value": "杂役奴隶",
-      "payload": {
-        "old_value": "三房少爷/天才"
-      },
-      "status": "active",
-      "source_chapter": 2,
-      "evidence": [
-        "state_change:shen_guanlan:status.rank:2"
-      ],
-      "updated_at": "2026-05-01T12:27:27"
-    },
-    {
-      "id": "mem-character_state-9892fa3e63b9e1b8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_fu",
-      "field": "first_seen",
-      "value": "沈富",
-      "payload": {
-        "tier": "杂鱼",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 2,
-      "evidence": [
-        "entity_new:shen_fu:2"
-      ],
-      "updated_at": "2026-05-01T12:27:28"
-    },
-    {
-      "id": "mem-character_state-8df6a7121e4ea458",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "back_mountain_handyman_house",
-      "field": "first_seen",
-      "value": "后山杂役房",
-      "payload": {
-        "tier": "普通",
-        "type": "地点"
-      },
-      "status": "active",
-      "source_chapter": 2,
-      "evidence": [
-        "entity_new:back_mountain_handyman_house:2"
-      ],
-      "updated_at": "2026-05-01T12:27:28"
-    },
-    {
-      "id": "mem-character_state-4c80ade444577dfb",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "chenyuan_jue_canjuan",
-      "field": "first_seen",
-      "value": "《沉渊诀》抄本（残缺版）",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 3,
-      "evidence": [
-        "entity_new:chenyuan_jue_canjuan:3"
-      ],
-      "updated_at": "2026-05-01T12:45:58"
-    },
-    {
-      "id": "mem-character_state-c0d73081ebc3da23",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "wan_juan_keng",
-      "field": "first_seen",
-      "value": "万卷坑",
-      "payload": {
-        "tier": "普通",
-        "type": "地点"
-      },
-      "status": "active",
-      "source_chapter": 3,
-      "evidence": [
-        "entity_new:wan_juan_keng:3"
-      ],
-      "updated_at": "2026-05-01T12:45:58"
-    },
-    {
-      "id": "mem-character_state-d595e9af2eeeaff2",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.talent",
-      "value": "照缺 (成功用于功法修正)",
-      "payload": {
-        "old_value": "照缺 (确认能视死物及功法之缺)"
-      },
-      "status": "active",
-      "source_chapter": 4,
-      "evidence": [
-        "state_change:shen_guanlan:ability.talent:4"
-      ],
-      "updated_at": "2026-05-01T12:57:35"
-    },
-    {
       "id": "mem-character_state-7a551ba03b1a4ee4",
       "layer": "semantic",
       "category": "character_state",
@@ -120,23 +14,6 @@
       "source_chapter": 12,
       "evidence": [
         "state_change:shen_guanlan:修为境界:12"
-      ],
-      "updated_at": "2026-05-01T22:52:07"
-    },
-    {
-      "id": "mem-character_state-fa2ded0c71d91f64",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "沉渊诀缺陷已修正数",
-      "value": "12",
-      "payload": {
-        "old_value": "7"
-      },
-      "status": "active",
-      "source_chapter": 12,
-      "evidence": [
-        "state_change:shen_guanlan:沉渊诀缺陷已修正数:12"
       ],
       "updated_at": "2026-05-01T22:52:07"
     },
@@ -4973,23 +4850,6 @@
       "updated_at": "2026-05-03T12:36:45"
     },
     {
-      "id": "mem-character_state-530e84f508ab99cf",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "青岚宗——山门→功法殿（半山腰）→功法阁（后侧）→偏殿隔间——已正式进入青岚宗宗门范围——完成从路上到宗门内的空间转换——当前位置：偏殿隔间——摊兽皮卷于案——准备开始七日试炼修炼",
-      "payload": {
-        "old_value": "沈家往南官道——第十四日仍在官道——距青岚宗数日路程——暮色中南行"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:51"
-      ],
-      "updated_at": "2026-05-03T13:40:02"
-    },
-    {
       "id": "mem-character_state-692648e9e33a6ea0",
       "layer": "semantic",
       "category": "character_state",
@@ -5452,24 +5312,6 @@
       "updated_at": "2026-05-03T15:08:51"
     },
     {
-      "id": "mem-character_state-32a8484d438e9dd9",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "duanchao_jue",
-      "field": "first_seen",
-      "value": "断潮诀",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 53,
-      "evidence": [
-        "entity_new:duanchao_jue:53"
-      ],
-      "updated_at": "2026-05-03T15:08:51"
-    },
-    {
       "id": "mem-character_state-cbb208e064b44012",
       "layer": "semantic",
       "category": "character_state",
@@ -5484,24 +5326,6 @@
       "source_chapter": 53,
       "evidence": [
         "entity_new:technique_hall_deacon:53"
-      ],
-      "updated_at": "2026-05-03T15:08:51"
-    },
-    {
-      "id": "mem-character_state-f4aa90e78a9034f6",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 53,
-      "evidence": [
-        "entity_new:shen_guanlan:53"
       ],
       "updated_at": "2026-05-03T15:08:51"
     },
@@ -5524,42 +5348,6 @@
       "updated_at": "2026-05-03T15:08:51"
     },
     {
-      "id": "mem-character_state-f4d792cc7d5338a4",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "zhaoque_ability",
-      "field": "first_seen",
-      "value": "zhaoque_ability",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 53,
-      "evidence": [
-        "entity_new:zhaoque_ability:53"
-      ],
-      "updated_at": "2026-05-03T15:08:51"
-    },
-    {
-      "id": "mem-character_state-330ec96d870c0cf7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "dark_spot",
-      "field": "first_seen",
-      "value": "dark_spot",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 53,
-      "evidence": [
-        "entity_new:dark_spot:53"
-      ],
-      "updated_at": "2026-05-03T15:08:51"
-    },
-    {
       "id": "mem-character_state-53df537e5c5d6bb8",
       "layer": "semantic",
       "category": "character_state",
@@ -5576,100 +5364,235 @@
         "entity_new:copper_plate_ashes:53"
       ],
       "updated_at": "2026-05-03T15:08:51"
+    },
+    {
+      "id": "mem-character_state-a0c26f29dc07992e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "techniques.duanchao_jue",
+      "value": "ch54——断潮诀小成——第30日午后——完整回环建立：丹田往下→双腿大枢膝内涌泉→折返脊椎→腰间府窍钻→水属性偏转挂上→再往下→双线分开攻守成型→汇聚分三条→选中间进丹田左侧府窍→回旋落定。三天完成（四天预期提前一天——第28日暮至第30日午后）。关键攻克节点：①外侧气路下行（克服三年肌肉记忆）②涌泉折返冲突（识别为同源底层冲突——每圈照缺看守）③第三章主动跳过（确认为环境依赖留空）④第四章上半双线错拍协调⑤第四章下半补全推演（四人路三死一生——选第四）⑥水属性偏转落定。修炼方法核心：以注意力而非玄息按住关节节点上行冲动——让玄息自己找外侧路——在每一处转折让身体从'自动选习惯路径'改为'等待玄息自己选新路径'——'不是硬压——是等'",
+      "payload": {
+        "old_value": "ch53——断潮诀登记——四天修至小成——气路往下——底架同沉渊诀——身体对同源骨架不陌生——开始修炼第一圈——闭眼气路往下走"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:techniques.duanchao_jue:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-15bedd0673f783af",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque.layers_used_in_ch54",
+      "value": "ch54——三层递进使用：外层扫描层（持续辅助修炼——炭火层——识别膝内玄息内/外侧犹豫——等玄息自选——不加深）→替代路径追溯层（判断第三章——从第二章末尾岔路追溯潮气交汇点——确认第三章为环境依赖留空非散失）→补全推演层（首次使用——从零推导第四章下半可能路径——推四条——三死一生——暗斑从炭火跳至烙铁——视野下方发烫——沈观澜选第四条——暗斑在烙铁层停半刻钟——未入灼烧——退回炭火+暗红底层）",
+      "payload": {
+        "old_value": "ch53——外层扫描层可控——主动选看——暗斑在炭火层稳定——替代路径追溯层可开启——补全推演层未使用"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque.layers_used_in_ch54:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-fd8c578116e7d671",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.right_hand.coolness_index",
+      "value": "ch54——四分五——食指骨节深处——一种不会消退的冷——比三天前深了一分多（从三分到四分五共加深一分半）。修炼过程变化：初始三分半→第一圈后三分七→第九圈折返冲突四分→补全推演层四分五（加深速度比前两天快——停在腕前差不到半指——没进手腕但比功法阁任何一次都更靠近手腕）→章末四分五——没有再往下退——在四分五处停住了。三根灰白手指——各自停在各自的尽头——食指比拇指无名指更凉——多了近两分。明日验核——四分五现状——如需使用照缺——将从四分五继续加深",
+      "payload": {
+        "old_value": "ch53——三分/三分半——骨节深处——骨冷——不扩散但不清零——每次触发叠加——比昨天多半分"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:physical.right_hand.coolness_index:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-185ca6bd237fafcf",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.dark_spot.state",
+      "value": "ch54——暗斑经历结构性变化：外层扫描时停在炭火（比余烬亮一层）→补全推演层打开时从炭火跳至烙铁（视野下方发烫——像烙铁从余烬拨出）→补全推演结束后退回炭火——但炭火下面多了一层暗红色——铺在视野下方——不退——像余烬最下层的那块——没燃——也没灭。关键变化：从可逆的温度波动变为不可逆的结构分层——暗红底层不退——成为暗斑的新常态层——标志着进入烙铁层以上会在暗斑底层累积不可逆的结构改变——控制可降低单次峰值——但不可消除底层累积",
+      "payload": {
+        "old_value": "ch53——暗斑从冷灰→炭火（可控）→余烬（自动退热）——可逆循环——每次触发微量叠加"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:physical.dark_spot.state:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-e5580759e89ff82c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "understanding.duanchao_chenyuan_fundamental_conflict",
+      "value": "ch54——实修中发现底层冲突：涌泉折返点上——玄息从涌泉弹起方向往上正确——但自动拐回沉渊诀往百会方向——多走半寸——被截住硬拽回——暗斑跳至烙铁手指加深至四分。核心诊断：不是可练熟消失的问题——是两套同源功法的底层冲突——同一副骨架不同方向——身体只会自动选它最熟悉的那条路（沉渊诀走了三年的往上路）。解决方案不是消除冲突——是用照缺在每圈折返点永久看守——'他需要每次都用照缺在折返点守着——这不是可以练熟就消失的问题'。这建立了断潮诀与沉渊诀'不能同时修炼否则互相干扰'的基础设定——以及'两套功法可能是同一源功法的上/下两半'的暗示",
+      "payload": {
+        "old_value": "ch53——已知断潮诀与沉渊诀同源（底架一致）——气路方向相反（下/上）——属性偏转不同（水/阳）——对同源骨架的熟悉是加速优势"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:understanding.duanchao_chenyuan_fundamental_conflict:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-fe88dda9f5360935",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "understanding.duanchao_chapter3_nature",
+      "value": "ch54——确认为设计者主动留空——第二章末尾岔路指向潮气交汇点——气路需与外部潮气对接完成水属性第一次平衡——设计者知道此交汇点因地而异——每个修炼者所在环境不同潮气来源不同——所以没有留下气路骨架——不是写不动——是写不了——功法的边界落在修炼者所处环境边界之外。碎皮页边缘有一处撕裂在第三章空位右侧——手撕的曲弧——写功法的人把第三章撕掉了——自己撕的——入海口因人而异——他写不了——留给修炼者自己填。空不是散——等修者填而非走不通——与兽皮卷后三章的'散'有本质区别",
+      "payload": {
+        "old_value": "ch53——第三章全缺——原因未知——推测为内容散失"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:understanding.duanchao_chapter3_nature:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-3e1c92100769e4a3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "understanding.duanchao_chapter4_lower_completion",
+      "value": "ch54——以照缺补全推演层从零推导——识别第四章下半节断口性质：干净——直接没有——写功法的人没有为这一节留任何骨架——与第三章的'空'不同——这里是'真的缺'——汇聚之后气路该往哪里分——分几条——每条进哪个府窍——全缺。推四条路径：①膝内侧→受压态→三圈堵死（十二年前死路）②往丹田→下行玄息对冲→炸废③往外皮肤表层→无府窍回旋→水属性剩三成④膝外侧→府窍松态→绕大腿小转子→折回小腹→不死但需自走。选第四条——'照缺只告诉他这条路不死'——具体距离、折回时间点、三条岔路的具体节点需自己走——暗斑在烙铁层停半刻钟——未入灼烧——照缺补全推演层不保证最优——只保证'不死'",
+      "payload": {
+        "old_value": "ch53——第四章下半节全缺——替代路径缺失——十二年前失败者在此走岔死路——需照缺辅助补全——具体方法未知"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:understanding.duanchao_chapter4_lower_completion:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-5fe1333a0609cee7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "trial.remaining_time",
+      "value": "ch54——完成修炼——第28日暮至第30日午后——实际修炼三天（四天预期提前一天）。明日第三十一日午后——功法殿东侧测试台验核——还剩一天——断潮诀小成但代价叠加——暗斑多暗红底层——手指凉意四分五",
+      "payload": {
+        "old_value": "ch53——换功法第三日——注册日赤炎季末末第二十五日——验核日第三十一日午后——还剩四天"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:trial.remaining_time:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-52def6fdc303304d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "ch54全程——偏殿隔间——第28日暮至第30日午后——坐在案前——碎皮页摊在案上——窗外暮光/晨光/午后光——右手搁在膝盖上——持续修炼——未离开隔间",
+      "payload": {
+        "old_value": "ch53尾声——偏殿隔间——断潮诀碎皮页摊案——夜色落定——闭眼开始修炼"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-4a322ae5423d825f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "entity_new:shen_guanlan:54"
+      ],
+      "updated_at": "2026-05-03T16:09:04"
+    },
+    {
+      "id": "mem-character_state-4457481015ddf60b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "duanchao_jue",
+      "field": "first_seen",
+      "value": "duanchao_jue",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "entity_new:duanchao_jue:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
+    },
+    {
+      "id": "mem-character_state-4cb6b1b9f97815b4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dark_spot",
+      "field": "first_seen",
+      "value": "dark_spot",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "entity_new:dark_spot:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
+    },
+    {
+      "id": "mem-character_state-37aee23aab7d1eff",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhaoque_ability",
+      "field": "first_seen",
+      "value": "zhaoque_ability",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "entity_new:zhaoque_ability:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
     }
   ],
   "story_facts": [],
   "world_rules": [
-    {
-      "id": "mem-world_rule-54800c4b18af968a",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "能力规则",
-      "field": "world_rule_revealed",
-      "value": "天赋‘照缺’能看见万物结构上的致命缺陷，并能以最小代价引爆。",
-      "payload": {
-        "scope": "global",
-        "rule_text": "天赋‘照缺’能看见万物结构上的致命缺陷，并能以最小代价引爆。"
-      },
-      "status": "active",
-      "source_chapter": 2,
-      "evidence": [
-        "memory_facts:world_rule:2"
-      ],
-      "updated_at": "2026-05-01T12:27:28"
-    },
-    {
-      "id": "mem-world_rule-996f8f3b77926400",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "力量体系",
-      "field": "沈家传承的《沉渊诀》可能是某种更高深功法的‘阉割版’",
-      "value": "沈家传承的《沉渊诀》可能是某种更高深功法的‘阉割版’",
-      "payload": {
-        "scope": "功法设定",
-        "rule_text": "沈家传承的《沉渊诀》可能是某种更高深功法的‘阉割版’"
-      },
-      "status": "active",
-      "source_chapter": 3,
-      "evidence": [
-        "memory_facts:world_rule:3"
-      ],
-      "updated_at": "2026-05-01T12:45:58"
-    },
-    {
-      "id": "mem-world_rule-3b60d5e329abf519",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "因果代价",
-      "field": "world_rule_revealed",
-      "value": "补全大道缺陷会被原本规则排斥，产生‘缺债’（经脉微痛）。",
-      "payload": {
-        "scope": "global",
-        "rule_text": "补全大道缺陷会被原本规则排斥，产生‘缺债’（经脉微痛）。"
-      },
-      "status": "active",
-      "source_chapter": 4,
-      "evidence": [
-        "memory_facts:world_rule:4"
-      ],
-      "updated_at": "2026-05-01T12:57:35"
-    },
-    {
-      "id": "mem-world_rule-a28839fc5622311f",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "能力代价",
-      "field": "world_rule_revealed",
-      "value": "看到真相（照缺）需要付出沉重代价，如肢体失去知觉。",
-      "payload": {
-        "scope": "global",
-        "rule_text": "看到真相（照缺）需要付出沉重代价，如肢体失去知觉。"
-      },
-      "status": "active",
-      "source_chapter": 11,
-      "evidence": [
-        "memory_facts:world_rule:11"
-      ],
-      "updated_at": "2026-05-01T14:06:55"
-    },
-    {
-      "id": "mem-world_rule-0d65a2a538f76458",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "沈观澜",
-      "field": "world_rule_revealed",
-      "value": "修正《沉渊诀》缺陷的过程伴随'缺债'代价——每次使用'照缺'修正经脉缺陷，身体某处经脉末端会出现灰败色泽并伴随麻木或迟钝",
-      "payload": {
-        "scope": "global",
-        "rule_text": "修正《沉渊诀》缺陷的过程伴随'缺债'代价——每次使用'照缺'修正经脉缺陷，身体某处经脉末端会出现灰败色泽并伴随麻木或迟钝"
-      },
-      "status": "active",
-      "source_chapter": 12,
-      "evidence": [
-        "memory_facts:world_rule:12"
-      ],
-      "updated_at": "2026-05-01T22:52:07"
-    },
     {
       "id": "mem-world_rule-5a3deb43be320fa8",
       "layer": "semantic",
@@ -6839,49 +6762,64 @@
         "memory_facts:world_rule:53"
       ],
       "updated_at": "2026-05-03T15:08:51"
-    }
-  ],
-  "timeline": [
-    {
-      "id": "mem-timeline-aea1e3e26f2fc6a0",
-      "layer": "semantic",
-      "category": "timeline",
-      "subject": "沈观澜在万卷坑清扫时发现并私藏了《沉渊诀》残卷",
-      "field": "event",
-      "value": "沈观澜在万卷坑清扫时发现并私藏了《沉渊诀》残卷",
-      "payload": {
-        "time_hint": null,
-        "event_type": "key_item_obtained"
-      },
-      "status": "active",
-      "source_chapter": 3,
-      "evidence": [
-        "memory_facts:timeline:3"
-      ],
-      "updated_at": "2026-05-01T12:45:58"
-    }
-  ],
-  "open_loops": [
-    {
-      "id": "mem-open_loop-0e95bc8f4f5953c3",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈观澜能否在修正残卷的一百三十七处缺陷后成功修炼？",
-      "field": "status",
-      "value": "沈观澜能否在修正残卷的一百三十七处缺陷后成功修炼？",
-      "payload": {
-        "urgency": 0.8,
-        "planted_chapter": 3,
-        "expected_payoff": null,
-        "status": null
-      },
-      "status": "active",
-      "source_chapter": 3,
-      "evidence": [
-        "memory_facts:open_loop:3"
-      ],
-      "updated_at": "2026-05-01T12:45:58"
     },
+    {
+      "id": "mem-world_rule-890b3d7d84a2a519",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "断潮诀与沉渊诀的关系——同源骨架在不同方向上的互斥性——肌肉记忆优先权",
+      "field": "world_rule_revealed",
+      "value": "断潮诀与沉渊诀同源反向的底层冲突——两套功法共享同一副骨架（丹田起手→府窍循环三周半→分叉后双线并行）——但气路方向完全相反（断潮诀往下——沉渊诀往上）——属性偏转不同（水/阳）。实际修炼证明：在同一副骨架上——身体会自动选择它最熟悉的方向（沉渊诀往上走了三年）——每次在方向折返点——沉渊诀的肌肉记忆会自动跳过断潮诀的'往下'步骤——将玄息拽向百会——这不是可练熟消失的问题——是两套同源功法在同一副骨架上的方向冲突——属于底层架构层面的系统性矛盾——不是修炼熟练度可以覆盖的。解决方案：不是消除冲突——是用照缺在每圈折返点永久看守——'他需要每次都用照缺在折返点守着'。这个发现暗示：同源功法无法同时修炼——修炼一套会干扰另一套——除非拥有照缺这种能实时修正气路方向的能力——或者找到某种整合两套功法的'元功法'——使上下方向不再冲突而是互补。",
+      "payload": {
+        "scope": "对沈观澜的修炼策略有根本性影响——他无法靠'练熟'消除冲突——只能用照缺做永久看守——这增加了断潮诀修炼对照缺的依赖——也使断潮诀成为一套'需要照缺才能正常运转'的功法——普通修炼者即使识破同源关系也无法复制沈观澜的成功（十二年前的失败者即为证明）。同时——这个冲突也为后续可能的'双诀合一'或'找到源功法'留下了伏笔——如果两套功法是同一源功法的上/下两半——那么源功法本身可能同时包含上/下两个方向的完整气路——不存在冲突。",
+        "rule_text": "断潮诀与沉渊诀同源反向的底层冲突——两套功法共享同一副骨架（丹田起手→府窍循环三周半→分叉后双线并行）——但气路方向完全相反（断潮诀往下——沉渊诀往上）——属性偏转不同（水/阳）。实际修炼证明：在同一副骨架上——身体会自动选择它最熟悉的方向（沉渊诀往上走了三年）——每次在方向折返点——沉渊诀的肌肉记忆会自动跳过断潮诀的'往下'步骤——将玄息拽向百会——这不是可练熟消失的问题——是两套同源功法在同一副骨架上的方向冲突——属于底层架构层面的系统性矛盾——不是修炼熟练度可以覆盖的。解决方案：不是消除冲突——是用照缺在每圈折返点永久看守——'他需要每次都用照缺在折返点守着'。这个发现暗示：同源功法无法同时修炼——修炼一套会干扰另一套——除非拥有照缺这种能实时修正气路方向的能力——或者找到某种整合两套功法的'元功法'——使上下方向不再冲突而是互补。"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "memory_facts:world_rule:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
+    },
+    {
+      "id": "mem-world_rule-04d43423f73c91cb",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "断潮诀第三章的缺失性质——空（主动留）vs散（逻辑崩）的进一步区分——功法边界与修炼者环境的关系",
+      "field": "world_rule_revealed",
+      "value": "断潮诀第三章——设计者主动留空而非散失——第二章末尾岔路指向潮气交汇点——气路需在此处与外部潮气对接完成水属性的第一次平衡。设计者知道这个交汇点因地而异——每个修炼者所在环境不同——潮气来源不同——所以在断潮诀原稿中没有留下第三章气路骨架——不是写不动——是写不了——功法的边界落在了修炼者所处环境的边界之外。碎皮页边缘有撕裂在第三章空位右侧——手撕的曲弧——写功法的人把第三章撕掉了——自己撕的——入海口因人而异——留给修炼者自己填。空不是散——等修者填而非走不通——与兽皮卷后三章的'散'有本质区别：散是设计逻辑崩塌后的废墟——空是设计边界处主动移交的图纸——前者无法修复——后者等待正确的修炼环境。这个设计理念说明断潮诀作者具备'知止'的设计智慧——知道自己能力的边界——选择留空而非写错——比兽皮卷作者（在第七章失控后继续试探不存在的主线）更成熟。",
+      "payload": {
+        "scope": "为沈观澜后续在不同修炼环境中补全第三章提供了理论基础——断潮诀当前小成是在功法殿偏殿（干燥——无外部潮气）完成的——第三章的补全需要一个有天然潮气的修炼环境（海边、湖畔、雨谷等）——届时沈观澜需要在不依赖设计者提供骨架的情况下——自己根据环境潮气特性设计第三章气路——这是比第四章补全更高难度的挑战——因为第四章有功法框架可推导——第三章需要直接从环境读取——照缺能否在环境层面发挥作用——是未来悬念。同时——断潮诀作者的'知止'设计哲学——与兽皮卷作者的'不放弃但失败'——形成两种残缺创作态度的对比——丰富了'残缺功法'这一设定层的内涵。",
+        "rule_text": "断潮诀第三章——设计者主动留空而非散失——第二章末尾岔路指向潮气交汇点——气路需在此处与外部潮气对接完成水属性的第一次平衡。设计者知道这个交汇点因地而异——每个修炼者所在环境不同——潮气来源不同——所以在断潮诀原稿中没有留下第三章气路骨架——不是写不动——是写不了——功法的边界落在了修炼者所处环境的边界之外。碎皮页边缘有撕裂在第三章空位右侧——手撕的曲弧——写功法的人把第三章撕掉了——自己撕的——入海口因人而异——留给修炼者自己填。空不是散——等修者填而非走不通——与兽皮卷后三章的'散'有本质区别：散是设计逻辑崩塌后的废墟——空是设计边界处主动移交的图纸——前者无法修复——后者等待正确的修炼环境。这个设计理念说明断潮诀作者具备'知止'的设计智慧——知道自己能力的边界——选择留空而非写错——比兽皮卷作者（在第七章失控后继续试探不存在的主线）更成熟。"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "memory_facts:world_rule:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
+    },
+    {
+      "id": "mem-world_rule-1dcd76d0bdfd5096",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "照缺第三层分析能力——从零推导与组合推演——筛死留活——不保最优",
+      "field": "world_rule_revealed",
+      "value": "照缺补全推演层的工作机制——从零推导可能路径——基于功法约束条件（气路方向、府窍节点结构、玄息属性特性）进行组合推演——输出所有理论上可能的路径——并对每条路径预判后果（淤积/对冲/消散/通过）。推演不依赖已有替代路径（与替代路径追溯层不同）——是在完全空白处——利用照缺对功法骨架和府窍结构的深层理解——生成可能的填补方案。但补全推演层的边界明确：①只能看到方向——看不清细节——具体距离、折回时间点、岔路具体节点不提供——需要修炼者自己走②不保证存活路径是最优路径——只保证与已知约束条件不冲突③可能存在补全推演层未能预见的隐藏风险——这些风险在修炼者实际走的时候才会暴露。补全推演的本质是'筛除必死'而非'找到最优'——在筛剩的存活选项中——修炼者凭经验和直觉选择——然后自己承担所有不可预见风险。",
+      "payload": {
+        "scope": "定义了照缺在'创造性补全'场景下的能力上限和风险分布——沈观澜未来在面对更深层的完全缺失时——补全推演层将是核心工具——但每次使用都伴随烙铁级以上的代价（暗红底层累积）——这意味着补全推演不是可频繁使用的工具——每次使用都是一次代价投资——沈观澜需要在'需要补全'和'代价累积'之间做出战略权衡。同时——筛死留活的机制意味着即使选对了活路——路本身可能仍有缺陷——沈观澜在未来使用断潮诀时——可能发现第四条路在更高境界或特定环境下出现推演未预见的瓶颈——届时需要二次补全——代价再次叠加。",
+        "rule_text": "照缺补全推演层的工作机制——从零推导可能路径——基于功法约束条件（气路方向、府窍节点结构、玄息属性特性）进行组合推演——输出所有理论上可能的路径——并对每条路径预判后果（淤积/对冲/消散/通过）。推演不依赖已有替代路径（与替代路径追溯层不同）——是在完全空白处——利用照缺对功法骨架和府窍结构的深层理解——生成可能的填补方案。但补全推演层的边界明确：①只能看到方向——看不清细节——具体距离、折回时间点、岔路具体节点不提供——需要修炼者自己走②不保证存活路径是最优路径——只保证与已知约束条件不冲突③可能存在补全推演层未能预见的隐藏风险——这些风险在修炼者实际走的时候才会暴露。补全推演的本质是'筛除必死'而非'找到最优'——在筛剩的存活选项中——修炼者凭经验和直觉选择——然后自己承担所有不可预见风险。"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "memory_facts:world_rule:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
+    }
+  ],
+  "timeline": [],
+  "open_loops": [
     {
       "id": "mem-open_loop-c2a8acf7a5c0b745",
       "layer": "semantic",
@@ -8621,6 +8559,66 @@
         "memory_facts:open_loop:53"
       ],
       "updated_at": "2026-05-03T15:08:51"
+    },
+    {
+      "id": "mem-open_loop-0507ac9cec5dac38",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "明日午后——功法殿东侧测试台验核。沈观澜当前状态：断潮诀小成——完整回环建立——水属性偏转落定——攻守双线成型——三天完成（比四天预期提前一天）。但代价深度叠加：暗斑炭火层下多了一层暗红——不退——手指凉意升至四分五——一种不会消退的冷——右手食指比拇指无名指更凉近两分——三根灰白手指各自停在各自的尽头。验核执事将审查沈观澜的断潮诀气路运转——他是否需要在验核中使用照缺来维持气路正确方向（折返点仍需看守）——如果用照缺——代价从四分五继续加深——暗红底层可能扩深——如果不用——折返点被沉渊诀惯性拽偏半寸——气路在验核中走岔——验核失败。这是一个两难：用照缺——代价继续加深——不用照缺——验核可能失败。并且——验核执事是否会注意到沈观澜右手的异常（三根灰白手指——食指纹丝不动）——青岚宗对弟子使用代价型能力的态度是什么——是认可（作为实力的代价）——警惕（作为潜在风险）——还是禁止（作为非正道手段）。十二年前那个失败者——沈观澜通过照缺'看见'了他的死路——但执事不知道沈观澜有这个能力——验核台上——沈观澜需要证明的是断潮诀小成——而不是照缺的能力——但在验核台下——真正让他走到验核台的——是照缺——这个隐藏和暴露之间的张力——将在验核场景中达到峰值。",
+      "field": "status",
+      "value": "明日午后——功法殿东侧测试台验核。沈观澜当前状态：断潮诀小成——完整回环建立——水属性偏转落定——攻守双线成型——三天完成（比四天预期提前一天）。但代价深度叠加：暗斑炭火层下多了一层暗红——不退——手指凉意升至四分五——一种不会消退的冷——右手食指比拇指无名指更凉近两分——三根灰白手指各自停在各自的尽头。验核执事将审查沈观澜的断潮诀气路运转——他是否需要在验核中使用照缺来维持气路正确方向（折返点仍需看守）——如果用照缺——代价从四分五继续加深——暗红底层可能扩深——如果不用——折返点被沉渊诀惯性拽偏半寸——气路在验核中走岔——验核失败。这是一个两难：用照缺——代价继续加深——不用照缺——验核可能失败。并且——验核执事是否会注意到沈观澜右手的异常（三根灰白手指——食指纹丝不动）——青岚宗对弟子使用代价型能力的态度是什么——是认可（作为实力的代价）——警惕（作为潜在风险）——还是禁止（作为非正道手段）。十二年前那个失败者——沈观澜通过照缺'看见'了他的死路——但执事不知道沈观澜有这个能力——验核台上——沈观澜需要证明的是断潮诀小成——而不是照缺的能力——但在验核台下——真正让他走到验核台的——是照缺——这个隐藏和暴露之间的张力——将在验核场景中达到峰值。",
+      "payload": {
+        "urgency": "极高——明日午后——意味着下一章开场就是验核——是第四章下半补全和三日小成修炼弧的兑现节点",
+        "planted_chapter": 54,
+        "expected_payoff": "第55章——功法殿东侧测试台验核场景",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "memory_facts:open_loop:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
+    },
+    {
+      "id": "mem-open_loop-69f1b491805debd3",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "右手食指骨节的四分五凉意——在暮光里——明天。照缺代价从三分升至四分五——暗斑多了暗红底层——这些代价是在三天断潮诀修炼中叠加的——它们会继续累积——还是会在断潮诀修炼结束后稳定下来。如果明天验核中不需要使用照缺——代价是否会在验核后的休息中部分回落（ch52经验：低功耗状态下凉意不退——但暗红底层是否可逆未知）——如果在青岚宗后续的修炼中——每次遇到需要照缺深入分析的场景——代价都会从当前新基线（四分五+暗红底层）继续叠加——那么代价的终点是什么——是右手手指全部失去功能——是暗斑覆盖整个视野——还是暗红底层最终压过炭火层——成为暗斑的主层。沈观澜在ch50接受了代价已定形——但ch54证明代价定形后仍然可以加深——定形不是终点——只是新起点——每次深入照缺——都可能在代价的定形边界上再推进一步——而推进一步的终点——在散修的五层体系中——可能是在法则有缺——或是法则之上的那一层——散修没说——但代价本身——可能就是照缺在走向更深层的缺时——留下的脚印。",
+      "field": "status",
+      "value": "右手食指骨节的四分五凉意——在暮光里——明天。照缺代价从三分升至四分五——暗斑多了暗红底层——这些代价是在三天断潮诀修炼中叠加的——它们会继续累积——还是会在断潮诀修炼结束后稳定下来。如果明天验核中不需要使用照缺——代价是否会在验核后的休息中部分回落（ch52经验：低功耗状态下凉意不退——但暗红底层是否可逆未知）——如果在青岚宗后续的修炼中——每次遇到需要照缺深入分析的场景——代价都会从当前新基线（四分五+暗红底层）继续叠加——那么代价的终点是什么——是右手手指全部失去功能——是暗斑覆盖整个视野——还是暗红底层最终压过炭火层——成为暗斑的主层。沈观澜在ch50接受了代价已定形——但ch54证明代价定形后仍然可以加深——定形不是终点——只是新起点——每次深入照缺——都可能在代价的定形边界上再推进一步——而推进一步的终点——在散修的五层体系中——可能是在法则有缺——或是法则之上的那一层——散修没说——但代价本身——可能就是照缺在走向更深层的缺时——留下的脚印。",
+      "payload": {
+        "urgency": "中高——不是下一章必须解决的紧迫问题——但是贯穿整个第二卷的核心悬念——代价的每一次加深都在为最终的代价终点做铺垫",
+        "planted_chapter": 54,
+        "expected_payoff": "第60-100章——代价累积到某个临界点——引发质变或揭示代价本质",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "memory_facts:open_loop:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
+    },
+    {
+      "id": "mem-open_loop-78536b2efce737dc",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "章末——'总纲背面那七个字缩在光跟不上的一角：「此诀底架同沉渊。」'——窗外第三十日午后——光移过第一章残页——移过第三章的空位——移过第四章——停在总纲页的边缘——右手食指骨节处的四分五凉——在暮光里——明天。断潮诀总纲背面七个字——由不同笔迹之人所写——这个批注者既了解断潮诀又了解沉渊诀——能在功法阁最残破的功法总纲背面留下这七个字——是他发现了同源关系——还是在整理功法阁残卷时做了跨功法的比较研究。如果此人是如沈观澜一样的试炼者——他在断潮诀上经历了什么——成功了吗——还是和十二年前那个人一样失败了——只不过他在失败前——留下了这七个字作为某种标记——给后来者——或者——这个批注者根本不是试炼者——而是青岚宗的某位长老——甚至是功法阁缺陷分类系统的整理者——他在研究残缺功法的过程中——发现了断潮诀与沉渊诀的同源——而这七个字——可能只是他大量批注中的一个片段——更多的批注——分散在功法阁其他残卷的页边——被灰尘埋着——等待沈观澜用照缺去读。'明天'——验核之后——沈观澜是否会有机会再次进入功法阁——去系统性地阅读那些隐藏在残缺功法页边的批注——去寻找那个批注者的身份和他留下的更多信息。",
+      "field": "status",
+      "value": "章末——'总纲背面那七个字缩在光跟不上的一角：「此诀底架同沉渊。」'——窗外第三十日午后——光移过第一章残页——移过第三章的空位——移过第四章——停在总纲页的边缘——右手食指骨节处的四分五凉——在暮光里——明天。断潮诀总纲背面七个字——由不同笔迹之人所写——这个批注者既了解断潮诀又了解沉渊诀——能在功法阁最残破的功法总纲背面留下这七个字——是他发现了同源关系——还是在整理功法阁残卷时做了跨功法的比较研究。如果此人是如沈观澜一样的试炼者——他在断潮诀上经历了什么——成功了吗——还是和十二年前那个人一样失败了——只不过他在失败前——留下了这七个字作为某种标记——给后来者——或者——这个批注者根本不是试炼者——而是青岚宗的某位长老——甚至是功法阁缺陷分类系统的整理者——他在研究残缺功法的过程中——发现了断潮诀与沉渊诀的同源——而这七个字——可能只是他大量批注中的一个片段——更多的批注——分散在功法阁其他残卷的页边——被灰尘埋着——等待沈观澜用照缺去读。'明天'——验核之后——沈观澜是否会有机会再次进入功法阁——去系统性地阅读那些隐藏在残缺功法页边的批注——去寻找那个批注者的身份和他留下的更多信息。",
+      "payload": {
+        "urgency": "中低——验核前无法处理此悬念——验核后沈观澜留在青岚宗的权限将决定他能否再次进入功法阁——以及能进入什么层级",
+        "planted_chapter": 54,
+        "expected_payoff": "第56-65章——验核通过后——沈观澜获得更多功法阁访问权限——系统性地读取隐藏批注——发现跨功法研究传统——与沉渊诀完整版的线索接轨",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 54,
+      "evidence": [
+        "memory_facts:open_loop:54"
+      ],
+      "updated_at": "2026-05-03T16:09:05"
     }
   ],
   "reader_promises": [
@@ -8929,31 +8927,30 @@
         "memory_facts:reader_promise:53"
       ],
       "updated_at": "2026-05-03T15:08:51"
-    }
-  ],
-  "relationships": [
+    },
     {
-      "id": "mem-relationship-aeed73318302c5a2",
+      "id": "mem-reader_promise-c618458baa83e01d",
       "layer": "semantic",
-      "category": "relationship",
-      "subject": "shen_guanlan",
-      "field": "chenyuan_jue_canjuan",
-      "value": "持有",
+      "category": "reader_promise",
+      "subject": "ch53 EVT_053_009（四天断潮诀小成压力悬念）核心部分在本章兑现：①沈观澜成功在三天内逆转沉渊诀往上走的习惯适应往下走——通过注意力而非玄息按住关节节点的策略——让身体自己找外侧路径②第四章下半节替代路径补全——通过照缺补全推演层从零推导——四条路三死一生——选第四——成功走通——避免了十二年前失败者的死路③折返点底层冲突被识别和对应——不是消除冲突——而是每圈用照缺看守——建立了可持续的修炼策略④总计三天完成小成——提前一天——超额兑现。未完全兑现的部分：折返点冲突需每圈照缺看守——这一依赖将在验核中成为焦点——验核执事是否能接受'用照缺辅助才能正常运转的功法'——这是悬而未决的张力——将在第55章验核场景中兑现。十二年前失败者的故事仅作为历史参照——其具体验核场景沈观澜通过照缺在推演中'看见'（第一条死路）——但执事视角的验核过程未展开——可能在验核后被执事补述。",
+      "field": "promise",
+      "value": "ch53 EVT_053_009（四天断潮诀小成压力悬念）核心部分在本章兑现：①沈观澜成功在三天内逆转沉渊诀往上走的习惯适应往下走——通过注意力而非玄息按住关节节点的策略——让身体自己找外侧路径②第四章下半节替代路径补全——通过照缺补全推演层从零推导——四条路三死一生——选第四——成功走通——避免了十二年前失败者的死路③折返点底层冲突被识别和对应——不是消除冲突——而是每圈用照缺看守——建立了可持续的修炼策略④总计三天完成小成——提前一天——超额兑现。未完全兑现的部分：折返点冲突需每圈照缺看守——这一依赖将在验核中成为焦点——验核执事是否能接受'用照缺辅助才能正常运转的功法'——这是悬而未决的张力——将在第55章验核场景中兑现。十二年前失败者的故事仅作为历史参照——其具体验核场景沈观澜通过照缺在推演中'看见'（第一条死路）——但执事视角的验核过程未展开——可能在验核后被执事补述。",
       "payload": {
-        "description": "沈观澜在万卷坑中捡到并私藏了这本残卷",
-        "to_entity": "chenyuan_jue_canjuan"
+        "promise_type": "promise_paid_off",
+        "target": "shen_guanlan"
       },
       "status": "active",
-      "source_chapter": 3,
+      "source_chapter": 54,
       "evidence": [
-        "relationship:shen_guanlan:chenyuan_jue_canjuan:3"
+        "memory_facts:reader_promise:54"
       ],
-      "updated_at": "2026-05-01T12:45:58"
+      "updated_at": "2026-05-03T16:09:05"
     }
   ],
+  "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T15:08:51",
+    "last_updated": "2026-05-03T16:09:05",
     "total_items": 500
   }
 }

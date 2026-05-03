@@ -544,3 +544,13 @@
 {"timestamp": "2026-05-03T15:02:08.529825", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T15:05:24.224978", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
 {"timestamp": "2026-05-03T15:05:24.856599", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-03T15:16:50.398611", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T15:30:29.110286", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN"}
+{"timestamp": "2026-05-03T15:30:38.700498", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN_SHI_DAO"}
+{"timestamp": "2026-05-03T15:30:51.336884", "tool_name": "state_manager:list-entities", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-03T15:31:04.629357", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T15:31:17.287598", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T15:31:17.883721", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T15:37:46.884810", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T15:46:23.123331", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T15:46:23.876579", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 10}
