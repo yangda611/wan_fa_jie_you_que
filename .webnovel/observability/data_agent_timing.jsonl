@@ -520,3 +520,27 @@
 {"timestamp": "2026-05-03T13:10:00.385026", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T13:17:23.399810", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T13:17:24.037534", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T14:13:12.750177", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: XU_JING"}
+{"timestamp": "2026-05-03T14:14:04.335511", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN"}
+{"timestamp": "2026-05-03T14:24:06.127570", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:24:06.781404", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:24:40.466366", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:26:56.156867", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 执事"}
+{"timestamp": "2026-05-03T14:41:51.139502", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T14:42:04.331891", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:42:04.999798", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T14:43:24.342931", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到章节: 52"}
+{"timestamp": "2026-05-03T14:43:25.007314", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:43:41.175003", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:43:41.779533", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:43:54.345896", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T14:57:10.691454", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: ShenGuanlan"}
+{"timestamp": "2026-05-03T14:57:23.655668", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:57:24.353702", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T14:57:37.857958", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T14:57:48.926311", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T14:58:14.418915", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T14:58:15.106988", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T15:02:08.529825", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T15:05:24.224978", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T15:05:24.856599", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 19}
