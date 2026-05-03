@@ -446,3 +446,15 @@
 {"timestamp": "2026-05-03T10:06:06.357482", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T10:06:21.134680", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 青石案"}
 {"timestamp": "2026-05-03T10:06:21.876647", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 禁档柜"}
+{"timestamp": "2026-05-03T10:18:44.835125", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T10:21:41.705462", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 24}
+{"timestamp": "2026-05-03T10:22:15.364805", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T10:22:15.991257", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T10:22:16.758957", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T10:29:13.246812", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T10:29:13.926760", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T10:29:54.299898", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈白启"}
+{"timestamp": "2026-05-03T10:29:54.960013", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T10:29:55.775827", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 匠师"}
+{"timestamp": "2026-05-03T10:29:56.482457", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T10:29:57.153750", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
