@@ -1,0 +1,140 @@
+{
+  "chapter": 56,
+  "chapter_title": "末等",
+  "disambiguation_log": [
+    {
+      "entity_id": "shen_guanlan",
+      "confidence": 0.99,
+      "auto_accepted": true,
+      "mentions": ["沈观澜", "他"],
+      "note": "主角——身份明确——全文含沈观澜30+次指代或隐指——无歧义"
+    },
+    {
+      "entity_id": "tall_thin_man_bing15",
+      "confidence": 0.90,
+      "auto_accepted": true,
+      "mentions": ["丙十五瘦高个", "瘦高个", "瘦高的年轻人", "他"],
+      "note": "新角色——通过空间位置（丙十五北七院）和物性特征（颧骨凸出——眼窝深——翻了一夜书页——只剩一块饼）准确定位——与ch55丙十五翻书声形成跨章对应——无歧义"
+    },
+    {
+      "entity_id": "coughing_man_bing16",
+      "confidence": 0.88,
+      "auto_accepted": true,
+      "mentions": ["丙十六咳嗽汉", "咳嗽汉", "咳嗽那位", "他"],
+      "note": "新角色——通过空间位置（丙十六北七院）和物性特征（面色灰黄——手背旧疤——咳嗽——筐比别人大一倍）定位——无歧义"
+    },
+    {
+      "entity_id": "knife_sharpener_bing18",
+      "confidence": 0.90,
+      "auto_accepted": true,
+      "mentions": ["丙十八磨刀中年人", "磨刀中年人", "中年人", "他", "丙十八磨刀的中年人"],
+      "note": "新角色——通过空间位置（丙十八北七院）和物性特征（四十岁往上——头发夹白——袖口湿——磨旧匕首——刀鞘皮烂自缝）准确定位——出场中'倒完第二十一筐'的动作与沈观澜形成同框——注视沈观澜手一息的细节建立了人物关注点——无歧义"
+    },
+    {
+      "entity_id": "bing14_man",
+      "confidence": 0.82,
+      "auto_accepted": true,
+      "mentions": ["丙十四", "念错气路的那位", "他"],
+      "note": "新角色——通过空间位置（丙十四北七院）和ch55跨章行为（走廊念错气路）定位——本章出场信息极少（仅随队去旧丹房）——置信度偏低但在可接受范围——建议后续章节若再次出场——补充更多识别特征"
+    },
+    {
+      "entity_id": "outer_steward",
+      "confidence": 0.85,
+      "auto_accepted": true,
+      "mentions": ["执事", "外门管事", "他"],
+      "note": "新角色——通过袖口褪色青线和功能（念册子分配杂役）定位——与旧丹房管事（mid_rank_steward）通过功能区分（念册子vs坐竹椅）和灵纹差异（青线vs半道灵纹）消除歧义——此角色可能作为末等劳工分配的常驻角色在后续章节重复出现"
+    },
+    {
+      "entity_id": "mid_rank_steward",
+      "confidence": 0.85,
+      "auto_accepted": true,
+      "mentions": ["管事", "中等弟子", "他"],
+      "note": "新角色——通过半道被截断的灵纹和功能（坐旧丹房入口竹椅——不看）定位——与执事通过空间位置（旧丹房vs广场）和职责（不管理具体劳动vs念册子分配）区分——此角色可能仅为本章出场——但半道灵纹的意象可能在其他类似的中等弟子身上复现"
+    },
+    {
+      "entity_id": "water_carrier_1",
+      "confidence": 0.40,
+      "auto_accepted": false,
+      "mentions": ["第一个人", "他"],
+      "note": "三个扛水杂役中的第一个——三十岁左右——左肩高右肩低——腿上有旧伤——右膝往外撇——信息不足以建立独立实体——更像末等弟子类型的样本而非具体角色——建议不单独创建——作为末等隐性分层制度的观测样本被state_deltas和world_rules吸收"
+    },
+    {
+      "entity_id": "water_carrier_2",
+      "confidence": 0.40,
+      "auto_accepted": false,
+      "mentions": ["第二个人", "他"],
+      "note": "三个扛水杂役中的第二个——桶里水比第一个人少——扁担弯度不一样——分配时减了量——可能受过罚或递了钱——同第一个——样本角色——不单独创建实体"
+    },
+    {
+      "entity_id": "water_carrier_3",
+      "confidence": 0.40,
+      "auto_accepted": false,
+      "mentions": ["第三个人", "他"],
+      "note": "三个扛水杂役中的第三个——走得最快——换肩最勤——每十几步换一次——桶里水一路溅——他不怕——因为水本来就少——少到溅不出多少——样本角色——不单独创建实体"
+    },
+    {
+      "entity_id": "duanchao_jue",
+      "confidence": 0.92,
+      "auto_accepted": true,
+      "mentions": ["断潮诀", "碎皮页", "此诀底架同沉渊"],
+      "note": "已建立实体——ch53通过功法阁底层发现+ch54三日小成+ch55验核通过——本章仅作为桌上物品出现——无歧义"
+    },
+    {
+      "entity_id": "chenyuan_jue",
+      "confidence": 0.88,
+      "auto_accepted": true,
+      "mentions": ["沉渊诀"],
+      "note": "已建立实体——ch1起——沈观澜在沈家修炼三年的功法——本章仅作为断潮诀同源参照和归寂段白痕的指代出现——无歧义"
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "confidence": 0.95,
+      "auto_accepted": true,
+      "mentions": ["铜盘"],
+      "note": "已建立核心实体——ch48匠师赠予——ch50四层解析——ch51-55随身携带——本章仅作为桌上物品（'铜盘在旁边——灰质沉在盘底'）出现——无歧义"
+    },
+    {
+      "entity_id": "gray_material",
+      "confidence": 0.90,
+      "auto_accepted": true,
+      "mentions": ["灰质"],
+      "note": "已建立实体——本章仅作为铜盘灰质的一部分（'灰质沉在盘底'）和照缺代价的类比（'灰质不动'）出现——无歧义"
+    },
+    {
+      "entity_id": "dark_spot",
+      "confidence": 0.90,
+      "auto_accepted": true,
+      "mentions": ["暗斑"],
+      "note": "已建立实体——照缺代价之一——ch50定形——ch54新增暗红底层——ch55稳定——ch56全天未用照缺——不退——无歧义"
+    },
+    {
+      "entity_id": "zhaoque_ability",
+      "confidence": 0.92,
+      "auto_accepted": true,
+      "mentions": ["照缺"],
+      "note": "已建立核心实体——本章'今天没有用照缺——一天没有'——仅作为观察对象（'暗斑也没有退'）出现——无歧义"
+    },
+    {
+      "entity_id": "iron_bell",
+      "confidence": 0.85,
+      "auto_accepted": true,
+      "mentions": ["铁钟", "钟"],
+      "note": "新物品实体——挂在广场中央木柱上的普通铁钟——不是玄钟——用于杂役分配信号——短促——响三下——与外门分配制度关联——与沈家的玄钟（mystic_bell）通过材质（铁vs铜）和功能（分配信号vs灵纹测试）明确区分——无歧义"
+    },
+    {
+      "entity_id": "wooden_token",
+      "confidence": 0.85,
+      "auto_accepted": true,
+      "mentions": ["木牌"],
+      "note": "已建立实体——ch55初现——末等弟子身份牌——本章'木牌在袖子里'——仅作为物品存在标记——无歧义"
+    },
+    {
+      "entity_id": "waste_quenching_powder",
+      "confidence": 0.70,
+      "auto_accepted": true,
+      "mentions": ["废淬骨粉", "淬骨粉", "粉末"],
+      "note": "新物品（可合并或不单独建立）——旧丹房废料的一种——腐臭为烧过的骨头发酸——搬动时扬灰——覆盖沈观澜右手——但不影响凉意——建议作为环境要素被场景描述吸收——不单独创建实体——如果需要追溯末等劳动对沈观澜身体的影响——可作为废料类型之一在state_deltas中记录"
+    }
+  ],
+  "disambiguation_summary": "本章16个识别实体中——10个为新角色（其中6个upsert——3个扛水杂役因置信度不足不创建——1个旧丹房管事+1个外门执事）——6个为已建立实体。新角色中——丙十五瘦高个、丙十六咳嗽汉、丙十八磨刀中年人通过物性细节获得足够文本识别支持——丙十四信息最薄——置信度82%在可接受范围。外门执事和旧丹房管事通过功能与灵纹符号（褪色青线vs半道灵纹）区分——无歧义。三个扛水杂役为样本型出场——信息不足以建立独立实体——建议通过state_deltas的末等隐性分层机制描述吸收。废淬骨粉、凝露丹渣、废灵草、碎丹瓶为环境型物品——建议作为废料分类信息记录在青岚宗生态描述中——不单独创建实体。无待人工确认的低置信歧义项。"
+}

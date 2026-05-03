@@ -573,3 +573,10 @@
 {"timestamp": "2026-05-03T16:56:25.350876", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 10}
 {"timestamp": "2026-05-03T16:56:47.881726", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 14, "error_code": "NOT_FOUND", "error_message": "未找到实体: song_wuji"}
 {"timestamp": "2026-05-03T16:56:48.479594", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T17:23:20.019185", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T17:23:30.413528", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T17:29:08.761288", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 56"}
+{"timestamp": "2026-05-03T17:29:09.377206", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T17:33:39.301896", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T17:33:39.917857", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T17:35:03.412345", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 14}
