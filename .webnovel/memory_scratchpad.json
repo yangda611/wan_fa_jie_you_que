@@ -2840,12 +2840,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "entity_new:shen_guanlan:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T09:43:24"
     },
     {
       "id": "mem-character_state-c4cf12ca0161b2c0",
@@ -2858,12 +2858,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "entity_new:shen_qingyuan:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T09:43:24"
     },
     {
       "id": "mem-character_state-233b4f88c2ca1f5a",
@@ -2984,12 +2984,12 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "entity_new:chenyuan_jue:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T09:43:24"
     },
     {
       "id": "mem-character_state-5e84796431e8ba69",
@@ -3020,12 +3020,12 @@
         "tier": "次要",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 40,
       "evidence": [
         "entity_new:dark_spot:40"
       ],
-      "updated_at": "2026-05-03T07:08:28"
+      "updated_at": "2026-05-03T09:43:24"
     },
     {
       "id": "mem-character_state-fd215dbf1086f544",
@@ -3282,12 +3282,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 41,
       "evidence": [
         "entity_new:shen_chongyue:41"
       ],
-      "updated_at": "2026-05-03T07:33:38"
+      "updated_at": "2026-05-03T09:43:24"
     },
     {
       "id": "mem-character_state-ae35a3db7c766771",
@@ -5101,12 +5101,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 44,
       "evidence": [
         "entity_new:shen_heting:44"
       ],
-      "updated_at": "2026-05-03T09:11:38"
+      "updated_at": "2026-05-03T09:43:24"
     },
     {
       "id": "mem-character_state-e446c3ff0f66e7c3",
@@ -5155,12 +5155,376 @@
         "tier": "核心",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 44,
       "evidence": [
         "entity_new:gray_material:44"
       ],
-      "updated_at": "2026-05-03T09:11:38"
+      "updated_at": "2026-05-03T09:43:24"
+    },
+    {
+      "id": "mem-character_state-2d8cb56bc1651d1f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.right_hand.middle_finger",
+      "value": "Day 4清晨——中指仍可碰到掌心。入夜后——中指最先伸直——握拳时中指在掌心——松开后中指最先伸直——功能最完整的手指。",
+      "payload": {
+        "old_value": "Day 3深夜——中指碰到掌心——唯一能弯到底的手指。其余手指均受限。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:physical.right_hand.middle_finger:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-c9345e1e043dbfbb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.right_hand.ring_finger",
+      "value": "Day 4清晨——无名指阻力比昨晚轻了一层——不是恢复——是指节里的东西从'卡住'变成了'垫着'——位置变了——信号还是送不过去。入夜后——阻力比早上又轻了一层——是指节里那层垫着的东西从关节缝里移开了——位置在变——症状在变——不是好转——是变化。弯到半程。",
+      "payload": {
+        "old_value": "Day 3深夜——无名指停在半程——指节内有阻力但信号送不过去。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:physical.right_hand.ring_finger:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-f35cd0cea8618712",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.right_hand.thumb",
+      "value": "Day 4——拇指弯不到一成半——和昨天完全一样——无变化。握拳和松开时停在固定的极限位置不随动。",
+      "payload": {
+        "old_value": "Day 3——拇指弯不到一成半——停在固定位置。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:physical.right_hand.thumb:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-b50a3bf76653c607",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.right_hand.index_finger",
+      "value": "Day 4——食指纹丝不动——和昨天完全一样——无任何变化。握拳和松开时均无响应。",
+      "payload": {
+        "old_value": "Day 3——食指纹丝不动。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:physical.right_hand.index_finger:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-6a2dadbf74d92fbd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.dark_spot",
+      "value": "Day 4清晨——暗斑在视野下方——锯齿边缘没有扩大也没有缩小——定住了——已持续一天一夜。入夜后——暗斑在视野下方烧——颜色比昨天深了一层——不是扩大——是颜色往里收——边缘的锯齿更清楚了。从'扩张型停滞'转为'加深型'——变化模式本身在变化。",
+      "payload": {
+        "old_value": "Day 3深夜——暗斑在夜色里烧——锯齿边缘没有扩大也没有缩小——定住了——持续停滞。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:physical.dark_spot:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-6583fa892c0add4c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.gray_material_leak",
+      "value": "Day 4——灰质还在漏。暗斑颜色加深。灰质灰粉末从广场被夜风吹到东西院走廊——薄薄一层均匀铺在石板上——污染已从钟扩散至日常空间。",
+      "payload": {
+        "old_value": "Day 3深夜——灰质还在漏——从裂缝往外渗——灰质粉末被夜风卷入石板缝。裂缝从灌入灰质那天就开始裂——慢裂二十年。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:physical.gray_material_leak:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-158512bc815108c7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.shen_qingyuan_case",
+      "value": "完整掌握沈清源被驳回全貌：①沈清源提案——为《沉渊诀》第五重补充运转路线——修复窍穴损伤——标准路径和实测路径两列对照每处差异标注'疑缺'。②沈鹤亭驳回——'与族传功法相悖，不得再议'——外加亲笔注'功法之本义在于传承——传承之本在于信——疑功法者疑传承也——疑传承者不可留'——不是驳回是定性——把质疑功法的人定为质疑传承。③沈清源便条揭示——沈鹤亭把'补'说成'破'——修改等于否定前人——否定前人等于动摇族基——正确不重要重要的是正确的话是谁说的——他没否决方案他否决了说话的权利。④便条背面——'若功法之本义为缺————则补之已非功法'——与撕页背面凹痕同一命题更完整表述。",
+      "payload": {
+        "old_value": "从撕页上知道沈清源标注了六处《沉渊诀》疑缺——知道沈清源是功法阁前辈——被驳回后被调离。但不知道驳回的具体过程、驳回意见书的内容、以及沈清源被驳回后的个人反思。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.shen_qingyuan_case:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-27029919f9de14e2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.shen_heting_rhetoric_weapon",
+      "value": "揭示沈鹤亭的核心封口话术：'疑功法者，疑传承也。疑传承者，不可留。'——三步逻辑跳跃——将技术质疑偷换为忠诚审判——将'功法有缺陷'偷换为'你质疑传承'——再由'质疑传承'升格为'不可留'——完成异议者的制度性消灭。这不是技术辩论——是话语权垄断和意识形态封杀——沈清源二十年前就是被这十个字提前封死的——换说法（从否定软成补充）也无法通过——因为问题不在方案——在'谁有资格说话'。沈观澜明天必须避开这个话术框架——用'设计逻辑'取代'控诉个人'作为论证框架。",
+      "payload": {
+        "old_value": "知道沈鹤亭设计了从配方到功法到灵纹的三层作弊体系——知道沈鹤亭用'测的不是资质——是听话'定性测试体系——知道沈鹤亭把测试变成忠诚筛选工具。但不知道沈鹤亭压制异议的具体话术逻辑。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.shen_heting_rhetoric_weapon:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-add491a2866e529f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.judgment_assembly_approach",
+      "value": "策略更新：①核心话术方向——'不说他做了什么。说他设计这套东西的逻辑——从灰质到功法到灵纹阈值。三样东西同一种设计逻辑：把陷阱包装成功能，让受害者自己走进来。'②话术防御——从沈清源失败经验中学到——不能被'疑功法者疑传承也'封口——论证框架必须从'控诉个人'转为'揭示设计逻辑'——超越质疑vs传承的虚假二元对立。③证据准备完成——三张票依据全部填写——沈崇岳票三行（配方+传习+功法）+沈观澜票三行（撕页+缺陷图谱+灰质分析——每行附证据位置编号）+匠师口头证词——证据链完整。④工具准备——沈崇岳长老令在身——明天三张票递上去后归还。⑤右手状态——中指可握拳——左手已签名——身体残缺不影响意志执行。",
+      "payload": {
+        "old_value": "策略已知——三票同指沈鹤亭——匠师承诺破例上台作证——审的是制度——后天。但具体话术策略未明确。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.judgment_assembly_approach:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-b6e4eb898d9c1794",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "action.ticket_evidence_filled",
+      "value": "票帖背面签票依据栏三行已填写完成：第一行——配方上沈鹤亭以朱笔标注'此后自解'预设材料解体时限。第二行——灌入前预铺空蝉蜕引子与配方半成空蝉蜕构成双层触发——排除疏忽可能。第三行——传习名单七人四缺三已殁朱笔与配方同出一人——功法归寂陷阱与材料自解机制为同一设计逻辑。三行递进——从材料层→结构层→制度层——完整举证链。",
+      "payload": {
+        "old_value": "票帖正面签票人栏已填——背面签票依据栏空——需要今天填写。已从功法阁带出配方拓片和传习名单作为依据材料。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_chongyue:action.ticket_evidence_filled:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-dd3f99f54e10b34a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "action.lent_elder_token",
+      "value": "长老令已借出给沈观澜——从腰间解下放在案上——铜面温热。授权进禁档柜第三列——看完放回——不让拓印（有拓印检测灵纹）。明天三张票递上去之后归还——令的作用到时结束。从被动提供票帖→主动提供禁档权限——资源投入升级。",
+      "payload": {
+        "old_value": "长老令随身携带——权限工具。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_chongyue:action.lent_elder_token:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-197b4cf68f6e880e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "knowledge.opposition_warning",
+      "value": "预判并告知沈观澜——沈白启（三房——沈鹤亭同期——还在长老组）将因签票人破例上台作证而'坐不住'。同期两人中一个退了——沈白启是唯一仍握有长老组投票权的沈鹤亭同期。此预警为沈观澜提供了心理准备和策略参考。",
+      "payload": {
+        "old_value": "不知评判大会会上谁会成为阻力。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_chongyue:knowledge.opposition_warning:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-4fb5f4ea0774af35",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_heting",
+      "field": "crimes.rhetoric_weapon_of_silencing",
+      "value": "新增第四层罪行——话术层：用'疑功法者，疑传承也。疑传承者，不可留。'封杀质疑者。三层逻辑跳跃——将技术质疑偷换为忠诚审判——完美闭环——一旦质疑功法——就被自动定罪为'疑传承'——而'疑传承者不可留'。这不是辩论——是意识形态消灭。沈清源二十年前换了说法（从否定改成补充）也无法通过——因为框架不是讨论对错——是'谁有资格说话'。四层结构完整：材料陷阱+结构陷阱+制度陷阱+话术陷阱——从物质到程序到话语——全覆盖不可逆。",
+      "payload": {
+        "old_value": "已确认三层犯罪结构——配方陷阱（灰质层）+腔隙引子（壁面层）+灵纹起笔（测试体系层）。已知对匠师说'测的不是资质——是听话'——将测试体系定性为忠诚筛选。但压制异议的具体话术未揭示。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_heting:crimes.rhetoric_weapon_of_silencing:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-49a8bb937078a226",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "knowledge.personal_reflection_revealed",
+      "value": "完整揭示沈清源便条上的个人反思：①被驳回过程——沈鹤亭不是用道理说服——是把'补'说成了'破'——修改等于否定前人——正确不重要——重要的是正确的话是谁说的。②被否决的不是方案——是说话的权利——换说法（从否定软成补充）也无法通过。③便条背面——'若功法之本义为缺————则补之已非功法'——定义功法的本体缺性——如果功法本身就以'缺'为本质——则补充就不是修改而是违背——此悖论揭示了沈鹤亭逻辑的自反性——功法本就是缺——补缺就是逆功法——功法自成闭环不可质疑。",
+      "payload": {
+        "old_value": "仅知其被驳回——知道撕页上六处疑缺标注——便条上的个人反思未揭示。"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "state_change:shen_qingyuan:knowledge.personal_reflection_revealed:45"
+      ],
+      "updated_at": "2026-05-03T09:44:52"
+    },
+    {
+      "id": "mem-character_state-3e34158887c76b6f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "shen_chongyue",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "entity_new:shen_chongyue:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
+    },
+    {
+      "id": "mem-character_state-0c2f144d2c0ea946",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_heting",
+      "field": "first_seen",
+      "value": "shen_heting",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "entity_new:shen_heting:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
+    },
+    {
+      "id": "mem-character_state-277158ae0861519f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "shen_qingyuan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "entity_new:shen_qingyuan:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
+    },
+    {
+      "id": "mem-character_state-b524ef36e8ce8cfa",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "entity_new:shen_guanlan:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
+    },
+    {
+      "id": "mem-character_state-e80915f338869d6a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuan_jue",
+      "field": "first_seen",
+      "value": "chenyuan_jue",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "entity_new:chenyuan_jue:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
+    },
+    {
+      "id": "mem-character_state-a8555dbb2ae3b934",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gray_material",
+      "field": "first_seen",
+      "value": "gray_material",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "entity_new:gray_material:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
+    },
+    {
+      "id": "mem-character_state-baba138c058e2a37",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dark_spot",
+      "field": "first_seen",
+      "value": "dark_spot",
+      "payload": {
+        "tier": "次要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "entity_new:dark_spot:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
     }
   ],
   "story_facts": [],
@@ -6172,6 +6536,24 @@
         "memory_facts:world_rule:44"
       ],
       "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-world_rule-ffd66755672dae6d",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "家族规则与话语权垄断",
+      "field": "world_rule_revealed",
+      "value": "沈鹤亭的压制体系包含四层结构——配方层（材料陷阱）+腔隙层（结构陷阱）+测试体系层（制度陷阱）+话术层（话语陷阱）。话术层的核心机制：'疑功法者，疑传承也。疑传承者，不可留。'将技术质疑偷换为忠诚审判——形成一个无人能打破的自封闭环——功法=缺（本义）→补缺=破功法→破功法=疑传承→疑传承=不可留。任何人质疑功法→自动被定性为'不可留'——不是辩论——是消灭。此机制确保沈鹤亭死后二十年——仍然没人敢公开质疑功法——因为质疑的成本是制度性消灭",
+      "payload": {
+        "scope": "沈家功法体系——覆盖所有功法修正和质疑",
+        "rule_text": "沈鹤亭的压制体系包含四层结构——配方层（材料陷阱）+腔隙层（结构陷阱）+测试体系层（制度陷阱）+话术层（话语陷阱）。话术层的核心机制：'疑功法者，疑传承也。疑传承者，不可留。'将技术质疑偷换为忠诚审判——形成一个无人能打破的自封闭环——功法=缺（本义）→补缺=破功法→破功法=疑传承→疑传承=不可留。任何人质疑功法→自动被定性为'不可留'——不是辩论——是消灭。此机制确保沈鹤亭死后二十年——仍然没人敢公开质疑功法——因为质疑的成本是制度性消灭"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "memory_facts:world_rule:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
     }
   ],
   "timeline": [
@@ -7454,6 +7836,46 @@
         "memory_facts:open_loop:44"
       ],
       "updated_at": "2026-05-03T09:11:38"
+    },
+    {
+      "id": "mem-open_loop-efdb6940c0392a62",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈白启——三房长老——沈鹤亭同期——还在长老组——沈崇岳预判他将在评判大会上因签票人破例上台作证而'坐不住'。此人是评判大会潜在的制度性阻力——但具体立场和行动方式尚未揭示",
+      "field": "status",
+      "value": "沈白启——三房长老——沈鹤亭同期——还在长老组——沈崇岳预判他将在评判大会上因签票人破例上台作证而'坐不住'。此人是评判大会潜在的制度性阻力——但具体立场和行动方式尚未揭示",
+      "payload": {
+        "urgency": "高——明天评判大会",
+        "planted_chapter": 45,
+        "expected_payoff": "评判大会（第46章或后续）",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "memory_facts:open_loop:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
+    },
+    {
+      "id": "mem-open_loop-6c125d32177bb150",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "右手症状变化模式转变——中指可触掌心、无名指阻力减轻但位置转移——'不是恢复——是指节里那层垫着的东西从关节缝里移开了——位置在变——症状在变——不是好转——是变化'。暗斑从'扩张型'转为'加深型'——颜色的变化是否意味着照缺倒计时的质变？灰质还在漏——明天评判大会上沈观澜的身体状态能否支撑他完成论证？",
+      "field": "status",
+      "value": "右手症状变化模式转变——中指可触掌心、无名指阻力减轻但位置转移——'不是恢复——是指节里那层垫着的东西从关节缝里移开了——位置在变——症状在变——不是好转——是变化'。暗斑从'扩张型'转为'加深型'——颜色的变化是否意味着照缺倒计时的质变？灰质还在漏——明天评判大会上沈观澜的身体状态能否支撑他完成论证？",
+      "payload": {
+        "urgency": "高——明天评判大会——暗斑颜色加深——倒计时可能比预期更紧",
+        "planted_chapter": 45,
+        "expected_payoff": "评判大会期间（第46章或后续）",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 45,
+      "evidence": [
+        "memory_facts:open_loop:45"
+      ],
+      "updated_at": "2026-05-03T09:44:53"
     }
   ],
   "reader_promises": [
@@ -7660,7 +8082,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T09:11:38",
-    "total_items": 429
+    "last_updated": "2026-05-03T09:44:53",
+    "total_items": 453
   }
 }

@@ -393,3 +393,30 @@
 {"timestamp": "2026-05-03T09:03:02.424750", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T09:03:03.100782", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T09:03:03.708727", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:17:03.182605", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-03T09:21:14.716868", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:21:15.314781", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T09:21:33.689390", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:21:34.325455", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:21:34.917391", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:21:35.503389", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T09:21:50.903880", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T09:21:51.597854", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到实体: 沈白启"}
+{"timestamp": "2026-05-03T09:28:29.160187", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:28:29.744369", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:29:08.825353", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:29:09.411523", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:29:10.043477", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T09:31:09.742703", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈白启"}
+{"timestamp": "2026-05-03T09:31:10.340745", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 长老令"}
+{"timestamp": "2026-05-03T09:31:10.948657", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 票帖"}
+{"timestamp": "2026-05-03T09:31:11.550798", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 禁档柜"}
+{"timestamp": "2026-05-03T09:31:56.038210", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:31:56.635858", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 撕页"}
+{"timestamp": "2026-05-03T09:31:57.370164", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:31:58.080113", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:32:14.483375", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 东院"}
+{"timestamp": "2026-05-03T09:32:15.115644", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: 西院"}
+{"timestamp": "2026-05-03T09:32:15.793689", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:32:30.771946", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T09:32:31.350321", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 沈清源的便条"}

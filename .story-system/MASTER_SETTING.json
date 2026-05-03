@@ -3,7 +3,7 @@
     "schema_version": "story-system/v1",
     "contract_type": "MASTER_SETTING",
     "generator_version": "phase1",
-    "query": "当晚测试广场匠师揭示铸钟秘密"
+    "query": "评判大会前日签票依据准备"
   },
   "route": {
     "primary_genre": "玄幻退婚流",
@@ -153,6 +153,16 @@
       "summary": "爽点换挡防疲劳期的目的，不是换掉卖点，而是让同一卖点从不同维度持续新鲜。",
       "reasoning_rule": "玄幻",
       "priority_rank": 0,
+      "chapter_keyword_score": 0,
+      "combined_rank_score": 0.0,
+      "inject_target": "CHAPTER_BRIEF.writing_guidance"
+    },
+    {
+      "table": "命名规则",
+      "id": "NR-003",
+      "summary": "书名应短、准、能传达卖点，优先保证读者一眼能判断题材和核心吸引点。",
+      "reasoning_rule": "玄幻",
+      "priority_rank": 999,
       "chapter_keyword_score": 0,
       "combined_rank_score": 0.0,
       "inject_target": "CHAPTER_BRIEF.writing_guidance"

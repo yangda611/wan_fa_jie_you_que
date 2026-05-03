@@ -65,10 +65,17 @@
     "source_id": "RS-008"
   },
   {
-    "text": "因果链冗余复述已修复：删除匠师重复总结（原91-93行）、精简沈观澜反思段（原105-115行合并为3行）、保留匠师首次揭露和沈观澜阈值推演两轮核心展开。",
+    "text": "展示后紧跟解释已修复：删除便条后的四段闭环总结句，以'沈观澜把便条放回卷宗'的动作直接过渡。",
     "source_table": "review_extracted",
-    "source_id": "ch0044_issue_1",
+    "source_id": "ch0045_issue_1",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T08:59:59"
+    "added_at": "2026-05-03T09:28:15"
+  },
+  {
+    "text": "同一信息重复说已修复：四句近义重复压缩为一句——'沈清源不是被道理击败的——是被疑功法者疑传承也这十个字提前封死的。'",
+    "source_table": "review_extracted",
+    "source_id": "ch0045_issue_2",
+    "category": "ai_flavor",
+    "added_at": "2026-05-03T09:28:15"
   }
 ]

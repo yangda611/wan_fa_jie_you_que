@@ -1,0 +1,92 @@
+[
+  {
+    "event_id": "EVT_045_001",
+    "chapter": 45,
+    "event_type": "relationship_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "to_entity": "shen_chongyue",
+      "relationship_type": "从互相验证到共同作战",
+      "change_description": "沈崇岳从试探者→被说服的盟友→主动填写票帖依据→借出长老令→提供策略情报（沈白启）→承诺帮后山杂役递票。沈观澜接过铜令——铜面温热——沈崇岳的体温——信任的物理化。关系在资源（长老令权限）和策略（对手信息）两个维度上全面升级",
+      "trigger_chapter": 45
+    }
+  },
+  {
+    "event_id": "EVT_045_002",
+    "chapter": 45,
+    "event_type": "relationship_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "to_entity": "shen_qingyuan",
+      "relationship_type": "跨二十年的镜像继承",
+      "change_description": "沈观澜通过翻阅沈清源卷宗和便条——建立了与这位二十年前失败者的镜像关系。同一功法（沉渊诀）、同一命题（若功法之本义为缺）、同一对手（沈鹤亭设计体系）、同一困境（被话术封口）。沈清源的失败成为沈观澜的策略教材——教会他必须避开'疑功法者疑传承也'的封口话术——用设计逻辑取代控诉个人",
+      "trigger_chapter": 45
+    }
+  },
+  {
+    "event_id": "EVT_045_003",
+    "chapter": 45,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "preparation.judgment_assembly_ready",
+      "old": "三票尚缺沈崇岳票依据和沈观澜票依据——话术策略未明确——沈清源前车之鉴未知",
+      "new": "三票依据全部完成（沈崇岳三行+沈观澜三行）——话术策略确定（不说他做了什么——说他设计的逻辑）——从沈清源失败中学到免疫策略——沈白启预警已知——长老令在身——身体残缺但意志完整——准备就绪",
+      "trigger_chapter": 45
+    }
+  },
+  {
+    "event_id": "EVT_045_004",
+    "chapter": 45,
+    "event_type": "open_loop_created",
+    "subject": "shen_baiqi",
+    "payload": {
+      "content": "沈白启——三房长老——沈鹤亭同期——还在长老组——沈崇岳预判他将在评判大会上因签票人破例上台作证而'坐不住'。此人是评判大会潜在的制度性阻力——但具体立场和行动方式尚未揭示",
+      "loop_type": "对抗悬念",
+      "unanswered_question": "沈白启在评判大会上会以什么方式反对？他是沈鹤亭体系的继承者还是仅仅因同期身份敏感？",
+      "urgency": "高——明天评判大会",
+      "planted_chapter": 45,
+      "expected_payoff": "评判大会（第46章或后续）"
+    }
+  },
+  {
+    "event_id": "EVT_045_005",
+    "chapter": 45,
+    "event_type": "open_loop_created",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "右手症状变化模式转变——中指可触掌心、无名指阻力减轻但位置转移——'不是恢复——是指节里那层垫着的东西从关节缝里移开了——位置在变——症状在变——不是好转——是变化'。暗斑从'扩张型'转为'加深型'——颜色的变化是否意味着照缺倒计时的质变？灰质还在漏——明天评判大会上沈观澜的身体状态能否支撑他完成论证？",
+      "loop_type": "代价悬念",
+      "unanswered_question": "灰质在沈观澜体内正在发生什么？症状变化（非恢复非恶化）的终点是什么？暗斑加深是否意味着时间比想象中更紧迫？",
+      "urgency": "高——明天评判大会——暗斑颜色加深——倒计时可能比预期更紧",
+      "planted_chapter": 45,
+      "expected_payoff": "评判大会期间（第46章或后续）"
+    }
+  },
+  {
+    "event_id": "EVT_045_006",
+    "chapter": 45,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_heting",
+    "payload": {
+      "rule_content": "沈鹤亭的压制体系包含四层结构——配方层（材料陷阱）+腔隙层（结构陷阱）+测试体系层（制度陷阱）+话术层（话语陷阱）。话术层的核心机制：'疑功法者，疑传承也。疑传承者，不可留。'将技术质疑偷换为忠诚审判——形成一个无人能打破的自封闭环——功法=缺（本义）→补缺=破功法→破功法=疑传承→疑传承=不可留。任何人质疑功法→自动被定性为'不可留'——不是辩论——是消灭。此机制确保沈鹤亭死后二十年——仍然没人敢公开质疑功法——因为质疑的成本是制度性消灭",
+      "rule_category": "制度压制机制",
+      "scope": "沈家功法体系——覆盖所有功法修正和质疑",
+      "domain": "家族规则与话语权垄断"
+    }
+  },
+  {
+    "event_id": "EVT_045_007",
+    "chapter": 45,
+    "event_type": "artifact_obtained",
+    "subject": "shen_guanlan",
+    "payload": {
+      "artifact_id": "elder_token",
+      "name": "长老令（沈崇岳）",
+      "owner": "shen_chongyue",
+      "holder": "shen_guanlan（暂借——明天归还）",
+      "details": "铜质——晨光里反暗光——铜面温热带有沈崇岳体温。用于解禁档柜灵纹封禁——授权进入功法阁正本区第三列禁档柜。明天三张票递上去之后归还——令牌的作用到明天评判大会结束",
+      "trigger_chapter": 45
+    }
+  }
+]
