@@ -625,3 +625,19 @@
 {"timestamp": "2026-05-03T20:31:54.616462", "tool_name": "index_manager:get-aliases", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "qinglan_zong 没有别名"}
 {"timestamp": "2026-05-03T20:35:59.926004", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: 许厌"}
 {"timestamp": "2026-05-03T20:58:45.078796", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T22:38:21.293779", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 52, "error_code": "NOT_FOUND", "error_message": "未找到实体: shen_guanyuan"}
+{"timestamp": "2026-05-03T22:38:22.007337", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 63"}
+{"timestamp": "2026-05-03T22:38:30.713348", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN"}
+{"timestamp": "2026-05-03T22:38:33.101640", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T22:38:46.904167", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T22:38:47.489906", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T22:38:49.196000", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T22:38:58.438119", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T22:39:06.986543", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 63"}
+{"timestamp": "2026-05-03T22:39:09.700793", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T22:39:10.326474", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T22:39:26.599136", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 62"}
+{"timestamp": "2026-05-03T22:39:27.181250", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T22:39:27.841121", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T22:39:28.461197", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-03T22:44:43.454814", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}

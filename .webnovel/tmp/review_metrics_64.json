@@ -1,0 +1,33 @@
+{
+  "chapter": 64,
+  "start_chapter": 64,
+  "end_chapter": 64,
+  "overall_score": 23.0,
+  "dimension_scores": {
+    "continuity": 98.0,
+    "setting": 94.0,
+    "character": 100.0,
+    "timeline": 100.0,
+    "ai_flavor": 31.0,
+    "logic": 100.0,
+    "pacing": 100.0,
+    "other": 100.0
+  },
+  "severity_counts": {
+    "critical": 0,
+    "high": 3,
+    "medium": 5,
+    "low": 1
+  },
+  "critical_issues": [],
+  "report_file": "C:\\Users\\Administrator\\Desktop\\小说\\万法皆有缺/审查报告/第0064章审查报告.md",
+  "notes": "9个问题：0个阻断，4个高优（AI味句式层密集——'不是X是Y'结构、段落总结句收尾、过度因果解释、连续同构句），4个中优（科学概念入侵世界观、展示后解释、节奏匀速、对话信息宣讲），1个低优（大纲试探线未兑现） | issues=9 | blocking=0 | categories=ai_flavor,continuity,setting",
+  "issues_count": 9,
+  "blocking_count": 0,
+  "categories": [
+    "ai_flavor",
+    "continuity",
+    "setting"
+  ],
+  "timestamp": "2026-05-03T22:48:39"
+}

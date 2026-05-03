@@ -1,0 +1,31 @@
+{
+  "chapter": 65,
+  "start_chapter": 65,
+  "end_chapter": 65,
+  "overall_score": 58.0,
+  "dimension_scores": {
+    "continuity": 100.0,
+    "setting": 100.0,
+    "character": 100.0,
+    "timeline": 100.0,
+    "ai_flavor": 58.0,
+    "logic": 100.0,
+    "pacing": 100.0,
+    "other": 100.0
+  },
+  "severity_counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 2,
+    "low": 0
+  },
+  "critical_issues": [],
+  "report_file": "C:\\Users\\Administrator\\Desktop\\小说\\万法皆有缺/审查报告/第0065章审查报告.md",
+  "notes": "4个问题：0个阻断，2个高优（AI味-句式层），2个中优（AI味-叙事层/句式层）。设定一致性、时间线、角色一致性、叙事连贯性均未检出矛盾。 | issues=4 | blocking=0 | categories=ai_flavor",
+  "issues_count": 4,
+  "blocking_count": 0,
+  "categories": [
+    "ai_flavor"
+  ],
+  "timestamp": "2026-05-03T22:48:39"
+}
