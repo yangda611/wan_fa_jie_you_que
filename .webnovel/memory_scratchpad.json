@@ -1,23 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-b5ea0da205eeea31",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "realm",
-      "value": "启息境巅峰（被判定为废脉）",
-      "payload": {
-        "old_value": "启息境巅峰"
-      },
-      "status": "outdated",
-      "source_chapter": 1,
-      "evidence": [
-        "state_change:shen_guanlan:realm:1"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
       "id": "mem-character_state-3c4c262e330507cc",
       "layer": "semantic",
       "category": "character_state",
@@ -69,59 +52,6 @@
       "updated_at": "2026-05-01T12:14:39"
     },
     {
-      "id": "mem-character_state-716548ab4fba79c8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 1,
-      "evidence": [
-        "entity_new:shen_guanlan:1"
-      ],
-      "updated_at": "2026-05-02T19:42:41"
-    },
-    {
-      "id": "mem-character_state-76d1f681a1c93229",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "first_seen",
-      "value": "玄钟",
-      "payload": {
-        "tier": "关键道具",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 1,
-      "evidence": [
-        "entity_new:mystic_bell:1"
-      ],
-      "updated_at": "2026-05-03T04:55:50"
-    },
-    {
-      "id": "mem-character_state-324526b5e967a782",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "后山杂役房",
-      "payload": {
-        "old_value": "沈家广场"
-      },
-      "status": "outdated",
-      "source_chapter": 2,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:2"
-      ],
-      "updated_at": "2026-05-02T03:01:01"
-    },
-    {
       "id": "mem-character_state-5b02dd7d69921bbe",
       "layer": "semantic",
       "category": "character_state",
@@ -137,23 +67,6 @@
         "state_change:shen_guanlan:status.rank:2"
       ],
       "updated_at": "2026-05-01T12:27:27"
-    },
-    {
-      "id": "mem-character_state-06a3189eb6113de7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.talent",
-      "value": "照缺 (确认能视死物及功法之缺)",
-      "payload": {
-        "old_value": "觉醒初期"
-      },
-      "status": "outdated",
-      "source_chapter": 2,
-      "evidence": [
-        "state_change:shen_guanlan:ability.talent:2"
-      ],
-      "updated_at": "2026-05-01T12:45:58"
     },
     {
       "id": "mem-character_state-9892fa3e63b9e1b8",
@@ -190,58 +103,6 @@
         "entity_new:back_mountain_handyman_house:2"
       ],
       "updated_at": "2026-05-01T12:27:28"
-    },
-    {
-      "id": "mem-character_state-f830c4a01c5deec3",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "chenyuan_jue",
-      "field": "first_seen",
-      "value": "《沉渊诀》",
-      "payload": {
-        "tier": "基础",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 2,
-      "evidence": [
-        "entity_new:chenyuan_jue:2"
-      ],
-      "updated_at": "2026-05-03T06:05:59"
-    },
-    {
-      "id": "mem-character_state-b2221fe5c1a853e5",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "mental_state",
-      "value": "亢奋/希望",
-      "payload": {
-        "old_value": "生存压力"
-      },
-      "status": "outdated",
-      "source_chapter": 3,
-      "evidence": [
-        "state_change:shen_guanlan:mental_state:3"
-      ],
-      "updated_at": "2026-05-03T02:24:29"
-    },
-    {
-      "id": "mem-character_state-91afe8b6b626446d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.talent",
-      "value": "照缺 (确认能视本源路径)",
-      "payload": {
-        "old_value": "照缺 (确认能视死物及功法之缺)"
-      },
-      "status": "outdated",
-      "source_chapter": 3,
-      "evidence": [
-        "state_change:shen_guanlan:ability.talent:3"
-      ],
-      "updated_at": "2026-05-01T12:57:35"
     },
     {
       "id": "mem-character_state-4c80ade444577dfb",
@@ -297,40 +158,6 @@
       "updated_at": "2026-05-01T12:57:35"
     },
     {
-      "id": "mem-character_state-a5ff2b8d861bdc75",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "power.realm",
-      "value": "启息境巅峰（修为松动）",
-      "payload": {
-        "old_value": "启息境巅峰（被判定为废脉）"
-      },
-      "status": "outdated",
-      "source_chapter": 4,
-      "evidence": [
-        "state_change:shen_guanlan:power.realm:4"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-ddfd9c67923a51fa",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "status",
-      "value": "崭露头角/小有名气",
-      "payload": {
-        "old_value": "暂无名气"
-      },
-      "status": "outdated",
-      "source_chapter": 11,
-      "evidence": [
-        "state_change:shen_guanlan:status:11"
-      ],
-      "updated_at": "2026-05-02T03:20:03"
-    },
-    {
       "id": "mem-character_state-7a551ba03b1a4ee4",
       "layer": "semantic",
       "category": "character_state",
@@ -365,40 +192,6 @@
       "updated_at": "2026-05-01T22:52:07"
     },
     {
-      "id": "mem-character_state-a10aa2b38d176985",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "左手状态",
-      "value": "依旧毫无知觉，垂在身侧像一截枯木",
-      "payload": {
-        "old_value": "完全失去知觉（第11章'照缺'全开代价）"
-      },
-      "status": "outdated",
-      "source_chapter": 12,
-      "evidence": [
-        "state_change:shen_guanlan:左手状态:12"
-      ],
-      "updated_at": "2026-05-01T23:12:27"
-    },
-    {
-      "id": "mem-character_state-a184adc36e3f8152",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "右手状态",
-      "value": "右手最外侧三根手指经脉末端出现极淡灰败色泽，留有若有若无的迟钝感",
-      "payload": {
-        "old_value": "正常"
-      },
-      "status": "outdated",
-      "source_chapter": 12,
-      "evidence": [
-        "state_change:shen_guanlan:右手状态:12"
-      ],
-      "updated_at": "2026-05-01T23:12:27"
-    },
-    {
       "id": "mem-character_state-2398219fff961fba",
       "layer": "semantic",
       "category": "character_state",
@@ -414,23 +207,6 @@
         "state_change:shen_guanlan:小比参赛资格:13"
       ],
       "updated_at": "2026-05-01T23:12:27"
-    },
-    {
-      "id": "mem-character_state-e8b69d20df3aa9e7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "左手状态",
-      "value": "依旧毫无知觉，出门前用腰带固定在身侧",
-      "payload": {
-        "old_value": "完全失去知觉"
-      },
-      "status": "outdated",
-      "source_chapter": 13,
-      "evidence": [
-        "state_change:shen_guanlan:左手状态:13"
-      ],
-      "updated_at": "2026-05-02T15:57:54"
     },
     {
       "id": "mem-character_state-5e3d7c38bf87fd79",
@@ -467,58 +243,6 @@
       "updated_at": "2026-05-01T23:12:27"
     },
     {
-      "id": "mem-character_state-11023df5ee55b279",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "沈清源",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 13,
-      "evidence": [
-        "entity_new:shen_qingyuan:13"
-      ],
-      "updated_at": "2026-05-03T00:30:09"
-    },
-    {
-      "id": "mem-character_state-e34dcabdd7d1d07c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.照缺使用状态",
-      "value": "连续高强度使用后停用，代价累积中",
-      "payload": {
-        "old_value": "间歇使用"
-      },
-      "status": "outdated",
-      "source_chapter": 14,
-      "evidence": [
-        "state_change:shen_guanlan:ability.照缺使用状态:14"
-      ],
-      "updated_at": "2026-05-02T03:20:03"
-    },
-    {
-      "id": "mem-character_state-cd9e12e818a68762",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand.finger_numbness",
-      "value": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍",
-      "payload": {
-        "old_value": "三根手指迟钝感仍在"
-      },
-      "status": "outdated",
-      "source_chapter": 14,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand.finger_numbness:14"
-      ],
-      "updated_at": "2026-05-02T03:35:02"
-    },
-    {
       "id": "mem-character_state-c20e507ce572a9b4",
       "layer": "semantic",
       "category": "character_state",
@@ -534,41 +258,6 @@
         "state_change:shen_guanlan:小比备战进度:14"
       ],
       "updated_at": "2026-05-02T03:02:13"
-    },
-    {
-      "id": "mem-character_state-f4afb2e344dcdcf6",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "杂役房",
-      "payload": {
-        "old_value": "杂役房/演武场"
-      },
-      "status": "outdated",
-      "source_chapter": 14,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:14"
-      ],
-      "updated_at": "2026-05-02T03:20:03"
-    },
-    {
-      "id": "mem-character_state-d73288c3e409914e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gaogezi_huiyi",
-      "field": "first_seen",
-      "value": "高个子（灰衣参赛者）",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 14,
-      "evidence": [
-        "entity_new:gaogezi_huiyi:14"
-      ],
-      "updated_at": "2026-05-02T03:20:03"
     },
     {
       "id": "mem-character_state-420fa2071c3238cd",
@@ -607,74 +296,6 @@
       "updated_at": "2026-05-02T03:02:13"
     },
     {
-      "id": "mem-character_state-d6ba5d6ab6177fa8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.照缺使用状态",
-      "value": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）",
-      "payload": {
-        "old_value": "连续高强度使用后停用，代价累积中"
-      },
-      "status": "outdated",
-      "source_chapter": 15,
-      "evidence": [
-        "state_change:shen_guanlan:ability.照缺使用状态:15"
-      ],
-      "updated_at": "2026-05-02T03:35:02"
-    },
-    {
-      "id": "mem-character_state-ae693671f80483e7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "小比战绩",
-      "value": "小比第一轮胜（击败沈峰）",
-      "payload": {
-        "old_value": "尚未参赛"
-      },
-      "status": "outdated",
-      "source_chapter": 15,
-      "evidence": [
-        "state_change:shen_guanlan:小比战绩:15"
-      ],
-      "updated_at": "2026-05-02T03:35:02"
-    },
-    {
-      "id": "mem-character_state-7bced0d7e10da26c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "演武场青石擂台",
-      "payload": {
-        "old_value": "杂役房"
-      },
-      "status": "outdated",
-      "source_chapter": 15,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:15"
-      ],
-      "updated_at": "2026-05-02T18:50:19"
-    },
-    {
-      "id": "mem-character_state-35ba338e129bc160",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "status",
-      "value": "小比一战成名——看台震动，族中高层沈崇岳开始关注",
-      "payload": {
-        "old_value": "崭露头角/小有名气"
-      },
-      "status": "outdated",
-      "source_chapter": 15,
-      "evidence": [
-        "state_change:shen_guanlan:status:15"
-      ],
-      "updated_at": "2026-05-02T03:35:02"
-    },
-    {
       "id": "mem-character_state-e8f21dddd1ae9de9",
       "layer": "semantic",
       "category": "character_state",
@@ -693,24 +314,6 @@
       "updated_at": "2026-05-02T03:20:26"
     },
     {
-      "id": "mem-character_state-92f7a969df4498ab",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "配角",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 15,
-      "evidence": [
-        "entity_new:shen_chongyue:15"
-      ],
-      "updated_at": "2026-05-02T23:33:15"
-    },
-    {
       "id": "mem-character_state-86e0e48ac68afc9f",
       "layer": "semantic",
       "category": "character_state",
@@ -727,91 +330,6 @@
         "entity_new:gaogezi_huiyi:15"
       ],
       "updated_at": "2026-05-02T03:20:26"
-    },
-    {
-      "id": "mem-character_state-e37aae629c3ac9e7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand.finger_numbness",
-      "value": "右手三根手指迟钝扩展到整只右手，攥拳需额外一息，格挡手臂几乎失去知觉",
-      "payload": {
-        "old_value": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍"
-      },
-      "status": "outdated",
-      "source_chapter": 16,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand.finger_numbness:16"
-      ],
-      "updated_at": "2026-05-02T07:49:14"
-    },
-    {
-      "id": "mem-character_state-ec4721a155e26e18",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.照缺使用状态",
-      "value": "小比第二轮再次开启扫描沈逸十二处窍穴，代价显著加重（鼻血+视野发灰+右手迟钝加重）",
-      "payload": {
-        "old_value": "实战中短暂开启分析对手气路，代价继续累积（后脑闷疼+鼻腔铁锈味）"
-      },
-      "status": "outdated",
-      "source_chapter": 16,
-      "evidence": [
-        "state_change:shen_guanlan:ability.照缺使用状态:16"
-      ],
-      "updated_at": "2026-05-02T07:49:14"
-    },
-    {
-      "id": "mem-character_state-ec47fe91a8d7094d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "小比战绩",
-      "value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）",
-      "payload": {
-        "old_value": "小比第一轮胜（击败沈峰）"
-      },
-      "status": "outdated",
-      "source_chapter": 16,
-      "evidence": [
-        "state_change:shen_guanlan:小比战绩:16"
-      ],
-      "updated_at": "2026-05-02T07:49:14"
-    },
-    {
-      "id": "mem-character_state-5296f228e8e7d84d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "status",
-      "value": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注",
-      "payload": {
-        "old_value": "小比一战成名——看台震动，族中高层沈崇岳开始关注"
-      },
-      "status": "outdated",
-      "source_chapter": 16,
-      "evidence": [
-        "state_change:shen_guanlan:status:16"
-      ],
-      "updated_at": "2026-05-02T07:49:14"
-    },
-    {
-      "id": "mem-character_state-636b119124044b8c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "social_status",
-      "value": "仍为杂役身份，但族人态度从嘲讽转为警惕和不确定",
-      "payload": {
-        "old_value": "最下贱的奴隶"
-      },
-      "status": "outdated",
-      "source_chapter": 16,
-      "evidence": [
-        "state_change:shen_guanlan:social_status:16"
-      ],
-      "updated_at": "2026-05-02T07:49:14"
     },
     {
       "id": "mem-character_state-eb11dcde367a4f6e",
@@ -849,91 +367,6 @@
       "updated_at": "2026-05-02T07:49:34"
     },
     {
-      "id": "mem-character_state-6120bfa6b492383c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.照缺使用状态",
-      "value": "小比半决赛全力开动扫描沈凌川十一处窍穴，代价极重（视野从发灰→模糊→光晕→逐渐恢复，鼻血流出，关闭后视野带光晕模糊持续数十息）",
-      "payload": {
-        "old_value": "小比第二轮再次开启扫描沈逸十二处窍穴，代价显著加重（鼻血+视野发灰+右手迟钝加重）"
-      },
-      "status": "outdated",
-      "source_chapter": 17,
-      "evidence": [
-        "state_change:shen_guanlan:ability.照缺使用状态:17"
-      ],
-      "updated_at": "2026-05-02T08:23:42"
-    },
-    {
-      "id": "mem-character_state-3b28968f1a44d7bc",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "小比战绩",
-      "value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）+小比半决赛胜（击败沈凌川）——三连胜进入决赛",
-      "payload": {
-        "old_value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）"
-      },
-      "status": "outdated",
-      "source_chapter": 17,
-      "evidence": [
-        "state_change:shen_guanlan:小比战绩:17"
-      ],
-      "updated_at": "2026-05-02T08:23:42"
-    },
-    {
-      "id": "mem-character_state-d94df7ad1ef427ee",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "status",
-      "value": "小比三连胜进入决赛——沉默比前两场更深，'废脉连赢三场闯入决赛超出运气或巧合能解释的范围'，沈崇岳站起来身体前倾判断",
-      "payload": {
-        "old_value": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注"
-      },
-      "status": "outdated",
-      "source_chapter": 17,
-      "evidence": [
-        "state_change:shen_guanlan:status:17"
-      ],
-      "updated_at": "2026-05-02T08:23:42"
-    },
-    {
-      "id": "mem-character_state-d3f63a192053fc64",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "social_status",
-      "value": "仍为杂役身份，但族人态度从警惕转为更复杂的东西——有人往后缩，有人目光追到出口，没有人说话也没有人挡路",
-      "payload": {
-        "old_value": "仍为杂役身份，但族人态度从嘲讽转为警惕和不确定"
-      },
-      "status": "outdated",
-      "source_chapter": 17,
-      "evidence": [
-        "state_change:shen_guanlan:social_status:17"
-      ],
-      "updated_at": "2026-05-02T08:23:42"
-    },
-    {
-      "id": "mem-character_state-ca2100396c2cce2b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "attitude_toward_guanlan",
-      "value": "站起来身体前倾判断——从坐着审视变为站立确认，决赛宣布后坐回接茶杯未喝（茶已凉）",
-      "payload": {
-        "old_value": "持续关注，说出'两场了'"
-      },
-      "status": "outdated",
-      "source_chapter": 17,
-      "evidence": [
-        "state_change:shen_chongyue:attitude_toward_guanlan:17"
-      ],
-      "updated_at": "2026-05-02T08:23:42"
-    },
-    {
       "id": "mem-character_state-6373bf6f40fa5a6f",
       "layer": "semantic",
       "category": "character_state",
@@ -950,24 +383,6 @@
         "entity_new:shen_lingchuan:17"
       ],
       "updated_at": "2026-05-02T07:49:34"
-    },
-    {
-      "id": "mem-character_state-2501b325c1f25178",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_yunting",
-      "field": "first_seen",
-      "value": "沈云霆",
-      "payload": {
-        "tier": "核心",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 17,
-      "evidence": [
-        "entity_new:shen_yunting:17"
-      ],
-      "updated_at": "2026-05-02T08:23:42"
     },
     {
       "id": "mem-character_state-3b1e89e04c214644",
@@ -987,40 +402,6 @@
       "updated_at": "2026-05-02T08:24:15"
     },
     {
-      "id": "mem-character_state-286277774f460893",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.照缺使用状态",
-      "value": "小比决赛扫描沈云霆十五处窍穴，代价新台阶（视野从模糊→发暗如灯灭→黑暗→缓慢透光，比半决赛更重；鼻血从左边鼻孔淌下；关闭后黑暗持续更久）",
-      "payload": {
-        "old_value": "小比半决赛全力开动扫描沈凌川十一处窍穴，代价极重（视野从发灰→模糊→光晕→逐渐恢复，鼻血流出，关闭后视野带光晕模糊持续数十息）"
-      },
-      "status": "outdated",
-      "source_chapter": 18,
-      "evidence": [
-        "state_change:shen_guanlan:ability.照缺使用状态:18"
-      ],
-      "updated_at": "2026-05-02T08:59:34"
-    },
-    {
-      "id": "mem-character_state-e58b0f7ef2a3fe34",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand",
-      "value": "右手手指发凉，触觉比上擂台之前又钝了一分，攥拳速度慢得让人揪心",
-      "payload": {
-        "old_value": "右手迟钝从小臂扩展到整条手臂，指节弯曲速度持续下降，格挡后整条右臂震得发抖"
-      },
-      "status": "outdated",
-      "source_chapter": 18,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand:18"
-      ],
-      "updated_at": "2026-05-02T08:59:34"
-    },
-    {
       "id": "mem-character_state-4476946fec54e631",
       "layer": "semantic",
       "category": "character_state",
@@ -1036,40 +417,6 @@
         "state_change:shen_guanlan:status:18"
       ],
       "updated_at": "2026-05-02T08:24:15"
-    },
-    {
-      "id": "mem-character_state-ce18b78f4608d3cd",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "social_status",
-      "value": "仍为杂役身份，但族人态度进一步变化——'废脉居然没被一招打死'这句话在看台上传来传去，比三场比试加起来都重；等候区没有人挡路，目光追着他走到演武场出口",
-      "payload": {
-        "old_value": "仍为杂役身份，但族人态度从警惕转为更复杂的东西——有人往后缩，有人目光追到出口，没有人说话也没有人挡路"
-      },
-      "status": "outdated",
-      "source_chapter": 18,
-      "evidence": [
-        "state_change:shen_guanlan:social_status:18"
-      ],
-      "updated_at": "2026-05-02T08:59:34"
-    },
-    {
-      "id": "mem-character_state-02efe7e605ea819d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "attitude_toward_guanlan",
-      "value": "站起来对三房长老说了一句话后转身离开——从判断变为决定性动作（三房长老脸色变了一下）",
-      "payload": {
-        "old_value": "站起来身体前倾判断——从坐着审视变为站立确认，决赛宣布后坐回接茶杯未喝（茶已凉）"
-      },
-      "status": "outdated",
-      "source_chapter": 18,
-      "evidence": [
-        "state_change:shen_chongyue:attitude_toward_guanlan:18"
-      ],
-      "updated_at": "2026-05-02T08:59:34"
     },
     {
       "id": "mem-character_state-5820558595f03655",
@@ -1107,40 +454,6 @@
       "updated_at": "2026-05-02T08:24:15"
     },
     {
-      "id": "mem-character_state-7dc32a8a598a0758",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand",
-      "value": "右手发凉触觉持续钝化，攥拳速度慢，但震颤已消失（决赛后一天恢复到不抖）；第24日调用照缺时刺痛从指尖蔓延到手腕",
-      "payload": {
-        "old_value": "右手手指发凉，触觉比上擂台之前又钝了一分，攥拳速度慢得让人揪心"
-      },
-      "status": "outdated",
-      "source_chapter": 19,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand:19"
-      ],
-      "updated_at": "2026-05-02T09:34:05"
-    },
-    {
-      "id": "mem-character_state-b62bbcb889d1cfaa",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.照缺使用状态",
-      "value": "决赛后第24日小幅调用——右手刺痛从指尖蔓延到手腕，暗斑晃了一下后安静下来；身体仍在还债（缺债持续）",
-      "payload": {
-        "old_value": "小比决赛扫描沈云霆十五处窍穴，代价新台阶（视野从模糊→发暗如灯灭→黑暗→缓慢透光，比半决赛更重；鼻血从左边鼻孔淌下；关闭后黑暗持续更久）"
-      },
-      "status": "outdated",
-      "source_chapter": 19,
-      "evidence": [
-        "state_change:shen_guanlan:ability.照缺使用状态:19"
-      ],
-      "updated_at": "2026-05-02T15:57:54"
-    },
-    {
       "id": "mem-character_state-1e551befaae70367",
       "layer": "semantic",
       "category": "character_state",
@@ -1156,23 +469,6 @@
         "state_change:shen_guanlan:social_status:19"
       ],
       "updated_at": "2026-05-02T09:00:11"
-    },
-    {
-      "id": "mem-character_state-ccc919cd7c4e4a55",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "surveillance_status",
-      "value": "被沈崇岳通过沈安严密监视三日（第22-24日）：跟踪（巷子脚印）、观察（井台管事打量）、记录（作息/恢复/演武场行为/夜间活动）。第24日夜监视突然撤除，疑为沈崇岳改变策略为亲自试探",
-      "payload": {
-        "old_value": null
-      },
-      "status": "outdated",
-      "source_chapter": 19,
-      "evidence": [
-        "state_change:shen_guanlan:surveillance_status:19"
-      ],
-      "updated_at": "2026-05-02T09:34:05"
     },
     {
       "id": "mem-character_state-b1192a6eb726ac42",
@@ -1207,59 +503,6 @@
         "state_change:shen_chongyue:investigation_progress:19"
       ],
       "updated_at": "2026-05-02T09:00:11"
-    },
-    {
-      "id": "mem-character_state-f5c48deb0ad66c67",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "first_seen",
-      "value": "沈安",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 19,
-      "evidence": [
-        "entity_new:shen_an:19"
-      ],
-      "updated_at": "2026-05-02T23:33:15"
-    },
-    {
-      "id": "mem-character_state-04e090932f44aaa5",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_yuan",
-      "field": "first_seen",
-      "value": "沈远",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 19,
-      "evidence": [
-        "entity_new:shen_yuan:19"
-      ],
-      "updated_at": "2026-05-02T19:42:41"
-    },
-    {
-      "id": "mem-character_state-b1c5ad63fa53e8a8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand",
-      "value": "右手手指发凉，触觉比早上又钝了一分——持续恶化中",
-      "payload": {
-        "old_value": "右手发凉触觉持续钝化，攥拳速度慢"
-      },
-      "status": "outdated",
-      "source_chapter": 20,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand:20"
-      ],
-      "updated_at": "2026-05-02T15:57:54"
     },
     {
       "id": "mem-character_state-8cbcc897fe353f41",
@@ -1314,23 +557,6 @@
       "updated_at": "2026-05-02T09:35:41"
     },
     {
-      "id": "mem-character_state-6cdf30116c476899",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "左手状态",
-      "value": "左手经脉沉坠——缺债沉入经脉层，从表面麻木变为经脉衰败。手指凉到骨头里，攥不紧，拿不住东西。质变：'棉花'→'朽木'→'湿沙'",
-      "payload": {
-        "old_value": "依旧毫无知觉，出门前用腰带固定在身侧"
-      },
-      "status": "outdated",
-      "source_chapter": 21,
-      "evidence": [
-        "state_change:shen_guanlan:左手状态:21"
-      ],
-      "updated_at": "2026-05-02T18:50:19"
-    },
-    {
       "id": "mem-character_state-1d72835794f66e5c",
       "layer": "semantic",
       "category": "character_state",
@@ -1363,40 +589,6 @@
         "state_change:shen_guanlan:right_hand:21"
       ],
       "updated_at": "2026-05-02T15:59:30"
-    },
-    {
-      "id": "mem-character_state-a89d68e0af571c50",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "沉渊诀第五重修正进度",
-      "value": "1/4 处磨损点已修正（第一处偏移半寸，需三天巩固否则回弹）",
-      "payload": {
-        "old_value": "0/4 处磨损点已修正"
-      },
-      "status": "outdated",
-      "source_chapter": 21,
-      "evidence": [
-        "state_change:shen_guanlan:沉渊诀第五重修正进度:21"
-      ],
-      "updated_at": "2026-05-02T18:50:19"
-    },
-    {
-      "id": "mem-character_state-506430e654f049a8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.照缺使用状态",
-      "value": "第26-27日连续使用照缺修正功法——暗斑扩至视野四分之一，右手触觉钝如隔布，左手经脉衰败。缺债从表面伤质变为经脉层损伤",
-      "payload": {
-        "old_value": "第25日调用照缺分析残卷——视野暗斑从眼角往中间扩了一圈"
-      },
-      "status": "outdated",
-      "source_chapter": 21,
-      "evidence": [
-        "state_change:shen_guanlan:ability.照缺使用状态:21"
-      ],
-      "updated_at": "2026-05-02T18:50:19"
     },
     {
       "id": "mem-character_state-72dce43596cd6703",
@@ -1482,23 +674,6 @@
         "state_change:shen_guanlan:ability.照缺使用状态:22"
       ],
       "updated_at": "2026-05-02T18:51:05"
-    },
-    {
-      "id": "mem-character_state-d65c788fd7edc327",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "沈家·东院杂役房",
-      "payload": {
-        "old_value": "沈家·东院杂役房"
-      },
-      "status": "outdated",
-      "source_chapter": 22,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:22"
-      ],
-      "updated_at": "2026-05-03T02:24:29"
     },
     {
       "id": "mem-character_state-da4c068658f0ba3b",
@@ -1587,23 +762,6 @@
       "updated_at": "2026-05-02T19:43:16"
     },
     {
-      "id": "mem-character_state-ec0661d9227d32ef",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "suspicion_level",
-      "value": "中高-被沈崇岳公开质疑",
-      "payload": {
-        "old_value": "低"
-      },
-      "status": "outdated",
-      "source_chapter": 24,
-      "evidence": [
-        "state_change:shen_guanlan:suspicion_level:24"
-      ],
-      "updated_at": "2026-05-02T23:33:15"
-    },
-    {
       "id": "mem-character_state-947deb35eecd7bcb",
       "layer": "semantic",
       "category": "character_state",
@@ -1657,41 +815,6 @@
       "updated_at": "2026-05-02T19:43:16"
     },
     {
-      "id": "mem-character_state-f6638807f54c1899",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 24,
-      "evidence": [
-        "entity_new:shen_guanlan:24"
-      ],
-      "updated_at": "2026-05-02T23:33:15"
-    },
-    {
-      "id": "mem-character_state-6a25c042cf25d787",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "zhaoque.dark_spot",
-      "value": "暗斑扩大-观察沈峻全程后扩张，但室外光线充足处不明显",
-      "payload": {
-        "old_value": "视野右下暗斑存在"
-      },
-      "status": "outdated",
-      "source_chapter": 25,
-      "evidence": [
-        "state_change:shen_guanlan:zhaoque.dark_spot:25"
-      ],
-      "updated_at": "2026-05-03T00:06:02"
-    },
-    {
       "id": "mem-character_state-325b5828a3f62775",
       "layer": "semantic",
       "category": "character_state",
@@ -1707,74 +830,6 @@
         "state_change:shen_guanlan:zhaoque.finger_numbness:25"
       ],
       "updated_at": "2026-05-02T23:33:15"
-    },
-    {
-      "id": "mem-character_state-38d46fc0dd28709a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "suspicion_level",
-      "value": "高危-沈崇岳拍案下令'必须尽快处理这个废物'",
-      "payload": {
-        "old_value": "中高-被沈崇岳公开质疑修炼速度"
-      },
-      "status": "outdated",
-      "source_chapter": 25,
-      "evidence": [
-        "state_change:shen_guanlan:suspicion_level:25"
-      ],
-      "updated_at": "2026-05-03T00:06:02"
-    },
-    {
-      "id": "mem-character_state-7883b5ac090532dd",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "reputation",
-      "value": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族",
-      "payload": {
-        "old_value": "小比连胜+月度考核通过"
-      },
-      "status": "outdated",
-      "source_chapter": 25,
-      "evidence": [
-        "state_change:shen_guanlan:reputation:25"
-      ],
-      "updated_at": "2026-05-03T01:15:39"
-    },
-    {
-      "id": "mem-character_state-57afab97e2fd113a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "zhaoque.capability_confirmed",
-      "value": "可精确诊断行气路线三处微观缺陷并给出可行修正方案",
-      "payload": {
-        "old_value": "能观察玄息流动路线"
-      },
-      "status": "outdated",
-      "source_chapter": 25,
-      "evidence": [
-        "state_change:shen_guanlan:zhaoque.capability_confirmed:25"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-b718594778e110ec",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "intent_toward_guanlan",
-      "value": "必欲除之-拍案下令处理",
-      "payload": {
-        "old_value": "公开质疑修炼速度"
-      },
-      "status": "outdated",
-      "source_chapter": 25,
-      "evidence": [
-        "state_change:shen_chongyue:intent_toward_guanlan:25"
-      ],
-      "updated_at": "2026-05-03T00:06:02"
     },
     {
       "id": "mem-character_state-1f2d56516d99ad15",
@@ -1811,94 +866,6 @@
         "entity_new:shen_heng:25"
       ],
       "updated_at": "2026-05-02T23:33:15"
-    },
-    {
-      "id": "mem-character_state-e981467ddda9a0f7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 25,
-      "evidence": [
-        "entity_new:shen_guanlan:25"
-      ],
-      "updated_at": "2026-05-03T00:06:02"
-    },
-    {
-      "id": "mem-character_state-d2798faf0774908d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "配角",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 25,
-      "evidence": [
-        "entity_new:shen_chongyue:25"
-      ],
-      "updated_at": "2026-05-03T00:06:02"
-    },
-    {
-      "id": "mem-character_state-68f9bb34f8eac4dd",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "first_seen",
-      "value": "沈安",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 25,
-      "evidence": [
-        "entity_new:shen_an:25"
-      ],
-      "updated_at": "2026-05-03T00:06:02"
-    },
-    {
-      "id": "mem-character_state-56c71156ca89f57f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand_status",
-      "value": "右手三指血管收缩后触觉钝得更厉害——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手触觉正常。",
-      "payload": {
-        "old_value": "右手三指触觉钝化，指尖发白血管收缩"
-      },
-      "status": "outdated",
-      "source_chapter": 26,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand_status:26"
-      ],
-      "updated_at": "2026-05-03T00:30:09"
-    },
-    {
-      "id": "mem-character_state-7d7823698bd4c191",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "zhaoque.dark_spot",
-      "value": "本章仅开启照缺两瞬（每瞬覆盖一页），暗斑未扩大。可控型使用。",
-      "payload": {
-        "old_value": "视野右下暗斑-观察沈峻全程后扩大"
-      },
-      "status": "outdated",
-      "source_chapter": 26,
-      "evidence": [
-        "state_change:shen_guanlan:zhaoque.dark_spot:26"
-      ],
-      "updated_at": "2026-05-03T00:30:09"
     },
     {
       "id": "mem-character_state-053e863783ddf60b",
@@ -1969,77 +936,6 @@
       "updated_at": "2026-05-03T00:06:54"
     },
     {
-      "id": "mem-character_state-03973e35fbe5de63",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "current_task",
-      "value": "奉命调查沈观澜入杂役房前全部过往——每一天每件事每个见过他的人。同时排查门外方向能听到书房动静的人。",
-      "payload": {
-        "old_value": "修炼场监视+向沈崇岳报告"
-      },
-      "status": "outdated",
-      "source_chapter": 26,
-      "evidence": [
-        "state_change:shen_an:current_task:26"
-      ],
-      "updated_at": "2026-05-03T00:30:09"
-    },
-    {
-      "id": "mem-character_state-ce8a5462e997a262",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 26,
-      "evidence": [
-        "entity_new:shen_guanlan:26"
-      ],
-      "updated_at": "2026-05-03T00:30:09"
-    },
-    {
-      "id": "mem-character_state-cf2cc0ecc1b78b23",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "配角",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 26,
-      "evidence": [
-        "entity_new:shen_chongyue:26"
-      ],
-      "updated_at": "2026-05-03T00:54:58"
-    },
-    {
-      "id": "mem-character_state-db91e479ec16693b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "first_seen",
-      "value": "沈安",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 26,
-      "evidence": [
-        "entity_new:shen_an:26"
-      ],
-      "updated_at": "2026-05-03T00:30:09"
-    },
-    {
       "id": "mem-character_state-88033fba2558b862",
       "layer": "semantic",
       "category": "character_state",
@@ -2093,23 +989,6 @@
       "updated_at": "2026-05-03T00:31:30"
     },
     {
-      "id": "mem-character_state-25040c54a966dfda",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand_status",
-      "value": "右手三指食指指尖从白转青再转白——照缺长时间使用后血管收缩后缺血加重。攥拳比之前又慢半息（从慢半拍到更慢），但尚能攥住。在凉风里三指感觉不到冷只感觉到模糊的'凉'像隔了一层油纸。左手触觉完全正常。",
-      "payload": {
-        "old_value": "右手三指触觉钝化加剧——感觉不到斧柄纹路，手指弯曲慢半拍但尚能攥紧。左手完全正常"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand_status:27"
-      ],
-      "updated_at": "2026-05-03T00:54:58"
-    },
-    {
       "id": "mem-character_state-b1fe27da0be254f9",
       "layer": "semantic",
       "category": "character_state",
@@ -2125,128 +1004,6 @@
         "state_change:shen_guanlan:zhaoque.dark_spot:27"
       ],
       "updated_at": "2026-05-03T00:31:30"
-    },
-    {
-      "id": "mem-character_state-41e8372a729d71c7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "evidence_status",
-      "value": "实证收集完成——已掌握三代上百条体检记录中的系统性损伤模式，包括具体损伤位置（四窍穴）、时间规律（第四重起零星→第五重后全覆盖）、历史案例（含沈问松死因疑点）。脑中已拼出损伤链图谱，下一步需将实证整理成可公开展示的证据形式。",
-      "payload": {
-        "old_value": "推测阶段——手头有残卷（被撕处与损伤路线吻合）+沈崇岳篡改功法规避路线信息，但无第三方可验证证据"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "state_change:shen_guanlan:evidence_status:27"
-      ],
-      "updated_at": "2026-05-03T00:54:58"
-    },
-    {
-      "id": "mem-character_state-09b8753eda220e66",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "room_security",
-      "value": "杂役房已被秘密搜查——被角被人翻开后反向掖回（褶口翻到另一面）。沈安调查已从信息追查进入实质搜索阶段，行动速度超出预期。",
-      "payload": {
-        "old_value": "杂役房无异常——已知沈崇岳下令调查但尚未见实质行动"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "state_change:shen_guanlan:room_security:27"
-      ],
-      "updated_at": "2026-05-03T00:54:58"
-    },
-    {
-      "id": "mem-character_state-b5fe00bbfcb20e44",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "personal_threat_assessment",
-      "value": "极高危并升级——沈安已派人秘密搜索杂役房（沈观澜外出期间），调查从'追查历史'进入'监控当下行动'的实质阶段。威胁形态从信息调查升级为空间侵入。沈观澜已察觉但装作无事——将被子重新掖回原方向、斧头挪了半寸作为标记。",
-      "payload": {
-        "old_value": "极高危——沈崇岳从必除转为先查后定，下令深查身世背景及门外偷听者"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "state_change:shen_guanlan:personal_threat_assessment:27"
-      ],
-      "updated_at": "2026-05-03T00:54:58"
-    },
-    {
-      "id": "mem-character_state-f021ae4b41b83f59",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "current_task",
-      "value": "调查已启动实质搜索——趁沈观澜外出期间派人搜查杂役房（被角被翻过）。调查从历史信息追查扩展到当下行为监控。",
-      "payload": {
-        "old_value": "奉命调查沈观澜入杂役房前全部过往+排查门外方向能听到书房动静的人"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "state_change:shen_an:current_task:27"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
-    },
-    {
-      "id": "mem-character_state-eee1643d240bd2f8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "entity_new:shen_guanlan:27"
-      ],
-      "updated_at": "2026-05-03T00:54:58"
-    },
-    {
-      "id": "mem-character_state-be8724ecc84ee96c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "first_seen",
-      "value": "沈安",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "entity_new:shen_an:27"
-      ],
-      "updated_at": "2026-05-03T00:54:58"
-    },
-    {
-      "id": "mem-character_state-debfcf0c85f9dde3",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "沈清源",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "entity_new:shen_qingyuan:27"
-      ],
-      "updated_at": "2026-05-03T01:15:39"
     },
     {
       "id": "mem-character_state-071577c5883221c4",
@@ -2265,24 +1022,6 @@
         "entity_new:gongfage_laoren:27"
       ],
       "updated_at": "2026-05-03T00:31:30"
-    },
-    {
-      "id": "mem-character_state-de50883588861f7a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_wensong",
-      "field": "first_seen",
-      "value": "沈问松",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 27,
-      "evidence": [
-        "entity_new:shen_wensong:27"
-      ],
-      "updated_at": "2026-05-03T00:54:58"
     },
     {
       "id": "mem-character_state-74b423e42553f67c",
@@ -2318,23 +1057,6 @@
         "state_change:shen_guanlan:evidence_status:28"
       ],
       "updated_at": "2026-05-03T00:56:25"
-    },
-    {
-      "id": "mem-character_state-89bb9aa2dad6eb4d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand_status",
-      "value": "照缺消耗后经一夜休息部分恢复——食指青色褪了回到发白，手指弯曲比昨晚快了半息（但仍比正常慢一拍）。证明'照缺的消耗在休息后会恢复一部分，但恢复不到原来的水平'（第10行）。然而下午再次恶化：比中午慢了半息；触觉钝到用右手撑墙时感觉不出砖面粗糙——只能通过手腕受力判断手确实按在上面；右手三指比左手凉一截——'像血走得慢了'（第63行）。照缺恢复是部分性且暂时的，日常活动即可引发二次消耗。",
-      "payload": {
-        "old_value": "右手食指指尖从白转青再转白——长时间照缺使用后血管收缩缺血加重。攥拳比之前慢半息但尚能攥住。三指在凉风中感觉不到冷只感觉到模糊的'凉'像隔油纸"
-      },
-      "status": "outdated",
-      "source_chapter": 28,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand_status:28"
-      ],
-      "updated_at": "2026-05-03T01:15:39"
     },
     {
       "id": "mem-character_state-a536e7cf7b9d8bb2",
@@ -2420,60 +1142,6 @@
         "state_change:shen_an:surveillance_method:28"
       ],
       "updated_at": "2026-05-03T00:56:25"
-    },
-    {
-      "id": "mem-character_state-08a0c33aad611298",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 28,
-      "evidence": [
-        "entity_new:shen_guanlan:28"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-fe1ba63075984174",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "first_seen",
-      "value": "沈安",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 28,
-      "evidence": [
-        "entity_new:shen_an:28"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
-    },
-    {
-      "id": "mem-character_state-0476253759604507",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "配角",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 28,
-      "evidence": [
-        "entity_new:shen_chongyue:28"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
     },
     {
       "id": "mem-character_state-04fcbc3423817d9a",
@@ -2584,24 +1252,6 @@
       "updated_at": "2026-05-03T00:56:25"
     },
     {
-      "id": "mem-character_state-2a821a0c7ec0bf9e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "chenyuanjue_evidence_papers",
-      "field": "first_seen",
-      "value": "沉渊诀损伤证据（三张旧纸）",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 28,
-      "evidence": [
-        "entity_new:chenyuanjue_evidence_papers:28"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
       "id": "mem-character_state-2968d0cf38fe13ae",
       "layer": "semantic",
       "category": "character_state",
@@ -2619,57 +1269,6 @@
       "updated_at": "2026-05-03T01:17:41"
     },
     {
-      "id": "mem-character_state-7e517b3146e6b54a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "situation_analysis",
-      "value": "四线信息全图绘制完成——1)沈崇岳在长老会推审查动议，用制度工具打压，目前缺第二票联署；2)沈清源持有残卷被撕部分的副本，以'你需要找支持'发出交易信号——价码是支持票换筹码，非援助；3)功法阁守档老人在暗中查功法问题，携带旧纸，目的和阵营不明；4)搜房者在升级手法且仍在暗处，门外偷听者持续存在。沈观澜未做决策——'他现在需要的不是朋友，是看清每条线的走向'。从'被动取证+蓄势待发'进入'战略决策窗口期'。",
-      "payload": {
-        "old_value": "威胁持续性升级且精细化——沈安搜房手法升级（翻被角→放头发），博弈进入'检测警觉度'阶段。沈观澜选择按兵不动等待时机"
-      },
-      "status": "outdated",
-      "source_chapter": 29,
-      "evidence": [
-        "state_change:shen_guanlan:situation_analysis:29"
-      ],
-      "updated_at": "2026-05-03T01:39:38"
-    },
-    {
-      "id": "mem-character_state-400bd67b5c089809",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand_status",
-      "value": "走出沈清源书房时手指在袖子里攥得太久僵了一圈，一根一根掰开——右手三指还是凉的。回房后在床沿坐下，手指慢慢攥起——'慢了不只一拍——比昨天更慢。但最后还是攥住了'。右手恶化斜率在加大：从'慢半拍'→'慢了不只一拍'，但核心判断'攥住了'保持不变——尚未失守，但每章都在逼近临界点。",
-      "payload": {
-        "old_value": "照缺消耗后一夜休息部分恢复——食指青色褪回发白，手指弯曲比昨晚快了半息但仍比正常慢一拍。下午再次恶化——比中午慢了半息，触觉钝到感觉不出砖面粗糙，右手三指比左手凉一截"
-      },
-      "status": "outdated",
-      "source_chapter": 29,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand_status:29"
-      ],
-      "updated_at": "2026-05-03T01:39:38"
-    },
-    {
-      "id": "mem-character_state-4feb04b6591772c7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "relationship_with_shen_guanlan",
-      "value": "主动建立信息传递管道——在二房书房以送柴为借口进行首次单独私谈。透露四件关键信息：旧档缺页、审查动议内容与规则、沈崇岳票数不足、残卷被撕部分有人保留。将'你需要找支持'和'有人留着被撕掉的部分'两句话放在同一对话中排列——'不是随机的'（第72行），构成明确交易信号：功法残卷副本换支持票。不是援助，是价码。同时测试了沈观澜的反应速度——沈观澜问'他那一票是哪一房的'而非'为什么审我'暴露了不同寻常的思维层次。",
-      "payload": {
-        "old_value": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书。在月度考核时念名册——暗中帮过但保持表面距离"
-      },
-      "status": "outdated",
-      "source_chapter": 29,
-      "evidence": [
-        "state_change:shen_qingyuan:relationship_with_shen_guanlan:29"
-      ],
-      "updated_at": "2026-05-03T01:39:38"
-    },
-    {
       "id": "mem-character_state-5f29bf0c9073211b",
       "layer": "semantic",
       "category": "character_state",
@@ -2685,23 +1284,6 @@
         "state_change:shen_qingyuan:held_bargaining_chips:29"
       ],
       "updated_at": "2026-05-03T01:17:41"
-    },
-    {
-      "id": "mem-character_state-3f5e41a086abde4d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "strategy",
-      "value": "策略从暗转明——在长老会上正式提审查动议：'杂役弟子跨阶挑战正式弟子，修炼速度异常，建议暂缓一切公开活动，接受功法来源审查'。用制度和程序压制而非暴力——'比拍案下令更危险，因为这一次沈崇岳用的是规则'（第85行）。将自己票放在大房（最小支持面），在保守派长老中寻找第二票联署。敌意从'暗杀型'升级为'制度清除型'——更危险也更有条理。",
-      "payload": {
-        "old_value": "从'调查搜房'→'亲自试探沈观澜'→'下令深查其身世背景'。认定沈观澜为策略性藏拙者后，从'必欲除之'转为'先查后定'"
-      },
-      "status": "outdated",
-      "source_chapter": 29,
-      "evidence": [
-        "state_change:shen_chongyue:strategy:29"
-      ],
-      "updated_at": "2026-05-03T01:39:38"
     },
     {
       "id": "mem-character_state-a8aeb6778f541f1b",
@@ -2755,41 +1337,6 @@
         "entity_new:zhanglao_hui:29"
       ],
       "updated_at": "2026-05-03T01:17:41"
-    },
-    {
-      "id": "mem-character_state-dfca89e9b5296df2",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "沈清源",
-      "payload": {
-        "tier": "配角",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 29,
-      "evidence": [
-        "entity_new:shen_qingyuan:29"
-      ],
-      "updated_at": "2026-05-03T01:39:38"
-    },
-    {
-      "id": "mem-character_state-c7153d41bc0c781c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "right_hand_status",
-      "value": "手指青色淡了——不是恢复，是青转成了更深的灰白。弯曲慢了不只两拍。手指根部发僵。但最后一根手指还是贴住了掌心——'他把右手的手指一根一根弯回去。慢了不只两拍。但最后一根手指还是贴住了掌心'（第183行）。恶化斜率加大：从'慢一拍'到'慢不只一拍'到'慢不只两拍'，颜色从'青色'→'发白'→'灰白'。核心判定'攥住了'仍成立但越来越勉强——正在逼近临界点",
-      "payload": {
-        "old_value": "走出来沈清源书房时手指攥久僵了一圈——右手三指还是凉的。慢不只一拍但最后攥住了"
-      },
-      "status": "outdated",
-      "source_chapter": 30,
-      "evidence": [
-        "state_change:shen_guanlan:right_hand_status:30"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-9b609b204af38c8c",
@@ -2860,24 +1407,6 @@
       "updated_at": "2026-05-03T01:41:23"
     },
     {
-      "id": "mem-character_state-9cbba0c669cfd193",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "first_seen",
-      "value": "沈崇礼",
-      "payload": {
-        "tier": "配角",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 30,
-      "evidence": [
-        "entity_new:shen_chongli:30"
-      ],
-      "updated_at": "2026-05-03T02:24:29"
-    },
-    {
       "id": "mem-character_state-a657e486af12202f",
       "layer": "semantic",
       "category": "character_state",
@@ -2932,41 +1461,6 @@
       "updated_at": "2026-05-03T01:41:23"
     },
     {
-      "id": "mem-character_state-6774d16410dfaa5b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "沈清源",
-      "payload": {
-        "tier": "配角",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 30,
-      "evidence": [
-        "entity_new:shen_qingyuan:30"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-77d7bbe60262ab6e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "灵药坊市（柳家摊位侧后方）",
-      "payload": {
-        "old_value": "杂役房"
-      },
-      "status": "outdated",
-      "source_chapter": 31,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:31"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
-    },
-    {
       "id": "mem-character_state-f80f87529b0046be",
       "layer": "semantic",
       "category": "character_state",
@@ -2982,40 +1476,6 @@
         "state_change:shen_guanlan:physical.照缺_side_effects.finger_grey_spread:31"
       ],
       "updated_at": "2026-05-03T02:26:50"
-    },
-    {
-      "id": "mem-character_state-df11b86e380689ac",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.照缺_side_effects.finger_control_delay",
-      "value": "慢不只三拍——拇指和食指拢了三次才夹住麻绳；灰白三根手指贴住掌心迟了三拍",
-      "payload": {
-        "old_value": "慢不只两拍"
-      },
-      "status": "outdated",
-      "source_chapter": 31,
-      "evidence": [
-        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:31"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
-    },
-    {
-      "id": "mem-character_state-8195e41a655ef29b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.照缺_side_effects.touch_sensation",
-      "value": "严重钝化——几乎感觉不到自己拇指在捏什么，像在捏别人的手指；右手接不住麻绳的粗糙",
-      "payload": {
-        "old_value": "轻度迟钝"
-      },
-      "status": "outdated",
-      "source_chapter": 31,
-      "evidence": [
-        "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:31"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
     },
     {
       "id": "mem-character_state-fa505c1ee601113f",
@@ -3035,23 +1495,6 @@
       "updated_at": "2026-05-03T02:26:50"
     },
     {
-      "id": "mem-character_state-d8e7e2a6c7267de6",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "mental_state",
-      "value": "决断——经历'自保vs救人'挣扎后，身体先于大脑行动，选择向沈崇礼说出真相",
-      "payload": {
-        "old_value": "警觉戒备——等待沈崇岳的下一步"
-      },
-      "status": "outdated",
-      "source_chapter": 31,
-      "evidence": [
-        "state_change:shen_guanlan:mental_state:31"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
-    },
-    {
       "id": "mem-character_state-ba34ed10bd3b807e",
       "layer": "semantic",
       "category": "character_state",
@@ -3067,24 +1510,6 @@
         "state_change:shen_guanlan:situation_analysis.peer_into_trap_awareness:31"
       ],
       "updated_at": "2026-05-03T02:26:50"
-    },
-    {
-      "id": "mem-character_state-3269e38cd90747e0",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "liu_alchemist",
-      "field": "first_seen",
-      "value": "柳家炼丹师（中年人）",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 31,
-      "evidence": [
-        "entity_new:liu_alchemist:31"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
     },
     {
       "id": "mem-character_state-5efdbca7d86ac092",
@@ -3103,109 +1528,6 @@
         "entity_new:pozhang_dan:31"
       ],
       "updated_at": "2026-05-03T02:26:50"
-    },
-    {
-      "id": "mem-character_state-841e139cb664b08c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "first_seen",
-      "value": "沈崇礼",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 31,
-      "evidence": [
-        "entity_new:shen_chongli:31"
-      ],
-      "updated_at": "2026-05-03T02:53:06"
-    },
-    {
-      "id": "mem-character_state-70f331be773f72ae",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "灵药坊市出口→离开坊市返程",
-      "payload": {
-        "old_value": "灵药坊市（柳家摊位侧后方）"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-088fa41530e53e5e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.照缺_side_effects.finger_control_delay",
-      "value": "慢了几拍他没数——灰白手指在袖子里弯下去的速度仍严重滞后，但能攥住了（'迟了不止三拍。但贴住了。'）",
-      "payload": {
-        "old_value": "慢不只三拍——拇指和食指拢了三次才夹住麻绳；灰白三根手指贴住掌心迟了三拍"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-462d6a03e8c236fd",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.照缺_side_effects.touch_sensation",
-      "value": "右手触觉在粗糙麻绳上只剩一层极薄触感——像隔了一张油纸在摸东西（第109行）。持续钝化未恢复",
-      "payload": {
-        "old_value": "严重钝化——几乎感觉不到自己拇指在捏什么，像在捏别人的手指"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-5ffc3294b75ffa7e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "mental_state",
-      "value": "从被动应对转向主动确认——复盘沈崇礼三问后意识到'这不对'（沈崇礼跳过'是不是真的'环节），推断沈崇礼立场不稳，决定今晚主动找沈崇礼确认联署签字的理由今天还在不在。关键转变：不再只防沈崇岳的陷阱，开始主动探查关键人的立场",
-      "payload": {
-        "old_value": "决断——经历'自保vs救人'挣扎后，身体先于大脑行动，选择向沈崇礼说出真相"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "state_change:shen_guanlan:mental_state:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-d2aa8039bc130ba9",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.对沈崇礼签字的判断",
-      "value": "从沈崇礼的侧身掩护+摸袖子的动作（与昨日签联署前一模一样）推断：1)沈崇礼签联署可能不是完全自愿——'被沈崇岳用别的理由逼的'；2)沈崇礼的立场没有沈崇岳以为的那么稳。决定今晚去确认联署签字的理由是否还在。",
-      "payload": {
-        "old_value": "仅知沈崇礼签了联署（第30章沈清源告知），不知其签字理由和真实立场"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.对沈崇礼签字的判断:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
     },
     {
       "id": "mem-character_state-c88bbe56699d086d",
@@ -3242,23 +1564,6 @@
       "updated_at": "2026-05-03T02:53:06"
     },
     {
-      "id": "mem-character_state-6c9dcc11f055b376",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "current_task",
-      "value": "新增任务——调查沈崇礼昨晚离开东院偏厅后见过谁。调查范围从沈观澜的个人背景扩展到沈崇礼的社交网络和时间窗口。散场后已快步走向沈家宅院——调查已实质启动",
-      "payload": {
-        "old_value": "调查沈观澜——已完成杂役房搜查（被角翻过→放头发），持续监控"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "state_change:shen_an:current_task:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
       "id": "mem-character_state-5d133e86f05cc381",
       "layer": "semantic",
       "category": "character_state",
@@ -3274,146 +1579,6 @@
         "state_change:liu_alchemist:behavior.reaction_to_questioning:32"
       ],
       "updated_at": "2026-05-03T02:53:06"
-    },
-    {
-      "id": "mem-character_state-19e79671afa03781",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "first_seen",
-      "value": "沈崇礼",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "entity_new:shen_chongli:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-eef3ea6a34e352e6",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "entity_new:shen_chongyue:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-fec4345c4310b8ff",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "first_seen",
-      "value": "沈安",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "entity_new:shen_an:32"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-61e1e15e7ccfae40",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "liu_alchemist",
-      "field": "first_seen",
-      "value": "柳家炼丹师（中年人）",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 32,
-      "evidence": [
-        "entity_new:liu_alchemist:32"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-12f7a3bd925be6a3",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "杂役房→围墙边石板路→沈崇礼住所（东院长老区北角）→返回杂役房",
-      "payload": {
-        "old_value": "灵药坊市出口→离开坊市返程"
-      },
-      "status": "outdated",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:33"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-20023467f94c6bbe",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.照缺_side_effects.finger_control_delay",
-      "value": "慢了不止三拍——但攥住的速度没有比白天更慢，没有继续恶化（第7行）。手指一根一根弯下去——慢了不止三拍但弯下去了（第119行）。回到杂役房后在月光下攥住——'迟了不止三拍。但攥住了。'（第163行）。代价暂时停止恶化——首次出现稳定的信号",
-      "payload": {
-        "old_value": "慢了几拍他没数——灰白手指在袖子里弯下去的速度仍严重滞后，但能攥住了（'迟了不止三拍。但贴住了。'）"
-      },
-      "status": "outdated",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:33"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-adb5ae26b1f9d4eb",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.照缺_side_effects.touch_sensation",
-      "value": "触觉还是钝的——'隔着一张油纸在感觉自己的体温'（第7行）。右手灰白三根手指互相碰触时触觉钝。指节贴住掌心的力道不是通过触觉感知的——是腕用力时从前臂传上来的压力（第141行）。触觉钝化保持在与第32章相当的水平——未恢复但未加深",
-      "payload": {
-        "old_value": "右手触觉在粗糙麻绳上只剩一层极薄触感——像隔了一张油纸在摸东西。持续钝化未恢复"
-      },
-      "status": "outdated",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:33"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-8454b40bc1a74082",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "mental_state",
-      "value": "从'确认沈崇礼立场'推进到'确认了且拿到了比预期更多的东西'。夜访拿到三件事：1)沈崇礼的签字理由死了——沈崇岳拿不到沈崇礼的第三票推荐；2)沈崇礼会查破障丹并做沈崇岳管不到的事；3)第三票在二房——不在保守派。结论：'他的阵营不再是一个人。'（第155行）。下一步行动已明确：需要见沈清源——确认沈清源是否知道沈崇岳在他的房属里拉拢别人。关键转变：从'单次接触确认立场'升级为'系统性构建反审查阵营'",
-      "payload": {
-        "old_value": "从被动应对转向主动确认——复盘沈崇礼三问后意识到'这不对'（沈崇礼跳过'是不是真的'环节），推断沈崇礼立场不稳，决定今晚主动找沈崇礼确认联署签字的理由今天还在不在。关键转变：不再只防沈崇岳的陷阱，开始主动探查关键人的立场"
-      },
-      "status": "outdated",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:mental_state:33"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
     },
     {
       "id": "mem-character_state-d7176ca65a240e36",
@@ -3586,78 +1751,6 @@
       "updated_at": "2026-05-03T03:14:30"
     },
     {
-      "id": "mem-character_state-7e8302331c41f325",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "first_seen",
-      "value": "沈崇礼",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 33,
-      "evidence": [
-        "entity_new:shen_chongli:33"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-ceaff87f04c1cb57",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 33,
-      "evidence": [
-        "entity_new:shen_chongyue:33"
-      ],
-      "updated_at": "2026-05-03T03:51:56"
-    },
-    {
-      "id": "mem-character_state-b67b7eae77dbfc37",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "first_seen",
-      "value": "沈安",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 33,
-      "evidence": [
-        "entity_new:shen_an:33"
-      ],
-      "updated_at": "2026-05-03T04:55:50"
-    },
-    {
-      "id": "mem-character_state-b9f3c8af8c251181",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "沈清源",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 33,
-      "evidence": [
-        "entity_new:shen_qingyuan:33"
-      ],
-      "updated_at": "2026-05-03T04:55:50"
-    },
-    {
       "id": "mem-character_state-55782440daa0d216",
       "layer": "semantic",
       "category": "character_state",
@@ -3761,23 +1854,6 @@
       "updated_at": "2026-05-03T03:52:55"
     },
     {
-      "id": "mem-character_state-fd405da9307df20c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.照缺_side_effects.finger_control_delay",
-      "value": "慢七拍——拇指和食指弯不到底，只有中指能碰到掌心。右手三根灰白手指从弯的姿势往外掰不开。照缺第三次开启时手指自主失控——'手指自己攥了，截断了他下的指令'。回到杂役房后用左手帮右手一根一根掰开又弯回去",
-      "payload": {
-        "old_value": "慢了不止三拍——但攥住的速度没有比白天更慢，没有继续恶化。手指一根一根弯下去慢不止三拍但弯下去了"
-      },
-      "status": "outdated",
-      "source_chapter": 34,
-      "evidence": [
-        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:34"
-      ],
-      "updated_at": "2026-05-03T04:17:59"
-    },
-    {
       "id": "mem-character_state-936fc8907f49c850",
       "layer": "semantic",
       "category": "character_state",
@@ -3810,40 +1886,6 @@
         "state_change:shen_guanlan:physical.照缺_side_effects.stabilization_signal:34"
       ],
       "updated_at": "2026-05-03T03:52:55"
-    },
-    {
-      "id": "mem-character_state-5de1bc99da255fbb",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "杂役房→东院偏厅→围墙边石板路→杂役房",
-      "payload": {
-        "old_value": "杂役房→围墙边石板路→沈崇礼住所（东院长老区北角）→返回杂役房"
-      },
-      "status": "outdated",
-      "source_chapter": 34,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:34"
-      ],
-      "updated_at": "2026-05-03T04:17:59"
-    },
-    {
-      "id": "mem-character_state-39ac812e5da58ccd",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "mental_state",
-      "value": "从'构建阵营'进入'应对威胁升级'——灵药坊市陷阱捕到了一条公开验证和一颗修正后远超原版的破障丹，但也让沈崇岳看到了修正能力本身。沈观澜意识到：'沈崇岳要看的是修正。是那颗丹在沈观澜手里从有问题变成比原版强的过程中，到底发生了什么。'下一步行动排序发生改变：在见沈清源之前，需要先判断沈崇岳要拿修正能力做什么",
-      "payload": {
-        "old_value": "确认沈崇礼立场且拿到了比预期更多的东西。结论：'他的阵营不再是一个人。'下一步行动已明确：需要见沈清源"
-      },
-      "status": "outdated",
-      "source_chapter": 34,
-      "evidence": [
-        "state_change:shen_guanlan:mental_state:34"
-      ],
-      "updated_at": "2026-05-03T04:17:59"
     },
     {
       "id": "mem-character_state-040257bf8205e230",
@@ -3932,94 +1974,6 @@
       "updated_at": "2026-05-03T03:52:55"
     },
     {
-      "id": "mem-character_state-bd4f6d391c69ddd3",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "first_seen",
-      "value": "沈崇礼",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 34,
-      "evidence": [
-        "entity_new:shen_chongli:34"
-      ],
-      "updated_at": "2026-05-03T04:17:59"
-    },
-    {
-      "id": "mem-character_state-8677abaf736eb4e7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 34,
-      "evidence": [
-        "entity_new:shen_chongyue:34"
-      ],
-      "updated_at": "2026-05-03T04:17:59"
-    },
-    {
-      "id": "mem-character_state-38c81ea8960912ec",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 34,
-      "evidence": [
-        "entity_new:shen_guanlan:34"
-      ],
-      "updated_at": "2026-05-03T04:17:59"
-    },
-    {
-      "id": "mem-character_state-84e517276b862136",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "mental_state",
-      "value": "在沈崇岳的棋盘上走出一手反棋——打出功法牌将沈崇岳将了一军，争取到一天时间。认知实现决定性突破：真正的目标不是沈崇岳个人，而是沈家评判修炼者的规则体系。将评判大会定性为'让规则本身站上审判台'。态度从被动应对转为战略性主动——'在别人的规则里翻盘——只能证明对方的规则是错的。'但明确知道优势是暂时的——沈崇岳查完功法阁后会有新筹码。",
-      "payload": {
-        "old_value": "从'构建阵营'进入'应对威胁升级'——灵药坊市陷阱捕到了公开验证和修正丹药，但沈崇岳看到了修正能力。下一步优先级：先判断沈崇岳意图→再见沈清源。"
-      },
-      "status": "outdated",
-      "source_chapter": 35,
-      "evidence": [
-        "state_change:shen_guanlan:mental_state:35"
-      ],
-      "updated_at": "2026-05-03T04:55:49"
-    },
-    {
-      "id": "mem-character_state-69637e5e9dce4e4a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "strategy.next_action",
-      "value": "三步计划——今晚休息恢复右手（慢七拍到至少慢五拍）；明天见沈清源查清二房第三票由谁执掌；后天早上赴东院见沈崇岳（届时沈崇岳已查完功法阁记录，会有新选项）。目标从'应对沈崇岳个人'升级为'在评判大会上让规则本身站上审判台'。",
-      "payload": {
-        "old_value": "先判断沈崇岳要拿今天看到的修正能力做什么，之后再按原计划见沈清源确认二房第三票情况。"
-      },
-      "status": "outdated",
-      "source_chapter": 35,
-      "evidence": [
-        "state_change:shen_guanlan:strategy.next_action:35"
-      ],
-      "updated_at": "2026-05-03T07:32:48"
-    },
-    {
       "id": "mem-character_state-58368a93a6ddd0b5",
       "layer": "semantic",
       "category": "character_state",
@@ -4054,40 +2008,6 @@
       "updated_at": "2026-05-03T04:17:59"
     },
     {
-      "id": "mem-character_state-a95f50c12a652283",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "东院偏厅外侧门过道→偏厅侧门外石板路→杂役房",
-      "payload": {
-        "old_value": "杂役房→东院偏厅→围墙边石板路→杂役房（第34章路线）"
-      },
-      "status": "outdated",
-      "source_chapter": 35,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:35"
-      ],
-      "updated_at": "2026-05-03T04:55:49"
-    },
-    {
-      "id": "mem-character_state-2506e1293f918d3a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "stance.strategy",
-      "value": "从观察者升级为直接要挟者——在过道单独堵住沈观澜给出两个选择（等第三票/交出照缺秘密）。但被沈观澜反提案将了一军——'一个习惯了在暗处打算盘的人，手里的珠子自己被人拨了一下。'（第107段）。快速调整策略：接受功法阁查证作为时间窗口（'你的提议我考虑'），同时主动透露二房第三票不受自己控制——既是信息让步也是对自身权力局限的承认。新方向：通过功法阁记录获取新筹码——'查完之后他会有新的筹码。'",
-      "payload": {
-        "old_value": "策略型观察者——从关注照缺转向评估修正能力的战略价值。眼睛'计数的亮'在计算修正能力的应用场景。从'消除威胁'策略转向潜在的'利用工具'策略。"
-      },
-      "status": "outdated",
-      "source_chapter": 35,
-      "evidence": [
-        "state_change:shen_chongyue:stance.strategy:35"
-      ],
-      "updated_at": "2026-05-03T04:55:50"
-    },
-    {
       "id": "mem-character_state-7d51ad9487caca93",
       "layer": "semantic",
       "category": "character_state",
@@ -4120,42 +2040,6 @@
         "state_change:shen_chongli:stance.ally_status:35"
       ],
       "updated_at": "2026-05-03T04:17:59"
-    },
-    {
-      "id": "mem-character_state-2e423d3ec9a4783d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 35,
-      "evidence": [
-        "entity_new:shen_guanlan:35"
-      ],
-      "updated_at": "2026-05-03T04:55:50"
-    },
-    {
-      "id": "mem-character_state-f7816794fd4e2810",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 35,
-      "evidence": [
-        "entity_new:shen_chongyue:35"
-      ],
-      "updated_at": "2026-05-03T04:55:50"
     },
     {
       "id": "mem-character_state-f38a3f6b97b7827e",
@@ -4194,23 +2078,6 @@
       "updated_at": "2026-05-03T04:17:59"
     },
     {
-      "id": "mem-character_state-c22f197b90367226",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.手指控制",
-      "value": "晨起恢复至慢五拍——中指弯到底五拍触掌心，拇指弯到一半停在半途，食指指节抖了一下没走到头。灰白区域颜色比昨晚浅了一点——灵力平复后血液回流带回一层颜色，触觉钝感比昨晚薄了一点。但用照缺看玄钟后拇指僵度增加——'拇指的僵度比早上多了一层'，弯的幅度从大半成退回到不到三分之一，迟了不止五拍。照缺使用直接导致手指控制恶化——恢复被照缺消耗对冲。",
-      "payload": {
-        "old_value": "慢七拍——拇指和食指弯不到底，只有中指能碰到掌心。需左手帮右手才能攥住。灵力平复后退化回原速。"
-      },
-      "status": "outdated",
-      "source_chapter": 36,
-      "evidence": [
-        "state_change:shen_guanlan:physical.手指控制:36"
-      ],
-      "updated_at": "2026-05-03T05:35:09"
-    },
-    {
       "id": "mem-character_state-9fc35aabc1a72b1a",
       "layer": "semantic",
       "category": "character_state",
@@ -4228,23 +2095,6 @@
       "updated_at": "2026-05-03T04:55:49"
     },
     {
-      "id": "mem-character_state-7b53d74d6194dd14",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.玄钟结构",
-      "value": "通过照缺发现三层结构——第一层：九道灵纹各含两层结构，表层是引导灵力的纹路，表层下有暗纹——人手刻上去的连续脉络。上八道暗纹相连，第九道暗纹在起点处即停——'刻到那里停了一刀'。第二层：裂痕穿透铜壁外层和中间层，停在内层表面。内层表面分布十几条更细更老的裂缝——'不像是被敲出来的。像是铜壁在铸造冷却的过程中自己裂的'。第三层推断：胎里缺——'这个钟在铸造的时候就带着伤'。第九道灵纹的暗纹断了是因为铸钟人知道内层有裂缝、灵纹走不通。原本可能十道灵纹——'第九道是最后一道完整的——第十道根本就没刻上去，因为内层裂缝的位置恰好就在第十道应该走的位置。'",
-      "payload": {
-        "old_value": "只知玄钟被自己敲响后裂开——第九道灵纹上有裂痕。钟鸣触发钟裂。不确定裂痕性质。"
-      },
-      "status": "outdated",
-      "source_chapter": 36,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.玄钟结构:36"
-      ],
-      "updated_at": "2026-05-03T05:35:10"
-    },
-    {
       "id": "mem-character_state-2deac6f01280b56a",
       "layer": "semantic",
       "category": "character_state",
@@ -4260,23 +2110,6 @@
         "state_change:shen_guanlan:knowledge.第三票执票人:36"
       ],
       "updated_at": "2026-05-03T04:55:49"
-    },
-    {
-      "id": "mem-character_state-187c5085710f83cc",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "杂役房→二房偏院（沈清源住所）→测试广场（玄钟前）→东院偏厅（见沈崇岳）→杂役房",
-      "payload": {
-        "old_value": "杂役房（第35章末）"
-      },
-      "status": "outdated",
-      "source_chapter": 36,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:36"
-      ],
-      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-039211672daa8073",
@@ -4347,96 +2180,6 @@
       "updated_at": "2026-05-03T04:55:50"
     },
     {
-      "id": "mem-character_state-9be6d11fc6cfef39",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 36,
-      "evidence": [
-        "entity_new:shen_guanlan:36"
-      ],
-      "updated_at": "2026-05-03T05:35:10"
-    },
-    {
-      "id": "mem-character_state-03c224a174db7709",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "沈清源",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 36,
-      "evidence": [
-        "entity_new:shen_qingyuan:36"
-      ],
-      "updated_at": "2026-05-03T05:35:10"
-    },
-    {
-      "id": "mem-character_state-de18cec6627a73fa",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 36,
-      "evidence": [
-        "entity_new:shen_chongyue:36"
-      ],
-      "updated_at": "2026-05-03T05:35:10"
-    },
-    {
-      "id": "mem-character_state-1454693a04a4db97",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "first_seen",
-      "value": "玄钟",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 36,
-      "evidence": [
-        "entity_new:mystic_bell:36"
-      ],
-      "updated_at": "2026-05-03T05:35:10"
-    },
-    {
-      "id": "mem-character_state-b7dd989ca9c624ca",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_erfang_vote_holder",
-      "field": "first_seen",
-      "value": "二房神秘人",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 36,
-      "evidence": [
-        "entity_new:shen_erfang_vote_holder:36"
-      ],
-      "updated_at": "2026-05-03T05:35:10"
-    },
-    {
       "id": "mem-character_state-22dc31be0f470647",
       "layer": "semantic",
       "category": "character_state",
@@ -4453,23 +2196,6 @@
         "entity_new:shen_an:36"
       ],
       "updated_at": "2026-05-03T04:55:50"
-    },
-    {
-      "id": "mem-character_state-eb4e91e95fe08e17",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.手指控制",
-      "value": "三次照缺后——拇指弯不到三成，食指动不了",
-      "payload": {
-        "old_value": "晨起恢复至慢五拍"
-      },
-      "status": "outdated",
-      "source_chapter": 37,
-      "evidence": [
-        "state_change:shen_guanlan:physical.手指控制:37"
-      ],
-      "updated_at": "2026-05-03T06:05:59"
     },
     {
       "id": "mem-character_state-576430aca97c907b",
@@ -4538,164 +2264,6 @@
         "state_change:shen_guanlan:knowledge.二十年前时间线:37"
       ],
       "updated_at": "2026-05-03T05:35:10"
-    },
-    {
-      "id": "mem-character_state-b560da114289c99f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 37,
-      "evidence": [
-        "entity_new:shen_guanlan:37"
-      ],
-      "updated_at": "2026-05-03T06:05:59"
-    },
-    {
-      "id": "mem-character_state-e1147404f79a777e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "shen_chongyue",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 37,
-      "evidence": [
-        "entity_new:shen_chongyue:37"
-      ],
-      "updated_at": "2026-05-03T06:05:59"
-    },
-    {
-      "id": "mem-character_state-1245887b702fa1c1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "shen_qingyuan",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 37,
-      "evidence": [
-        "entity_new:shen_qingyuan:37"
-      ],
-      "updated_at": "2026-05-03T06:05:59"
-    },
-    {
-      "id": "mem-character_state-e57d7aebeada8023",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "first_seen",
-      "value": "mystic_bell",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 37,
-      "evidence": [
-        "entity_new:mystic_bell:37"
-      ],
-      "updated_at": "2026-05-03T06:05:59"
-    },
-    {
-      "id": "mem-character_state-34450b3ac0bb7d8e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_erfang_vote_holder",
-      "field": "first_seen",
-      "value": "shen_erfang_vote_holder",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 37,
-      "evidence": [
-        "entity_new:shen_erfang_vote_holder:37"
-      ],
-      "updated_at": "2026-05-03T06:05:59"
-    },
-    {
-      "id": "mem-character_state-a26a528f966b71de",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.手指控制",
-      "value": "进一步恶化——拇指弯不到两成，食指纹丝不动，中指触心慢得不再计数",
-      "payload": {
-        "old_value": "三次照缺后——拇指弯不到三成，食指动不了"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:physical.手指控制:38"
-      ],
-      "updated_at": "2026-05-03T06:37:20"
-    },
-    {
-      "id": "mem-character_state-4cbe4180cf9a8822",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.触觉",
-      "value": "油纸厚度比昨天厚一层——钝感变厚，神经末梢信号持续减弱",
-      "payload": {
-        "old_value": "右手触觉尚存"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:physical.触觉:38"
-      ],
-      "updated_at": "2026-05-03T06:37:20"
-    },
-    {
-      "id": "mem-character_state-f9dabc752db71d38",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.暗斑状态",
-      "value": "烧灼感比昨天更清楚，刺痒→烧，器质性损伤继续推进",
-      "payload": {
-        "old_value": "边缘烧灼感，闭眼时眼皮后红一小片"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:physical.暗斑状态:38"
-      ],
-      "updated_at": "2026-05-03T06:37:20"
-    },
-    {
-      "id": "mem-character_state-1da35f5cbc94147e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "东院厢房",
-      "payload": {
-        "old_value": "杂役房"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:38"
-      ],
-      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-c70bd9d7ccda80d8",
@@ -4851,78 +2419,6 @@
       "updated_at": "2026-05-03T06:08:30"
     },
     {
-      "id": "mem-character_state-6cec5c5d7ece1ccc",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "entity_new:shen_guanlan:38"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
-    {
-      "id": "mem-character_state-24e4a3c900d99a84",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "entity_new:shen_chongyue:38"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
-    {
-      "id": "mem-character_state-70a63ba116c7de7a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "沈清源",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "entity_new:shen_qingyuan:38"
-      ],
-      "updated_at": "2026-05-03T07:07:43"
-    },
-    {
-      "id": "mem-character_state-ef32a8dc4a4f05c6",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "first_seen",
-      "value": "玄钟",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "entity_new:mystic_bell:38"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
-    {
       "id": "mem-character_state-89d1c29d3836f842",
       "layer": "semantic",
       "category": "character_state",
@@ -4939,24 +2435,6 @@
         "entity_new:shen_erfang_vote_holder:38"
       ],
       "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-3dec062ebccc72b0",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "forest_watcher",
-      "field": "first_seen",
-      "value": "林中神秘人",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "entity_new:forest_watcher:38"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
     },
     {
       "id": "mem-character_state-36362da908d8a109",
@@ -4977,41 +2455,6 @@
       "updated_at": "2026-05-03T06:08:30"
     },
     {
-      "id": "mem-character_state-078f4591fe6c7b3e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "chenyuan_jue",
-      "field": "first_seen",
-      "value": "沉渊诀",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "entity_new:chenyuan_jue:38"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
-    {
-      "id": "mem-character_state-0b576b6418a58dba",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.手指控制",
-      "value": "拇指弯不到两成——也许只剩一成半，食指纹丝不动，中指碰到掌心但比昨天更慢——触觉反馈更钝",
-      "payload": {
-        "old_value": "拇指弯不到两成，食指纹丝不动，中指触心慢得不再计数"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "state_change:shen_guanlan:physical.手指控制:39"
-      ],
-      "updated_at": "2026-05-03T07:07:43"
-    },
-    {
       "id": "mem-character_state-f2a20df08763f6fa",
       "layer": "semantic",
       "category": "character_state",
@@ -5027,23 +2470,6 @@
         "state_change:shen_guanlan:physical.触觉:39"
       ],
       "updated_at": "2026-05-03T06:37:20"
-    },
-    {
-      "id": "mem-character_state-840b90a7340ce0f0",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.暗斑状态",
-      "value": "烧灼从'烫'升级为'灼'——像东西在视野边缘一寸一寸往里吃。照缺深度使用后面积比开照缺前大一圈。闭眼后眼皮后红色范围扩大——器质性损伤继续推进。面积已比昨日大一圈",
-      "payload": {
-        "old_value": "边缘烧灼感，闭眼时眼皮后红色小片，比昨天更清楚"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "state_change:shen_guanlan:physical.暗斑状态:39"
-      ],
-      "updated_at": "2026-05-03T07:07:43"
     },
     {
       "id": "mem-character_state-7636f3842064a195",
@@ -5233,150 +2659,6 @@
       "updated_at": "2026-05-03T06:37:21"
     },
     {
-      "id": "mem-character_state-ee4dd1600566cb61",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:shen_guanlan:39"
-      ],
-      "updated_at": "2026-05-03T07:07:43"
-    },
-    {
-      "id": "mem-character_state-4a235f2695ab56c5",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "first_seen",
-      "value": "玄钟",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:mystic_bell:39"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
-      "id": "mem-character_state-7d919bd3c31d0b6b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "forest_watcher",
-      "field": "first_seen",
-      "value": "林中神秘人",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:forest_watcher:39"
-      ],
-      "updated_at": "2026-05-03T07:32:49"
-    },
-    {
-      "id": "mem-character_state-9433c81eb4a7946c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:shen_chongyue:39"
-      ],
-      "updated_at": "2026-05-03T07:07:43"
-    },
-    {
-      "id": "mem-character_state-e0605ac3d8a0a964",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gray_material",
-      "field": "first_seen",
-      "value": "灰质",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:gray_material:39"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
-      "id": "mem-character_state-5a7a521d769a2681",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "dark_spot",
-      "field": "first_seen",
-      "value": "暗斑",
-      "payload": {
-        "tier": "次要",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:dark_spot:39"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
-      "id": "mem-character_state-668d74949d2cd71f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "spirit_inscription_9",
-      "field": "first_seen",
-      "value": "第九道灵纹",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:spirit_inscription_9:39"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
-      "id": "mem-character_state-b6df362d412e34a3",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "ceshi_guangchang",
-      "field": "first_seen",
-      "value": "测试广场",
-      "payload": {
-        "tier": "次要",
-        "type": "地点"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:ceshi_guangchang:39"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
       "id": "mem-character_state-0d9b058d17952443",
       "layer": "semantic",
       "category": "character_state",
@@ -5395,42 +2677,6 @@
       "updated_at": "2026-05-03T06:37:21"
     },
     {
-      "id": "mem-character_state-ca2ba89f0ffc0f24",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "chenyuan_jue",
-      "field": "first_seen",
-      "value": "沉渊诀",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:chenyuan_jue:39"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
-      "id": "mem-character_state-801a78aee83bab03",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "zhaoque_ability",
-      "field": "first_seen",
-      "value": "照缺",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 39,
-      "evidence": [
-        "entity_new:zhaoque_ability:39"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
       "id": "mem-character_state-f13f5a34e7fe247b",
       "layer": "semantic",
       "category": "character_state",
@@ -5446,23 +2692,6 @@
         "state_change:shen_guanlan:physical.手指控制:40"
       ],
       "updated_at": "2026-05-03T07:08:28"
-    },
-    {
-      "id": "mem-character_state-59cf4da9839123a1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.暗斑状态",
-      "value": "边缘在烧——眼皮后红色比昨晚更大。边缘从昨天的圆形变成不规则锯齿状。锯齿状边缘在视野下方一闪一闪地明灭。器质性损伤从圆形扩散进入锯齿状不规则扩散阶段——暗示损伤机制正在变化",
-      "payload": {
-        "old_value": "烧灼从'烫'升级为'灼'——像东西在视野边缘一寸一寸往里吃。面积比昨日大了一圈。闭眼时眼皮后红色范围扩大"
-      },
-      "status": "outdated",
-      "source_chapter": 40,
-      "evidence": [
-        "state_change:shen_guanlan:physical.暗斑状态:40"
-      ],
-      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-4ef6419f30d5687f",
@@ -5550,23 +2779,6 @@
       "updated_at": "2026-05-03T07:08:28"
     },
     {
-      "id": "mem-character_state-045a911f8acb7c36",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "strategy.时间压力",
-      "value": "时间窗口收窄：又过了一夜——剩二到四天。玄钟还在漏灰质——不快但均匀。二到四天窗口内第九道灵纹根基悬空。必须在明天到四天内见到二房执票人并说服他签票",
-      "payload": {
-        "old_value": "硬性倒计时——三到五天内必须拿到第三票。灰质根基三到五天内消失"
-      },
-      "status": "outdated",
-      "source_chapter": 40,
-      "evidence": [
-        "state_change:shen_guanlan:strategy.时间压力:40"
-      ],
-      "updated_at": "2026-05-03T07:32:48"
-    },
-    {
       "id": "mem-character_state-f7d48d7ac428b673",
       "layer": "semantic",
       "category": "character_state",
@@ -5582,40 +2794,6 @@
         "state_change:shen_chongyue:knowledge.对二房执票人了解:40"
       ],
       "updated_at": "2026-05-03T07:08:28"
-    },
-    {
-      "id": "mem-character_state-9fe9d5879f4c123b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "strategy.协助沈观澜进度",
-      "value": "升级为主动协助获取第三票——同意明天去约二房执票人（但不保证见到）。在听到完整缺陷图谱后敲了一下——但这一声比之前任何一次都轻。注意到沈观澜手指进一步恶化——看了但没说话",
-      "payload": {
-        "old_value": "保护性管控——给予偏厅案和厢房，禁止开照缺修复。提供沈清源撕页。安排沈观澜专心分析沉渊诀"
-      },
-      "status": "outdated",
-      "source_chapter": 40,
-      "evidence": [
-        "state_change:shen_chongyue:strategy.协助沈观澜进度:40"
-      ],
-      "updated_at": "2026-05-03T07:32:48"
-    },
-    {
-      "id": "mem-character_state-c5a564da1cf7f2c8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "status.灰质倒计时",
-      "value": "又过一夜——倒计时从三到五天推进为二到四天。第九道灵纹裂痕在晨光里像发丝贴在铜壁——裂缝尚未进一步扩展但灰质持续往外漏，不快但均匀。二到四天内第九道灵纹根基会在窗口里悬空",
-      "payload": {
-        "old_value": "灰质根基三到五天内完全消失——粉末每日泄漏"
-      },
-      "status": "outdated",
-      "source_chapter": 40,
-      "evidence": [
-        "state_change:mystic_bell:status.灰质倒计时:40"
-      ],
-      "updated_at": "2026-05-03T07:32:48"
     },
     {
       "id": "mem-character_state-afce14f0fc6f67bd",
@@ -5668,24 +2846,6 @@
         "entity_new:shen_guanlan:40"
       ],
       "updated_at": "2026-05-03T07:08:28"
-    },
-    {
-      "id": "mem-character_state-dad02e0386df34ac",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "沈崇岳",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 40,
-      "evidence": [
-        "entity_new:shen_chongyue:40"
-      ],
-      "updated_at": "2026-05-03T07:32:49"
     },
     {
       "id": "mem-character_state-c4cf12ca0161b2c0",
@@ -5958,40 +3118,6 @@
       "updated_at": "2026-05-03T07:08:28"
     },
     {
-      "id": "mem-character_state-d1e65e48c4d02b0b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.右手恶化",
-      "value": "拇指弯不到一成半，食指纹丝不动，无名指节涩住无法压下——关节像被东西卡住。恶化从已伤手指加速并扩展到新手指。疼倒不疼——信号送不过去了",
-      "payload": {
-        "old_value": "拇指弯不到一成半，食指纹丝不动，无名指开始发涩"
-      },
-      "status": "outdated",
-      "source_chapter": 41,
-      "evidence": [
-        "state_change:shen_guanlan:physical.右手恶化:41"
-      ],
-      "updated_at": "2026-05-03T08:06:14"
-    },
-    {
-      "id": "mem-character_state-9272e46f2c19f79f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.暗斑状态",
-      "value": "暗斑边缘烧灼——锯齿状边缘比昨天更长。闭眼时眼皮后红色面积继续扩大。一到三天——又过了一夜",
-      "payload": {
-        "old_value": "边缘锯齿状在视野下方烧，眼皮后红色扩大"
-      },
-      "status": "outdated",
-      "source_chapter": 41,
-      "evidence": [
-        "state_change:shen_guanlan:physical.暗斑状态:41"
-      ],
-      "updated_at": "2026-05-03T08:06:14"
-    },
-    {
       "id": "mem-character_state-d86b7d77a15d327c",
       "layer": "semantic",
       "category": "character_state",
@@ -6058,23 +3184,6 @@
         "state_change:shen_guanlan:knowledge.第三票状态:41"
       ],
       "updated_at": "2026-05-03T07:33:38"
-    },
-    {
-      "id": "mem-character_state-8d01f53f65ba1809",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "strategy.next_action",
-      "value": "在东院厢房等沈崇岳夜间从功法阁带回配方。拿到配方后推动执票人后天签票。时间窗口一到三天",
-      "payload": {
-        "old_value": "见沈清源拿撕页后去测试广场看玄钟"
-      },
-      "status": "outdated",
-      "source_chapter": 41,
-      "evidence": [
-        "state_change:shen_guanlan:strategy.next_action:41"
-      ],
-      "updated_at": "2026-05-03T08:06:15"
     },
     {
       "id": "mem-character_state-21d76a80c85e00ae",
@@ -6155,30 +3264,12 @@
         "tier": "主要",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 41,
       "evidence": [
         "entity_new:bell_craftsman:41"
       ],
-      "updated_at": "2026-05-03T07:33:38"
-    },
-    {
-      "id": "mem-character_state-e00038f41dd071ff",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "formula_giver",
-      "field": "first_seen",
-      "value": "给配方之人",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 41,
-      "evidence": [
-        "entity_new:formula_giver:41"
-      ],
-      "updated_at": "2026-05-03T08:06:15"
+      "updated_at": "2026-05-03T08:40:22"
     },
     {
       "id": "mem-character_state-257c59f4008b5068",
@@ -6215,40 +3306,6 @@
         "entity_new:forest_watcher:41"
       ],
       "updated_at": "2026-05-03T07:33:38"
-    },
-    {
-      "id": "mem-character_state-a712f118e4c0cb99",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.右手恶化",
-      "value": "拇指弯不到一成半，食指纹丝不动，无名指关节垫物感——从傍晚开始不只是涩，关节里像垫了一层东西，弯的时候能感觉到阻力在皮下移动。按下去指节动半程停住。恶化形态从涩住升级为关节内阻力移动——内部结构异变加剧。",
-      "payload": {
-        "old_value": "拇指弯不到一成半，食指纹丝不动，无名指节涩住无法压下——恶化从已伤手指扩展到新手指。疼倒不疼——信号送不过去了"
-      },
-      "status": "active",
-      "source_chapter": 42,
-      "evidence": [
-        "state_change:shen_guanlan:physical.右手恶化:42"
-      ],
-      "updated_at": "2026-05-03T08:07:06"
-    },
-    {
-      "id": "mem-character_state-314bdb6eb9e8621f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.暗斑状态",
-      "value": "暗斑在视野下方持续烧灼——锯齿状边缘在暗处更清楚，闭眼时锯齿形状在眼皮后烫出对应光痕。已过子时——倒计时又往前推了几个时辰。灯光下锯齿边缘也不退——恶化不因照明环境改变而缓解。",
-      "payload": {
-        "old_value": "暗斑边缘烧灼——锯齿状边缘比昨天更长，眼皮后红色面积继续扩大。倒计时一到三天"
-      },
-      "status": "active",
-      "source_chapter": 42,
-      "evidence": [
-        "state_change:shen_guanlan:physical.暗斑状态:42"
-      ],
-      "updated_at": "2026-05-03T08:07:06"
     },
     {
       "id": "mem-character_state-82f846dca6ddb1e8",
@@ -6298,23 +3355,6 @@
       "source_chapter": 42,
       "evidence": [
         "state_change:shen_guanlan:knowledge.证据状态:42"
-      ],
-      "updated_at": "2026-05-03T08:07:06"
-    },
-    {
-      "id": "mem-character_state-bac8a47a62324831",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "strategy.next_action",
-      "value": "等天亮——执票人明天看到沈鹤亭名字后签票。证据已备——配方拓片+传习名单拓片——三样证据交执票人明天签票",
-      "payload": {
-        "old_value": "在东院厢房等沈崇岳夜间从功法阁带回配方——推动执票人后天签票"
-      },
-      "status": "active",
-      "source_chapter": 42,
-      "evidence": [
-        "state_change:shen_guanlan:strategy.next_action:42"
       ],
       "updated_at": "2026-05-03T08:07:06"
     },
@@ -6380,12 +3420,12 @@
         "tier": "核心",
         "type": "角色"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 42,
       "evidence": [
         "entity_new:shen_heting:42"
       ],
-      "updated_at": "2026-05-03T08:07:06"
+      "updated_at": "2026-05-03T08:40:22"
     },
     {
       "id": "mem-character_state-872e20bc113acf07",
@@ -6398,12 +3438,12 @@
         "tier": "普通",
         "type": "物品"
       },
-      "status": "active",
+      "status": "outdated",
       "source_chapter": 42,
       "evidence": [
         "entity_new:empty_cicada_molt:42"
       ],
-      "updated_at": "2026-05-03T08:07:06"
+      "updated_at": "2026-05-03T08:40:22"
     },
     {
       "id": "mem-character_state-8619fb1234704893",
@@ -6458,6 +3498,1392 @@
         "entity_new:formula_giver:42"
       ],
       "updated_at": "2026-05-03T08:07:06"
+    },
+    {
+      "id": "mem-character_state-b5ea0da205eeea31",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "realm",
+      "value": "启息境巅峰（被判定为废脉）",
+      "payload": {
+        "old_value": "启息境巅峰"
+      },
+      "status": "outdated",
+      "source_chapter": 1,
+      "evidence": [
+        "state_change:shen_guanlan:realm:1"
+      ],
+      "updated_at": "2026-05-03T03:51:56"
+    },
+    {
+      "id": "mem-character_state-ee4dd1600566cb61",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:shen_guanlan:39"
+      ],
+      "updated_at": "2026-05-03T07:07:43"
+    },
+    {
+      "id": "mem-character_state-4a235f2695ab56c5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "first_seen",
+      "value": "玄钟",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:mystic_bell:39"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-1da35f5cbc94147e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "东院厢房",
+      "payload": {
+        "old_value": "杂役房"
+      },
+      "status": "outdated",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:38"
+      ],
+      "updated_at": "2026-05-03T07:32:48"
+    },
+    {
+      "id": "mem-character_state-91afe8b6b626446d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.talent",
+      "value": "照缺 (确认能视本源路径)",
+      "payload": {
+        "old_value": "照缺 (确认能视死物及功法之缺)"
+      },
+      "status": "outdated",
+      "source_chapter": 3,
+      "evidence": [
+        "state_change:shen_guanlan:ability.talent:3"
+      ],
+      "updated_at": "2026-05-01T12:57:35"
+    },
+    {
+      "id": "mem-character_state-ca2ba89f0ffc0f24",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuan_jue",
+      "field": "first_seen",
+      "value": "沉渊诀",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:chenyuan_jue:39"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-84e517276b862136",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental_state",
+      "value": "在沈崇岳的棋盘上走出一手反棋——打出功法牌将沈崇岳将了一军，争取到一天时间。认知实现决定性突破：真正的目标不是沈崇岳个人，而是沈家评判修炼者的规则体系。将评判大会定性为'让规则本身站上审判台'。态度从被动应对转为战略性主动——'在别人的规则里翻盘——只能证明对方的规则是错的。'但明确知道优势是暂时的——沈崇岳查完功法阁后会有新筹码。",
+      "payload": {
+        "old_value": "从'构建阵营'进入'应对威胁升级'——灵药坊市陷阱捕到了公开验证和修正丹药，但沈崇岳看到了修正能力。下一步优先级：先判断沈崇岳意图→再见沈清源。"
+      },
+      "status": "outdated",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_guanlan:mental_state:35"
+      ],
+      "updated_at": "2026-05-03T04:55:49"
+    },
+    {
+      "id": "mem-character_state-a5ff2b8d861bdc75",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "power.realm",
+      "value": "启息境巅峰（修为松动）",
+      "payload": {
+        "old_value": "启息境巅峰（被判定为废脉）"
+      },
+      "status": "outdated",
+      "source_chapter": 4,
+      "evidence": [
+        "state_change:shen_guanlan:power.realm:4"
+      ],
+      "updated_at": "2026-05-03T03:51:56"
+    },
+    {
+      "id": "mem-character_state-d94df7ad1ef427ee",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "status",
+      "value": "小比三连胜进入决赛——沉默比前两场更深，'废脉连赢三场闯入决赛超出运气或巧合能解释的范围'，沈崇岳站起来身体前倾判断",
+      "payload": {
+        "old_value": "小比两连胜——看台从震惊变为质疑'废脉'定论，沈崇岳持续关注"
+      },
+      "status": "outdated",
+      "source_chapter": 17,
+      "evidence": [
+        "state_change:shen_guanlan:status:17"
+      ],
+      "updated_at": "2026-05-02T08:23:42"
+    },
+    {
+      "id": "mem-character_state-6cdf30116c476899",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "左手状态",
+      "value": "左手经脉沉坠——缺债沉入经脉层，从表面麻木变为经脉衰败。手指凉到骨头里，攥不紧，拿不住东西。质变：'棉花'→'朽木'→'湿沙'",
+      "payload": {
+        "old_value": "依旧毫无知觉，出门前用腰带固定在身侧"
+      },
+      "status": "outdated",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:左手状态:21"
+      ],
+      "updated_at": "2026-05-02T18:50:19"
+    },
+    {
+      "id": "mem-character_state-a184adc36e3f8152",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "右手状态",
+      "value": "右手最外侧三根手指经脉末端出现极淡灰败色泽，留有若有若无的迟钝感",
+      "payload": {
+        "old_value": "正常"
+      },
+      "status": "outdated",
+      "source_chapter": 12,
+      "evidence": [
+        "state_change:shen_guanlan:右手状态:12"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-character_state-70a63ba116c7de7a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "first_seen",
+      "value": "沈清源",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 38,
+      "evidence": [
+        "entity_new:shen_qingyuan:38"
+      ],
+      "updated_at": "2026-05-03T07:07:43"
+    },
+    {
+      "id": "mem-character_state-506430e654f049a8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.照缺使用状态",
+      "value": "第26-27日连续使用照缺修正功法——暗斑扩至视野四分之一，右手触觉钝如隔布，左手经脉衰败。缺债从表面伤质变为经脉层损伤",
+      "payload": {
+        "old_value": "第25日调用照缺分析残卷——视野暗斑从眼角往中间扩了一圈"
+      },
+      "status": "outdated",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:ability.照缺使用状态:21"
+      ],
+      "updated_at": "2026-05-02T18:50:19"
+    },
+    {
+      "id": "mem-character_state-e37aae629c3ac9e7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand.finger_numbness",
+      "value": "右手三根手指迟钝扩展到整只右手，攥拳需额外一息，格挡手臂几乎失去知觉",
+      "payload": {
+        "old_value": "三根手指迟钝感比昨天更明显，攥拳弯曲速度慢半拍"
+      },
+      "status": "outdated",
+      "source_chapter": 16,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand.finger_numbness:16"
+      ],
+      "updated_at": "2026-05-02T07:49:14"
+    },
+    {
+      "id": "mem-character_state-d73288c3e409914e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gaogezi_huiyi",
+      "field": "first_seen",
+      "value": "高个子（灰衣参赛者）",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 14,
+      "evidence": [
+        "entity_new:gaogezi_huiyi:14"
+      ],
+      "updated_at": "2026-05-02T03:20:03"
+    },
+    {
+      "id": "mem-character_state-3b28968f1a44d7bc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "小比战绩",
+      "value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）+小比半决赛胜（击败沈凌川）——三连胜进入决赛",
+      "payload": {
+        "old_value": "小比第一轮胜（击败沈峰）+小比第二轮胜（击败沈逸）"
+      },
+      "status": "outdated",
+      "source_chapter": 17,
+      "evidence": [
+        "state_change:shen_guanlan:小比战绩:17"
+      ],
+      "updated_at": "2026-05-02T08:23:42"
+    },
+    {
+      "id": "mem-character_state-dad02e0386df34ac",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "first_seen",
+      "value": "沈崇岳",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 40,
+      "evidence": [
+        "entity_new:shen_chongyue:40"
+      ],
+      "updated_at": "2026-05-03T07:32:49"
+    },
+    {
+      "id": "mem-character_state-ce18b78f4608d3cd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "social_status",
+      "value": "仍为杂役身份，但族人态度进一步变化——'废脉居然没被一招打死'这句话在看台上传来传去，比三场比试加起来都重；等候区没有人挡路，目光追着他走到演武场出口",
+      "payload": {
+        "old_value": "仍为杂役身份，但族人态度从警惕转为更复杂的东西——有人往后缩，有人目光追到出口，没有人说话也没有人挡路"
+      },
+      "status": "outdated",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_guanlan:social_status:18"
+      ],
+      "updated_at": "2026-05-02T08:59:34"
+    },
+    {
+      "id": "mem-character_state-02efe7e605ea819d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "attitude_toward_guanlan",
+      "value": "站起来对三房长老说了一句话后转身离开——从判断变为决定性动作（三房长老脸色变了一下）",
+      "payload": {
+        "old_value": "站起来身体前倾判断——从坐着审视变为站立确认，决赛宣布后坐回接茶杯未喝（茶已凉）"
+      },
+      "status": "outdated",
+      "source_chapter": 18,
+      "evidence": [
+        "state_change:shen_chongyue:attitude_toward_guanlan:18"
+      ],
+      "updated_at": "2026-05-02T08:59:34"
+    },
+    {
+      "id": "mem-character_state-2501b325c1f25178",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_yunting",
+      "field": "first_seen",
+      "value": "沈云霆",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 17,
+      "evidence": [
+        "entity_new:shen_yunting:17"
+      ],
+      "updated_at": "2026-05-02T08:23:42"
+    },
+    {
+      "id": "mem-character_state-b1c5ad63fa53e8a8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand",
+      "value": "右手手指发凉，触觉比早上又钝了一分——持续恶化中",
+      "payload": {
+        "old_value": "右手发凉触觉持续钝化，攥拳速度慢"
+      },
+      "status": "outdated",
+      "source_chapter": 20,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand:20"
+      ],
+      "updated_at": "2026-05-02T15:57:54"
+    },
+    {
+      "id": "mem-character_state-ccc919cd7c4e4a55",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "surveillance_status",
+      "value": "被沈崇岳通过沈安严密监视三日（第22-24日）：跟踪（巷子脚印）、观察（井台管事打量）、记录（作息/恢复/演武场行为/夜间活动）。第24日夜监视突然撤除，疑为沈崇岳改变策略为亲自试探",
+      "payload": {
+        "old_value": null
+      },
+      "status": "outdated",
+      "source_chapter": 19,
+      "evidence": [
+        "state_change:shen_guanlan:surveillance_status:19"
+      ],
+      "updated_at": "2026-05-02T09:34:05"
+    },
+    {
+      "id": "mem-character_state-b67b7eae77dbfc37",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "first_seen",
+      "value": "沈安",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 33,
+      "evidence": [
+        "entity_new:shen_an:33"
+      ],
+      "updated_at": "2026-05-03T04:55:50"
+    },
+    {
+      "id": "mem-character_state-04e090932f44aaa5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_yuan",
+      "field": "first_seen",
+      "value": "沈远",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 19,
+      "evidence": [
+        "entity_new:shen_yuan:19"
+      ],
+      "updated_at": "2026-05-02T19:42:41"
+    },
+    {
+      "id": "mem-character_state-a89d68e0af571c50",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "沉渊诀第五重修正进度",
+      "value": "1/4 处磨损点已修正（第一处偏移半寸，需三天巩固否则回弹）",
+      "payload": {
+        "old_value": "0/4 处磨损点已修正"
+      },
+      "status": "outdated",
+      "source_chapter": 21,
+      "evidence": [
+        "state_change:shen_guanlan:沉渊诀第五重修正进度:21"
+      ],
+      "updated_at": "2026-05-02T18:50:19"
+    },
+    {
+      "id": "mem-character_state-38d46fc0dd28709a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "suspicion_level",
+      "value": "高危-沈崇岳拍案下令'必须尽快处理这个废物'",
+      "payload": {
+        "old_value": "中高-被沈崇岳公开质疑修炼速度"
+      },
+      "status": "outdated",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_guanlan:suspicion_level:25"
+      ],
+      "updated_at": "2026-05-03T00:06:02"
+    },
+    {
+      "id": "mem-character_state-7d7823698bd4c191",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.dark_spot",
+      "value": "本章仅开启照缺两瞬（每瞬覆盖一页），暗斑未扩大。可控型使用。",
+      "payload": {
+        "old_value": "视野右下暗斑-观察沈峻全程后扩大"
+      },
+      "status": "outdated",
+      "source_chapter": 26,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.dark_spot:26"
+      ],
+      "updated_at": "2026-05-03T00:30:09"
+    },
+    {
+      "id": "mem-character_state-7883b5ac090532dd",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "reputation",
+      "value": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族",
+      "payload": {
+        "old_value": "小比连胜+月度考核通过"
+      },
+      "status": "outdated",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_guanlan:reputation:25"
+      ],
+      "updated_at": "2026-05-03T01:15:39"
+    },
+    {
+      "id": "mem-character_state-57afab97e2fd113a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "zhaoque.capability_confirmed",
+      "value": "可精确诊断行气路线三处微观缺陷并给出可行修正方案",
+      "payload": {
+        "old_value": "能观察玄息流动路线"
+      },
+      "status": "outdated",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_guanlan:zhaoque.capability_confirmed:25"
+      ],
+      "updated_at": "2026-05-03T03:51:56"
+    },
+    {
+      "id": "mem-character_state-b718594778e110ec",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "intent_toward_guanlan",
+      "value": "必欲除之-拍案下令处理",
+      "payload": {
+        "old_value": "公开质疑修炼速度"
+      },
+      "status": "outdated",
+      "source_chapter": 25,
+      "evidence": [
+        "state_change:shen_chongyue:intent_toward_guanlan:25"
+      ],
+      "updated_at": "2026-05-03T00:06:02"
+    },
+    {
+      "id": "mem-character_state-c7153d41bc0c781c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "right_hand_status",
+      "value": "手指青色淡了——不是恢复，是青转成了更深的灰白。弯曲慢了不只两拍。手指根部发僵。但最后一根手指还是贴住了掌心——'他把右手的手指一根一根弯回去。慢了不只两拍。但最后一根手指还是贴住了掌心'（第183行）。恶化斜率加大：从'慢一拍'到'慢不只一拍'到'慢不只两拍'，颜色从'青色'→'发白'→'灰白'。核心判定'攥住了'仍成立但越来越勉强——正在逼近临界点",
+      "payload": {
+        "old_value": "走出来沈清源书房时手指攥久僵了一圈——右手三指还是凉的。慢不只一拍但最后攥住了"
+      },
+      "status": "outdated",
+      "source_chapter": 30,
+      "evidence": [
+        "state_change:shen_guanlan:right_hand_status:30"
+      ],
+      "updated_at": "2026-05-03T03:51:56"
+    },
+    {
+      "id": "mem-character_state-6c9dcc11f055b376",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_an",
+      "field": "current_task",
+      "value": "新增任务——调查沈崇礼昨晚离开东院偏厅后见过谁。调查范围从沈观澜的个人背景扩展到沈崇礼的社交网络和时间窗口。散场后已快步走向沈家宅院——调查已实质启动",
+      "payload": {
+        "old_value": "调查沈观澜——已完成杂役房搜查（被角翻过→放头发），持续监控"
+      },
+      "status": "outdated",
+      "source_chapter": 32,
+      "evidence": [
+        "state_change:shen_an:current_task:32"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-41e8372a729d71c7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "evidence_status",
+      "value": "实证收集完成——已掌握三代上百条体检记录中的系统性损伤模式，包括具体损伤位置（四窍穴）、时间规律（第四重起零星→第五重后全覆盖）、历史案例（含沈问松死因疑点）。脑中已拼出损伤链图谱，下一步需将实证整理成可公开展示的证据形式。",
+      "payload": {
+        "old_value": "推测阶段——手头有残卷（被撕处与损伤路线吻合）+沈崇岳篡改功法规避路线信息，但无第三方可验证证据"
+      },
+      "status": "outdated",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:evidence_status:27"
+      ],
+      "updated_at": "2026-05-03T00:54:58"
+    },
+    {
+      "id": "mem-character_state-09b8753eda220e66",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "room_security",
+      "value": "杂役房已被秘密搜查——被角被人翻开后反向掖回（褶口翻到另一面）。沈安调查已从信息追查进入实质搜索阶段，行动速度超出预期。",
+      "payload": {
+        "old_value": "杂役房无异常——已知沈崇岳下令调查但尚未见实质行动"
+      },
+      "status": "outdated",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:room_security:27"
+      ],
+      "updated_at": "2026-05-03T00:54:58"
+    },
+    {
+      "id": "mem-character_state-b5fe00bbfcb20e44",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "personal_threat_assessment",
+      "value": "极高危并升级——沈安已派人秘密搜索杂役房（沈观澜外出期间），调查从'追查历史'进入'监控当下行动'的实质阶段。威胁形态从信息调查升级为空间侵入。沈观澜已察觉但装作无事——将被子重新掖回原方向、斧头挪了半寸作为标记。",
+      "payload": {
+        "old_value": "极高危——沈崇岳从必除转为先查后定，下令深查身世背景及门外偷听者"
+      },
+      "status": "outdated",
+      "source_chapter": 27,
+      "evidence": [
+        "state_change:shen_guanlan:personal_threat_assessment:27"
+      ],
+      "updated_at": "2026-05-03T00:54:58"
+    },
+    {
+      "id": "mem-character_state-de50883588861f7a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_wensong",
+      "field": "first_seen",
+      "value": "沈问松",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 27,
+      "evidence": [
+        "entity_new:shen_wensong:27"
+      ],
+      "updated_at": "2026-05-03T00:54:58"
+    },
+    {
+      "id": "mem-character_state-2a821a0c7ec0bf9e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "chenyuanjue_evidence_papers",
+      "field": "first_seen",
+      "value": "沉渊诀损伤证据（三张旧纸）",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 28,
+      "evidence": [
+        "entity_new:chenyuanjue_evidence_papers:28"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-7e517b3146e6b54a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "situation_analysis",
+      "value": "四线信息全图绘制完成——1)沈崇岳在长老会推审查动议，用制度工具打压，目前缺第二票联署；2)沈清源持有残卷被撕部分的副本，以'你需要找支持'发出交易信号——价码是支持票换筹码，非援助；3)功法阁守档老人在暗中查功法问题，携带旧纸，目的和阵营不明；4)搜房者在升级手法且仍在暗处，门外偷听者持续存在。沈观澜未做决策——'他现在需要的不是朋友，是看清每条线的走向'。从'被动取证+蓄势待发'进入'战略决策窗口期'。",
+      "payload": {
+        "old_value": "威胁持续性升级且精细化——沈安搜房手法升级（翻被角→放头发），博弈进入'检测警觉度'阶段。沈观澜选择按兵不动等待时机"
+      },
+      "status": "outdated",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_guanlan:situation_analysis:29"
+      ],
+      "updated_at": "2026-05-03T01:39:38"
+    },
+    {
+      "id": "mem-character_state-4feb04b6591772c7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_qingyuan",
+      "field": "relationship_with_shen_guanlan",
+      "value": "主动建立信息传递管道——在二房书房以送柴为借口进行首次单独私谈。透露四件关键信息：旧档缺页、审查动议内容与规则、沈崇岳票数不足、残卷被撕部分有人保留。将'你需要找支持'和'有人留着被撕掉的部分'两句话放在同一对话中排列——'不是随机的'（第72行），构成明确交易信号：功法残卷副本换支持票。不是援助，是价码。同时测试了沈观澜的反应速度——沈观澜问'他那一票是哪一房的'而非'为什么审我'暴露了不同寻常的思维层次。",
+      "payload": {
+        "old_value": "以附荐名额帮助沈观澜获得小比参赛资格，但刻意保持距离不作个人背书。在月度考核时念名册——暗中帮过但保持表面距离"
+      },
+      "status": "outdated",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_qingyuan:relationship_with_shen_guanlan:29"
+      ],
+      "updated_at": "2026-05-03T01:39:38"
+    },
+    {
+      "id": "mem-character_state-3f5e41a086abde4d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "strategy",
+      "value": "策略从暗转明——在长老会上正式提审查动议：'杂役弟子跨阶挑战正式弟子，修炼速度异常，建议暂缓一切公开活动，接受功法来源审查'。用制度和程序压制而非暴力——'比拍案下令更危险，因为这一次沈崇岳用的是规则'（第85行）。将自己票放在大房（最小支持面），在保守派长老中寻找第二票联署。敌意从'暗杀型'升级为'制度清除型'——更危险也更有条理。",
+      "payload": {
+        "old_value": "从'调查搜房'→'亲自试探沈观澜'→'下令深查其身世背景'。认定沈观澜为策略性藏拙者后，从'必欲除之'转为'先查后定'"
+      },
+      "status": "outdated",
+      "source_chapter": 29,
+      "evidence": [
+        "state_change:shen_chongyue:strategy:29"
+      ],
+      "updated_at": "2026-05-03T01:39:38"
+    },
+    {
+      "id": "mem-character_state-bd4f6d391c69ddd3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongli",
+      "field": "first_seen",
+      "value": "沈崇礼",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 34,
+      "evidence": [
+        "entity_new:shen_chongli:34"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-fd405da9307df20c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.finger_control_delay",
+      "value": "慢七拍——拇指和食指弯不到底，只有中指能碰到掌心。右手三根灰白手指从弯的姿势往外掰不开。照缺第三次开启时手指自主失控——'手指自己攥了，截断了他下的指令'。回到杂役房后用左手帮右手一根一根掰开又弯回去",
+      "payload": {
+        "old_value": "慢了不止三拍——但攥住的速度没有比白天更慢，没有继续恶化。手指一根一根弯下去慢不止三拍但弯下去了"
+      },
+      "status": "outdated",
+      "source_chapter": 34,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.finger_control_delay:34"
+      ],
+      "updated_at": "2026-05-03T04:17:59"
+    },
+    {
+      "id": "mem-character_state-adb5ae26b1f9d4eb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.照缺_side_effects.touch_sensation",
+      "value": "触觉还是钝的——'隔着一张油纸在感觉自己的体温'（第7行）。右手灰白三根手指互相碰触时触觉钝。指节贴住掌心的力道不是通过触觉感知的——是腕用力时从前臂传上来的压力（第141行）。触觉钝化保持在与第32章相当的水平——未恢复但未加深",
+      "payload": {
+        "old_value": "右手触觉在粗糙麻绳上只剩一层极薄触感——像隔了一张油纸在摸东西。持续钝化未恢复"
+      },
+      "status": "outdated",
+      "source_chapter": 33,
+      "evidence": [
+        "state_change:shen_guanlan:physical.照缺_side_effects.touch_sensation:33"
+      ],
+      "updated_at": "2026-05-03T03:51:56"
+    },
+    {
+      "id": "mem-character_state-61e1e15e7ccfae40",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "liu_alchemist",
+      "field": "first_seen",
+      "value": "柳家炼丹师（中年人）",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 32,
+      "evidence": [
+        "entity_new:liu_alchemist:32"
+      ],
+      "updated_at": "2026-05-03T03:51:56"
+    },
+    {
+      "id": "mem-character_state-d2aa8039bc130ba9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.对沈崇礼签字的判断",
+      "value": "从沈崇礼的侧身掩护+摸袖子的动作（与昨日签联署前一模一样）推断：1)沈崇礼签联署可能不是完全自愿——'被沈崇岳用别的理由逼的'；2)沈崇礼的立场没有沈崇岳以为的那么稳。决定今晚去确认联署签字的理由是否还在。",
+      "payload": {
+        "old_value": "仅知沈崇礼签了联署（第30章沈清源告知），不知其签字理由和真实立场"
+      },
+      "status": "outdated",
+      "source_chapter": 32,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.对沈崇礼签字的判断:32"
+      ],
+      "updated_at": "2026-05-03T03:14:30"
+    },
+    {
+      "id": "mem-character_state-bac8a47a62324831",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.next_action",
+      "value": "等天亮——执票人明天看到沈鹤亭名字后签票。证据已备——配方拓片+传习名单拓片——三样证据交执票人明天签票",
+      "payload": {
+        "old_value": "在东院厢房等沈崇岳夜间从功法阁带回配方——推动执票人后天签票"
+      },
+      "status": "outdated",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.next_action:42"
+      ],
+      "updated_at": "2026-05-03T08:40:22"
+    },
+    {
+      "id": "mem-character_state-2506e1293f918d3a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "stance.strategy",
+      "value": "从观察者升级为直接要挟者——在过道单独堵住沈观澜给出两个选择（等第三票/交出照缺秘密）。但被沈观澜反提案将了一军——'一个习惯了在暗处打算盘的人，手里的珠子自己被人拨了一下。'（第107段）。快速调整策略：接受功法阁查证作为时间窗口（'你的提议我考虑'），同时主动透露二房第三票不受自己控制——既是信息让步也是对自身权力局限的承认。新方向：通过功法阁记录获取新筹码——'查完之后他会有新的筹码。'",
+      "payload": {
+        "old_value": "策略型观察者——从关注照缺转向评估修正能力的战略价值。眼睛'计数的亮'在计算修正能力的应用场景。从'消除威胁'策略转向潜在的'利用工具'策略。"
+      },
+      "status": "outdated",
+      "source_chapter": 35,
+      "evidence": [
+        "state_change:shen_chongyue:stance.strategy:35"
+      ],
+      "updated_at": "2026-05-03T04:55:50"
+    },
+    {
+      "id": "mem-character_state-0b576b6418a58dba",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.手指控制",
+      "value": "拇指弯不到两成——也许只剩一成半，食指纹丝不动，中指碰到掌心但比昨天更慢——触觉反馈更钝",
+      "payload": {
+        "old_value": "拇指弯不到两成，食指纹丝不动，中指触心慢得不再计数"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "state_change:shen_guanlan:physical.手指控制:39"
+      ],
+      "updated_at": "2026-05-03T07:07:43"
+    },
+    {
+      "id": "mem-character_state-7b53d74d6194dd14",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.玄钟结构",
+      "value": "通过照缺发现三层结构——第一层：九道灵纹各含两层结构，表层是引导灵力的纹路，表层下有暗纹——人手刻上去的连续脉络。上八道暗纹相连，第九道暗纹在起点处即停——'刻到那里停了一刀'。第二层：裂痕穿透铜壁外层和中间层，停在内层表面。内层表面分布十几条更细更老的裂缝——'不像是被敲出来的。像是铜壁在铸造冷却的过程中自己裂的'。第三层推断：胎里缺——'这个钟在铸造的时候就带着伤'。第九道灵纹的暗纹断了是因为铸钟人知道内层有裂缝、灵纹走不通。原本可能十道灵纹——'第九道是最后一道完整的——第十道根本就没刻上去，因为内层裂缝的位置恰好就在第十道应该走的位置。'",
+      "payload": {
+        "old_value": "只知玄钟被自己敲响后裂开——第九道灵纹上有裂痕。钟鸣触发钟裂。不确定裂痕性质。"
+      },
+      "status": "outdated",
+      "source_chapter": 36,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.玄钟结构:36"
+      ],
+      "updated_at": "2026-05-03T05:35:10"
+    },
+    {
+      "id": "mem-character_state-34450b3ac0bb7d8e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_erfang_vote_holder",
+      "field": "first_seen",
+      "value": "shen_erfang_vote_holder",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 37,
+      "evidence": [
+        "entity_new:shen_erfang_vote_holder:37"
+      ],
+      "updated_at": "2026-05-03T06:05:59"
+    },
+    {
+      "id": "mem-character_state-4cbe4180cf9a8822",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.触觉",
+      "value": "油纸厚度比昨天厚一层——钝感变厚，神经末梢信号持续减弱",
+      "payload": {
+        "old_value": "右手触觉尚存"
+      },
+      "status": "outdated",
+      "source_chapter": 38,
+      "evidence": [
+        "state_change:shen_guanlan:physical.触觉:38"
+      ],
+      "updated_at": "2026-05-03T06:37:20"
+    },
+    {
+      "id": "mem-character_state-314bdb6eb9e8621f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.暗斑状态",
+      "value": "暗斑在视野下方持续烧灼——锯齿状边缘在暗处更清楚，闭眼时锯齿形状在眼皮后烫出对应光痕。已过子时——倒计时又往前推了几个时辰。灯光下锯齿边缘也不退——恶化不因照明环境改变而缓解。",
+      "payload": {
+        "old_value": "暗斑边缘烧灼——锯齿状边缘比昨天更长，眼皮后红色面积继续扩大。倒计时一到三天"
+      },
+      "status": "outdated",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:physical.暗斑状态:42"
+      ],
+      "updated_at": "2026-05-03T08:40:22"
+    },
+    {
+      "id": "mem-character_state-7d919bd3c31d0b6b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "forest_watcher",
+      "field": "first_seen",
+      "value": "林中神秘人",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:forest_watcher:39"
+      ],
+      "updated_at": "2026-05-03T07:32:49"
+    },
+    {
+      "id": "mem-character_state-e0605ac3d8a0a964",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gray_material",
+      "field": "first_seen",
+      "value": "灰质",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:gray_material:39"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-5a7a521d769a2681",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dark_spot",
+      "field": "first_seen",
+      "value": "暗斑",
+      "payload": {
+        "tier": "次要",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:dark_spot:39"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-668d74949d2cd71f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "spirit_inscription_9",
+      "field": "first_seen",
+      "value": "第九道灵纹",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:spirit_inscription_9:39"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-b6df362d412e34a3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "ceshi_guangchang",
+      "field": "first_seen",
+      "value": "测试广场",
+      "payload": {
+        "tier": "次要",
+        "type": "地点"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:ceshi_guangchang:39"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-801a78aee83bab03",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhaoque_ability",
+      "field": "first_seen",
+      "value": "照缺",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 39,
+      "evidence": [
+        "entity_new:zhaoque_ability:39"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-character_state-045a911f8acb7c36",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.时间压力",
+      "value": "时间窗口收窄：又过了一夜——剩二到四天。玄钟还在漏灰质——不快但均匀。二到四天窗口内第九道灵纹根基悬空。必须在明天到四天内见到二房执票人并说服他签票",
+      "payload": {
+        "old_value": "硬性倒计时——三到五天内必须拿到第三票。灰质根基三到五天内消失"
+      },
+      "status": "outdated",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.时间压力:40"
+      ],
+      "updated_at": "2026-05-03T07:32:48"
+    },
+    {
+      "id": "mem-character_state-9fe9d5879f4c123b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "strategy.协助沈观澜进度",
+      "value": "升级为主动协助获取第三票——同意明天去约二房执票人（但不保证见到）。在听到完整缺陷图谱后敲了一下——但这一声比之前任何一次都轻。注意到沈观澜手指进一步恶化——看了但没说话",
+      "payload": {
+        "old_value": "保护性管控——给予偏厅案和厢房，禁止开照缺修复。提供沈清源撕页。安排沈观澜专心分析沉渊诀"
+      },
+      "status": "outdated",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:shen_chongyue:strategy.协助沈观澜进度:40"
+      ],
+      "updated_at": "2026-05-03T07:32:48"
+    },
+    {
+      "id": "mem-character_state-c5a564da1cf7f2c8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "status.灰质倒计时",
+      "value": "又过一夜——倒计时从三到五天推进为二到四天。第九道灵纹裂痕在晨光里像发丝贴在铜壁——裂缝尚未进一步扩展但灰质持续往外漏，不快但均匀。二到四天内第九道灵纹根基会在窗口里悬空",
+      "payload": {
+        "old_value": "灰质根基三到五天内完全消失——粉末每日泄漏"
+      },
+      "status": "outdated",
+      "source_chapter": 40,
+      "evidence": [
+        "state_change:mystic_bell:status.灰质倒计时:40"
+      ],
+      "updated_at": "2026-05-03T07:32:48"
+    },
+    {
+      "id": "mem-character_state-a712f118e4c0cb99",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.右手恶化",
+      "value": "拇指弯不到一成半，食指纹丝不动，无名指关节垫物感——从傍晚开始不只是涩，关节里像垫了一层东西，弯的时候能感觉到阻力在皮下移动。按下去指节动半程停住。恶化形态从涩住升级为关节内阻力移动——内部结构异变加剧。",
+      "payload": {
+        "old_value": "拇指弯不到一成半，食指纹丝不动，无名指节涩住无法压下——恶化从已伤手指扩展到新手指。疼倒不疼——信号送不过去了"
+      },
+      "status": "outdated",
+      "source_chapter": 42,
+      "evidence": [
+        "state_change:shen_guanlan:physical.右手恶化:42"
+      ],
+      "updated_at": "2026-05-03T08:40:22"
+    },
+    {
+      "id": "mem-character_state-e00038f41dd071ff",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "formula_giver",
+      "field": "first_seen",
+      "value": "给配方之人",
+      "payload": {
+        "tier": "次要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 41,
+      "evidence": [
+        "entity_new:formula_giver:41"
+      ],
+      "updated_at": "2026-05-03T08:06:15"
+    },
+    {
+      "id": "mem-character_state-88f589e7be5194c7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.右手恶化",
+      "value": "拇指弯不到一成半——和昨天一样没有继续恶化。食指纹丝不动。无名指——指节里的阻力还在皮下移动但没有比昨天更差。恶化在这个水平线上停住了——形态从升级转为停滞。停住了——但未恢复。三根手指各自停在各自的尽头——中指碰到掌心，无名指停在半程，拇指和食指各自停在各自的尽头。",
+      "payload": {
+        "old_value": "拇指弯不到一成半，食指纹丝不动，无名指关节垫物——阻力在皮下移动——恶化形态从涩住升级为关节内阻力移动。恶化仍在推进中。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_guanlan:physical.右手恶化:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-cec7a9354639bfa7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.暗斑状态",
+      "value": "暗斑还在烧——锯齿边缘没有继续扩大——但也没有缩小。首次出现停滞——边缘不再蔓延但也不消退——持续烧灼。暗斑从持续扩大转为停滞状态——停扩未缩。",
+      "payload": {
+        "old_value": "暗斑在视野下方持续烧灼——锯齿状边缘在暗处更清楚——闭眼时锯齿形状在眼皮后烫出对应光痕。已过子时——倒计时又往前推了几个时辰。边缘未停止扩大。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_guanlan:physical.暗斑状态:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-76b3ed9c261f5e13",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.空蝉蜕双重触发机制",
+      "value": "掌握完整双重触发机制：第一层——配方上空蝉蜕半成触发灰质内部自解（十五年内）。第二层——沈鹤亭在灌灰质前向腔隙壁铺空蝉蜕引子——触发灰质与腔隙壁之间的反应。引子铺在腔隙里——灌入瞬间自解已开始——只是启动得慢。匠师改了灰质比例延五年——但引子铺在腔隙壁上匠师未见——未见则未改。自解不在匠师可控范围内。",
+      "payload": {
+        "old_value": "知道空蝉蜕半成触发灰质自解——双响应特性（遇灵纹玄息则缩、遇空气则胀）。认为自解机制仅在配方灰质内部。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.空蝉蜕双重触发机制:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-8bdb36bc34932520",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.匠师被迫害链补全",
+      "value": "匠师亲口确认被沈鹤亭迫害细节：沈鹤亭令其独立调配但配比已写好——匠师改比例延五年。沈鹤亭抹去匠师名字——'匠人不具名'——独占配方解释权。匠师等了二十年等的不是投票权——等的就是沈鹤亭名字和铸钟时的一件事。匠师签票是起点不是终点——今晚要在测试广场说出铸钟时发生的事。",
+      "payload": {
+        "old_value": "推导匠师手腕环状旧疤被沈鹤亭捆过——被迫配灰质——名字被隐去'匠人不具名'——等了二十年等的就是沈鹤亭名字。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.匠师被迫害链补全:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-00a8ab3f0ee088ec",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.沈观澜vs沈清源对比认知",
+      "value": "明确对比：沈清源二十年前只拿症状（功法缺陷表象）——匠师拒签。沈观澜拿逻辑（第五重归寂陷阱的设计逻辑）——匠师签票。两者的区别不是证据多少——是诊断深度。匠师亲口确认：'你二十年前拒签沈清源是因为他只拿了症状。我今天能让你签——是因为我拿到了逻辑。'代价——右手和眼睛——'代价是我选的。'",
+      "payload": {
+        "old_value": "知道沈清源二十年前发现沉渊诀缺陷——功法补充被沈鹤亭驳回——但不知匠师拒签沈清源的具体原因。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.沈观澜vs沈清源对比认知:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-38c2014f85bb0e92",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.代价不可逆认知",
+      "value": "匠师明确判断不可逆：'材料失效有两种——一种是从外面坏的，可以修。一种是从材料本身的成分开始解的——没法修。你的手——不是从外面坏的。'匠师说帮不了。沈观澜被问知不知道代价不可逆——没有回答。暗示沈观澜在代价选择时已知不可逆——或至少接受不可逆可能性。",
+      "payload": {
+        "old_value": "右手恶化持续加剧——暗斑边缘持续扩大——倒计时一到三天。照缺代价在累积但可逆性未知。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_guanlan:physical.代价不可逆认知:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-1ec2a8a81effa69f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "strategy.next_action",
+      "value": "签票已完成——匠师日期填明天。今晚去测试广场——匠师要在灰质完全解体前说出铸钟时发生的事（不是灰质的事——是钟的事）。后天评判大会——三票齐备——三票同指沈鹤亭——审的是制度。",
+      "payload": {
+        "old_value": "等天亮——执票人明天看到沈鹤亭名字后签票。证据已备——配方拓片+传习名单拓片——三样证据交执票人明天签票。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_guanlan:strategy.next_action:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-722c2bef71e8bc95",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bell_craftsman",
+      "field": "knowledge.签票完成与二十年等待兑现",
+      "value": "签票已完成——看到沈鹤亭签名后提笔签票——日期填明天。签票依据由沈崇岳填。兑现两天前承诺——问沈观澜为何没停第四重。揭露空蝉蜕引子——沈鹤亭灌灰质前置腔隙壁上——匠师未见故未改。签票是起点——今晚测试广场——灰质完全解体前说出铸钟时的事——等了二十年等的就是这件事。",
+      "payload": {
+        "old_value": "执票人身份——等了二十年等沈鹤亭名字——明天签票。手腕环状旧疤——被沈鹤亭迫害。被迫配灰质——名字被隐去。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:bell_craftsman:knowledge.签票完成与二十年等待兑现:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-74b17e847d754a83",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bell_craftsman",
+      "field": "knowledge.空蝉蜕引子揭露",
+      "value": "亲口揭露沈鹤亭在灌灰质前向腔隙倒了一碗东西——声称清洗铜屑——实为空蝉蜕引子。引子铺在腔隙壁上——触发灰质与腔隙壁间第二层反应——灌入瞬间自解已开始。匠师改比例延五年——但引子没看到——没看到的就改不了。沈鹤亭的设计让匠师在不知情中成为陷阱执行者。",
+      "payload": {
+        "old_value": "匠师改灰质比例延至二十年——但自解在空蝉蜕双响应特性里改不了。匠师是被迫工具而非同谋。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:bell_craftsman:knowledge.空蝉蜕引子揭露:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-92d9b266b168d08d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "knowledge.签票依据准备",
+      "value": "票已签——日期明天。签票帖在手——黄麻纸——攥的力道比平时重。承诺填签票依据：功法阁卷宗+旧档室签名比对+拓片朱笔鉴定——三样都能证明沈鹤亭的配方和功法被同一人操控——够大会用。分析了三票格局：沈清源功法缺陷票+沈观澜结构补充票+执票人材料交叉缺陷确认票——三票同指沈鹤亭——后天审的是沈鹤亭建的制度而非死人。",
+      "payload": {
+        "old_value": "确认执票人等沈鹤亭名字等了二十年——看到名字就会签。三样证据齐全互证。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_chongyue:knowledge.签票依据准备:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-be4af7b701d5efc2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_chongyue",
+      "field": "item.签票帖持有",
+      "value": "持有匠师签了名填了明天的签票帖——黄麻纸——正面沈家评判大会灵纹水印——背面签票依据栏空白待填。签票帖从匠师经沈观澜到沈崇岳——执票人→沈观澜→沈崇岳——最终持有人为沈崇岳。",
+      "payload": {
+        "old_value": "不持有签票帖——签票待发生。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:shen_chongyue:item.签票帖持有:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-e994b0a56e46bafb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mystic_bell",
+      "field": "status.自解机制完整揭示",
+      "value": "完整两层自解机制揭示：第一层——配方空蝉蜕半成触发灰质内部自解（十五年内）。第二层——沈鹤亭腔隙壁引子触发灰质与壁面反应（灌入瞬间开始）。第九道灵纹裂痕未蔓延到第八道——灰质仍在漏——Day 3。今晚匠师要在灰质完全解体前说铸钟时的事。",
+      "payload": {
+        "old_value": "灰质漏至一到三天——配方空蝉蜕半成触发自解。匠师改比例延至二十年——自解在空蝉蜕双响应特性里改不了。第九道灵纹裂痕蔓延中。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "state_change:mystic_bell:status.自解机制完整揭示:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-0909d6da9535fa43",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "cicada_molt_primer",
+      "field": "first_seen",
+      "value": "空蝉蜕引子",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "entity_new:cicada_molt_primer:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-dbf7b8fe647fa1dc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "ticket_slip",
+      "field": "first_seen",
+      "value": "签票帖（第43章签票日）",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "entity_new:ticket_slip:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-5625a57981e62c7e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bell_craftsman",
+      "field": "first_seen",
+      "value": "bell_craftsman",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "entity_new:bell_craftsman:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-70a09ac2f63e2725",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_heting",
+      "field": "first_seen",
+      "value": "shen_heting",
+      "payload": {
+        "tier": "核心",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "entity_new:shen_heting:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-character_state-73ce10d822ca4f0c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "empty_cicada_molt",
+      "field": "first_seen",
+      "value": "empty_cicada_molt",
+      "payload": {
+        "tier": "普通",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "entity_new:empty_cicada_molt:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
     }
   ],
   "story_facts": [],
@@ -6643,42 +5069,6 @@
       "updated_at": "2026-05-02T03:20:26"
     },
     {
-      "id": "mem-world_rule-1919f66d9249781d",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "天赋代价",
-      "field": "world_rule_revealed",
-      "value": "照缺代价递进模式：视野从发灰（眼角往中间蔓延如泼墨）→模糊（轮廓散开，气路变光晕）→光晕（关闭后仍带薄纱般模糊）→逐渐恢复（数十息后光晕淡去，能看清人影→细节）。关闭后世界猛地一暗再慢慢亮回。代价与扫描范围/时间正相关。",
-      "payload": {
-        "scope": "照缺使用",
-        "rule_text": "照缺代价递进模式：视野从发灰（眼角往中间蔓延如泼墨）→模糊（轮廓散开，气路变光晕）→光晕（关闭后仍带薄纱般模糊）→逐渐恢复（数十息后光晕淡去，能看清人影→细节）。关闭后世界猛地一暗再慢慢亮回。代价与扫描范围/时间正相关。"
-      },
-      "status": "outdated",
-      "source_chapter": 17,
-      "evidence": [
-        "memory_facts:world_rule:17"
-      ],
-      "updated_at": "2026-05-02T08:23:42"
-    },
-    {
-      "id": "mem-world_rule-d29c2b5dd3e0716c",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "功法结构",
-      "field": "world_rule_revealed",
-      "value": "沈云霆功法精密到'恰到好处'即'没有余量'。当功法运转到接近极限时，精密结构中没有余量的地方会出现发丝般的缝隙——这不是破绽，是极限本身的代价。沈凌川的打法太凶，八处窍穴同时承受的压力已接近极限。",
-      "payload": {
-        "scope": "沈云霆一脉功法",
-        "rule_text": "沈云霆功法精密到'恰到好处'即'没有余量'。当功法运转到接近极限时，精密结构中没有余量的地方会出现发丝般的缝隙——这不是破绽，是极限本身的代价。沈凌川的打法太凶，八处窍穴同时承受的压力已接近极限。"
-      },
-      "status": "outdated",
-      "source_chapter": 17,
-      "evidence": [
-        "memory_facts:world_rule:17"
-      ],
-      "updated_at": "2026-05-02T08:23:42"
-    },
-    {
       "id": "mem-world_rule-426f7999cf11299c",
       "layer": "semantic",
       "category": "world_rule",
@@ -6733,24 +5123,6 @@
       "updated_at": "2026-05-02T09:00:11"
     },
     {
-      "id": "mem-world_rule-4a35ef9284e698e7",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "修炼体系",
-      "field": "world_rule_revealed",
-      "value": "《沉渊诀》第五重'沉渊归寂'的行气路径不是'绕过'窍穴，而是'磨过'——贴着窍穴内壁压过去，一次运转在四处窍穴内壁留下凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空。前三重路径往上走（丹田→手太阴经→肩井穴→拳面），第五重路径往下走（丹田→气海穴→关元穴→下焦→无名深窍），结构完全不同。",
-      "payload": {
-        "scope": "沈家核心功法",
-        "rule_text": "《沉渊诀》第五重'沉渊归寂'的行气路径不是'绕过'窍穴，而是'磨过'——贴着窍穴内壁压过去，一次运转在四处窍穴内壁留下凹痕，百次千次运转后窍穴内壁被磨薄、根基被掏空。前三重路径往上走（丹田→手太阴经→肩井穴→拳面），第五重路径往下走（丹田→气海穴→关元穴→下焦→无名深窍），结构完全不同。"
-      },
-      "status": "outdated",
-      "source_chapter": 20,
-      "evidence": [
-        "memory_facts:world_rule:20"
-      ],
-      "updated_at": "2026-05-02T15:57:54"
-    },
-    {
       "id": "mem-world_rule-f71d4ad2c4a0579a",
       "layer": "semantic",
       "category": "world_rule",
@@ -6767,42 +5139,6 @@
         "memory_facts:world_rule:20"
       ],
       "updated_at": "2026-05-02T09:35:41"
-    },
-    {
-      "id": "mem-world_rule-d3a59eb406b422a6",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "修炼体系",
-      "field": "world_rule_revealed",
-      "value": "照缺修正功法缺陷的代价机制：修正过程触发经脉震荡，震荡波及相邻经脉分支产生附带损伤。附带损伤会恢复（非永久），但每次修正都会加重缺债累积。缺债累积顺序：视野暗斑→右手触觉钝化→左手经脉衰败→？。主角无法预判下一次缺债的具体表现。",
-      "payload": {
-        "scope": "照缺·缺债",
-        "rule_text": "照缺修正功法缺陷的代价机制：修正过程触发经脉震荡，震荡波及相邻经脉分支产生附带损伤。附带损伤会恢复（非永久），但每次修正都会加重缺债累积。缺债累积顺序：视野暗斑→右手触觉钝化→左手经脉衰败→？。主角无法预判下一次缺债的具体表现。"
-      },
-      "status": "outdated",
-      "source_chapter": 21,
-      "evidence": [
-        "memory_facts:world_rule:21"
-      ],
-      "updated_at": "2026-05-02T18:50:19"
-    },
-    {
-      "id": "mem-world_rule-94fe7dbd3d712c0c",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "修炼体系",
-      "field": "world_rule_revealed",
-      "value": "缺陷越大，缺债越重——代价不是线性递增而是质变。小规模缺陷（分析对手功法）代价为表面症状（手指麻半日）；中等缺陷（翻阅残卷）代价为感官退化（暗斑+触觉钝）；深层缺陷（修正磨损点）代价沉入经脉层（经脉衰败）。代价递增顺序：视野暗斑→右手触觉钝化→左手经脉衰败→未知。",
-      "payload": {
-        "scope": "照缺·缺陷代价对应关系",
-        "rule_text": "缺陷越大，缺债越重——代价不是线性递增而是质变。小规模缺陷（分析对手功法）代价为表面症状（手指麻半日）；中等缺陷（翻阅残卷）代价为感官退化（暗斑+触觉钝）；深层缺陷（修正磨损点）代价沉入经脉层（经脉衰败）。代价递增顺序：视野暗斑→右手触觉钝化→左手经脉衰败→未知。"
-      },
-      "status": "outdated",
-      "source_chapter": 22,
-      "evidence": [
-        "memory_facts:world_rule:22"
-      ],
-      "updated_at": "2026-05-02T19:17:23"
     },
     {
       "id": "mem-world_rule-a6a40dfc35016ca1",
@@ -7111,24 +5447,6 @@
       "updated_at": "2026-05-03T06:08:30"
     },
     {
-      "id": "mem-world_rule-4d0834530f180bb4",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "沉渊诀",
-      "field": "world_rule_revealed",
-      "value": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。",
-      "payload": {
-        "scope": "沈家功法体系",
-        "rule_text": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。"
-      },
-      "status": "outdated",
-      "source_chapter": 38,
-      "evidence": [
-        "memory_facts:world_rule:38"
-      ],
-      "updated_at": "2026-05-03T07:07:44"
-    },
-    {
       "id": "mem-world_rule-efdbb3aa9950ebe0",
       "layer": "semantic",
       "category": "world_rule",
@@ -7255,24 +5573,6 @@
       "updated_at": "2026-05-03T07:08:28"
     },
     {
-      "id": "mem-world_rule-0c00c15d26f4cecd",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "沈家评判体系",
-      "field": "world_rule_revealed",
-      "value": "二房执票人（第三票持有者）的身份设定：非长老组成员，不受功法阁管辖，不在沈家任何一张权力表上——但其票在评判大会上与任何一张长老票同等效力。不接受绕过沈崇岳的接触——沈崇岳是唯一信息通道。沈崇岳与他三次接触：第一次——功法阁缺页事件，他来问沈崇岳查到什么；第二次——有人试图绕过沈崇岳直接找他，他让那人在门外等了一个时辰后没见；第三次——去年他主动找沈崇岳，给了《沉渊诀》第四重以前运转路线简图，标注的损伤点与官方记录对不上——说明他比沈崇岳更早知道功法有系统性缺陷。沈崇岳选择不存档——存档等于公开矛盾。此人手中的简图只到第四重以前——不知道第五重的归寂陷阱。",
-      "payload": {
-        "scope": "二房执票人的身份、权力来源、信息掌握程度和联系方式",
-        "rule_text": "二房执票人（第三票持有者）的身份设定：非长老组成员，不受功法阁管辖，不在沈家任何一张权力表上——但其票在评判大会上与任何一张长老票同等效力。不接受绕过沈崇岳的接触——沈崇岳是唯一信息通道。沈崇岳与他三次接触：第一次——功法阁缺页事件，他来问沈崇岳查到什么；第二次——有人试图绕过沈崇岳直接找他，他让那人在门外等了一个时辰后没见；第三次——去年他主动找沈崇岳，给了《沉渊诀》第四重以前运转路线简图，标注的损伤点与官方记录对不上——说明他比沈崇岳更早知道功法有系统性缺陷。沈崇岳选择不存档——存档等于公开矛盾。此人手中的简图只到第四重以前——不知道第五重的归寂陷阱。"
-      },
-      "status": "outdated",
-      "source_chapter": 40,
-      "evidence": [
-        "memory_facts:world_rule:40"
-      ],
-      "updated_at": "2026-05-03T07:32:49"
-    },
-    {
       "id": "mem-world_rule-4755d23afb09bd6d",
       "layer": "semantic",
       "category": "world_rule",
@@ -7397,6 +5697,150 @@
         "memory_facts:world_rule:42"
       ],
       "updated_at": "2026-05-03T08:07:07"
+    },
+    {
+      "id": "mem-world_rule-1919f66d9249781d",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "天赋代价",
+      "field": "world_rule_revealed",
+      "value": "照缺代价递进模式：视野从发灰（眼角往中间蔓延如泼墨）→模糊（轮廓散开，气路变光晕）→光晕（关闭后仍带薄纱般模糊）→逐渐恢复（数十息后光晕淡去，能看清人影→细节）。关闭后世界猛地一暗再慢慢亮回。代价与扫描范围/时间正相关。",
+      "payload": {
+        "scope": "照缺使用",
+        "rule_text": "照缺代价递进模式：视野从发灰（眼角往中间蔓延如泼墨）→模糊（轮廓散开，气路变光晕）→光晕（关闭后仍带薄纱般模糊）→逐渐恢复（数十息后光晕淡去，能看清人影→细节）。关闭后世界猛地一暗再慢慢亮回。代价与扫描范围/时间正相关。"
+      },
+      "status": "outdated",
+      "source_chapter": 17,
+      "evidence": [
+        "memory_facts:world_rule:17"
+      ],
+      "updated_at": "2026-05-02T08:23:42"
+    },
+    {
+      "id": "mem-world_rule-d29c2b5dd3e0716c",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "功法结构",
+      "field": "world_rule_revealed",
+      "value": "沈云霆功法精密到'恰到好处'即'没有余量'。当功法运转到接近极限时，精密结构中没有余量的地方会出现发丝般的缝隙——这不是破绽，是极限本身的代价。沈凌川的打法太凶，八处窍穴同时承受的压力已接近极限。",
+      "payload": {
+        "scope": "沈云霆一脉功法",
+        "rule_text": "沈云霆功法精密到'恰到好处'即'没有余量'。当功法运转到接近极限时，精密结构中没有余量的地方会出现发丝般的缝隙——这不是破绽，是极限本身的代价。沈凌川的打法太凶，八处窍穴同时承受的压力已接近极限。"
+      },
+      "status": "outdated",
+      "source_chapter": 17,
+      "evidence": [
+        "memory_facts:world_rule:17"
+      ],
+      "updated_at": "2026-05-02T08:23:42"
+    },
+    {
+      "id": "mem-world_rule-94fe7dbd3d712c0c",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "修炼体系",
+      "field": "world_rule_revealed",
+      "value": "缺陷越大，缺债越重——代价不是线性递增而是质变。小规模缺陷（分析对手功法）代价为表面症状（手指麻半日）；中等缺陷（翻阅残卷）代价为感官退化（暗斑+触觉钝）；深层缺陷（修正磨损点）代价沉入经脉层（经脉衰败）。代价递增顺序：视野暗斑→右手触觉钝化→左手经脉衰败→未知。",
+      "payload": {
+        "scope": "照缺·缺陷代价对应关系",
+        "rule_text": "缺陷越大，缺债越重——代价不是线性递增而是质变。小规模缺陷（分析对手功法）代价为表面症状（手指麻半日）；中等缺陷（翻阅残卷）代价为感官退化（暗斑+触觉钝）；深层缺陷（修正磨损点）代价沉入经脉层（经脉衰败）。代价递增顺序：视野暗斑→右手触觉钝化→左手经脉衰败→未知。"
+      },
+      "status": "outdated",
+      "source_chapter": 22,
+      "evidence": [
+        "memory_facts:world_rule:22"
+      ],
+      "updated_at": "2026-05-02T19:17:23"
+    },
+    {
+      "id": "mem-world_rule-4d0834530f180bb4",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沉渊诀",
+      "field": "world_rule_revealed",
+      "value": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。",
+      "payload": {
+        "scope": "沈家功法体系",
+        "rule_text": "《沉渊诀》第五重'沉渊归寂'核心定义可能是陷阱——'归寂'让窍穴进入假死状态以降低玄息消耗，但实测显示部分窍穴在归寂后无法苏醒。修炼《沉渊诀》的人损伤的是窍穴根基而非经脉。沈清源二十年前指甲压痕写：'若功法之本义为缺——则补之已非功法，或为破法。'他选择将'功法否定'软化为'功法补充'以求通过。"
+      },
+      "status": "outdated",
+      "source_chapter": 38,
+      "evidence": [
+        "memory_facts:world_rule:38"
+      ],
+      "updated_at": "2026-05-03T07:07:44"
+    },
+    {
+      "id": "mem-world_rule-0c00c15d26f4cecd",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家评判体系",
+      "field": "world_rule_revealed",
+      "value": "二房执票人（第三票持有者）的身份设定：非长老组成员，不受功法阁管辖，不在沈家任何一张权力表上——但其票在评判大会上与任何一张长老票同等效力。不接受绕过沈崇岳的接触——沈崇岳是唯一信息通道。沈崇岳与他三次接触：第一次——功法阁缺页事件，他来问沈崇岳查到什么；第二次——有人试图绕过沈崇岳直接找他，他让那人在门外等了一个时辰后没见；第三次——去年他主动找沈崇岳，给了《沉渊诀》第四重以前运转路线简图，标注的损伤点与官方记录对不上——说明他比沈崇岳更早知道功法有系统性缺陷。沈崇岳选择不存档——存档等于公开矛盾。此人手中的简图只到第四重以前——不知道第五重的归寂陷阱。",
+      "payload": {
+        "scope": "二房执票人的身份、权力来源、信息掌握程度和联系方式",
+        "rule_text": "二房执票人（第三票持有者）的身份设定：非长老组成员，不受功法阁管辖，不在沈家任何一张权力表上——但其票在评判大会上与任何一张长老票同等效力。不接受绕过沈崇岳的接触——沈崇岳是唯一信息通道。沈崇岳与他三次接触：第一次——功法阁缺页事件，他来问沈崇岳查到什么；第二次——有人试图绕过沈崇岳直接找他，他让那人在门外等了一个时辰后没见；第三次——去年他主动找沈崇岳，给了《沉渊诀》第四重以前运转路线简图，标注的损伤点与官方记录对不上——说明他比沈崇岳更早知道功法有系统性缺陷。沈崇岳选择不存档——存档等于公开矛盾。此人手中的简图只到第四重以前——不知道第五重的归寂陷阱。"
+      },
+      "status": "outdated",
+      "source_chapter": 40,
+      "evidence": [
+        "memory_facts:world_rule:40"
+      ],
+      "updated_at": "2026-05-03T07:32:49"
+    },
+    {
+      "id": "mem-world_rule-7d65fd75554343fa",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "玄钟构造与沈鹤亭阴谋",
+      "field": "world_rule_revealed",
+      "value": "空蝉蜕双重触发机制完整揭示。第一层——配方上空蝉蜕半成触发灰质内部自解：遇灵纹玄息则缩，遇空气则胀——双响应累积形变使灰质在十五年内整体解体。第二层——沈鹤亭在灰质灌入前向玄钟腔隙壁额外铺了一层空蝉蜕引子：引子触发灰质与腔隙壁之间的反应——与第一层的灰质内部自解不同，是灰质与壁面的界面反应。两层触发叠加——灌入瞬间自解已开始——只是启动得慢。匠师改了灰质配方比例延了五年——但引子铺在腔隙壁上匠师未见——未见则未改。第一层可延——第二层不可控——自解必然发生。",
+      "payload": {
+        "scope": "完整揭示灰质自解的两层触发机制——第一层配方内（可见可控可延）+第二层腔隙壁（不可见不可控）——证明沈鹤亭的陷阱设计是不可防御的",
+        "rule_text": "空蝉蜕双重触发机制完整揭示。第一层——配方上空蝉蜕半成触发灰质内部自解：遇灵纹玄息则缩，遇空气则胀——双响应累积形变使灰质在十五年内整体解体。第二层——沈鹤亭在灰质灌入前向玄钟腔隙壁额外铺了一层空蝉蜕引子：引子触发灰质与腔隙壁之间的反应——与第一层的灰质内部自解不同，是灰质与壁面的界面反应。两层触发叠加——灌入瞬间自解已开始——只是启动得慢。匠师改了灰质配方比例延了五年——但引子铺在腔隙壁上匠师未见——未见则未改。第一层可延——第二层不可控——自解必然发生。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "memory_facts:world_rule:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-world_rule-dd36d926e0ea99c9",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "沈家传功体系黑暗面与钟铸造阴谋",
+      "field": "world_rule_revealed",
+      "value": "沈鹤亭在铸钟时的一个隐蔽动作被匠师揭露——灌灰质前向玄钟腔隙倒了一碗东西——声称是清洗腔隙铜屑的清洗液——实为空蝉蜕引子。沈鹤亭利用匠师对铸钟工序的信任——以清洗为名铺设第二层自解触发机制。引子铺在腔隙壁上——灰质灌入后从壁面侧开始自解——匠师改比例只能影响灰质内部自解速度——改不到壁面的反应。沈鹤亭抹去匠师名字——'匠人不具名'——独占配方解释权——使匠师成为不可追踪的陷阱执行者。'承担解释权的人隐去了执行者的名——二十年后查卷宗查到签章人而非匠师——签章人早就不在了——完美脱罪设计。'",
+      "payload": {
+        "scope": "揭示沈鹤亭不仅设计了灰质配方陷阱——还利用铸钟工序中的信任关系铺设了匠师不可见的第二层陷阱。两层陷阱+身份抹除=完美脱罪。比此前所知的更阴险。",
+        "rule_text": "沈鹤亭在铸钟时的一个隐蔽动作被匠师揭露——灌灰质前向玄钟腔隙倒了一碗东西——声称是清洗腔隙铜屑的清洗液——实为空蝉蜕引子。沈鹤亭利用匠师对铸钟工序的信任——以清洗为名铺设第二层自解触发机制。引子铺在腔隙壁上——灰质灌入后从壁面侧开始自解——匠师改比例只能影响灰质内部自解速度——改不到壁面的反应。沈鹤亭抹去匠师名字——'匠人不具名'——独占配方解释权——使匠师成为不可追踪的陷阱执行者。'承担解释权的人隐去了执行者的名——二十年后查卷宗查到签章人而非匠师——签章人早就不在了——完美脱罪设计。'"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "memory_facts:world_rule:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-world_rule-36b02dc9dcaba68b",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "玄钟物理状态",
+      "field": "world_rule_revealed",
+      "value": "玄钟第九道灵纹裂痕尚未蔓延到第八道——灰质持续泄漏但Day 3裂痕未升级。然而空蝉蜕双重自解机制意味着灰质自解从灌入瞬间已开始——仅是启动缓慢。二十年过去——第一层配方自解已接近临界（原定十五年+匠师延五年=二十年——已达期限），第二层引子自解从灌入瞬间启动——虽慢但不可停。第九道灵纹根基悬空的风险在Day 3暂时稳住——但裂痕随时可能升级——灰质倒计时仍在收窄。匠师要在灰质'完全解体之前'说事——暗示解体进程仍在推进只是尚未到崩解点。",
+      "payload": {
+        "scope": "更新Day 3玄钟状态——裂痕未恶化但自解进程不可逆——灰质持续漏——今晚和后天是关键节点",
+        "rule_text": "玄钟第九道灵纹裂痕尚未蔓延到第八道——灰质持续泄漏但Day 3裂痕未升级。然而空蝉蜕双重自解机制意味着灰质自解从灌入瞬间已开始——仅是启动缓慢。二十年过去——第一层配方自解已接近临界（原定十五年+匠师延五年=二十年——已达期限），第二层引子自解从灌入瞬间启动——虽慢但不可停。第九道灵纹根基悬空的风险在Day 3暂时稳住——但裂痕随时可能升级——灰质倒计时仍在收窄。匠师要在灰质'完全解体之前'说事——暗示解体进程仍在推进只是尚未到崩解点。"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "memory_facts:world_rule:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
     }
   ],
   "timeline": [
@@ -7479,26 +5923,6 @@
         "memory_facts:open_loop:3"
       ],
       "updated_at": "2026-05-01T12:45:58"
-    },
-    {
-      "id": "mem-open_loop-ff904574c5c38ba2",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "监视者",
-      "field": "status",
-      "value": "监视者",
-      "payload": {
-        "urgency": 0,
-        "planted_chapter": 12,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "outdated",
-      "source_chapter": 12,
-      "evidence": [
-        "memory_facts:open_loop:12"
-      ],
-      "updated_at": "2026-05-01T23:12:27"
     },
     {
       "id": "mem-open_loop-c2a8acf7a5c0b745",
@@ -8639,6 +7063,46 @@
         "memory_facts:open_loop:42"
       ],
       "updated_at": "2026-05-03T08:07:07"
+    },
+    {
+      "id": "mem-open_loop-ff904574c5c38ba2",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "监视者",
+      "field": "status",
+      "value": "监视者",
+      "payload": {
+        "urgency": 0,
+        "planted_chapter": 12,
+        "expected_payoff": null,
+        "status": "active"
+      },
+      "status": "outdated",
+      "source_chapter": 12,
+      "evidence": [
+        "memory_facts:open_loop:12"
+      ],
+      "updated_at": "2026-05-01T23:12:27"
+    },
+    {
+      "id": "mem-open_loop-0d85f6238a268815",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "匠师约今晚测试广场——在灰质完全解体之前说出铸钟时发生的事。不是灰质的事——是钟的事。匠师等了二十年等的不是配方上的名字——等的是一件事。玄钟铸造时发生了什么？这件事是否关联沈鹤亭更深层的阴谋——或关联玄钟本身的构造秘密？后天评判大会——三票齐备同指沈鹤亭——但审的不是死人而是他建的制度。制度审判如何运作？灰质倒计时仍在收窄——第九道灵纹裂痕未蔓延但灰质持续漏——今晚的信息是否会影响大会策略？",
+      "field": "status",
+      "value": "匠师约今晚测试广场——在灰质完全解体之前说出铸钟时发生的事。不是灰质的事——是钟的事。匠师等了二十年等的不是配方上的名字——等的是一件事。玄钟铸造时发生了什么？这件事是否关联沈鹤亭更深层的阴谋——或关联玄钟本身的构造秘密？后天评判大会——三票齐备同指沈鹤亭——但审的不是死人而是他建的制度。制度审判如何运作？灰质倒计时仍在收窄——第九道灵纹裂痕未蔓延但灰质持续漏——今晚的信息是否会影响大会策略？",
+      "payload": {
+        "urgency": "极高——今晚测试广场——灰质正在解体——后天评判大会",
+        "planted_chapter": 43,
+        "expected_payoff": "第44章——测试广场之夜",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "memory_facts:open_loop:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
     }
   ],
   "reader_promises": [
@@ -8767,6 +7231,42 @@
         "memory_facts:reader_promise:42"
       ],
       "updated_at": "2026-05-03T08:07:07"
+    },
+    {
+      "id": "mem-reader_promise-d1896a420efbbf9a",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "执票人兑现第41章和第42章的承诺——看到沈鹤亭签名后签票。从青石案下取出签票帖——黄麻纸沈家评判大会灵纹水印——提笔在签票人位置写三个字——填日期：明天。签票依据让沈崇岳填。票已签——二十年等待兑现——等的就是沈鹤亭这个名字。同时兑现两天前埋下的问题：签票之后要沈观澜回答一个问题。",
+      "field": "promise",
+      "value": "执票人兑现第41章和第42章的承诺——看到沈鹤亭签名后签票。从青石案下取出签票帖——黄麻纸沈家评判大会灵纹水印——提笔在签票人位置写三个字——填日期：明天。签票依据让沈崇岳填。票已签——二十年等待兑现——等的就是沈鹤亭这个名字。同时兑现两天前埋下的问题：签票之后要沈观澜回答一个问题。",
+      "payload": {
+        "promise_type": "promise_paid_off",
+        "target": "bell_craftsman"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "memory_facts:reader_promise:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
+    },
+    {
+      "id": "mem-reader_promise-4f4541c16bc1e9dd",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "沈观澜兑现回答匠师问题的承诺——匠师问'修到第四重窍穴壁变薄——知道之后为什么没有停'。沈观澜答：'因为停不了。不是功法锁死了不能停——是停了就看不到第五重的归寂陷阱。第四重的窍穴壁变薄是代价——但只看第四重只能拿到症状，拿不到设计逻辑。你二十年前拒签沈清源是因为他只拿了症状。我今天能让你签——是因为我拿到了逻辑。'被追问代价是否不可逆——沈观澜没有回答。",
+      "field": "promise",
+      "value": "沈观澜兑现回答匠师问题的承诺——匠师问'修到第四重窍穴壁变薄——知道之后为什么没有停'。沈观澜答：'因为停不了。不是功法锁死了不能停——是停了就看不到第五重的归寂陷阱。第四重的窍穴壁变薄是代价——但只看第四重只能拿到症状，拿不到设计逻辑。你二十年前拒签沈清源是因为他只拿了症状。我今天能让你签——是因为我拿到了逻辑。'被追问代价是否不可逆——沈观澜没有回答。",
+      "payload": {
+        "promise_type": "promise_paid_off",
+        "target": "shen_guanlan"
+      },
+      "status": "active",
+      "source_chapter": 43,
+      "evidence": [
+        "memory_facts:reader_promise:43"
+      ],
+      "updated_at": "2026-05-03T08:41:10"
     }
   ],
   "relationships": [
@@ -8791,7 +7291,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T08:07:07",
-    "total_items": 494
+    "last_updated": "2026-05-03T08:41:10",
+    "total_items": 408
   }
 }

@@ -60,17 +60,10 @@
     "source_id": "RS-002"
   },
   {
-    "text": "已修复。沈崇岳的对话简化为身份告知和朱笔字迹的确认（'缺和已殁——也是朱笔'），不作深度解读。",
+    "text": "空蝉蜕引子独白已拆分为对话推进——沈观澜插入追问('沈鹤亭''不是清洗''配方上的空蝉蜕半成——触发的是灰质内部的自解...')，信息分两到三轮逐步揭示。",
     "source_table": "review_extracted",
-    "source_id": "ch0042_issue_2",
+    "source_id": "ch0043_issue_3",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T07:51:23"
-  },
-  {
-    "text": "已修复。叙事不再重述'预设失效'和'验收标准'等已在拓片证据中自明的结论。",
-    "source_table": "review_extracted",
-    "source_id": "ch0042_issue_3",
-    "category": "ai_flavor",
-    "added_at": "2026-05-03T07:51:23"
+    "added_at": "2026-05-03T08:30:29"
   }
 ]

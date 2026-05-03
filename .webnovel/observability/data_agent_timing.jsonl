@@ -370,3 +370,16 @@
 {"timestamp": "2026-05-03T07:54:44.789158", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 11, "error_code": "NOT_FOUND", "error_message": "未找到别名: 执票人"}
 {"timestamp": "2026-05-03T07:54:53.733492", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到别名: bell_craftsman"}
 {"timestamp": "2026-05-03T08:06:36.261591", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T08:10:09.729321", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-03T08:14:32.653690", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUAN_LAN"}
+{"timestamp": "2026-05-03T08:14:52.922343", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: SHEN_GUANLAN"}
+{"timestamp": "2026-05-03T08:14:53.562357", "tool_name": "state_manager:list-entities", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-03T08:19:30.806281", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-03T08:31:06.223459", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T08:31:06.887551", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T08:31:52.104601", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T08:32:18.535410", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T08:32:19.151480", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-03T08:32:19.767562", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-03T08:32:20.441527", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T08:32:21.111498", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}

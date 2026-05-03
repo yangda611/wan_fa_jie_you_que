@@ -1,50 +1,45 @@
 {
   "issues": [
     {
-      "severity": "medium",
-      "category": "character",
-      "location": "第87-89行",
-      "description": "沈观澜知识边界已修复——删除了'在功法阁旧档里见过这个名字'的预先认知，改为从沈崇岳对话中首次得知沈鹤亭的身份和背景。沈崇岳主动告知：'第十七代传功长老。第三任传功长老之后唯一一个同时管过功法和材料的人。字迹我认得。'",
-      "evidence": "已修复。沈观澜的反应现在只是手指停在纸上，由沈崇岳说出背景信息。",
-      "fix_hint": "已修复。",
+      "severity": "critical",
+      "category": "continuity",
+      "location": "第43章第63行",
+      "description": "人物对话中出现元虚构引用'第41章我说'——已修复为'两天前我说'。",
+      "status": "fixed",
       "blocking": false
     },
     {
-      "severity": "medium",
-      "category": "ai_flavor",
-      "location": "第91-97行",
-      "description": "对话信息宣讲已修复——删除了三句式同构排比（'X是他改的，Y也是他，Z还是他'），将信息交付改为沈崇岳告知沈鹤亭身份背景+字迹特征的自然对话。'验收'解读从沈崇岳台词中移除，改为沈观澜在并排两张拓片后由读者自行推导的结论。",
-      "evidence": "已修复。沈崇岳的对话简化为身份告知和朱笔字迹的确认（'缺和已殁——也是朱笔'），不作深度解读。",
-      "fix_hint": "已修复。",
-      "blocking": false
-    },
-    {
-      "severity": "medium",
-      "category": "ai_flavor",
-      "location": "第97行",
-      "description": "叙事层展示后紧跟解释已修复——删除了原文第97行的叙事复述段落（'配方——十五年。此后自解。灰质是预设失效...'），替换为沈观澜的无声动作（并排放拓片）及简洁观察（'同一个人的字——细而尖，喜欢在结论旁边再加一笔'）。不再重复对话中已传递的核心结论。",
-      "evidence": "已修复。叙事不再重述'预设失效'和'验收标准'等已在拓片证据中自明的结论。",
-      "fix_hint": "已修复。",
-      "blocking": false
-    },
-    {
-      "severity": "low",
+      "severity": "high",
       "category": "timeline",
-      "location": "第111行",
-      "description": "灰质倒计时已修复——删除了'一到三天'的重复标签，改为'天亮之后又少了一天'以体现代价感推进，避免在确知已过15+小时后沿用原窗口的模糊表述。",
-      "evidence": "已修复。",
-      "fix_hint": "已修复。",
+      "location": "第43章第9、53、121、143行",
+      "description": "签票日期与评判大会的日期关系已统一：签票日填明天(Day 4)，评判大会恢复为后天(Day 5)，与第41章'评判大会前一天'一致。",
+      "status": "fixed",
+      "blocking": false
+    },
+    {
+      "severity": "medium",
+      "category": "ai_flavor",
+      "location": "第43章第97-117行",
+      "description": "空蝉蜕引子独白已拆分为对话推进——沈观澜插入追问('沈鹤亭''不是清洗''配方上的空蝉蜕半成——触发的是灰质内部的自解...')，信息分两到三轮逐步揭示。",
+      "status": "fixed",
       "blocking": false
     },
     {
       "severity": "low",
-      "category": "logic",
-      "location": "第61-63行",
-      "description": "传习名单发现便利性已修复——在第19段存档架描述中加入'架上有一层灰——不是均匀落的，有几处被人擦过'的细节，暗示最近有人翻过这一列。发现散页时加入'散页的第一张上——纸面和架上那些被擦过的条痕一样干净'，将'巧合'改为'有人先来翻过——没归位'的合理线索。",
-      "evidence": "已修复。",
-      "fix_hint": "已修复。",
+      "category": "ai_flavor",
+      "location": "第43章第41行",
+      "description": "'他收手是因为这个名字'解释句已删除，留白由前文动作暗示完成。",
+      "status": "fixed",
+      "blocking": false
+    },
+    {
+      "severity": "low",
+      "category": "ai_flavor",
+      "location": "第43章第5、73、81、139、145行",
+      "description": "手部状态重复已降低：保留开头苏醒(第5行)、签票时刻(第73行，改为流畅单句)、老者视角(第81行，视觉化)、结尾(第145行，完整画面)四处，中间过渡(第139行)压缩为简短引用，措辞各有变化。",
+      "status": "fixed",
       "blocking": false
     }
   ],
-  "summary": "5个问题全部修复：0个阻断。"
+  "summary": "5个问题全部修复：元虚构引用→自然指代，日期矛盾→统一为Day5大会，独白→对话推进，解释句→删除，手部重复→压缩并变体。无阻断项。"
 }
