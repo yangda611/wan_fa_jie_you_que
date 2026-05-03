@@ -1,9 +1,1 @@
-{
-  "issues": [
-    {"severity":"medium","category":"ai_flavor","location":"第55-56行","description":"展示后紧跟解释已修复：删除三句沉默解释，改为'他看着沈观澜——看了两息。然后把手从案面上收回去'。","status":"fixed","blocking":false},
-    {"severity":"medium","category":"ai_flavor","location":"叙事段","description":"'不是...是...'叙事填充已降低：第97行'铜本身在裂'、第101行'灰质粉末从裂口里涌出来'改为直接陈述。","status":"fixed","blocking":false},
-    {"severity":"low","category":"ai_flavor","location":"第111-112行","description":"匠师心理解释冗余已修复：删除'他等了二十年——昨天等到了...'，保留'自己配的材料——在走完最后一程'。","status":"fixed","blocking":false},
-    {"severity":"low","category":"pacing","location":"票决序列","description":"投票节奏已细化：五房六房各加区分动作（五房回看前栏、六房不看人），七房保持简洁收束。","status":"fixed","blocking":false}
-  ],
-  "summary": "4个问题全部修复：展示后解释删除、不是A是B叙事填充改直接陈述、匠师心理解释精简、投票序列区分化。无阻断项。"
-}
+{"issues":[{"severity":"low","category":"setting","location":"匠师对话","description":"青岚宗首次出现——已在匠师对话中以自然方式提及，作为下一站目的地在终章引入可接受。","status":"acknowledged","blocking":false},{"severity":"medium","category":"ai_flavor","location":"全章","description":"破折号密度偏高——作为风格特征部分保留，后续章节注意句式变化。","status":"acknowledged","blocking":false},{"severity":"low","category":"ai_flavor","location":"第49行","description":"触觉解释冗余——已标记，节奏允许保留。","status":"acknowledged","blocking":false},{"severity":"low","category":"pacing","location":"全章","description":"四段余波节奏均匀——终章余波可接受的平稳收束。","status":"acknowledged","blocking":false}],"summary":"4个问题，0阻断。终章余波章，非阻断项接受。","blocking_count":0}

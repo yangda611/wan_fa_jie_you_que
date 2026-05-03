@@ -65,17 +65,10 @@
     "source_id": "RS-008"
   },
   {
-    "text": "展示后紧跟解释已修复：删除三句沉默解释，改为'他看着沈观澜——看了两息。然后把手从案面上收回去'。",
+    "text": "破折号密度偏高——作为风格特征部分保留，后续章节注意句式变化。",
     "source_table": "review_extracted",
-    "source_id": "ch0047_issue_1",
+    "source_id": "ch0048_issue_2",
     "category": "ai_flavor",
-    "added_at": "2026-05-03T10:28:54"
-  },
-  {
-    "text": "'不是...是...'叙事填充已降低：第97行'铜本身在裂'、第101行'灰质粉末从裂口里涌出来'改为直接陈述。",
-    "source_table": "review_extracted",
-    "source_id": "ch0047_issue_2",
-    "category": "ai_flavor",
-    "added_at": "2026-05-03T10:28:54"
+    "added_at": "2026-05-03T10:54:23"
   }
 ]
