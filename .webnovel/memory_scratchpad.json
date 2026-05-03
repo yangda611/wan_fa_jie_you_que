@@ -5395,7 +5395,7 @@
       "updated_at": "2026-05-03T18:15:25"
     },
     {
-      "id": "mem-character_state-b07b5c2e0ea65449",
+      "id": "mem-character_state-fba59ac3520d3c67",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5405,14 +5405,14 @@
         "old_value": "北七院丙十七——金肃季第16天——方知砚在矮墙外叫住沈观澜——建立合作关系——获知海潮遗卷信息——章末回丙十七——暗红底不退但习惯了——在黑暗中继续夹缝活法循环"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:location.current:59"
+        "state_change:shen_guanlan:location.current:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-4d573cc7c610cff5",
+      "id": "mem-character_state-058b79fd98cbc726",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5422,14 +5422,14 @@
         "old_value": "ch59——第12-16天——灵材搬运——丙十八信息——夹角检查与夹缝活法开发——方知砚登场与海潮遗卷世界观扩展——暗红底'习惯了——踩实了——就不会再往下陷'"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:days_in_qinglan:59"
+        "state_change:shen_guanlan:days_in_qinglan:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-469b18e7c491c0eb",
+      "id": "mem-character_state-4d72821d18bb0e9d",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5439,14 +5439,14 @@
         "old_value": "无——沈观澜尚未参与青岚宗任何正式考核——在末等候补期——身份由入宗试炼验核确定"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:exam_registration:59"
+        "state_change:shen_guanlan:exam_registration:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-eb41e0a1f2aa1a6f",
+      "id": "mem-character_state-a47e9906c723bd10",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5456,14 +5456,14 @@
         "old_value": "ch58——被赵彦试探时——演示走半截——只展露了丹田到涌泉的单线——未展示双线——汇聚——府窍——膝外侧夹角"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:strategy.duanchao_jue_exam_partial:59"
+        "state_change:shen_guanlan:strategy.duanchao_jue_exam_partial:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-e8ec0cef4270ce49",
+      "id": "mem-character_state-d18de90efe1cfa51",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5473,14 +5473,14 @@
         "old_value": "ch58——面对赵彦预定的切磋——拥有三处缺陷信息——但未确定如何使用——未评估使用照缺在实战中的代价风险"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:strategy.combat_dilemma:59"
+        "state_change:shen_guanlan:strategy.combat_dilemma:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-07cc615d32542f32",
+      "id": "mem-character_state-7deb0bfb4439c4e6",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5490,14 +5490,14 @@
         "old_value": "ch59——第15天午休首次实践夹缝活法——府窍内壁弹性在接纳每一次停顿——肌腱没有抗议——停的节奏对"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:physical.tendon_elasticity:59"
+        "state_change:shen_guanlan:physical.tendon_elasticity:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-814f356665330c9f",
+      "id": "mem-character_state-704e15adda0d7aab",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5507,14 +5507,14 @@
         "old_value": "ch59——右手食指四分五——凉意裹住指节——弯不动的第一指节像一枚钉子钉住了代价的刻度"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:physical.finger_pressure:59"
+        "state_change:shen_guanlan:physical.finger_pressure:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-723ac96b5380a6d8",
+      "id": "mem-character_state-470888cfbe6f3082",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5524,14 +5524,14 @@
         "old_value": "ch59——暗斑停在炭火——暗红底不退——习惯了——踩实了——就不会再往下陷——从被适应的异常转化为被踩实的地基"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:physical.dark_spot_baseline:59"
+        "state_change:shen_guanlan:physical.dark_spot_baseline:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-ff5588fa4ca734c7",
+      "id": "mem-character_state-51b54417aa92144c",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5541,14 +5541,14 @@
         "old_value": "ch58-59——只知道赵彦一人的功法信息（三处缺陷）——对中等弟子作为群体——其功法体系和战术套路完全无认知"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:knowledge.combat_opponent_structure:59"
+        "state_change:shen_guanlan:knowledge.combat_opponent_structure:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-eb99df26109f56b9",
+      "id": "mem-character_state-da1081cd13227b12",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5558,14 +5558,14 @@
         "old_value": "ch59——铜盘沉默——灰质无新反应——沈观澜意识到铜盘是'某些东西始终没变'的锚定——日常中不需要铜盘"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:shen_guanlan:knowledge.copper_plate_utility_boundary:59"
+        "state_change:shen_guanlan:knowledge.copper_plate_utility_boundary:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-b0f0477d23c3c727",
+      "id": "mem-character_state-0b8b44c32514adf6",
       "layer": "semantic",
       "category": "character_state",
       "subject": "zhao_yan",
@@ -5575,14 +5575,14 @@
         "old_value": "ch59——赵彦排名第四——不上不下——中间的人既要抢也抢得到——预定切磋悬而未决——赵彦需要一个时机和场合展示他的试探成果"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:zhao_yan:confirmation:59"
+        "state_change:zhao_yan:confirmation:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-be054a3a2f250da9",
+      "id": "mem-character_state-804229e5444addc3",
       "layer": "semantic",
       "category": "character_state",
       "subject": "bing_shiwu",
@@ -5592,14 +5592,14 @@
         "old_value": "ch59——第12天——从废料转经阁抄录——'识文断字——抄录比搬运多一块饼'——在末等中有文化技能的优势——但也只有这一条线——没有更多选择"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:bing_shiwu:reaction_to_exam:59"
+        "state_change:bing_shiwu:reaction_to_exam:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-61c143a4aae6201e",
+      "id": "mem-character_state-a2a292af9d5cc974",
       "layer": "semantic",
       "category": "character_state",
       "subject": "bing_shiliu",
@@ -5609,14 +5609,14 @@
         "old_value": "ch59——废料搬完——咳嗽轻了——但气路炸过的手还在颤——成为沈观澜和方知砚合作的共同支点"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:bing_shiliu:reaction_to_exam:59"
+        "state_change:bing_shiliu:reaction_to_exam:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-c9b5d9ba5a67b9b5",
+      "id": "mem-character_state-d895a3972c79e401",
       "layer": "semantic",
       "category": "character_state",
       "subject": "bing_shiba",
@@ -5626,14 +5626,14 @@
         "old_value": "ch59——第12天与沈观澜一队搬灵材——建立沉默盟友关系——第15天午休从沈观澜旁走过——看了一眼——未说话"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "state_change:bing_shiba:reaction_to_exam:59"
+        "state_change:bing_shiba:reaction_to_exam:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-01bbf32332343261",
+      "id": "mem-character_state-178e63d2df1a2f85",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5644,14 +5644,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "entity_new:shen_guanlan:59"
+        "entity_new:shen_guanlan:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-bab7eee79b76862c",
+      "id": "mem-character_state-90aa10b7c0c4d748",
       "layer": "semantic",
       "category": "character_state",
       "subject": "song_wuji",
@@ -5662,14 +5662,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "entity_new:song_wuji:59"
+        "entity_new:song_wuji:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-e824c000af2bdaa3",
+      "id": "mem-character_state-255ddd0987b72b9f",
       "layer": "semantic",
       "category": "character_state",
       "subject": "lu_jingzhe",
@@ -5680,14 +5680,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "entity_new:lu_jingzhe:59"
+        "entity_new:lu_jingzhe:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-96c99417937f650d",
+      "id": "mem-character_state-7a334b67a70df452",
       "layer": "semantic",
       "category": "character_state",
       "subject": "zhao_yan",
@@ -5698,14 +5698,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "entity_new:zhao_yan:59"
+        "entity_new:zhao_yan:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-b26907fda4519a6d",
+      "id": "mem-character_state-83056bae2f0aa86f",
       "layer": "semantic",
       "category": "character_state",
       "subject": "duanchao_jue",
@@ -5716,14 +5716,14 @@
         "type": "物品"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "entity_new:duanchao_jue:59"
+        "entity_new:duanchao_jue:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-84be2180dd407f58",
+      "id": "mem-character_state-d327f03321d1528b",
       "layer": "semantic",
       "category": "character_state",
       "subject": "dark_spot",
@@ -5734,14 +5734,14 @@
         "type": "物品"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "entity_new:dark_spot:59"
+        "entity_new:dark_spot:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-c0accef55f3bba8b",
+      "id": "mem-character_state-da03d7bf2bfac056",
       "layer": "semantic",
       "category": "character_state",
       "subject": "copper_plate_ashes",
@@ -5752,14 +5752,14 @@
         "type": "物品"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "entity_new:copper_plate_ashes:59"
+        "entity_new:copper_plate_ashes:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:01"
     },
     {
-      "id": "mem-character_state-d1b13e8bfd92e114",
+      "id": "mem-character_state-ca2aa1e83e1bdf63",
       "layer": "semantic",
       "category": "character_state",
       "subject": "bing_shiba",
@@ -5770,11 +5770,11 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "entity_new:bing_shiba:59"
+        "entity_new:bing_shiba:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:01"
     }
   ],
   "story_facts": [],
@@ -6914,7 +6914,7 @@
       "updated_at": "2026-05-03T18:15:25"
     },
     {
-      "id": "mem-world_rule-818c7df337b3047d",
+      "id": "mem-world_rule-21bbadb3e6ae4e9c",
       "layer": "semantic",
       "category": "world_rule",
       "subject": "外门弟子等级流动的核心制度——不同于大比（年度——涉及内门晋升）——小考是季度性的——更频繁——是外门弟子维持等级或实现跃升的主要机制。末等前五名直升中等的规则——为末等提供了一条'不依靠年度大比——不依靠特殊功勋'的标准化上升路径——但末位即除名的规则——也让小考对所有末等构成了'考试即生死'的压力——多数末等选择不报名——因为报名就是以'可能被除名'为赌注——去博'可能升中等'的回报。",
@@ -6925,11 +6925,11 @@
         "rule_text": "青岚宗外门小考制度——每季举行（金肃季第二十二日）——在演武坪公开举行——不分等级——末等报名不设限。考试内容：功法演试加实战对决——考核标准三项——修炼进度——玄息控制精度——实战应变——综合评定。前列者升级——末位者降级或除名。末等前五名直升中等——免等候期——赐中等弟子袍——独立居所——功法阁中层借阅资格——每月三块灵石——两块淬骨丹。小考是末等弟子最快速的上升通道——但也是最快的淘汰通道——因为末等已无级可降——末位直接除名——不等候补期。报名截止考试前一日午时。"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "memory_facts:world_rule:59"
+        "memory_facts:world_rule:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:01"
     }
   ],
   "timeline": [],
@@ -8575,7 +8575,7 @@
       "updated_at": "2026-05-03T18:15:25"
     },
     {
-      "id": "mem-open_loop-1c7c505e8689adc3",
+      "id": "mem-open_loop-0167e4f3f17ef4f1",
       "layer": "semantic",
       "category": "open_loop",
       "subject": "沈观澜报名外门小考——第一轮功法演试——第二轮实战对决——后天辰时演武坪。这是沈观澜进入青岚宗后的第一次正式考核——末等前五名直升中等——末位除名。沈观澜选择报名意味着他必须面对：①功法演试中如何在通过考核和隐藏断潮诀完整骨架之间找平衡——②实战对决中是否使用照缺——使用则代价可能跳升——不使用则胜率不到三成——③赵彦——赵彦背后的中等弟子——以及可能出现在场的韩青峰——都可能是沈观澜实战对决中的对手或观众——小考对沈观澜不是单纯的考核——而是一场多线博弈——升级——保密——代价管理——三个目标不可能全部最大化——只能在三者之间找最不坏的组合。抽签结果明日午后公布——对手是谁——决定沈观澜的应战策略——决定了是否需要在实战中使用照缺——决定了后天能否在演武坪——踩实他的夯土路。",
@@ -8588,14 +8588,14 @@
         "status": "active"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "memory_facts:open_loop:59"
+        "memory_facts:open_loop:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:01"
     },
     {
-      "id": "mem-open_loop-b9d79f79dc07f2e7",
+      "id": "mem-open_loop-9a546b2a2ec5b3ec",
       "layer": "semantic",
       "category": "open_loop",
       "subject": "守阁长老宋无极——在功法阁底层观察沈观澜选断潮诀——在门外墙上留下第八十三道时间痕——本届第四次在外门小考公告时——站在石台上——右脚正对沈观澜——目光里不是审视——是等待——等沈观澜会不会报名——等断潮诀小成的人能走多远——等那个划下第八十三道痕的人在演武坪上能走到哪里。宋无极的等待——和ch59方知砚的'如果以后有资格'——和丙十八的'你会报'——三种等待——来自三个完全不同层级的人（守阁长老、杂役、末等）——同时指向沈观澜——不是偶然——是沈观澜在青岚宗体系中——触发了来自不同生态位的人的同一种判断——这个人值得等。宋无极知道断潮诀——看着沈观澜选了断潮诀——他知道断潮诀有多难——也知道四日小成意味着什么——但他从不说——他只是把脚对向沈观澜——让沈观澜自己看见——看见了——就等于宋无极说过了。宋无极的关注——对沈观澜而言——是第三种权力目光（赵彦是试探——韩青峰是威胁——宋无极是等待）——宋无极在青岚宗体系中的真实态度和位置——是偏沈观澜——中立——还是偏韩青峰——完全未知——但他的等待本身——已经构成了小考中一个不可忽略的变量。",
@@ -8608,14 +8608,14 @@
         "status": "active"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "memory_facts:open_loop:59"
+        "memory_facts:open_loop:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:01"
     },
     {
-      "id": "mem-open_loop-0533cded8b8b8c03",
+      "id": "mem-open_loop-2f3c58b299b58fe1",
       "layer": "semantic",
       "category": "open_loop",
       "subject": "铜盘和灰质——沈观澜最底层的底牌——在小考场景中完全无用。灰质只认法则级的缺——只认玄钟那种底层键合力缺失——中等弟子的功法缺陷——太小——不够深。沈观澜把铜盘从袖子里拿出来放在桌面上——盘底的灰质粉末在暗光里——灰的——一动不动。铜盘用沉默——定义了沈观澜后天要独自面对的——是人的层面的问题——不是道的层面的问题——铜盘的'无用'本身——是一种信息——告诉沈观澜——后天——没有隐藏的法则级援助——没有世界为你打开缺口——你要靠你自己——靠断潮诀——靠照缺——靠二十天在北七院夯土路上踩实的每一个选择。这一章的铜盘——不再是'等待被激活的底牌'——而是'明确了在所有该来的时刻都不会来的东西'——铜盘的沉默——等于沈观澜的孤立——但孤立不等于脆弱——因为二十天的夯土——就是为了孤立准备的——夯土路是自己走的——不是铜盘铺的。",
@@ -8628,11 +8628,11 @@
         "status": "active"
       },
       "status": "active",
-      "source_chapter": 59,
+      "source_chapter": 61,
       "evidence": [
-        "memory_facts:open_loop:59"
+        "memory_facts:open_loop:61"
       ],
-      "updated_at": "2026-05-03T19:08:34"
+      "updated_at": "2026-05-03T20:43:01"
     }
   ],
   "reader_promises": [
@@ -8928,7 +8928,7 @@
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T19:08:34",
+    "last_updated": "2026-05-03T20:43:01",
     "total_items": 500
   }
 }
