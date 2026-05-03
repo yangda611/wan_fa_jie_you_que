@@ -569,3 +569,7 @@
 {"timestamp": "2026-05-03T16:38:18.744145", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-03T16:38:33.856775", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 15}
 {"timestamp": "2026-05-03T16:38:34.456531", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-03T16:55:19.379885", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-03T16:56:25.350876", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 10}
+{"timestamp": "2026-05-03T16:56:47.881726", "tool_name": "index_manager:get-entity", "success": false, "elapsed_ms": 14, "error_code": "NOT_FOUND", "error_message": "未找到实体: song_wuji"}
+{"timestamp": "2026-05-03T16:56:48.479594", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}

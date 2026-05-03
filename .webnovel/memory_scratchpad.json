@@ -1,95 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-c20e507ce572a9b4",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "小比备战进度",
-      "value": "已掌握多数参赛者功法缺陷，脑中完成对手弱点图",
-      "payload": {
-        "old_value": "尚未观察对手"
-      },
-      "status": "active",
-      "source_chapter": 14,
-      "evidence": [
-        "state_change:shen_guanlan:小比备战进度:14"
-      ],
-      "updated_at": "2026-05-02T03:02:13"
-    },
-    {
-      "id": "mem-character_state-420fa2071c3238cd",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "qingshan_shaonian",
-      "field": "first_seen",
-      "value": "青衫少年",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 14,
-      "evidence": [
-        "entity_new:qingshan_shaonian:14"
-      ],
-      "updated_at": "2026-05-02T03:02:13"
-    },
-    {
-      "id": "mem-character_state-d8e3b9213ea61493",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "qilu_ganjing_de_putongren",
-      "field": "first_seen",
-      "value": "气路干净的普通人",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 14,
-      "evidence": [
-        "entity_new:qilu_ganjing_de_putongren:14"
-      ],
-      "updated_at": "2026-05-02T03:02:13"
-    },
-    {
-      "id": "mem-character_state-e8f21dddd1ae9de9",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_feng",
-      "field": "first_seen",
-      "value": "沈峰",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 15,
-      "evidence": [
-        "entity_new:shen_feng:15"
-      ],
-      "updated_at": "2026-05-02T03:20:26"
-    },
-    {
-      "id": "mem-character_state-86e0e48ac68afc9f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gaogezi_huiyi",
-      "field": "first_seen",
-      "value": "高个子（灰衣参赛者）",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 15,
-      "evidence": [
-        "entity_new:gaogezi_huiyi:15"
-      ],
-      "updated_at": "2026-05-02T03:20:26"
-    },
-    {
       "id": "mem-character_state-eb11dcde367a4f6e",
       "layer": "semantic",
       "category": "character_state",
@@ -4798,40 +4709,6 @@
       "updated_at": "2026-05-03T13:40:02"
     },
     {
-      "id": "mem-character_state-aa3db2b187d4fe5a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.dark_spot",
-      "value": "照缺自动触发时暗斑边缘重新发热——像一块烙铁在遥远的某处被接通了火星——热度从烙铁→炭火→余烬→定在边缘——不扩了——但沈观澜注意到刚才那一瞬的热度——不像定形两个字能盖住的。暗斑回复静止——但定形的可信度被他自己质疑——在青岚宗高残缺密度环境中——暗斑可能重新被激活——定形或仅是在沈家相对缺稀疏环境中的暂时平衡——而非真正固化",
-      "payload": {
-        "old_value": "ch50末——暗斑在视野下方固定——不扩不缩——已经变成视野的一部分——被描述为定形——是代价定形了"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "state_change:shen_guanlan:physical.dark_spot:51"
-      ],
-      "updated_at": "2026-05-03T13:40:02"
-    },
-    {
-      "id": "mem-character_state-be8f758c714a9dd7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.right_hand",
-      "value": "照缺自动触发时三根手指同时凉了一下——凉意从指尖往上走——到手腕停住——压制照缺后凉意退了七分——还有三分——凉在骨节处——散不掉——集中在食指骨节。手指本身的活动幅度未变（拇指弯不到一成半——食指纹丝不动——无名指停在半程）——但三分凉是此前在沈家环境中未出现的新症状——说明手指代价并非完全定形——在青岚宗高残缺密度环境中——手指会对环境做出响应——食指骨节的三分凉可能是一个新的恒常状态——或是一个逐渐加深的预兆",
-      "payload": {
-        "old_value": "ch50末——三根灰白手指各自停在各自的尽头——拇指弯不到一成半——食指纹丝不动——无名指停在半程——没有再变——已经成为右手的常态——是代价定形了"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "state_change:shen_guanlan:physical.right_hand:51"
-      ],
-      "updated_at": "2026-05-03T13:40:02"
-    },
-    {
       "id": "mem-character_state-4fcd627d7f9243ec",
       "layer": "semantic",
       "category": "character_state",
@@ -5399,23 +5276,6 @@
       "updated_at": "2026-05-03T16:52:33"
     },
     {
-      "id": "mem-character_state-8cbcb1b8dbc6fb9c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "北七院丙十七——赤炎季末日午后迁入——末等弟子居所——最北角——碎石矮墙后——排房——无窗——光靠走廊对面墙反弹——比偏殿隔间暗一级——空间比隔间小一圈——床窄半臂——桌面裂缝——柜门歪——门栓孔裂——夯土地面——无灵纹。金肃季第一夜降临——干燥偏冷。",
-      "payload": {
-        "old_value": "偏殿隔间——第28日暮至第31日晨——断潮诀修炼完成——收拾碎皮页离开"
-      },
-      "status": "active",
-      "source_chapter": 55,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:55"
-      ],
-      "updated_at": "2026-05-03T16:52:33"
-    },
-    {
       "id": "mem-character_state-cb99dfa6e4283550",
       "layer": "semantic",
       "category": "character_state",
@@ -5518,24 +5378,6 @@
       "updated_at": "2026-05-03T16:52:33"
     },
     {
-      "id": "mem-character_state-7d4e2cdc4995fb05",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 55,
-      "evidence": [
-        "entity_new:shen_guanlan:55"
-      ],
-      "updated_at": "2026-05-03T16:52:33"
-    },
-    {
       "id": "mem-character_state-3dfd8194370c0fda",
       "layer": "semantic",
       "category": "character_state",
@@ -5590,7 +5432,252 @@
       "updated_at": "2026-05-03T16:52:33"
     },
     {
-      "id": "mem-character_state-7b26cf041503eb5d",
+      "id": "mem-character_state-113265cf1f0b139e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "北七院丙十七——金肃季第二天——末等弟子第一日——经历一日废料清运后归来——夯土路被三十几双脚踩亮——房间无变化——碎皮页在桌上——铜盘在旁——灰质沉底——门栓孔裂半边需手掌托挂——透气孔外走廊墙灰白——灰泥多裂一道——金肃季光比赤炎季更干。从居所变为一日劳作后的归处——房间的物理条件未变——空间意义从'新分配的居所'变为'末等一日后唯一可关门的地方'。",
+      "payload": {
+        "old_value": "北七院丙十七——赤炎季末日午后迁入——末等弟子居所——最北角——碎石矮墙后——排房——无窗——光靠走廊对面墙反弹——比偏殿隔间暗一级——空间比隔间小一圈——床窄半臂——桌面裂缝——柜门歪——门栓孔裂——夯土地面——无灵纹。金肃季第一夜降临——干燥偏冷。"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-686e2c0bf8bd9826",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.right_hand",
+      "value": "ch56全天——四分五——稳定——从早到晚未使用照缺——凉意未退也未加深——淬骨粉覆盖灰白手指——洗后仍灰白——粉末洗掉——凉意不洗——四分五与早晨一样——成为真正的稳态基线。新增：右手掌心虎口往下一指处因筐沿铁丝反复压磨——磨出薄茧——在沉渊诀归寂段白痕上方——白痕比初入青岚时浅一层——但未消失——旧印与新茧在同一片皮肤上——互不覆盖。",
+      "payload": {
+        "old_value": "ch55全天——四分五——稳定——和昨晚收功时一样——不增不减——验核全程照缺仅在涌泉折返点以最低功耗看守沉渊诀惯性——暗斑没有跳——比昨天更稳定半分——手指凉意未加深"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "state_change:shen_guanlan:physical.right_hand:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-25ff6b9c0178ecf5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.dark_spot",
+      "value": "ch56全天未使用照缺——暗斑在视野下方——暗红底铺着——闭了一夜眼之后颜色没有变——不扩不缩——今天没有用照缺——一天没有——但凉意没有退——暗斑也没有退——证实暗斑的暗红底层已进入不依赖使用的独立存在状态——即使不使用照缺——暗斑也不会消退——代价从'使用-恢复'模式进入'使用-恶化/不用-维持'模式——暗红底层成为视野的固定组成部分——不扩但不退——是代价完成了'定居'的信号。",
+      "payload": {
+        "old_value": "ch55——暗斑稳定——炭火层——底下暗红底层照旧铺着——不扩——在验核关键节点（涌泉折返照缺看守）时暗斑没有跳——比昨天稳定了半分——未触达烙铁——未入灼烧——暗红底层维持原态"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "state_change:shen_guanlan:physical.dark_spot:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-08cb6c09e95003c5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental.observation_hierarchy",
+      "value": "ch56——通过一整天的体验与观察——完整认知了末等弟子内部的隐性分层机制。核心发现：末等弟子是一个等级里的再分——刚来的在最底层——做最重的事——拿最少的量——再过半年——新人进来——旧人往上挪一层——桶里的水就可以少扛一些。'宗规没写——水桶自己会分配'——三个扛水杂役——桶中水量不同——扁担弯度不同——换肩频率不同——差异不来自明文规定——来自末等弟子群体自组织的权力梯度。沈观澜将自己定位在'刚来的——做最重的事'——精确校准自身处境——不需自怜——只需观察并接受自己在梯子上的位置。",
+      "payload": {
+        "old_value": "ch55——从试炼弟子转为末等候补——对末等系统尚无直接体验——仅知'一年末位期限'和'外门大比D-174'两个时间节点——对末等弟子的日常运作尚无认知"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "state_change:shen_guanlan:mental.observation_hierarchy:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-95a63260bc99e4cb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental.contrast_shen_family",
+      "value": "ch56——完成沈家与青岚宗底层体验的系统对比。沈家第一天——'有人盯——有人拦——有人把标准改了不让你过'——针对性的——恶意有面孔——阻挠有名字。青岚宗第一天——'没有人认识他——没有人针对他——没有人需要针对他'——他在最底层——不是因为有人推——是因为这层本来就有人站——旧的走——新的来——水桶自己会分轻重——扁担自己会弯深浅——冷汤自己会沉叶底。核心认知升级：沈家的压破来自人——青岚宗的压破来自结构。在沈家——敌人是人——可论据对抗——可票决推翻。在青岚宗——压破没有面孔——没有名字——没有人需要被说服——因为没有人'负责'压破。这一认知对沈观澜后续在青岚宗的策略选择有根本性影响——从'找出敌人击败他'转向'在无面孔的梯度中抓住可以爬的东西——把自己往上挪一层'。",
+      "payload": {
+        "old_value": "ch50-55——离开沈家——抵达青岚宗——沈家记忆作为'已结束的上一阶段'——在青岚宗尚未建立新的人际网络——对两套制度的差异尚无系统比较"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "state_change:shen_guanlan:mental.contrast_shen_family:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-b0062a6a3a816fa6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "identity.survival_mode",
+      "value": "ch56——进入末等弟子的每日求生节奏——第一日定义了接下来数周的生活模式：早晨集合→听分配→体力劳动→午休冷汤→下午继续→日落后回屋——周而复始——直到新的末等弟子来接手。没有饼——喝冷汤——没有人问——没有人怜悯——不需要。体力劳动不考核——但身体自己会记——薄茧——粉末灌袖口——白痕上长茧——这些痕迹是末等弟子的隐性履历。",
+      "payload": {
+        "old_value": "ch55——末等候补身份确认——关注点在验核通过和断潮诀小成——对末等生存压力有认知（一年期限、外门大比）——但尚未进入每日求生节奏"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "state_change:shen_guanlan:identity.survival_mode:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-8978006b91a98e72",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque_rest",
+      "value": "ch56——全天未使用照缺——主动选择——无触发场景（废料清运无高残缺密度）。代价维持不变：暗斑暗红底层不扩不缩——四分五凉意不增不减——暗斑不退——凉意不退。核心发现：代价已脱离'使用-恢复'周期——进入独立稳态——无论用不用照缺——代价都维持在ch54建立的暗红底层+四分五新基线上——不会因不使用而倒退——代价不是'使用费'——是'资产减记'——已减掉的部分不会因停用而复原。体力劳动（搬废料、磨手、粉尘覆盖手指）对照缺代价无影响——代价只在照缺使用时恶化——不使用则维持——因果链条纯粹。",
+      "payload": {
+        "old_value": "ch55——验核中涌泉折返点以最低功耗照缺看守沉渊诀惯性——暗斑未跳——比昨日稳定半分——控制精度提升——低功耗使用已验证可行"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque_rest:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-171d2188db225764",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "entity_new:shen_guanlan:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-7d7011c5dab65f49",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "tall_thin_man_bing15",
+      "field": "first_seen",
+      "value": "tall_thin_man_bing15",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "entity_new:tall_thin_man_bing15:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-98799f874bc999da",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "coughing_man_bing16",
+      "field": "first_seen",
+      "value": "coughing_man_bing16",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "entity_new:coughing_man_bing16:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-cdc84acf394b16c9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "knife_sharpener_bing18",
+      "field": "first_seen",
+      "value": "knife_sharpener_bing18",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "entity_new:knife_sharpener_bing18:56"
+      ],
+      "updated_at": "2026-05-03T17:20:37"
+    },
+    {
+      "id": "mem-character_state-3a51a872851c939e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "bing14_man",
+      "field": "first_seen",
+      "value": "bing14_man",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "entity_new:bing14_man:56"
+      ],
+      "updated_at": "2026-05-03T17:20:38"
+    },
+    {
+      "id": "mem-character_state-e89dba1d82ddc2d6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "outer_steward",
+      "field": "first_seen",
+      "value": "outer_steward",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "entity_new:outer_steward:56"
+      ],
+      "updated_at": "2026-05-03T17:20:38"
+    },
+    {
+      "id": "mem-character_state-ceea108ffb320e1d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "mid_rank_steward",
+      "field": "first_seen",
+      "value": "mid_rank_steward",
+      "payload": {
+        "tier": "装饰",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "entity_new:mid_rank_steward:56"
+      ],
+      "updated_at": "2026-05-03T17:20:38"
+    },
+    {
+      "id": "mem-character_state-76ee5b2ee33a2b68",
       "layer": "semantic",
       "category": "character_state",
       "subject": "qinglan_zong",
@@ -5601,51 +5688,15 @@
         "type": "组织"
       },
       "status": "active",
-      "source_chapter": 55,
+      "source_chapter": 56,
       "evidence": [
-        "entity_new:qinglan_zong:55"
+        "entity_new:qinglan_zong:56"
       ],
-      "updated_at": "2026-05-03T16:52:33"
+      "updated_at": "2026-05-03T17:20:38"
     }
   ],
   "story_facts": [],
   "world_rules": [
-    {
-      "id": "mem-world_rule-27237887cfd54ece",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "金手指代价机制",
-      "field": "world_rule_revealed",
-      "value": "照缺的代价机制：使用时间越长、分析越深入，代价越重。表现为太阳穴跳动→视野发灰→鼻血流淌→手指迟钝加重。代价不是即时的而是累积的，断续使用也会累积消耗",
-      "payload": {
-        "scope": "照缺天赋",
-        "rule_text": "照缺的代价机制：使用时间越长、分析越深入，代价越重。表现为太阳穴跳动→视野发灰→鼻血流淌→手指迟钝加重。代价不是即时的而是累积的，断续使用也会累积消耗"
-      },
-      "status": "active",
-      "source_chapter": 14,
-      "evidence": [
-        "memory_facts:world_rule:14"
-      ],
-      "updated_at": "2026-05-02T03:02:13"
-    },
-    {
-      "id": "mem-world_rule-a3ed7ce1fd9ef3f4",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "金手指实战机制",
-      "field": "world_rule_revealed",
-      "value": "照缺的实战运用方式：开启后世界变成气路的网，可看到对手每条经脉、每处窍穴。但使用后有代价——视野闪动、后脑闷疼、鼻腔铁锈味。短时间使用代价较轻但仍存在，与累积代价叠加",
-      "payload": {
-        "scope": "照缺天赋",
-        "rule_text": "照缺的实战运用方式：开启后世界变成气路的网，可看到对手每条经脉、每处窍穴。但使用后有代价——视野闪动、后脑闷疼、鼻腔铁锈味。短时间使用代价较轻但仍存在，与累积代价叠加"
-      },
-      "status": "active",
-      "source_chapter": 15,
-      "evidence": [
-        "memory_facts:world_rule:15"
-      ],
-      "updated_at": "2026-05-02T03:20:26"
-    },
     {
       "id": "mem-world_rule-426f7999cf11299c",
       "layer": "semantic",
@@ -6833,110 +6884,28 @@
         "memory_facts:world_rule:55"
       ],
       "updated_at": "2026-05-03T16:52:33"
+    },
+    {
+      "id": "mem-world_rule-29321841cd94fd38",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "青岚宗外门——末等弟子——劳动分配的隐性秩序",
+      "field": "world_rule_revealed",
+      "value": "青岚宗外门末等弟子层存在一套完整的隐性分层机制——不写在宗规里——不执行在执事的册子里——但比任何明文规定都更精确地分配着末等弟子之间的劳动量。沈观澜通过观察三个扛水杂役发现：三个末等弟子——同样的灰布袍——同样的杂役身份——但桶里的水量不同——扁担的弯度不同——换肩的频率不同。这不是管事分配的——是末等弟子自己形成的——新来的扛最重——扛得最久——半年前的新人挪上来——桶里的水就可以少扛——换肩频率可降——再半年的——再少。宗规没写——水桶自己会分配——这是行为层面的自发秩序——末等弟子通过体感和观察——在一代又一代的迭代中——形成了这个无需言说、无需强制、无需监督的梯度系统。它的有效性来自三点：①不需要监督成本（管事不看——制度自动运转）；②不需要异议处理（没有人会质疑自己扛得重——因为每个人刚来都扛过最重——等新人来了自然就轻了——公平是时间给的——不是规则给的）；③不需要成文（写下就是承认存在——承认存在就是承认不平等——不写——就不存在——水桶分轻重的行为就不需要被任何人负责）。这是制度缺的一个新维度：制度不是通过明文制造不公平——是通过不写来让不公平在没有留痕的情况下自动发生——因为没写——没有人能被问责——没有人需要被推翻。这是散修说的'制度能消化任何漏洞'在青岚宗的微观版本——隐性分层不公——但它不写——所以不违——水桶自己会分配——不是制度分的——是水桶分的——跟制度无关。",
+      "payload": {
+        "scope": "这是沈观澜在青岚宗发现的第一种制度级缺——不是沈家的'制度通过修正程序吸收攻击'——而是另一种机制：制度通过不写来制造秩序——不写的秩序比写的秩序更难推翻——因为它不存在——推翻不了不存在的东西。这一机制在后续章节中可能成为沈观澜在青岚宗制度博弈的核心难题——而破解它的关键——不是揭露'不写'本身——是让'不写'产生的不公平在某个节点上变成'写了'的人无法推脱的证据——把隐性的缺拉到显性层面——让它被人看见——一旦被看见——不写就变成了'有意不写'——就可以被追责。",
+        "rule_text": "青岚宗外门末等弟子层存在一套完整的隐性分层机制——不写在宗规里——不执行在执事的册子里——但比任何明文规定都更精确地分配着末等弟子之间的劳动量。沈观澜通过观察三个扛水杂役发现：三个末等弟子——同样的灰布袍——同样的杂役身份——但桶里的水量不同——扁担的弯度不同——换肩的频率不同。这不是管事分配的——是末等弟子自己形成的——新来的扛最重——扛得最久——半年前的新人挪上来——桶里的水就可以少扛——换肩频率可降——再半年的——再少。宗规没写——水桶自己会分配——这是行为层面的自发秩序——末等弟子通过体感和观察——在一代又一代的迭代中——形成了这个无需言说、无需强制、无需监督的梯度系统。它的有效性来自三点：①不需要监督成本（管事不看——制度自动运转）；②不需要异议处理（没有人会质疑自己扛得重——因为每个人刚来都扛过最重——等新人来了自然就轻了——公平是时间给的——不是规则给的）；③不需要成文（写下就是承认存在——承认存在就是承认不平等——不写——就不存在——水桶分轻重的行为就不需要被任何人负责）。这是制度缺的一个新维度：制度不是通过明文制造不公平——是通过不写来让不公平在没有留痕的情况下自动发生——因为没写——没有人能被问责——没有人需要被推翻。这是散修说的'制度能消化任何漏洞'在青岚宗的微观版本——隐性分层不公——但它不写——所以不违——水桶自己会分配——不是制度分的——是水桶分的——跟制度无关。"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "memory_facts:world_rule:56"
+      ],
+      "updated_at": "2026-05-03T17:20:38"
     }
   ],
   "timeline": [],
   "open_loops": [
-    {
-      "id": "mem-open_loop-c5de8da21d31deda",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "气路干净得不正常的参赛者——启息境三层，衣着长相气息都普通，但气路清澈流畅无杂质，窍穴无变形，行气节奏如节拍器。与所有已见修士都不同，沈观澜暂未发现破绽",
-      "field": "status",
-      "value": "气路干净得不正常的参赛者——启息境三层，衣着长相气息都普通，但气路清澈流畅无杂质，窍穴无变形，行气节奏如节拍器。与所有已见修士都不同，沈观澜暂未发现破绽",
-      "payload": {
-        "urgency": "中",
-        "planted_chapter": 14,
-        "expected_payoff": "小比对战时",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 14,
-      "evidence": [
-        "memory_facts:open_loop:14"
-      ],
-      "updated_at": "2026-05-02T03:02:13"
-    },
-    {
-      "id": "mem-open_loop-db019072f183a754",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "族中高层沈崇岳目睹沈观澜以弱胜强后站起身审视，眼神像在看一块需要仔细端详的棋局。一个废脉子弟精准得像提前算好的一拳——沈崇岳开始关注沈观澜",
-      "field": "status",
-      "value": "族中高层沈崇岳目睹沈观澜以弱胜强后站起身审视，眼神像在看一块需要仔细端详的棋局。一个废脉子弟精准得像提前算好的一拳——沈崇岳开始关注沈观澜",
-      "payload": {
-        "urgency": "中",
-        "planted_chapter": 15,
-        "expected_payoff": "小比后续轮次或赛后",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 15,
-      "evidence": [
-        "memory_facts:open_loop:15"
-      ],
-      "updated_at": "2026-05-02T03:20:26"
-    },
-    {
-      "id": "mem-open_loop-704cf6cc5908b216",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈观澜小比第一轮获胜引起看台震动，但无人知道他如何做到——沈峰自己也不知道输在哪里。一个废脉子弟精准打在气路节点上的一拳，这个秘密暂时无人看穿",
-      "field": "status",
-      "value": "沈观澜小比第一轮获胜引起看台震动，但无人知道他如何做到——沈峰自己也不知道输在哪里。一个废脉子弟精准打在气路节点上的一拳，这个秘密暂时无人看穿",
-      "payload": {
-        "urgency": "高",
-        "planted_chapter": 15,
-        "expected_payoff": "第16章小比第二轮",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 15,
-      "evidence": [
-        "memory_facts:open_loop:15"
-      ],
-      "updated_at": "2026-05-02T03:20:26"
-    },
-    {
-      "id": "mem-open_loop-29369ad42256a2b5",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈观澜连续两轮以弱胜强，'废脉'定论受到动摇。族中议论从嘲讽转向不确定，沈崇岳持续关注。半决赛对手未知。",
-      "field": "status",
-      "value": "沈观澜连续两轮以弱胜强，'废脉'定论受到动摇。族中议论从嘲讽转向不确定，沈崇岳持续关注。半决赛对手未知。",
-      "payload": {
-        "urgency": "medium",
-        "planted_chapter": 16,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 16,
-      "evidence": [
-        "memory_facts:open_loop:16"
-      ],
-      "updated_at": "2026-05-02T03:35:40"
-    },
-    {
-      "id": "mem-open_loop-7c653d1ee3425d29",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "照缺代价持续加重：视野发灰从边缘往中间蔓延，鼻血流出，右手整只迟钝。'身体里的债务还没还清'暗示缺债机制在小比期间持续累积。",
-      "field": "status",
-      "value": "照缺代价持续加重：视野发灰从边缘往中间蔓延，鼻血流出，右手整只迟钝。'身体里的债务还没还清'暗示缺债机制在小比期间持续累积。",
-      "payload": {
-        "urgency": "high",
-        "planted_chapter": 16,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 16,
-      "evidence": [
-        "memory_facts:open_loop:16"
-      ],
-      "updated_at": "2026-05-02T03:35:40"
-    },
     {
       "id": "mem-open_loop-fa666fd186a67e7d",
       "layer": "semantic",
@@ -8636,27 +8605,49 @@
         "memory_facts:open_loop:55"
       ],
       "updated_at": "2026-05-03T16:52:33"
+    },
+    {
+      "id": "mem-open_loop-53fc7d6cac8d38e3",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜在末等第一日结束后——在黑暗的丙十七中睁开眼——断潮诀的碎皮页在桌上——总纲背面那七个字隐约——'此诀底架同沉渊'——在这间没有窗的屋子里——是唯一从外面带进来的东西。今日没有用照缺——一日没有——但暗斑没有退——凉意没有退——四分五——和早晨一样。末等是一条没有尽头的路：明天——后天——大后天——废料还要清运——冷汤还要喝——饼还没有。但碎皮页上那七个字——是唯一不属于末等的东西——是沈观澜从修炼世界的正常层带到底层的一段线——线的另一端——连着功法阁——连着断潮诀——连着沉渊诀——连着十二年前那个失败的人——连着匠师的铜盘灰质——连着散修没说完的半句话——连着青岚宗的法则级缺——连着缺的五层体系的顶端。沈观澜在这条线的末端——在底层——在末等——暗斑不退——手指四分五——没有饼的第一天——他需要的不是今天爬到上一级——是把这条线牢牢握在手里——在每一天的废料和冷汤之间——找到可以往上爬一尺的地方。",
+      "field": "status",
+      "value": "沈观澜在末等第一日结束后——在黑暗的丙十七中睁开眼——断潮诀的碎皮页在桌上——总纲背面那七个字隐约——'此诀底架同沉渊'——在这间没有窗的屋子里——是唯一从外面带进来的东西。今日没有用照缺——一日没有——但暗斑没有退——凉意没有退——四分五——和早晨一样。末等是一条没有尽头的路：明天——后天——大后天——废料还要清运——冷汤还要喝——饼还没有。但碎皮页上那七个字——是唯一不属于末等的东西——是沈观澜从修炼世界的正常层带到底层的一段线——线的另一端——连着功法阁——连着断潮诀——连着沉渊诀——连着十二年前那个失败的人——连着匠师的铜盘灰质——连着散修没说完的半句话——连着青岚宗的法则级缺——连着缺的五层体系的顶端。沈观澜在这条线的末端——在底层——在末等——暗斑不退——手指四分五——没有饼的第一天——他需要的不是今天爬到上一级——是把这条线牢牢握在手里——在每一天的废料和冷汤之间——找到可以往上爬一尺的地方。",
+      "payload": {
+        "urgency": "中高——末等不是可停留之地——一天两天——饼的问题就来了——瘦高个的今天可以是沈观澜的明天——上升路径需要尽快打通",
+        "planted_chapter": 56,
+        "expected_payoff": "第57-70章——末等生存与第一次上升触发",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "memory_facts:open_loop:56"
+      ],
+      "updated_at": "2026-05-03T17:20:38"
+    },
+    {
+      "id": "mem-open_loop-eb5b89eee8eb9253",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "磨刀的中年人——丙十八——四十岁往上——头发夹白——前一晚磨旧匕首——刀鞘皮烂自缝——不专业但紧——搬废料时看了沈观澜的右手一息——然后移开——不问。这一息的目光——是沈观澜在青岚宗收到的第一个'私人注视'——不是制度的目光——不是管事的不看——不是执事的念册子——是一个人——看见了——然后是沉默。这个沉默可以永远只是沉默——也可以在某一天——当沈观澜在末等遇到了需要帮一把的时候——被打破。四十岁还在末等的人——磨了不知道多少夜的匕首——在等一个'到时候'——沈观澜的右手——可能是他第一次在末等看到'和自己一样带着伤来的人'。",
+      "field": "status",
+      "value": "磨刀的中年人——丙十八——四十岁往上——头发夹白——前一晚磨旧匕首——刀鞘皮烂自缝——不专业但紧——搬废料时看了沈观澜的右手一息——然后移开——不问。这一息的目光——是沈观澜在青岚宗收到的第一个'私人注视'——不是制度的目光——不是管事的不看——不是执事的念册子——是一个人——看见了——然后是沉默。这个沉默可以永远只是沉默——也可以在某一天——当沈观澜在末等遇到了需要帮一把的时候——被打破。四十岁还在末等的人——磨了不知道多少夜的匕首——在等一个'到时候'——沈观澜的右手——可能是他第一次在末等看到'和自己一样带着伤来的人'。",
+      "payload": {
+        "urgency": "低——此人当前是背景——但他的沉默一息已为后续互动布下导线——爆发时机取决于沈观澜在底层何时需要外力",
+        "planted_chapter": 56,
+        "expected_payoff": "第60-80章——末等弟子群体中出现需要他帮助或被他帮助的节点",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 56,
+      "evidence": [
+        "memory_facts:open_loop:56"
+      ],
+      "updated_at": "2026-05-03T17:20:38"
     }
   ],
   "reader_promises": [
-    {
-      "id": "mem-reader_promise-fc32ebb736762f54",
-      "layer": "semantic",
-      "category": "reader_promise",
-      "subject": "沈观澜利用第14章观察所得的对手弱点图，在小比第一轮中精准打击沈峰功法破绽（第三转半拍停顿），以弱胜强获胜",
-      "field": "promise",
-      "value": "沈观澜利用第14章观察所得的对手弱点图，在小比第一轮中精准打击沈峰功法破绽（第三转半拍停顿），以弱胜强获胜",
-      "payload": {
-        "promise_type": "promise_paid_off",
-        "target": "shen_guanlan"
-      },
-      "status": "active",
-      "source_chapter": 15,
-      "evidence": [
-        "memory_facts:reader_promise:15"
-      ],
-      "updated_at": "2026-05-02T03:20:26"
-    },
     {
       "id": "mem-reader_promise-5abada1d0227200c",
       "layer": "semantic",
@@ -8949,7 +8940,7 @@
   "relationships": [],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T16:52:33",
+    "last_updated": "2026-05-03T17:20:38",
     "total_items": 500
   }
 }

@@ -1,34 +1,33 @@
 {
-  "chapter": 55,
-  "start_chapter": 55,
-  "end_chapter": 55,
-  "overall_score": 76.0,
+  "chapter": 56,
+  "start_chapter": 56,
+  "end_chapter": 56,
+  "overall_score": 39.0,
   "dimension_scores": {
-    "continuity": 92.0,
+    "continuity": 98.0,
     "setting": 100.0,
-    "character": 98.0,
+    "character": 100.0,
     "timeline": 100.0,
-    "ai_flavor": 88.0,
+    "ai_flavor": 43.0,
     "logic": 98.0,
     "pacing": 100.0,
     "other": 100.0
   },
   "severity_counts": {
     "critical": 0,
-    "high": 0,
-    "medium": 3,
-    "low": 3
+    "high": 3,
+    "medium": 2,
+    "low": 2
   },
   "critical_issues": [],
-  "report_file": "审查报告/第55章审查报告.md",
-  "notes": "6个问题：0个阻断（critical），3个高优（medium），3个低优（low）。分别涉及：连续性2处（房间窗矛盾、专有名词断行）、AI味2处（章末安全着陆、执事反应句式重复）、角色1处（守阁长老退场缺失）、逻辑1处（铜盘用作镇纸未消歧）。无法校验设定一致性：entity字段仅含mental_state和ability.talent，无境界/修为/物品等详细设定字段可对比。 | issues=6 | blocking=0 | categories=ai_flavor,character,continuity,logic",
-  "issues_count": 6,
+  "report_file": "审查报告/第56章审查报告.md",
+  "notes": "7个问题：0个阻断，3个高优（均为AI味——句式重复、章末安全着陆、展示后解释），2个中优（AI味——四段闭环与节奏匀速），2个低优（逻辑与连续性各一） | issues=7 | blocking=0 | categories=ai_flavor,continuity,logic",
+  "issues_count": 7,
   "blocking_count": 0,
   "categories": [
     "ai_flavor",
-    "character",
     "continuity",
     "logic"
   ],
-  "timestamp": "2026-05-03T16:37:23"
+  "timestamp": "2026-05-03T17:03:13"
 }
