@@ -1,33 +1,35 @@
 {
-  "chapter": 51,
-  "start_chapter": 51,
-  "end_chapter": 51,
-  "overall_score": 76.0,
+  "chapter": 52,
+  "start_chapter": 52,
+  "end_chapter": 52,
+  "overall_score": 59.0,
   "dimension_scores": {
-    "continuity": 92.0,
-    "setting": 100.0,
+    "continuity": 94.0,
+    "setting": 98.0,
     "character": 100.0,
-    "timeline": 100.0,
-    "ai_flavor": 86.0,
+    "timeline": 98.0,
+    "ai_flavor": 71.0,
     "logic": 98.0,
     "pacing": 100.0,
     "other": 100.0
   },
   "severity_counts": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "medium": 3,
-    "low": 3
+    "low": 4
   },
   "critical_issues": [],
-  "report_file": "审查报告/第0051章审查报告.md",
-  "notes": "6个问题：0个阻断，3个高优(medium)，3个低优(low)。无设定矛盾，无时间线断裂，无角色知识边界违规。主要关注点：第50-51章间14天时间跳跃缺少过渡桥梁、铜盘灰质关键道具的连续性断档、以及手指状态重复描写和展示后紧跟解释两类AI味模式。 | issues=6 | blocking=0 | categories=ai_flavor,continuity,logic",
-  "issues_count": 6,
+  "report_file": "审查报告/第0052章审查报告.md",
+  "notes": "8个问题：0个阻断(critical)，1个高优(high)——'不是X是Y'句式极度密集(约20处/2500字)为最严重的AI句式污染；4个中优(medium)——三分凉+手指状态重复描写、铜盘灰质道具断档、展示后紧跟解释模式3处、节奏匀速；4个低优(low)——旁路可见性与前章张力、时间线标记模糊、府窍功能信息密集、节奏匀速。核心建议：首要削减'不是X是Y'句式至3-5处；其次补回铜盘灰质至少一处提及以避免道具消失。 | issues=8 | blocking=0 | categories=ai_flavor,continuity,logic,setting,timeline",
+  "issues_count": 8,
   "blocking_count": 0,
   "categories": [
     "ai_flavor",
     "continuity",
-    "logic"
+    "logic",
+    "setting",
+    "timeline"
   ],
-  "timestamp": "2026-05-03T13:17:05"
+  "timestamp": "2026-05-03T13:53:40"
 }

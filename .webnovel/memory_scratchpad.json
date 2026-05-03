@@ -5143,24 +5143,6 @@
       "updated_at": "2026-05-03T13:40:02"
     },
     {
-      "id": "mem-character_state-afa9e31c7884c60e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "entity_new:shen_guanlan:51"
-      ],
-      "updated_at": "2026-05-03T13:40:02"
-    },
-    {
       "id": "mem-character_state-2361f2cbb1260896",
       "layer": "semantic",
       "category": "character_state",
@@ -5197,24 +5179,6 @@
       "updated_at": "2026-05-03T13:40:02"
     },
     {
-      "id": "mem-character_state-83cd184521677388",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "beast_skin_scroll_51",
-      "field": "first_seen",
-      "value": "beast_skin_scroll_51",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "entity_new:beast_skin_scroll_51:51"
-      ],
-      "updated_at": "2026-05-03T13:40:02"
-    },
-    {
       "id": "mem-character_state-e6b334b3fc16c312",
       "layer": "semantic",
       "category": "character_state",
@@ -5231,42 +5195,6 @@
         "entity_new:qinglan_technique_repository_lower:51"
       ],
       "updated_at": "2026-05-03T13:40:02"
-    },
-    {
-      "id": "mem-character_state-534b157123443f95",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "zhaoque_ability",
-      "field": "first_seen",
-      "value": "zhaoque_ability",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "entity_new:zhaoque_ability:51"
-      ],
-      "updated_at": "2026-05-03T13:40:02"
-    },
-    {
-      "id": "mem-character_state-3b547e40233cca7e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "dark_spot",
-      "field": "first_seen",
-      "value": "dark_spot",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "entity_new:dark_spot:51"
-      ],
-      "updated_at": "2026-05-03T13:40:03"
     },
     {
       "id": "mem-character_state-22b439f297351944",
@@ -5287,6 +5215,286 @@
       "updated_at": "2026-05-03T13:40:03"
     },
     {
+      "id": "mem-character_state-7a998bfe67e361cb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.beast_skin_scroll_design_philosophy",
+      "value": "ch52——沈观澜通过全卷推演发现兽皮卷的深层设计哲学：第一章气路绕过七处府窍中的三处（心口左二指管情绪调动玄息、喉下管灵纹与玄息转换效率、眉间管感知精度）——这是刻意留白——不是功法缺失——是功法设计——功法只给骨架——肉是修炼者自己长的。每处断口都不是真正意义上的残缺——是敞口——功法写到一半停下来等修炼者自己把下一半写进去。替代路径不是修炼者偷偷补的——是设计之初就留了空间让人补。写功法的人不是为了快速升级——是为了补全——不是补功法——是补修炼者。第二章末尾三处府窍作为岔路口重新出现——走不走决定权在修炼者。第四章回头弯——丹田多转一圈半——激活深处极少用到的窍位——普通功法走一到两圈——这套功法走三圈半。第七章作者字迹变密——在赶——不是怕死是怕写不完——最后一段停在笔锋收笔处——没有结语。沈观澜对兽皮卷的理解从'被动受害者'升维为'主动教育设计'——此认知转变是他后续补全而非修复兽皮卷的基础。",
+      "payload": {
+        "old_value": "ch51——兽皮卷气路被一刀切断——二十年自走替代路径——被人为破坏——用替代路径补全——沈观澜沿替代路径三天内可走通前四章——理解停留在'被破坏→自修复→可走通'的被动修复框架"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.beast_skin_scroll_design_philosophy:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-74d306487ed7bdb1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "knowledge.substitute_path_anatomy",
+      "value": "ch52——沈观澜通过第二章岔路回溯——完全解析了替代路径的旁路结构：气路绕过心口府窍后——替代路径没有直接进丹田——先在胸腔绕半圈——在三处绕过府窍附近各走一小段——然后接入丹田——走的是旁路。旁路已经走通了——沈观澜不用补——只需要走。第四章第二十三节回头弯——气路从丹田往上走半程——折返丹田——再往上——折返段在丹田里多转一圈——激活丹田深处极少用到的窍位——三圈半环数。沈观澜对前四章替代路径的全貌已掌握——沿路可走——不需补全即可走通前四章。",
+      "payload": {
+        "old_value": "ch51——替代路径在第三章第十七节断口二十年自走——沿替代路径走前四章三天——替代路径的旁路结构未知——沈观澜只知道它存在能做——但不知道它怎么做的"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "state_change:shen_guanlan:knowledge.substitute_path_anatomy:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-6327624c64bd1bfb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque_cognitive_evolution",
+      "value": "ch52——照缺在修炼过程中展现出全新的认知模式：没有主动开——但在看——照缺自己在看——在学这套功法的逻辑——为什么这套功法要故意留出空缺。沈观澜观察到照缺的认知对象发生质变：之前在沈家看到的是'错'——需要修正；现在在青岚宗看到的是'空'——不需要修正——是等人来填。照缺看见的不只是缺陷——还有把缺陷变成别的东西的可能。功法和缺陷在照缺体系里是连着的——看到功法——缺陷就自己亮——沿着缺陷推演——暗斑就自己醒。照缺从缺陷探测器向缺陷意义理解器演进——能力本质从诊断转向理解——这是照缺认知框架的第一次主动扩展。当前状态：照缺没有开——暗斑边缘微微发热——是照缺在观察/学习——而非全量分析——功耗远低于ch51的强制拉开——属于可控的低功耗观察态。",
+      "payload": {
+        "old_value": "ch51——照缺被功法阁残缺共振强制拉开——满阁残缺功法全量一键分析——压制退热——食指余三分凉——照缺的行为模式从手动工具转变为外源被动触发——但认知对象仍限定在'缺陷'——即'错'——需要修正的"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque_cognitive_evolution:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-3adcbb32a8bdee8a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.dark_spot_cultivation_coupling",
+      "value": "ch52——暗斑与功法推演之间存在直接耦合关系——不依赖于空间残缺密度——修炼动作本身即触发暗斑响应。具体表现：沈观澜沿替代路径推演到关键节点——暗斑边缘微微热一下——像灯芯在远处跳了一下——一种几乎察觉不到的温度变化。第三圈开始时暗斑边缘又热一下——热感轻微但持续出现。暗斑发热频率比昨天高——不是功法阁共振——是修炼中功法推演引发的。这意味着暗斑的触发条件从'高残缺密度空间'扩展为'高残缺密度空间+功法推演动作'——控制暗斑的难度升级——因为七日试炼必须持续推演功法——暗斑将持续间歇性触发——存在累积效应风险。当前状态：暗斑未扩——边缘余热——可退——但沈观澜意识到需要控制推动节奏——太快暗斑可能回到灼烧——太慢七日不够。",
+      "payload": {
+        "old_value": "ch51——暗斑在照缺强制触发时边缘重新发热——烙铁→炭火→余烬→不扩——沈观澜质疑定形——意识到暗斑在青岚宗高残缺密度环境中可能被重新激活"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "state_change:shen_guanlan:physical.dark_spot_cultivation_coupling:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-a2c7eec13522fe05",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.finger_cold_mechanism",
+      "value": "ch52——沈观澜确认食指骨节三分凉的物理本质与规律：不是水冷——是骨冷——一种不在皮肤上在骨头里面的冷。来源：照缺在功法阁被动触发让凉意渗进食指骨节——到现在没完全退掉——是残留。规律：代价定形之后——每次高强度触发都会在定形位置留下痕迹——不扩散但也不清零——说明代价痕迹是累积性的——不会归零——每次高强度事件在代价定形位置上叠加一层——当前只有一层（功法阁那次）——但如果修炼过程中照缺再次被强制触发——可能在食指骨节叠加第二层——凉意加深。联动关系：食指骨节三分凉在暗斑发热时会加深——从三分到五分——只差两分但感受完全不同——三分是'还在'——五分是'在变'——当前与暗斑均处于相对稳定的三分态——但暗斑发热频率升高意味着五分态出现的频率也可能升高。洗脸时确认食指感觉不到凉水——只有骨节深处的三分凉——触觉和骨冷是两个独立的感觉维度——代价在从功能限制维度分化出感觉异常维度。",
+      "payload": {
+        "old_value": "ch51——照缺触发时三根手指凉意从指尖至手腕——压制后退七分——余三分凉在食指骨节——散不掉——集中在骨节——新的持续冷感"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "state_change:shen_guanlan:physical.finger_cold_mechanism:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-40bf82114b10eb31",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "practice.first_circle_complete",
+      "value": "ch52——沈观澜完成第一圈修炼推演——左手压住第二章——沿气路从丹田出发——绕过心口府窍→喉下→眉间→汇入丹田左侧——一个环而非直线——每绕一圈玄息在丹田多积一层——不是量的积累——是方向的积累——玄息在绕完第一圈后自动找第二条路——不是沈观澜控制——是功法驱动——不需要引导玄息——只需沿气路走。第三圈开始暗斑边缘又热——沈观澜没停——继续走——到第四章结束——退出。实际修炼经验确认：沿替代路径走前四章是可行的——三天走通的判断仍成立。时间进度：第一天过去了——还剩六天——第七日午后验核。当前修炼状态：前四章已通过第一轮推演——但需要后续轮次的巩固——以及对第五章至第七章的准备——后三章更复杂——替代路径可能走尽——需要用照缺辅助补全而非单纯沿路走。",
+      "payload": {
+        "old_value": "ch51——沈观澜尚未开始修炼——刚在偏殿隔间摊卷于案——准备开始——理解了替代路径的基本信息——但未实际走气路——剩余六天"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "state_change:shen_guanlan:practice.first_circle_complete:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-d79689dd7751b0d2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "reactivity.in_side_hall",
+      "value": "ch52——沈观澜在偏殿隔间洗脸后确认袖里铜盘灰质仍在——没反应——从昨天功法阁出来后就再没动过。偏殿隔间是普通修炼环境——非高残缺密度空间——灰质完全沉默——进一步确认灰质响应范围仅限于与玄钟同源的键合力缺失——对于功法层面的残缺/留白——灰质没有感知能力——在青岚宗日常修炼环境中——灰质可能持续处于无反应状态——直到沈观澜遇到青岚宗中的沈家类缺。匠师'看到比它更深的缺——把它扔了'的嘱咐——目前尚未触发——因为青岚宗还没出现灰质能感知的更深——铜盘还不需要被扔。",
+      "payload": {
+        "old_value": "ch51——在功法阁照缺触发时铜盘灰质没有反应——功法阁的残缺和玄钟的裂不一样——灰质不认识这里"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "state_change:copper_plate_ashes:reactivity.in_side_hall:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-5ec11fc480e5d33c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "beast_skin_scroll_51",
+      "field": "design_philosophy_understood",
+      "value": "ch52——沈观澜发现兽皮卷不是受害者——是设计者：第一章绕过三处府窍是刻意留白——所绕三处各有特征（情绪、转换效率、感知精度）——功法只给骨架——肉是修炼者自己长的——第二章末三岔路是选择而非必经——第三章切口处的替代路径是设计敞口而非偶然修复——第四章回头弯激活丹田深处窍位——三圈半环数远超普通功法——第七章作者赶写——怕写不完不是怕死——停在笔锋收笔处——没有结语。兽皮卷的本质是青岚宗修炼哲学的完美载体——空以待补——功法写到一半停下来等修炼者完成——不是残缺——是未完成——不是需要修——是需要继续写。此理解将兽皮卷从入门试炼工具升维为理解青岚宗残缺本质的钥匙。",
+      "payload": {
+        "old_value": "ch51——兽皮卷被理解为气路被一刀切断——断口二十年自走替代路径——需要沿替代路径补全的残缺功法——是受害者——是待修理对象"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "state_change:beast_skin_scroll_51:design_philosophy_understood:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-762e8d5401129a21",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "entity_new:shen_guanlan:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-70288278e719b32f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "beast_skin_scroll_51",
+      "field": "first_seen",
+      "value": "beast_skin_scroll_51",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "entity_new:beast_skin_scroll_51:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-83d05b7a55215a2e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhaoque_ability",
+      "field": "first_seen",
+      "value": "zhaoque_ability",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "entity_new:zhaoque_ability:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-8d8a35ca4ef93698",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dark_spot",
+      "field": "first_seen",
+      "value": "dark_spot",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "entity_new:dark_spot:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-3b547e40233cca7e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "dark_spot",
+      "field": "first_seen",
+      "value": "dark_spot",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 51,
+      "evidence": [
+        "entity_new:dark_spot:51"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-534b157123443f95",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "zhaoque_ability",
+      "field": "first_seen",
+      "value": "zhaoque_ability",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 51,
+      "evidence": [
+        "entity_new:zhaoque_ability:51"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-83cd184521677388",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "beast_skin_scroll_51",
+      "field": "first_seen",
+      "value": "beast_skin_scroll_51",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "outdated",
+      "source_chapter": 51,
+      "evidence": [
+        "entity_new:beast_skin_scroll_51:51"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-character_state-afa9e31c7884c60e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "outdated",
+      "source_chapter": 51,
+      "evidence": [
+        "entity_new:shen_guanlan:51"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
       "id": "mem-character_state-08ea5e5cef2ffe11",
       "layer": "semantic",
       "category": "character_state",
@@ -5303,42 +5511,6 @@
         "entity_new:copper_plate_ashes:50"
       ],
       "updated_at": "2026-05-03T13:40:03"
-    },
-    {
-      "id": "mem-character_state-24de5fbb6b3b6ed0",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "dark_spot",
-      "field": "first_seen",
-      "value": "dark_spot",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 49,
-      "evidence": [
-        "entity_new:dark_spot:49"
-      ],
-      "updated_at": "2026-05-03T13:40:03"
-    },
-    {
-      "id": "mem-character_state-3d7942c8e57f4e9a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 50,
-      "evidence": [
-        "entity_new:shen_guanlan:50"
-      ],
-      "updated_at": "2026-05-03T13:40:02"
     },
     {
       "id": "mem-character_state-a1f5bcfbfc8478ac",
@@ -5427,24 +5599,6 @@
       "updated_at": "2026-05-03T12:36:45"
     },
     {
-      "id": "mem-character_state-5e16468a9b23ee76",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_baiqi",
-      "field": "first_seen",
-      "value": "shen_baiqi",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 48,
-      "evidence": [
-        "entity_new:shen_baiqi:48"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
-    {
       "id": "mem-character_state-6bbe2392f002afbb",
       "layer": "semantic",
       "category": "character_state",
@@ -5461,268 +5615,6 @@
         "entity_new:er_fang_zhanglao:48"
       ],
       "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-e0cfbdf48a5cb71a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "bell_craftsman",
-      "field": "first_seen",
-      "value": "bell_craftsman",
-      "payload": {
-        "tier": "核心",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 48,
-      "evidence": [
-        "entity_new:bell_craftsman:48"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-9014d8c4ec4bcfc7",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "first_seen",
-      "value": "shen_chongyue",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 48,
-      "evidence": [
-        "entity_new:shen_chongyue:48"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-9135cf838f723a34",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_heting",
-      "field": "first_seen",
-      "value": "shen_heting",
-      "payload": {
-        "tier": "核心",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 47,
-      "evidence": [
-        "entity_new:shen_heting:47"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-a89ba151d3d0d994",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "first_seen",
-      "value": "mystic_bell",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 48,
-      "evidence": [
-        "entity_new:mystic_bell:48"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-e4bada10fca0c896",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "identity.signer_status",
-      "value": "正式票归档功法阁——沈崇岳宣布：'后山杂役签的正式票——你是沈家评判大会历史上第一个以后山杂役身份签票的人——不是杂役——是签票人——你的签名在卷宗里了'。签票人身份从大会中的临时角色固化为制度记录中的正式身份——从'杂役'到'签票人'的身份变更被制度正式确认——不是靠辩论——是靠归档——纸面上的墨迹完成了身份转换的最终闭环",
-      "payload": {
-        "old_value": "评判大会中——签票人身份虽被辩论确认但仍属临时——三张票帖中的签票人"
-      },
-      "status": "outdated",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:shen_guanlan:identity.signer_status:48"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-277158ae0861519f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "shen_qingyuan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "outdated",
-      "source_chapter": 45,
-      "evidence": [
-        "entity_new:shen_qingyuan:45"
-      ],
-      "updated_at": "2026-05-03T11:13:09"
-    },
-    {
-      "id": "mem-character_state-31d153d44297e45c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gray_material",
-      "field": "first_seen",
-      "value": "gray_material",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 47,
-      "evidence": [
-        "entity_new:gray_material:47"
-      ],
-      "updated_at": "2026-05-03T11:13:09"
-    },
-    {
-      "id": "mem-character_state-872e20bc113acf07",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "empty_cicada_molt",
-      "field": "first_seen",
-      "value": "空蝉蜕",
-      "payload": {
-        "tier": "普通",
-        "type": "物品"
-      },
-      "status": "outdated",
-      "source_chapter": 42,
-      "evidence": [
-        "entity_new:empty_cicada_molt:42"
-      ],
-      "updated_at": "2026-05-03T08:40:22"
-    },
-    {
-      "id": "mem-character_state-1ec2a8a81effa69f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "strategy.next_action",
-      "value": "签票已完成——匠师日期填明天。今晚去测试广场——匠师要在灰质完全解体前说出铸钟时发生的事（不是灰质的事——是钟的事）。后天评判大会——三票齐备——三票同指沈鹤亭——审的是制度。",
-      "payload": {
-        "old_value": "等天亮——执票人明天看到沈鹤亭名字后签票。证据已备——配方拓片+传习名单拓片——三样证据交执票人明天签票。"
-      },
-      "status": "outdated",
-      "source_chapter": 43,
-      "evidence": [
-        "state_change:shen_guanlan:strategy.next_action:43"
-      ],
-      "updated_at": "2026-05-03T09:10:45"
-    },
-    {
-      "id": "mem-character_state-314bdb6eb9e8621f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.暗斑状态",
-      "value": "暗斑在视野下方持续烧灼——锯齿状边缘在暗处更清楚，闭眼时锯齿形状在眼皮后烫出对应光痕。已过子时——倒计时又往前推了几个时辰。灯光下锯齿边缘也不退——恶化不因照明环境改变而缓解。",
-      "payload": {
-        "old_value": "暗斑边缘烧灼——锯齿状边缘比昨天更长，眼皮后红色面积继续扩大。倒计时一到三天"
-      },
-      "status": "outdated",
-      "source_chapter": 42,
-      "evidence": [
-        "state_change:shen_guanlan:physical.暗斑状态:42"
-      ],
-      "updated_at": "2026-05-03T08:40:22"
-    },
-    {
-      "id": "mem-character_state-a712f118e4c0cb99",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.右手恶化",
-      "value": "拇指弯不到一成半，食指纹丝不动，无名指关节垫物感——从傍晚开始不只是涩，关节里像垫了一层东西，弯的时候能感觉到阻力在皮下移动。按下去指节动半程停住。恶化形态从涩住升级为关节内阻力移动——内部结构异变加剧。",
-      "payload": {
-        "old_value": "拇指弯不到一成半，食指纹丝不动，无名指节涩住无法压下——恶化从已伤手指扩展到新手指。疼倒不疼——信号送不过去了"
-      },
-      "status": "outdated",
-      "source_chapter": 42,
-      "evidence": [
-        "state_change:shen_guanlan:physical.右手恶化:42"
-      ],
-      "updated_at": "2026-05-03T08:40:22"
-    },
-    {
-      "id": "mem-character_state-c9345e1e043dbfbb",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.right_hand.ring_finger",
-      "value": "Day 4清晨——无名指阻力比昨晚轻了一层——不是恢复——是指节里的东西从'卡住'变成了'垫着'——位置变了——信号还是送不过去。入夜后——阻力比早上又轻了一层——是指节里那层垫着的东西从关节缝里移开了——位置在变——症状在变——不是好转——是变化。弯到半程。",
-      "payload": {
-        "old_value": "Day 3深夜——无名指停在半程——指节内有阻力但信号送不过去。"
-      },
-      "status": "outdated",
-      "source_chapter": 45,
-      "evidence": [
-        "state_change:shen_guanlan:physical.right_hand.ring_finger:45"
-      ],
-      "updated_at": "2026-05-03T10:15:05"
-    },
-    {
-      "id": "mem-character_state-f35cd0cea8618712",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.right_hand.thumb",
-      "value": "Day 4——拇指弯不到一成半——和昨天完全一样——无变化。握拳和松开时停在固定的极限位置不随动。",
-      "payload": {
-        "old_value": "Day 3——拇指弯不到一成半——停在固定位置。"
-      },
-      "status": "outdated",
-      "source_chapter": 45,
-      "evidence": [
-        "state_change:shen_guanlan:physical.right_hand.thumb:45"
-      ],
-      "updated_at": "2026-05-03T10:15:05"
-    },
-    {
-      "id": "mem-character_state-b50a3bf76653c607",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.right_hand.index_finger",
-      "value": "Day 4——食指纹丝不动——和昨天完全一样——无任何变化。握拳和松开时均无响应。",
-      "payload": {
-        "old_value": "Day 3——食指纹丝不动。"
-      },
-      "status": "outdated",
-      "source_chapter": 45,
-      "evidence": [
-        "state_change:shen_guanlan:physical.right_hand.index_finger:45"
-      ],
-      "updated_at": "2026-05-03T10:15:05"
-    },
-    {
-      "id": "mem-character_state-6583fa892c0add4c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.gray_material_leak",
-      "value": "Day 4——灰质还在漏。暗斑颜色加深。灰质灰粉末从广场被夜风吹到东西院走廊——薄薄一层均匀铺在石板上——污染已从钟扩散至日常空间。",
-      "payload": {
-        "old_value": "Day 3深夜——灰质还在漏——从裂缝往外渗——灰质粉末被夜风卷入石板缝。裂缝从灌入灰质那天就开始裂——慢裂二十年。"
-      },
-      "status": "outdated",
-      "source_chapter": 45,
-      "evidence": [
-        "state_change:shen_guanlan:physical.gray_material_leak:45"
-      ],
-      "updated_at": "2026-05-03T10:15:05"
     }
   ],
   "story_facts": [],
@@ -6914,6 +6806,60 @@
         "memory_facts:world_rule:51"
       ],
       "updated_at": "2026-05-03T13:40:03"
+    },
+    {
+      "id": "mem-world_rule-70471188491c6c1d",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "青岚宗下层功法阁中的刻意留白型功法——以兽皮卷为代表——区别于人为破坏型与逻辑自断型——代表残缺的第四种来源：主动设计型缺口",
+      "field": "world_rule_revealed",
+      "value": "兽皮卷功法所代表的修炼哲学——空白设计哲学：功法不教修炼者走哪条路——而是给修炼者一个可以自己找路的结构。具体原则——1)刻意留白：绕过特定府窍——让修炼者自己填——功法给骨架——修炼者长肉；2)敞口设计：功法写到一半停下来——等修炼者自己把下一半写进去——断口不是残缺——是设计终点；3)岔路选择：给出岔路但不强制选择——让修炼者知道路存在——走不走由修炼者决定；4)深度激活：通过额外的循环（三圈半vs一两圈）激活修炼者通常不被触及的窍位——功法的最终目标不是让玄息走通——是唤醒潜力；5)未竟传承：功法未写完——作者停笔——把结尾留给后来者——功法本身是一个开放的邀请——不是封闭的指令。这套哲学定义了青岚宗修炼文化中'空'的正面价值——缺可以不是错误——可以是空间——需要有照缺这样能看见'空'与'错'之别的能力——才能真正利用这种空间。",
+      "payload": {
+        "scope": "为沈观澜在青岚宗的生存策略提供了理论基石——理解了空不是缺——就理解了为什么青岚宗用残缺功法筛选弟子——不是考验修补能力——是考验完成能力——能在残缺中看到空间并自己填满的人——适合青岚宗。同时也为照缺的进化方向提供了新维度——从'检测错'到'识别空'——再到'预测空可以变成什么'——照缺的能力上限被重新定义了。",
+        "rule_text": "兽皮卷功法所代表的修炼哲学——空白设计哲学：功法不教修炼者走哪条路——而是给修炼者一个可以自己找路的结构。具体原则——1)刻意留白：绕过特定府窍——让修炼者自己填——功法给骨架——修炼者长肉；2)敞口设计：功法写到一半停下来——等修炼者自己把下一半写进去——断口不是残缺——是设计终点；3)岔路选择：给出岔路但不强制选择——让修炼者知道路存在——走不走由修炼者决定；4)深度激活：通过额外的循环（三圈半vs一两圈）激活修炼者通常不被触及的窍位——功法的最终目标不是让玄息走通——是唤醒潜力；5)未竟传承：功法未写完——作者停笔——把结尾留给后来者——功法本身是一个开放的邀请——不是封闭的指令。这套哲学定义了青岚宗修炼文化中'空'的正面价值——缺可以不是错误——可以是空间——需要有照缺这样能看见'空'与'错'之别的能力——才能真正利用这种空间。"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "memory_facts:world_rule:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-world_rule-ad02f5d20e5a8867",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "照缺能力的运行模式——从全开（高代价）和压制（零功能）二元态扩展到低功耗观察（低代价+持续功能）三元态",
+      "field": "world_rule_revealed",
+      "value": "照缺的新认知模式——低功耗观察态：照缺可以在不主动全开的条件下——以低功耗的观察态运行——暗斑边缘微微发热——照缺自己在看——在学——分析对象从'缺陷位置'扩展为'功法-缺陷关联逻辑'——做出了'错vs空'的自发概念区分。此模式的特征：不需要外部残缺共振强制触发——不需要沈观澜有意识主动开启——照缺自行判断观察时机——功耗远低于全量分析——暗斑微微发热但不烧——对食指骨节凉意影响轻微——可实现修炼过程中的持续分析支持。此模式的发现意味着沈观澜可能找到一个'低代价使用照缺'的中间态——不需要完全压制——也不需要全量激活——让照缺在低功耗下持续观察和学习——代价可控——功能持续可用。",
+      "payload": {
+        "scope": "对沈观澜在青岚宗的长期生存至关重要——如果低功耗观察态可以在更多环境中稳定运行——沈观澜将获得一个持续的知识获取渠道——不需要每次都冒险全开照缺——这使他在面对青岚宗更深的残缺环境时有更多策略选择——可以在低功耗观察态中先侦查环境——再决定是否全开。同时——照缺的自学习能力意味着沈观澜的认知优势会随时间累积——照缺在低功耗观察态中持续学习——沈观澜醒着和修炼的过程中都在变聪明。",
+        "rule_text": "照缺的新认知模式——低功耗观察态：照缺可以在不主动全开的条件下——以低功耗的观察态运行——暗斑边缘微微发热——照缺自己在看——在学——分析对象从'缺陷位置'扩展为'功法-缺陷关联逻辑'——做出了'错vs空'的自发概念区分。此模式的特征：不需要外部残缺共振强制触发——不需要沈观澜有意识主动开启——照缺自行判断观察时机——功耗远低于全量分析——暗斑微微发热但不烧——对食指骨节凉意影响轻微——可实现修炼过程中的持续分析支持。此模式的发现意味着沈观澜可能找到一个'低代价使用照缺'的中间态——不需要完全压制——也不需要全量激活——让照缺在低功耗下持续观察和学习——代价可控——功能持续可用。"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "memory_facts:world_rule:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-world_rule-2c165efeb5108f84",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "照缺使用与代价管理——高强度触发事件的不可逆代价叠加——累积效应上限未知",
+      "field": "world_rule_revealed",
+      "value": "照缺代价的残留累积规律——沈观澜在本章确认：代价定形之后——每次高强度触发都会在定形的位置上留下痕迹——不扩散但也不清零。这意味着代价具有累积性——不是事件结束后完全恢复——而是在每次高强度事件中叠加一层——当前食指骨节三分凉是功法阁强制拉开的单层残留——如果修炼过程中再发生一次高强度触发——可能叠加第二层——凉意加深——从三分到五分再到更高——最终可能突破功能限制——从感觉异常演变为功能障碍。这个规律使沈观澜在青岚宗篇中面临一个核心的两难：他需要照缺的力量来完成试炼和深入探索——但每次高强度使用都会不可逆地累积代价——总有一天——累积的代价会叠加到超过功能极限——那时——不像定形两个字能盖住的将不再是自我质疑——而是事实。",
+      "payload": {
+        "scope": "对沈观澜的能力使用策略有根本性约束——他必须在每次高强度使用前评估'值不值得为这件事叠加一层代价'——这为他后续面对更高层次的挑战时的决策提供了道德和生存两难——有些事可能值得付出一根手指的永久代价——有些事不值——但价值的判断标准——会随着他对缺的理解深入而变化。",
+        "rule_text": "照缺代价的残留累积规律——沈观澜在本章确认：代价定形之后——每次高强度触发都会在定形的位置上留下痕迹——不扩散但也不清零。这意味着代价具有累积性——不是事件结束后完全恢复——而是在每次高强度事件中叠加一层——当前食指骨节三分凉是功法阁强制拉开的单层残留——如果修炼过程中再发生一次高强度触发——可能叠加第二层——凉意加深——从三分到五分再到更高——最终可能突破功能限制——从感觉异常演变为功能障碍。这个规律使沈观澜在青岚宗篇中面临一个核心的两难：他需要照缺的力量来完成试炼和深入探索——但每次高强度使用都会不可逆地累积代价——总有一天——累积的代价会叠加到超过功能极限——那时——不像定形两个字能盖住的将不再是自我质疑——而是事实。"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "memory_facts:world_rule:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
     }
   ],
   "timeline": [
@@ -8656,6 +8602,46 @@
         "memory_facts:open_loop:51"
       ],
       "updated_at": "2026-05-03T13:40:03"
+    },
+    {
+      "id": "mem-open_loop-020a0347ac2c917d",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜面临七日试炼的核心节奏难题：三日走通前四章——后四天处理更复杂的第五章至第七章——但暗斑发热频率在升高——不是空间共振触发——是修炼推演本身触发——这意味着修炼越深入——暗斑发热越频繁——食指凉意可能从三分加深到五分乃至更高。太快——暗斑可能重新回到灼烧状态——灼烧可能导致照缺强制全开——全开触发更多代价累积——形成恶性循环。太慢——七日不够——第七日午后无法完成小成——验核失败——沈观澜成为第八十二个刻痕中又一个失败者——自行离宗——失去在青岚宗立足的唯一机会。沈观澜需要在修炼推演和代价管理之间找到一个精密的节奏——插入足够的冷却期让暗斑退热——但不浪费太多时间——第三圈开始后暗斑已经热了一下——他没停——但后三章需要更频繁的推演——每推演一次可能触发一次暗斑发热——频率叠加可能超出冷却能力的上限。这个节奏问题是ch52末未解决的核心实操悬念。",
+      "field": "status",
+      "value": "沈观澜面临七日试炼的核心节奏难题：三日走通前四章——后四天处理更复杂的第五章至第七章——但暗斑发热频率在升高——不是空间共振触发——是修炼推演本身触发——这意味着修炼越深入——暗斑发热越频繁——食指凉意可能从三分加深到五分乃至更高。太快——暗斑可能重新回到灼烧状态——灼烧可能导致照缺强制全开——全开触发更多代价累积——形成恶性循环。太慢——七日不够——第七日午后无法完成小成——验核失败——沈观澜成为第八十二个刻痕中又一个失败者——自行离宗——失去在青岚宗立足的唯一机会。沈观澜需要在修炼推演和代价管理之间找到一个精密的节奏——插入足够的冷却期让暗斑退热——但不浪费太多时间——第三圈开始后暗斑已经热了一下——他没停——但后三章需要更频繁的推演——每推演一次可能触发一次暗斑发热——频率叠加可能超出冷却能力的上限。这个节奏问题是ch52末未解决的核心实操悬念。",
+      "payload": {
+        "urgency": "高——直接影响七日试炼成败——每一天的节奏选择都在累积代价或推进进度——偏差的代价可能是不可逆的",
+        "planted_chapter": 52,
+        "expected_payoff": "第53-57章——七日试炼期间——修炼节奏管理的逐步揭晓",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "memory_facts:open_loop:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
+    },
+    {
+      "id": "mem-open_loop-deafd38b50dafe2c",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "照缺在自我学习过程中做出了'错vs空'的区分——错了需要修正——空不需要——空是等人来填。但空真的是不需要修正的吗——还是说——只是当前看起来不需要——而空的尽头——可能是另一种形态的错？沈观澜目前的推演只到第四章结束——替代路径在第四章是走通的——第四章之后更复杂——那些更复杂的部分——是被设计的空——还是设计者在赶写的过程中犯了真正的错——还是空了之后——被后来者用错的方式填了？照缺当前的低功耗观察态只能看到空的表面——如果要看空的深处——可能需要更高功耗的分析——而更高功耗意味着更多代价——代价累积可能比沈观澜预估的更快。空与错的边界——是一个需要照缺更深层分析才能确定的模糊地带——当前的低功耗观察态可能错过了某些藏得更深的错——那些错——伪装成了空。",
+      "field": "status",
+      "value": "照缺在自我学习过程中做出了'错vs空'的区分——错了需要修正——空不需要——空是等人来填。但空真的是不需要修正的吗——还是说——只是当前看起来不需要——而空的尽头——可能是另一种形态的错？沈观澜目前的推演只到第四章结束——替代路径在第四章是走通的——第四章之后更复杂——那些更复杂的部分——是被设计的空——还是设计者在赶写的过程中犯了真正的错——还是空了之后——被后来者用错的方式填了？照缺当前的低功耗观察态只能看到空的表面——如果要看空的深处——可能需要更高功耗的分析——而更高功耗意味着更多代价——代价累积可能比沈观澜预估的更快。空与错的边界——是一个需要照缺更深层分析才能确定的模糊地带——当前的低功耗观察态可能错过了某些藏得更深的错——那些错——伪装成了空。",
+      "payload": {
+        "urgency": "中——第54章前后当沈观澜走完前四章替代路径——面对第五章时——这个问题将变得紧迫",
+        "planted_chapter": 52,
+        "expected_payoff": "第54-57章——替代路径走尽后——沈观澜面对第五章——空与错之辨的第一次实战",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "memory_facts:open_loop:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
     }
   ],
   "reader_promises": [
@@ -8928,6 +8914,24 @@
         "memory_facts:reader_promise:51"
       ],
       "updated_at": "2026-05-03T13:40:03"
+    },
+    {
+      "id": "mem-reader_promise-09e727854a54456b",
+      "layer": "semantic",
+      "category": "reader_promise",
+      "subject": "ch51 EVT_051_011（七日试炼倒计时）的第一个进度节点在本章兑现：第一天过去了——沈观澜完成了从'选功法'到'开始修炼'的过渡——全卷推演分析完成——第一轮实践走气路到第四章结束——剩余六天。同时——ch51中设定的三个核心悬念在ch52中获得进展：1)兽皮卷替代路径的稳定性——已确认前四章旁路已走通——不需补只需走——三日走通前四章的判断成立；2)照缺在修炼中是否触发——已确认触发模式转变——从空间共振强制拉开变为功法推演温和触发——低功耗观察态——代价可控但频率升高；3)暗斑和手指代价是否会加剧——已确认暗斑发热频率升高——食指凉意联动机制——代价累积规律——都为后续几天设置了预警。",
+      "field": "promise",
+      "value": "ch51 EVT_051_011（七日试炼倒计时）的第一个进度节点在本章兑现：第一天过去了——沈观澜完成了从'选功法'到'开始修炼'的过渡——全卷推演分析完成——第一轮实践走气路到第四章结束——剩余六天。同时——ch51中设定的三个核心悬念在ch52中获得进展：1)兽皮卷替代路径的稳定性——已确认前四章旁路已走通——不需补只需走——三日走通前四章的判断成立；2)照缺在修炼中是否触发——已确认触发模式转变——从空间共振强制拉开变为功法推演温和触发——低功耗观察态——代价可控但频率升高；3)暗斑和手指代价是否会加剧——已确认暗斑发热频率升高——食指凉意联动机制——代价累积规律——都为后续几天设置了预警。",
+      "payload": {
+        "promise_type": "promise_paid_off",
+        "target": "shen_guanlan"
+      },
+      "status": "active",
+      "source_chapter": 52,
+      "evidence": [
+        "memory_facts:reader_promise:52"
+      ],
+      "updated_at": "2026-05-03T14:12:38"
     }
   ],
   "relationships": [
@@ -8952,7 +8956,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T13:40:03",
+    "last_updated": "2026-05-03T14:12:38",
     "total_items": 500
   }
 }
