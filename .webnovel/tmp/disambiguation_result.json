@@ -1,6 +1,6 @@
 {
-  "chapter": 73,
-  "chapter_title": "问桌子",
+  "chapter": 74,
+  "chapter_title": "旧边是界",
   "pending": [],
   "disambiguation_log": [
     {
@@ -8,130 +8,127 @@
       "confidence": 0.99,
       "auto_accepted": true,
       "mentions": ["沈观澜"],
-      "note": "主角，全文观察与操作主体明确；本章以非问答方式读取石桌痕迹。"
+      "note": "主角，持续以左手、铜盘、白玉片针缝和目光控制桌面平衡；不说出完整判断，避免让冷点或潮气认路。"
     },
     {
       "entity_id": "gu_heng",
       "confidence": 0.98,
       "auto_accepted": true,
       "mentions": ["顾衡", "墙后"],
-      "note": "乙二墙后靠半口气维持者；本章仍不能吐气、不能继续吸气，偶发气音触发冷线。"
+      "note": "乙二墙后靠半口气支撑者；本章一度胸口空响，后在沈观澜牵制下活过一息，并只挤出‘边’一字。"
     },
     {
       "entity_id": "yi_er_room",
       "confidence": 0.94,
       "auto_accepted": true,
-      "mentions": ["乙二", "乙二锁孔", "门缝", "墙根", "旧脉折角"],
-      "note": "相邻房间/后补压账墙节点；门外潮气与旧脉冷线仍从此压近。"
+      "mentions": ["乙二", "门缝", "锁孔", "墙根", "乙二旧脉"],
+      "note": "相邻房间/旧账节点；乙二冷线和门外潮气继续压迫顾衡，但章末潮气退回锁孔外半线。"
     },
     {
       "entity_id": "stone_table",
-      "confidence": 0.92,
+      "confidence": 0.93,
       "auto_accepted": true,
-      "mentions": ["石桌", "桌子", "桌面", "桌脚", "石桌左侧"],
-      "note": "本章核心物证节点；‘问桌子’即通过其表面压痕、拖痕、磕痕和旧水线推断旧账摆放顺序。"
+      "mentions": ["桌面", "石面", "水线两侧", "右后侧", "空白边"],
+      "note": "本章核心物证面：旧水线两侧痕迹差异、右后侧过度干净的空白和针眼旧孔共同推进‘旧边是界’判断。"
     },
     {
       "entity_id": "fourth_volume",
-      "confidence": 0.96,
+      "confidence": 0.97,
       "auto_accepted": true,
-      "mentions": ["第四册", "第四册右下角", "水痕", "冷点"],
-      "note": "当前置于桌心，右下角冷点停在旧边浅痕与书角压痕之间，并贴近旧水线；与旧册/第一本关系未直接等同。"
+      "mentions": ["第四册", "第四册右下角", "冷点", "水痕"],
+      "note": "冷点贴旧水线咬边，被旧水线吃暗后又由第四册补亮；其持续咬噬使旧水线变薄并暴露反向水痕和针眼旧孔。"
     },
     {
-      "entity_id": "torn_skin_page",
-      "confidence": 0.88,
+      "entity_id": "old_waterline",
+      "confidence": 0.90,
       "auto_accepted": true,
-      "mentions": ["碎皮页", "碎皮页旧边", "浅痕", "盖痕"],
-      "note": "本章确认碎皮页更像后来的盖痕：书角压痕在里、碎皮页浅痕在外，顺序为先书角后碎皮页。"
-    },
-    {
-      "entity_id": "copper_plate_ashes",
-      "confidence": 0.96,
-      "auto_accepted": true,
-      "mentions": ["铜盘", "盘底余灰", "碎灰", "断续灰珠", "灰粉"],
-      "note": "沈观澜用铜盘压碎余灰成断点，卡在冷点和书角压痕之间；灰粉不够且不能磨成连线。"
+      "mentions": ["旧水线", "水线", "旧边", "界", "反向水痕"],
+      "note": "已确认功能为吃冷但吃不完；本章被沈观澜进一步判断为界而非答案，并在被咬薄后露出朝右后侧的反向水痕。来源仍未知。"
     },
     {
       "entity_id": "white_jade_piece",
       "confidence": 0.95,
       "auto_accepted": true,
-      "mentions": ["白玉片", "空白边", "针缝", "白线"],
-      "note": "空白边维持针缝状态，短露半分可牵住冷点，避免冷点冲乙二旧脉或咬书角痕。"
+      "mentions": ["白玉片", "空白边", "针缝"],
+      "note": "沈观澜通过拉长或压短针缝，切断/放开冷点回牵乙二方向的干净边，维持各方只差半分的平衡。"
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "confidence": 0.95,
+      "auto_accepted": true,
+      "mentions": ["铜盘", "盘底余灰", "灰珠", "塌粉", "灰粉"],
+      "note": "铜盘继续作为有限操作媒介；沈观澜以压力挤散余灰，使靠近旧水线的一粒灰珠塌粉，引走冷点，为顾衡争取半息。"
+    },
+    {
+      "entity_id": "door_moisture_pressure",
+      "confidence": 0.85,
+      "auto_accepted": true,
+      "mentions": ["门外潮气", "潮气", "锁孔", "铜沿", "水珠"],
+      "note": "现象明确但来源未知；本章从差半线入屋退回锁孔外半线，仍未离开。仅记录状态，不实体化来源。"
     },
     {
       "entity_id": "old_account_line",
       "confidence": 0.90,
       "auto_accepted": true,
-      "mentions": ["冷线", "乙二旧脉折角", "账线", "旧冷"],
-      "note": "旧账压迫机制延续，对顾衡喉间气息、气音和桌面冷点变化敏感；不新增禁用事件类型。"
-    },
-    {
-      "entity_id": "door_moisture_pressure",
-      "confidence": 0.84,
-      "auto_accepted": true,
-      "mentions": ["潮气", "门外潮气", "锁孔", "铜沿白色", "水膜", "水珠"],
-      "note": "现象表现明确但来源未知；本章继续压近但未入屋。按现象/open_loop记录，不实体化，不放入pending。"
+      "mentions": ["冷线", "乙二旧脉", "旧脉"],
+      "note": "乙二旧脉继续与顾衡气息、第四册冷点和桌面边界相互牵动；旧水线咬冷与第四册补冷形成来回拖住旧脉的窄空隙。"
     },
     {
       "entity_id": "hard_book_corner_imprint",
-      "confidence": 0.84,
+      "confidence": 0.82,
       "auto_accepted": true,
-      "mentions": ["书角压痕", "书角痕", "书角拖痕", "更硬旧册"],
-      "note": "物证线索明确：书角压痕先于碎皮页浅痕，拖向桌心，提示更硬旧册曾被取走或轻动。"
+      "mentions": ["书角压痕", "书角拖痕", "书角痕"],
+      "note": "旧水线左侧的书角相关痕迹被确认留在界的一侧；三粒灰珠之后就是书角压痕，不能再让冷点咬到。"
     },
     {
-      "entity_id": "old_edge_shallow_trace",
-      "confidence": 0.78,
+      "entity_id": "torn_skin_page",
+      "confidence": 0.80,
       "auto_accepted": true,
-      "mentions": ["旧边浅痕", "浅痕", "碎皮页浅痕"],
-      "note": "延续第72章线索；本章确定浅痕在外，像后盖于书角压痕外侧。"
+      "mentions": ["碎皮页", "碎皮页旧边", "碎皮页浅痕"],
+      "note": "作为旧水线左侧被盖过的浅痕继续出现；与右后侧空白形成对照。"
     },
     {
-      "entity_id": "old_book_knock_mark",
-      "confidence": 0.72,
-      "auto_accepted": true,
-      "mentions": ["磕痕", "凹点", "旧册角曾经落下又抬起"],
-      "note": "新线索：比书角压痕更新，显示有人后来轻动过那本旧册；仅作为痕迹线索记录。"
+      "entity_id": "right_rear_blank_space",
+      "confidence": 0.62,
+      "auto_accepted": false,
+      "mentions": ["桌面右后侧", "右后侧空白", "空白边", "太干净的空处"],
+      "note": "低置信悬念：右后侧没有散痕，可能从未放物，也可能被某物长期压平；仅作为open_loop/low_confidence_not_committed，不进入pending。"
     },
     {
-      "entity_id": "old_waterline",
-      "confidence": 0.77,
-      "auto_accepted": true,
-      "mentions": ["横纹", "水线", "很旧的水线", "旧水线", "第一本留下的边"],
-      "note": "新物证线索：横切书角拖痕，能吸暗第四册冷点。来源/形成原因未知，只记录功能表现和悬念，不作为阻断。"
+      "entity_id": "old_pinhole_under_waterline",
+      "confidence": 0.66,
+      "auto_accepted": false,
+      "mentions": ["针眼", "旧孔", "石面下的旧孔"],
+      "note": "章末新钩子：旧水线下盖着细小旧孔。功能、来源和归属未知，仅作悬念/低置信未提交项。"
     },
     {
       "entity_id": "unknown_first_book",
       "confidence": 0.59,
       "auto_accepted": false,
-      "mentions": ["第一本", "第一本留下的边"],
-      "note": "低置信悬念：文本说旧水线不是第一本的答案，却是第一本留下的边；仍未确认第一本实体身份、持有者、当前位置或账名主体。仅作为open_loop/low_confidence_not_committed。"
-    },
-    {
-      "entity_id": "unknown_original_account_position",
-      "confidence": 0.56,
-      "auto_accepted": false,
-      "mentions": ["乙二墙又是后补的压账墙", "这几件事不在同一夜", "不只在一个人手里"],
-      "note": "低置信空间/时间悬念：本章推进多时段、多经手人的旧痕顺序，但原始压账位置未最终确认；不放入pending。"
+      "mentions": ["第一本"],
+      "note": "仍只确认与旧边/界相关，不确认第一本身份、持有者、位置或具体答案。"
     }
   ],
   "low_confidence_not_committed": [
     {
       "surface": "第一本",
-      "reason": "本章仅确认旧水线与第一本相关、是‘第一本留下的边’，但不是第一本的答案；不确认第一本身份、持有者、当前位置或账名主体。"
+      "reason": "本章明确‘第一本若在水线左侧’是假设推理，并进一步说第一本旧边不是答案；不确认第一本身份、位置、持有者。"
     },
     {
       "surface": "门外潮气",
-      "reason": "潮气压锁孔、铜沿泛白、水珠悬停等表现明确，但来源/本体未知；继续按现象悬念处理，不实体化。"
-    },
-    {
-      "surface": "原始压账位置",
-      "reason": "本章只确认桌面痕迹涉及多夜、多经手人且乙二墙为后补；原始压账位置仍未直接揭示。"
+      "reason": "潮气压近与退回均有表现，但来源/本体未知；只作为现象状态和悬念处理。"
     },
     {
       "surface": "旧水线来源",
-      "reason": "旧水线能吸暗冷点且横切书角拖痕，但只推断曾有潮物长期压过；潮物是什么、何人所留、与第一本的具体关系未确认。"
+      "reason": "旧水线能吃冷且盖着旧孔，但形成原因、留下者、与第一本/潮气关系仍未知。"
+    },
+    {
+      "surface": "针眼旧孔",
+      "reason": "章末仅揭露旧水线盖着一个细小旧孔；旧孔用途、来源、通向何处均未确认。"
+    },
+    {
+      "surface": "右后侧空白位置",
+      "reason": "右后侧太干净并被反向水痕指向，但只提出两种可能：从未放物或有物长期压平；不确认具体物件。"
     }
   ],
   "entity_groups": [
@@ -142,7 +139,7 @@
       "mentions": ["沈观澜"],
       "confidence": 0.99,
       "decision": "accepted",
-      "evidence": "全章观察石桌并控制铜盘、白玉片者。"
+      "evidence": "本章观察并操作铜盘、白玉片、旧水线平衡的主体。"
     },
     {
       "surface": "顾衡",
@@ -151,53 +148,35 @@
       "mentions": ["顾衡", "墙后"],
       "confidence": 0.98,
       "decision": "accepted",
-      "evidence": "墙后靠半口气支撑并试图说‘别……’者。"
+      "evidence": "墙后扣气、濒危，并提示‘边’一字。"
     },
     {
-      "surface": "石桌旧痕",
-      "resolved_id": "stone_table",
-      "entity_type": "物件/地点",
-      "mentions": ["石桌", "书角压痕", "拖痕", "磕痕", "水线"],
-      "confidence": 0.92,
-      "decision": "accepted_as_evidence_node",
-      "evidence": "本章所有推断均来自石桌表面物证。"
-    },
-    {
-      "surface": "旧水线",
+      "surface": "旧水线/旧边/界",
       "resolved_id": "old_waterline",
-      "entity_type": "线索",
-      "mentions": ["横纹", "水线", "旧水线"],
-      "confidence": 0.77,
-      "decision": "accepted_as_clue",
-      "evidence": "旧水线横切书角拖痕并能吸暗第四册冷点，表现可记录；来源未知。"
+      "entity_type": "线索/机制边界",
+      "mentions": ["旧水线", "旧边", "界", "反向水痕"],
+      "confidence": 0.90,
+      "decision": "accepted_as_clue_and_boundary",
+      "evidence": "旧水线吃冷但被咬薄，沈观澜据此确认旧边是界。"
     },
     {
-      "surface": "第一本",
-      "resolved_id": "unknown_first_book",
-      "entity_type": "悬念",
-      "mentions": ["第一本"],
-      "confidence": 0.59,
+      "surface": "右后侧空白",
+      "resolved_id": "right_rear_blank_space",
+      "entity_type": "悬念/空间线索",
+      "mentions": ["桌面右后侧", "太干净的空处"],
+      "confidence": 0.62,
       "decision": "open_loop_only",
-      "evidence": "旧水线被判断为第一本留下的边，但不是答案。"
+      "evidence": "反向水痕指向该处，但文本未确认曾压放何物。"
     },
     {
-      "surface": "门外潮气",
-      "resolved_id": "door_moisture_pressure",
-      "entity_type": "现象",
-      "mentions": ["门外潮气", "锁孔", "水珠"],
-      "confidence": 0.84,
-      "decision": "accepted_as_phenomenon",
-      "evidence": "继续压锁孔和门缝，但未显示本体或归属。"
-    },
-    {
-      "surface": "原始压账位置",
-      "resolved_id": "unknown_original_account_position",
-      "entity_type": "悬念",
-      "mentions": ["后补的压账墙", "不在同一夜", "不只在一个人手里"],
-      "confidence": 0.56,
+      "surface": "针眼旧孔",
+      "resolved_id": "old_pinhole_under_waterline",
+      "entity_type": "悬念/线索",
+      "mentions": ["针眼", "旧孔"],
+      "confidence": 0.66,
       "decision": "open_loop_only",
-      "evidence": "桌面痕迹顺序推进但位置未确认。"
+      "evidence": "旧水线被咬薄后暴露一粒黑点，章末确认是石面下旧孔。"
     }
   ],
-  "disambiguation_summary": "第73章可接受实体包括沈观澜、顾衡、乙二、石桌、第四册、碎皮页、铜盘灰粉、白玉片、旧账冷线、门外潮气现象、书角压痕、旧边浅痕、旧册磕痕与旧水线。‘第一本’、‘门外潮气来源’、‘原始压账位置’、‘旧水线来源’均按悬念或低置信未提交项处理，不创建pending。pending为空，accepted_events仅使用允许事件类型，chapter-commit可接受。"
+  "disambiguation_summary": "第74章可接受实体包括沈观澜、顾衡、乙二、石桌/桌面、第四册、旧水线、白玉片、铜盘灰珠、门外潮气现象、乙二旧脉、书角压痕与碎皮页浅痕。‘第一本/门外潮气/旧水线来源/针眼旧孔/右后侧空白位置’均作为open_loop或low_confidence_not_committed处理，pending为空，chapter-commit可接受。"
 }

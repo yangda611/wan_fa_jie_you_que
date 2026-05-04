@@ -1,0 +1,138 @@
+[
+  {
+    "event_id": "EVT_074_001",
+    "chapter": 74,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜进入极窄边界控制状态：左手扣铜盘、右手仍发木，通过铜盘压力、余灰塌粉和白玉片针缝长短，让冷点继续咬旧水线边缘，而不回牵乙二或越过水线。",
+      "constraints": [
+        "不开乙二门",
+        "不启用右手/照缺",
+        "不碰旧水线",
+        "不说出完整判断",
+        "不让顾衡说第二个字"
+      ]
+    }
+  },
+  {
+    "event_id": "EVT_074_002",
+    "chapter": 74,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡仍靠半口气支撑，胸口空响时濒临撑不住；沈观澜两次让乙二冷线松开半线后，顾衡活过一息并吸到极窄一丝气，但仍立即被要求停住。",
+      "status": "仍受乙二旧脉和门外潮气压制，暂未恢复正常呼吸。"
+    }
+  },
+  {
+    "event_id": "EVT_074_003",
+    "chapter": 74,
+    "event_type": "world_rule_revealed",
+    "subject": "old_waterline",
+    "payload": {
+      "rule_content": "旧水线能吃暗第四册冷点的冷白，但吃不完；第四册会从右下角把冷点重新补亮。两者相持时可短暂拖住乙二旧脉，为顾衡争出极窄气息空隙。",
+      "rule_category": "旧水线机制——吃冷/补冷相持",
+      "limitation": "旧水线会被冷点咬薄，不能长期承受；来源仍未知。"
+    }
+  },
+  {
+    "event_id": "EVT_074_004",
+    "chapter": 74,
+    "event_type": "world_rule_revealed",
+    "subject": "old_waterline",
+    "payload": {
+      "rule_content": "旧水线/旧边在本局中不是第一本的答案，而是一道界；冷点咬边不越过，界的另一侧才是不能让第四册水痕越过去的位置。",
+      "rule_category": "桌面旧账边界——旧边是界",
+      "scope": "由水线左侧痕迹、右后侧空白、冷点行为和顾衡‘边’字共同验证；不等同于确认第一本本体。"
+    }
+  },
+  {
+    "event_id": "EVT_074_005",
+    "chapter": 74,
+    "event_type": "world_rule_revealed",
+    "subject": "white_jade_piece",
+    "payload": {
+      "rule_content": "白玉片针缝的长短可改变冷点可走的干净边：拉长可横截冷点回牵乙二方向，压短可使冷点失去乙二方向的干净边而继续贴旧水线咬。",
+      "rule_category": "桌面媒介——针缝方向/长度限制",
+      "limitation": "只能做极小幅调整，必须配合铜盘余灰与旧水线相持。"
+    }
+  },
+  {
+    "event_id": "EVT_074_006",
+    "chapter": 74,
+    "event_type": "world_rule_revealed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "rule_content": "铜盘余灰可被压力挤散成塌粉，引偏冷点靠近旧水线；断续灰珠会受潮发白发冷并持续减少，三粒之后就是书角压痕，不能任冷点继续吃过去。",
+      "rule_category": "桌面媒介——余灰消耗与引偏",
+      "limitation": "余灰/灰珠是消耗资源，过度使用会让冷点咬到书角压痕。"
+    }
+  },
+  {
+    "event_id": "EVT_074_007",
+    "chapter": 74,
+    "event_type": "character_state_changed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "乙二门外潮气在水珠差半线入屋后，被旧水线吃冷、第四册补冷与白玉片/灰珠牵制共同拖住，最终从要落进屋的位置退回锁孔外半线。",
+      "status": "危机暂缓但未解除；潮气没有离开，来源仍未知。"
+    }
+  },
+  {
+    "event_id": "EVT_074_008",
+    "chapter": 74,
+    "event_type": "open_loop_created",
+    "subject": "right_rear_blank_space",
+    "payload": {
+      "content": "旧水线被咬薄后露出的反向水痕指向桌面右后侧一片太干净的空白；那里没有书角痕、碎皮页浅痕或铜盘灰粉，空白本身成为痕。",
+      "loop_type": "空间线索悬念——右后侧空白位置",
+      "unanswered_question": "右后侧空白究竟从未放过东西，还是曾有东西放得太久压平所有散痕？它与界的另一侧、第一本或原始压账位置如何相关？",
+      "urgency": "高——第四册水痕不能越过旧边，反向水痕已指向该位置。",
+      "planted_chapter": 74,
+      "expected_payoff": "后续通过右后侧空白与旧水线/旧孔继续追查界另一侧"
+    }
+  },
+  {
+    "event_id": "EVT_074_009",
+    "chapter": 74,
+    "event_type": "open_loop_created",
+    "subject": "old_pinhole_under_waterline",
+    "payload": {
+      "content": "章末旧水线被第四册冷点咬薄后，露出石面下一粒细得像针眼的旧孔；旧水线原来盖着这个孔。",
+      "loop_type": "物证钩子悬念——针眼旧孔",
+      "unanswered_question": "针眼旧孔是谁留下的、用于什么、为何被旧水线盖住，又与右后侧空白和第一本旧边有什么关系？",
+      "urgency": "高——旧水线继续被咬薄，旧孔已显露但功能未明。",
+      "planted_chapter": 74,
+      "expected_payoff": "后续揭示旧孔用途或通过旧孔读取旧水线来源"
+    }
+  },
+  {
+    "event_id": "EVT_074_010",
+    "chapter": 74,
+    "event_type": "open_loop_created",
+    "subject": "unknown_first_book",
+    "payload": {
+      "content": "沈观澜确认第一本旧边不是答案，旧边是界；界另一侧才是不能让第四册水痕越过去的地方。",
+      "loop_type": "旧账悬念推进——第一本旧边/界另一侧",
+      "unanswered_question": "第一本本体、位置和持有者仍未知；界另一侧到底有什么，为什么第四册水痕不能越过？",
+      "urgency": "高——冷点正在咬旧水线，界若被破坏会触及更深位置。",
+      "planted_chapter": 74,
+      "expected_payoff": "后续围绕界另一侧、右后侧空白和旧孔继续追查第一本"
+    }
+  },
+  {
+    "event_id": "EVT_074_011",
+    "chapter": 74,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "乙二门外潮气虽然从要落入屋的位置退回锁孔外半线，但并未离开；潮气来源、本体和与旧水线/旧孔的关系仍未知。",
+      "loop_type": "低置信现象悬念——门外潮气来源",
+      "unanswered_question": "门外潮气来自旧账机制、旧水线相关潮物，还是其它未知压力？它何时会再次入屋？",
+      "urgency": "中高——水珠仍可因顾衡气息或冷点变化再度鼓出。",
+      "planted_chapter": 74,
+      "expected_payoff": "后续潮气来源揭示或乙二门缝危机解除时再确认"
+    }
+  }
+]
