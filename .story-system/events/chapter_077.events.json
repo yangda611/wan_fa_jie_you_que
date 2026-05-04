@@ -1,0 +1,128 @@
+[
+  {
+    "event_id": "EVT_077_001",
+    "chapter": 77,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜把第四册冷点暗/亮、针孔收露青和乙二锁孔潮气压锁/失准压成可数半息，用极短‘吸/停/扣住’节奏维持顾衡呼吸，同时转向观察右后侧闭合旧痕的方向。",
+      "constraints": [
+        "不让潮气认路",
+        "不说出口",
+        "不再逼封痕显清",
+        "不让顾衡多吸",
+        "不轻易动用最后一粒干粉",
+        "不启用右手/照缺"
+      ]
+    }
+  },
+  {
+    "event_id": "EVT_077_002",
+    "chapter": 77,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡在墙后靠沈观澜借冷点回亮和干粉截断制造的半息窗口，先后吸入一丝与半丝气，短暂稳住墙根冷线。",
+      "status": "章末不能再吸，只能扣住，仍未安全。"
+    }
+  },
+  {
+    "event_id": "EVT_077_003",
+    "chapter": 77,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "铜盘干粉进一步消耗：开章仅剩两粒，中段压碎一粒成干白截断冷点与潮气准头后迅速湿化。",
+      "status": "章末只剩最后一粒干粉，被沈观澜留到旧水线断时。"
+    }
+  },
+  {
+    "event_id": "EVT_077_004",
+    "chapter": 77,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "第四册冷点暗时针孔露青、乙二潮气压锁；冷点回亮时针孔收青、潮气失准。这个半息窗口可被沈观澜短暂利用给顾衡换气。",
+      "rule_category": "相持节奏——半息失准窗口",
+      "limitation": "窗口极窄且会被冷点学习压缩；不确认潮气来源、本体或与针孔/封痕的同源关系。"
+    }
+  },
+  {
+    "event_id": "EVT_077_005",
+    "chapter": 77,
+    "event_type": "world_rule_revealed",
+    "subject": "sealed_eye_hook",
+    "payload": {
+      "rule_content": "右后侧闭合旧痕/半弧的断口和弯口不朝针孔、桌心或屋内，而是向下扣并偏向右后侧更外，显示封痕闭合方向不朝屋内。",
+      "rule_category": "封痕现象——闭合方向",
+      "limitation": "只确认方向线索，不确认实体眼、活物、被封之物、施封者或第一本真相。"
+    }
+  },
+  {
+    "event_id": "EVT_077_006",
+    "chapter": 77,
+    "event_type": "world_rule_revealed",
+    "subject": "old_pinhole_under_waterline",
+    "payload": {
+      "rule_content": "针孔和右后侧缺角并非简单主从带动；这一息中缺角压线先于针孔收窄，更像二者同被封痕牵动。",
+      "rule_category": "封痕现象——同受牵动",
+      "limitation": "不确认针孔来源、淡青来源、通向何处、封痕来源或实体眼。"
+    }
+  },
+  {
+    "event_id": "EVT_077_007",
+    "chapter": 77,
+    "event_type": "open_loop_created",
+    "subject": "right_rear_blank_space",
+    "payload": {
+      "content": "右后侧半弧与淡冷影斜扣向更外空处，章末只低置信提出被按住的那一口也许更靠近石桌边外。",
+      "loop_type": "空间线索悬念——石桌边外",
+      "unanswered_question": "右后侧更外的空处具体在哪里，石桌边外是否存在被封痕按住的口？",
+      "urgency": "高——该方向可能决定封痕、针孔和右后侧空白下一步读取路径。",
+      "planted_chapter": 77,
+      "expected_payoff": "后续以直接证据验证石桌边外与封痕闭合方向的关系。"
+    }
+  },
+  {
+    "event_id": "EVT_077_008",
+    "chapter": 77,
+    "event_type": "open_loop_created",
+    "subject": "old_pinhole_under_waterline",
+    "payload": {
+      "content": "针孔与右后侧缺角像同受封痕牵动，但针孔来源、淡青来源和完整功能仍未确定。",
+      "loop_type": "物证机制悬念——针孔/淡青来源",
+      "unanswered_question": "针孔是谁留下的，淡青来自哪里，它与封痕闭合方向和右后侧更外空处究竟如何相连？",
+      "urgency": "高——针孔继续牵动冷点、旧水线、乙二潮气和顾衡气息。",
+      "planted_chapter": 77,
+      "expected_payoff": "后续揭示针孔来源、淡青本体和封痕牵动关系。"
+    }
+  },
+  {
+    "event_id": "EVT_077_009",
+    "chapter": 77,
+    "event_type": "open_loop_created",
+    "subject": "sealed_eye_hook",
+    "payload": {
+      "content": "封痕闭合方向不朝屋内，但被按闭的对象、施加封痕者和‘封眼’是否仅为类比仍未揭示。",
+      "loop_type": "封痕悬念——闭向何处",
+      "unanswered_question": "封痕到底封住了什么，为什么闭合方向朝右后侧更外，而不是朝屋内？",
+      "urgency": "高——该悬念决定右后侧空白、针孔和门外潮气的共同解释。",
+      "planted_chapter": 77,
+      "expected_payoff": "后续揭示封痕对象、闭合原因和右后侧更外方向的含义。"
+    }
+  },
+  {
+    "event_id": "EVT_077_010",
+    "chapter": 77,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "门外潮气继续与冷点亮暗节奏联动，并会在沈观澜判断将被认路时贴紧锁孔；来源与本体仍未知。",
+      "loop_type": "低置信现象悬念——潮气来源与认路风险",
+      "unanswered_question": "乙二门外潮气为何能吃同一个半息节奏，又为何可能沿错误判断认路？",
+      "urgency": "中高——潮气仍压在锁孔外，顾衡与屋内局面尚未安全。",
+      "planted_chapter": 77,
+      "expected_payoff": "后续通过潮气来源或危机解除确认其与封痕节奏的关系。"
+    }
+  }
+]
