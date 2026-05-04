@@ -832,3 +832,18 @@
 {"timestamp": "2026-05-04T19:05:13.461164", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到章节: 85"}
 {"timestamp": "2026-05-04T19:07:32.387899", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-04T19:07:33.112160", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T19:20:14.657154", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T19:20:18.929215", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T19:20:25.343579", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-04T19:20:25.819453", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T19:20:33.299873", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T19:20:33.779569", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T19:24:18.054924", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 22}
+{"timestamp": "2026-05-04T19:24:21.509309", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T19:24:26.407578", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T19:24:26.891634", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 22}
+{"timestamp": "2026-05-04T19:24:27.377231", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T19:24:36.843275", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T19:24:37.324029", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T19:28:28.833305", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T19:28:29.513181", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}

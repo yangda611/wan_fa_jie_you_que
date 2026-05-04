@@ -1,91 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-b09aa9dab4b2fc4d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "zhaoque.level_reached",
-      "value": "Day 8——照缺首次触碰第四层：铜胎原子结构之下——属于铸造这口钟的法则本身——一种嵌在金属晶格里的空缺键合力——不是断裂——是空缺——不是被破坏——是从来没有完整过。沈观澜的照缺层级不足以看清全貌——只能在第四层边缘感知到法则缺的存在。四层对照：前三层=人类造物（沈鹤亭可设计/可利用）——第四层=造物本身的先天空缺（沈鹤亭只能发现——不能制造——不能修复）——照缺能力从'看人造缺'升入'看天造缺'——但'层级不够'暗示照缺本身也有上限——第四层只是它的边界——不是终点。",
-      "payload": {
-        "old_value": "Day 1-7——照缺观察三层：铜胎层（材料物理结构）→灵纹层（功法刻痕设计）→腔隙层（灰质填充与腐蚀机制）。三层均为沈鹤亭设计的人类造物层面。"
-      },
-      "status": "active",
-      "source_chapter": 49,
-      "evidence": [
-        "state_change:shen_guanlan:zhaoque.level_reached:49"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-ac1dc873c34e108f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "status.departure",
-      "value": "Day 8晨——完成最后一次看钟（天亮去测试广场——照缺透视四层——收回）→回到东院——接收签票人资格备案——喝茶——匠师点头——转身出偏廊→出沈家庭院正门→晨风将灰质粉末卷过石阶铺成银灰色细线——风把脚印从灰质粉末里抹平。沈观澜已正式离开沈家——物理离开完成——时间线从Ch48宣称的'后天去青岚宗'压缩为当天离程——他不再属于沈家庭院——他是去青岚宗路上的沈观澜。",
-      "payload": {
-        "old_value": "Day 7夜——明天最后一次看钟——后天去青岚宗。行程已计划——但尚未执行——沈观澜仍在沈家——在东院厢房——三根手指停在铜盘边缘。"
-      },
-      "status": "active",
-      "source_chapter": 49,
-      "evidence": [
-        "state_change:shen_guanlan:status.departure:49"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-0d1ea958b6c03528",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "identity.signer_status",
-      "value": "Day 8——收到签票人资格备案——一张折叠的黄麻纸——纸上只有一行字：'评判大会第一百三十七次——签票人沈观澜——结构缺陷补充票——全票成立'——盖了功法阁的章——沈崇岳递纸时说'以后你回来——不是杂役——是签票人'。签票人身份从口头宣告（Ch48）→纸质备案交付（Ch49）→个人持有物证——沈观澜把纸折好——收进袖子里——这张纸随他离开沈家——和铜盘灰质一起——一张证明他在沈家做了什么——一碟提示他在沈家看到了什么——身份与知识——均物化——纳入袖中——带走。",
-      "payload": {
-        "old_value": "Day 7——沈崇岳口头宣告正式票归档功法阁——'你的签名在卷宗里了——不是杂役——是签票人'——身份变更通过宣告完成——但尚无物理凭证。"
-      },
-      "status": "active",
-      "source_chapter": 49,
-      "evidence": [
-        "state_change:shen_guanlan:identity.signer_status:49"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-5c8b68cea6240613",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.shen_heting_true_role",
-      "value": "Day 8——照缺第四层揭示：沈鹤亭没有制造底层缺——他发现了它。铸钟之器的晶格里本就少了一种键合力——沈鹤亭看到了这个空缺——然后在上面搭建了三层设计——他的固化剂调整不是为了保护钟——是为了控制崩塌时间精确到二十年后——让钟在二十年后的这一天裂——不是更早——不是更晚。沈鹤亭从'制造者'被重新定位为'发现者+利用者'——他的罪不是制造——是利用——是在一个从来就不完整的法则上——造了一个定时崩塌系统。他的三层设计不是他的原创——是他对一个先天缺陷的三层包装——他把世界的先天缺陷变成了他的后天工具——他的'天才'——是看到了别人看不到的——然后利用它——而不是修复它。",
-      "payload": {
-        "old_value": "Day 1-7——沈鹤亭被认定为'系统性预设破坏者'——三层设计（灰质自解/功法归寂/灵纹阈值）的制造者——评判大会全票判定其罪行——理解为'他设计了这一切'。"
-      },
-      "status": "active",
-      "source_chapter": 49,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.shen_heting_true_role:49"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
-      "id": "mem-character_state-f492b17d758db586",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "surface.ash_coverage",
-      "value": "Day 8晨——钟体铜面上出现一层极薄的银灰色膜——像霜——均匀覆盖在铜面上——来自腔隙层的微孔——灵纹起笔穿透处——每一个肉眼看不见的缝隙——以微渗析方式敷在铜面上。灰质扩散形态从'裂缝口集中涌出→石台粉堆'升级为'全表面微孔渗析→铜面敷膜'——这意味着底层自生成灰质的粒径更细——流动性更强——能从微孔而非仅裂缝口渗出——膜的形态是持续性的——不像粉堆会被风吹散——膜是附着在铜面上的——暗示灰质与铜面的交互进入了新的物理化学阶段——从'外来物质污染'变为'与母材形成复合层'。",
-      "payload": {
-        "old_value": "Day 7——灰质粉末从裂缝口涌出——在钟座石台上积成锥形堆——堆到小腿高——被风吹散卷入石板缝隙。灰质以粉堆形态存在于钟周围的地面上。"
-      },
-      "status": "active",
-      "source_chapter": 49,
-      "evidence": [
-        "state_change:mystic_bell:surface.ash_coverage:49"
-      ],
-      "updated_at": "2026-05-03T12:35:08"
-    },
-    {
       "id": "mem-character_state-0e6c0053f902dd6f",
       "layer": "semantic",
       "category": "character_state",
@@ -1944,23 +1859,6 @@
         "state_change:beisi_yuan_yisan:night_condition:69"
       ],
       "updated_at": "2026-05-04T11:53:17"
-    },
-    {
-      "id": "mem-character_state-66cb144efb5f2b1f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "北四院乙三屋内——继续守在桌前压住铜盘和白玉片，不让旧册、白玉片、三更、冷线重新成路；观察冷线钉住乙二侧旧脉折角",
-      "payload": {
-        "old_value": "北四院乙三屋内——第二下追索中仍守在桌前，不开门不开照缺，用铜盘灰影、暗灯斜影和白玉片空白边偏转冷线；章末冷线转向乙二"
-      },
-      "status": "active",
-      "source_chapter": 70,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:70"
-      ],
-      "updated_at": "2026-05-04T12:07:26"
     },
     {
       "id": "mem-character_state-23df1726485ebe8d",
@@ -5227,114 +5125,6 @@
       "updated_at": "2026-05-04T19:13:45"
     },
     {
-      "id": "mem-character_state-952d266bb03270e2",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 86,
-      "evidence": [
-        "entity_new:shen_guanlan:86"
-      ],
-      "updated_at": "2026-05-04T19:13:45"
-    },
-    {
-      "id": "mem-character_state-389d7a48e53c4baf",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gu_heng",
-      "field": "first_seen",
-      "value": "gu_heng",
-      "payload": {
-        "tier": "重要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 86,
-      "evidence": [
-        "entity_new:gu_heng:86"
-      ],
-      "updated_at": "2026-05-04T19:13:45"
-    },
-    {
-      "id": "mem-character_state-cfd940d4b6ca33f0",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "door_moisture_pressure",
-      "field": "first_seen",
-      "value": "door_moisture_pressure",
-      "payload": {
-        "tier": "重要",
-        "type": "现象"
-      },
-      "status": "active",
-      "source_chapter": 86,
-      "evidence": [
-        "entity_new:door_moisture_pressure:86"
-      ],
-      "updated_at": "2026-05-04T19:13:45"
-    },
-    {
-      "id": "mem-character_state-8fb848ee89a6cf19",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "copper_plate_ashes",
-      "field": "first_seen",
-      "value": "copper_plate_ashes",
-      "payload": {
-        "tier": "重要",
-        "type": "物品/媒介"
-      },
-      "status": "active",
-      "source_chapter": 86,
-      "evidence": [
-        "entity_new:copper_plate_ashes:86"
-      ],
-      "updated_at": "2026-05-04T19:13:45"
-    },
-    {
-      "id": "mem-character_state-c7c555c1626a188e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "white_jade_piece",
-      "field": "first_seen",
-      "value": "white_jade_piece",
-      "payload": {
-        "tier": "重要",
-        "type": "物品/媒介"
-      },
-      "status": "active",
-      "source_chapter": 86,
-      "evidence": [
-        "entity_new:white_jade_piece:86"
-      ],
-      "updated_at": "2026-05-04T19:13:45"
-    },
-    {
-      "id": "mem-character_state-3251c050d7f12f53",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "old_waterline",
-      "field": "first_seen",
-      "value": "old_waterline",
-      "payload": {
-        "tier": "重要",
-        "type": "线索/机制边界"
-      },
-      "status": "active",
-      "source_chapter": 86,
-      "evidence": [
-        "entity_new:old_waterline:86"
-      ],
-      "updated_at": "2026-05-04T19:13:45"
-    },
-    {
       "id": "mem-character_state-7ecffe4a8e130ec9",
       "layer": "semantic",
       "category": "character_state",
@@ -5405,6 +5195,250 @@
         "entity_new:reverse_edge_trace:86"
       ],
       "updated_at": "2026-05-04T19:13:45"
+    },
+    {
+      "id": "mem-character_state-e3ce39ac77c9e727",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "北四院乙三屋内——仍在桌前以左手掌根、小指、腕骨和白玉片维持暗缝，右手不换，照缺未开",
+      "payload": {
+        "old_value": "北四院乙三屋内——桌前压住铜盘和白玉片，阻止水膜直贴顾衡气线"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-b54b55ba8cce54ca",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.left_hand_condition",
+      "value": "左手小指破口被盘沿碾过、掌根被咬且几乎不听指令；暗缝时有时无，下一息可能失效",
+      "payload": {
+        "old_value": "左手发木，小指破口，掌根暗缝勉强可借"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "state_change:shen_guanlan:physical.left_hand_condition:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-9081b6483d4ffa04",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque.current_status",
+      "value": "仍未发动照缺；眼前发白明确是疼痛空白，不是照缺",
+      "payload": {
+        "old_value": "照缺未发动，右袖旧伤牵动但右手不参与"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque.current_status:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-34048b378b78f798",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "breathline.status",
+      "value": "气线借暗缝短暂停顿两次缩过，曾消失一下后重新挤出一点；未断但未脱险、未恢复吸气",
+      "payload": {
+        "old_value": "气线被薄白直贴前压到更深处，极细且不能抢气"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "state_change:gu_heng:breathline.status:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-474ade6bc05d3557",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "behavior",
+      "value": "从锁孔铜沿内侧合回后贴着气线下压；碰暗缝短暂停顿后会记住停顿位置，并沿暗缝边继续压向气线",
+      "payload": {
+        "old_value": "下一次合正时薄白已绕过散粉旧位，直贴顾衡气线"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "state_change:door_moisture_pressure:behavior:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-716591d7cc3e4818",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "state",
+      "value": "第二道极浅暗缝被压出，铜盘薄亮碎开一半；暗缝比前一线更浅，章末已不能稳住水膜",
+      "payload": {
+        "old_value": "掌根暗缝可令水膜短暂停顿，但只是临时手段"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "state_change:copper_plate_ashes:state:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-6c1803977bb7efc8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "white_jade_piece",
+      "field": "state",
+      "value": "针尖冷白反复擦裂口外侧并在灰痕浮起时撤回；一次差点碰进裂口后被食指压死，旧水线仍未吃冷",
+      "payload": {
+        "old_value": "针缝冷白只能擦旧水线裂口外侧，不能让旧水线吃冷"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "state_change:white_jade_piece:state:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-e65fb5479401b4f7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_waterline",
+      "field": "boundary",
+      "value": "旧水线裂口仍只能被冷白擦外侧；第四册冷点继续压住裂口下方和更深冷影，未修复也未打开",
+      "payload": {
+        "old_value": "旧水线裂口不能吃冷，第四册冷点压着更深冷影"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "state_change:old_waterline:boundary:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-e46325721e4ccca1",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "entity_new:shen_guanlan:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-c7b547f7cdd19ff2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "first_seen",
+      "value": "顾衡",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "entity_new:gu_heng:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-cfe1ed67b0a38810",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "first_seen",
+      "value": "薄白水膜/门缝潮气压力",
+      "payload": {
+        "tier": "重要",
+        "type": "现象"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "entity_new:door_moisture_pressure:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-f1f96652bdd50d7a",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "first_seen",
+      "value": "铜盘湿灰",
+      "payload": {
+        "tier": "重要",
+        "type": "物品/媒介"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "entity_new:copper_plate_ashes:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-fd9a73a287aa6864",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "white_jade_piece",
+      "field": "first_seen",
+      "value": "白玉片",
+      "payload": {
+        "tier": "重要",
+        "type": "物品/媒介"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "entity_new:white_jade_piece:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-character_state-28a3be87ee489b7b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_waterline",
+      "field": "first_seen",
+      "value": "旧水线裂口",
+      "payload": {
+        "tier": "重要",
+        "type": "线索/机制边界"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "entity_new:old_waterline:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
     }
   ],
   "story_facts": [],
@@ -6650,90 +6684,46 @@
         "memory_facts:world_rule:86"
       ],
       "updated_at": "2026-05-04T19:13:46"
+    },
+    {
+      "id": "mem-world_rule-e520b068f4353440",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "水膜追压机制观察",
+      "field": "world_rule_revealed",
+      "value": "薄白水膜会绕过散粉旧位直贴顾衡气线；碰到暗缝可短暂停顿，但会记住停顿位置，下一合直接沿暗缝边继续压向气线。",
+      "payload": {
+        "scope": "北四院乙三/乙二墙后气线危机",
+        "rule_text": "薄白水膜会绕过散粉旧位直贴顾衡气线；碰到暗缝可短暂停顿，但会记住停顿位置，下一合直接沿暗缝边继续压向气线。"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "memory_facts:world_rule:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
+    },
+    {
+      "id": "mem-world_rule-1bc405afdd9e9457",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "旧水线边界",
+      "field": "world_rule_revealed",
+      "value": "白玉片针缝冷白仍只能擦旧水线裂口外侧，必须在灰痕浮起等瞬间撤回；旧水线本章未能吃冷。",
+      "payload": {
+        "scope": "旧水线裂口与白玉片冷白",
+        "rule_text": "白玉片针缝冷白仍只能擦旧水线裂口外侧，必须在灰痕浮起等瞬间撤回；旧水线本章未能吃冷。"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "memory_facts:world_rule:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
     }
   ],
   "timeline": [],
   "open_loops": [
-    {
-      "id": "mem-open_loop-79224708d779f19b",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "散修揭示缺的层级体系中——法则之上——「还有层东西——那一层——以后再说」——他给了名字前面的四层——独独不给第五层名字——甚至连「以后再说」这四个字——也是一种拖延——他知道——但他现在不说——为什么不现在说——是因为说了沈观澜也理解不了——还是因为说了会影响沈观澜的路——还是因为连他自己也说不清楚那一层是什么。散修知道法则有缺——而法则之上的那一层——是缺的源头——还是缺的终点——还是缺的例外——还是——某种不是缺的东西——某种是「完满」的东西——而万法皆有缺正是因为那一层和万法之间的关系出了问题——这些全都不确定——唯一确定的是——「那一层」存在——而且散修认为沈观澜现在不需要知道——「以后再说」——散修会再次出现吗——在下一条官道上——在另一棵歪脖子树下——把剩下的半句话——和第五层的名字——一起给他。",
-      "field": "status",
-      "value": "散修揭示缺的层级体系中——法则之上——「还有层东西——那一层——以后再说」——他给了名字前面的四层——独独不给第五层名字——甚至连「以后再说」这四个字——也是一种拖延——他知道——但他现在不说——为什么不现在说——是因为说了沈观澜也理解不了——还是因为说了会影响沈观澜的路——还是因为连他自己也说不清楚那一层是什么。散修知道法则有缺——而法则之上的那一层——是缺的源头——还是缺的终点——还是缺的例外——还是——某种不是缺的东西——某种是「完满」的东西——而万法皆有缺正是因为那一层和万法之间的关系出了问题——这些全都不确定——唯一确定的是——「那一层」存在——而且散修认为沈观澜现在不需要知道——「以后再说」——散修会再次出现吗——在下一条官道上——在另一棵歪脖子树下——把剩下的半句话——和第五层的名字——一起给他。",
-      "payload": {
-        "urgency": "中等——这是整个系列的长线悬念——不会在第二卷前中期揭晓——但它为沈观澜的整个旅程设定了一个终极方向——从功法到法则——再到法则之上——路有终点——只是很远",
-        "planted_chapter": 50,
-        "expected_payoff": "第3卷或更远——可能作为全书的终极谜底之一",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "memory_facts:open_loop:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
-    {
-      "id": "mem-open_loop-1af3f113408d1a26",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "散修最后说：「万法皆有缺——而有些缺——」——他没有说完——往前走了——灰色旧袍在午后的风里鼓起来——像一只收不拢的翅膀——旧剑上的豁口随步伐一晃一晃——越走越远——融进远处山色。这半句话是一个开放的语法结构——「有些缺」后面可以是「修不好」「补不了」「是法本身」「不是缺——是设计」「是照缺也看不到的」「是你自己的」——散修没有给出谓语——因为他不知道——还是不愿说——还是他自己也在找这个谓语。他背着十七道豁口的旧剑——每一道豁口都是一次「有些缺」的尝试——十七次失败——第十八个谓语——留给沈观澜——在路上——自己填。旧剑上的豁口和散修的半句话是同构的——豁口是剑刃上的缺——半句话是句子上的缺——缺在剑上是伤——在句子里是留白——而散修背着伤——留下留白——走了——他在用自己作为「缺」的活体示例——告诉沈观澜——看——我背上全是缺——我的句子也是缺——但我还在走——所以——你也可以。",
-      "field": "status",
-      "value": "散修最后说：「万法皆有缺——而有些缺——」——他没有说完——往前走了——灰色旧袍在午后的风里鼓起来——像一只收不拢的翅膀——旧剑上的豁口随步伐一晃一晃——越走越远——融进远处山色。这半句话是一个开放的语法结构——「有些缺」后面可以是「修不好」「补不了」「是法本身」「不是缺——是设计」「是照缺也看不到的」「是你自己的」——散修没有给出谓语——因为他不知道——还是不愿说——还是他自己也在找这个谓语。他背着十七道豁口的旧剑——每一道豁口都是一次「有些缺」的尝试——十七次失败——第十八个谓语——留给沈观澜——在路上——自己填。旧剑上的豁口和散修的半句话是同构的——豁口是剑刃上的缺——半句话是句子上的缺——缺在剑上是伤——在句子里是留白——而散修背着伤——留下留白——走了——他在用自己作为「缺」的活体示例——告诉沈观澜——看——我背上全是缺——我的句子也是缺——但我还在走——所以——你也可以。",
-      "payload": {
-        "urgency": "中等——散修大概率会在后续章节再次出现——届时可能完成这句话",
-        "planted_chapter": 50,
-        "expected_payoff": "第60-100章——散修第二次出现时",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "memory_facts:open_loop:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
-    {
-      "id": "mem-open_loop-405215213b7f384f",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "章末——照缺在视野深处微微亮了一下——「不是开——是醒了——像一盏灯在很远的地方被风吹了一下灯芯」。在沈观澜完成了对铜盘灰质的四层解析并发现了缺的同源性之后——照缺自身出现了某种状态变化——不是主动启动（「不是开」）——而是某种被动的、内在的苏醒（「是醒了」）。「被风吹了一下灯芯」——风从哪里来——从「缺也是同源」这个认知来——从「万法皆有缺」这个认识来——从散修说的五层体系和那只扣着的空碗来——从沈观澜带着铜盘离开沈家——从家族缺走向法则缺的这条路上来。照缺在沈家看到的都是个体层面的缺——功法缺、材料缺、制度缺——这些缺是分散的——照缺在处理它们时是「开着」的——是工作的——是消耗的。但当沈观澜认知到缺的同源性——照缺似乎感受到了某种东西——它感知到的个体缺——突然在认知层面上被统一为同一个缺的不同投影——这个认知共振——像一阵风——吹了一下照缺的灯芯——让照缺从「工具」向某种更主动的、有自己内在响应的东西过渡——「醒了」——暗示照缺可能不是一个纯被动工具——它有自己的感知——自己的响应——自己的「睡」和「醒」——可能在第二卷中——照缺会展现出在沈家没有展现过的能力。",
-      "field": "status",
-      "value": "章末——照缺在视野深处微微亮了一下——「不是开——是醒了——像一盏灯在很远的地方被风吹了一下灯芯」。在沈观澜完成了对铜盘灰质的四层解析并发现了缺的同源性之后——照缺自身出现了某种状态变化——不是主动启动（「不是开」）——而是某种被动的、内在的苏醒（「是醒了」）。「被风吹了一下灯芯」——风从哪里来——从「缺也是同源」这个认知来——从「万法皆有缺」这个认识来——从散修说的五层体系和那只扣着的空碗来——从沈观澜带着铜盘离开沈家——从家族缺走向法则缺的这条路上来。照缺在沈家看到的都是个体层面的缺——功法缺、材料缺、制度缺——这些缺是分散的——照缺在处理它们时是「开着」的——是工作的——是消耗的。但当沈观澜认知到缺的同源性——照缺似乎感受到了某种东西——它感知到的个体缺——突然在认知层面上被统一为同一个缺的不同投影——这个认知共振——像一阵风——吹了一下照缺的灯芯——让照缺从「工具」向某种更主动的、有自己内在响应的东西过渡——「醒了」——暗示照缺可能不是一个纯被动工具——它有自己的感知——自己的响应——自己的「睡」和「醒」——可能在第二卷中——照缺会展现出在沈家没有展现过的能力。",
-      "payload": {
-        "urgency": "高——照缺的「苏醒」发生在第1卷末——第2卷开篇青岚宗是全新的功法环境——照缺在新环境中「醒」到什么程度——将直接决定沈观澜在青岚宗的行动能力",
-        "planted_chapter": 50,
-        "expected_payoff": "第51-60章（青岚宗篇前期）",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "memory_facts:open_loop:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
-    {
-      "id": "mem-open_loop-c53b13565975d5d5",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈观澜正式进入前往青岚宗的旅程——第1卷末——站在矮丘上——面向南方——「青岚宗的方向——功法体系更完整——但完整不等于没有缺」。散修说「到了沈家之外——你会看到法则有缺」——青岚宗是沈观澜离开沈家后的第一站——也是他从「制度级缺」进入「法则级缺」的过渡带。青岚宗的功法体系比沈家更完整——但「完整体系中的缺」和「缺陷体系中的缺」——性质完全不同——沈家的缺是主动破坏的结果——青岚宗的缺可能是体系自洽性本身掩盖的盲区——「完整」是缺的最好的掩护——因为完整系统假设「完整=没有缺」——这个假设本身就是一种缺。沈观澜带着铜盘灰质作为参照——带着新获得的五层坐标系——带着刚刚「醒」了一下的照缺——带着定形了的三根灰白手指和暗斑——走向青岚宗。他会以什么身份进入——外来修炼者——杂役——访客——还是——只是路过——然后——被什么留住？他在沈家靠制度框架取胜——青岚宗的制度框架与沈家完全不同——照缺能否在新的制度环境中发挥同样的作用——还是需要找到新的揭露缺的方式？",
-      "field": "status",
-      "value": "沈观澜正式进入前往青岚宗的旅程——第1卷末——站在矮丘上——面向南方——「青岚宗的方向——功法体系更完整——但完整不等于没有缺」。散修说「到了沈家之外——你会看到法则有缺」——青岚宗是沈观澜离开沈家后的第一站——也是他从「制度级缺」进入「法则级缺」的过渡带。青岚宗的功法体系比沈家更完整——但「完整体系中的缺」和「缺陷体系中的缺」——性质完全不同——沈家的缺是主动破坏的结果——青岚宗的缺可能是体系自洽性本身掩盖的盲区——「完整」是缺的最好的掩护——因为完整系统假设「完整=没有缺」——这个假设本身就是一种缺。沈观澜带着铜盘灰质作为参照——带着新获得的五层坐标系——带着刚刚「醒」了一下的照缺——带着定形了的三根灰白手指和暗斑——走向青岚宗。他会以什么身份进入——外来修炼者——杂役——访客——还是——只是路过——然后——被什么留住？他在沈家靠制度框架取胜——青岚宗的制度框架与沈家完全不同——照缺能否在新的制度环境中发挥同样的作用——还是需要找到新的揭露缺的方式？",
-      "payload": {
-        "urgency": "极高——青岚宗是第2卷开篇——沈观澜在路上——预计数日内抵达——照缺刚刚「醒」——身体状态已定形——万事俱备——只差抵达",
-        "planted_chapter": 50,
-        "expected_payoff": "第51-55章（青岚宗抵达与初探）",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "memory_facts:open_loop:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
     {
       "id": "mem-open_loop-95c6d414d443bbec",
       "layer": "semantic",
@@ -8693,27 +8683,29 @@
         "memory_facts:open_loop:86"
       ],
       "updated_at": "2026-05-04T19:13:46"
+    },
+    {
+      "id": "mem-open_loop-e2f3961f27282981",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第二道极浅暗缝已不能稳住水膜，左手也不能；下一息若继续借暗缝，先碎的也许不是湿灰。",
+      "field": "status",
+      "value": "第二道极浅暗缝已不能稳住水膜，左手也不能；下一息若继续借暗缝，先碎的也许不是湿灰。",
+      "payload": {
+        "urgency": "immediate",
+        "planted_chapter": 87,
+        "expected_payoff": "第88章承接下一息危机",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 87,
+      "evidence": [
+        "memory_facts:open_loop:87"
+      ],
+      "updated_at": "2026-05-04T19:36:52"
     }
   ],
   "reader_promises": [
-    {
-      "id": "mem-reader_promise-159aad60b1ea2025",
-      "layer": "semantic",
-      "category": "reader_promise",
-      "subject": "Chapter 48沈崇岳确认行程「明天——最后一次看钟——后天——去青岚宗」——匠师赠铜盘灰质「带着它去青岚宗——等你看到比它更深的缺的时候——把它扔了」。Chapter 50沈观澜在晨光中走出沈家小城——回头看了一眼——玄钟只剩一个轮廓——灰质粉末还在往外涌——他转身往南走——带着铜盘灰质——踏上前往青岚宗的官道——第1卷以「万法皆有缺——他的路才刚开始」收束。对沈家的告别完成了——对青岚宗的出发开始了——铜盘灰质在袖子里——缺的参照系随身携带——匠师的嘱托「等你看到比它更深的缺的时候——把它扔了」——这个「更深」——在散修的五层框架中——就是法则级——铜盘灰质将见证沈观澜触碰到法则级缺的那一刻。",
-      "field": "promise",
-      "value": "Chapter 48沈崇岳确认行程「明天——最后一次看钟——后天——去青岚宗」——匠师赠铜盘灰质「带着它去青岚宗——等你看到比它更深的缺的时候——把它扔了」。Chapter 50沈观澜在晨光中走出沈家小城——回头看了一眼——玄钟只剩一个轮廓——灰质粉末还在往外涌——他转身往南走——带着铜盘灰质——踏上前往青岚宗的官道——第1卷以「万法皆有缺——他的路才刚开始」收束。对沈家的告别完成了——对青岚宗的出发开始了——铜盘灰质在袖子里——缺的参照系随身携带——匠师的嘱托「等你看到比它更深的缺的时候——把它扔了」——这个「更深」——在散修的五层框架中——就是法则级——铜盘灰质将见证沈观澜触碰到法则级缺的那一刻。",
-      "payload": {
-        "promise_type": "promise_paid_off",
-        "target": "shen_guanlan"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "memory_facts:reader_promise:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
     {
       "id": "mem-reader_promise-59909887c43a6347",
       "layer": "semantic",
@@ -8953,7 +8945,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-04T19:13:46",
+    "last_updated": "2026-05-04T19:36:52",
     "total_items": 500
   }
 }

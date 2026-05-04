@@ -1,0 +1,65 @@
+[
+  {
+    "event_id": "CH087_EVT_001",
+    "chapter": 87,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.left_hand_condition",
+      "old": "左手发木，小指破口，掌根暗缝勉强可借",
+      "new": "左手几乎不听指令，小指与掌根疼麻加重；第二道极浅暗缝时有时无，下一息可能失效",
+      "source": "第17-23、81-87、111-119、153-169行"
+    }
+  },
+  {
+    "event_id": "CH087_EVT_002",
+    "chapter": 87,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "breathline.status",
+      "old": "气线被薄白直贴前压到更深处，极细且不能抢气",
+      "new": "气线借暗缝短暂停顿两次缩过，曾消失一下后重新挤出一点；未断但未脱险、未恢复吸气",
+      "source": "第45-47、53-65、127-145行"
+    }
+  },
+  {
+    "event_id": "CH087_EVT_003",
+    "chapter": 87,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "薄白水膜会绕过散粉旧位直贴顾衡气线；碰到暗缝可短暂停顿，但会记住停顿位置，下一合直接沿暗缝边继续压向气线。",
+      "rule_category": "水膜追压机制观察",
+      "scope": "北四院乙三/乙二墙后气线危机",
+      "source": "第3-15、43-52行"
+    }
+  },
+  {
+    "event_id": "CH087_EVT_004",
+    "chapter": 87,
+    "event_type": "world_rule_revealed",
+    "subject": "old_waterline",
+    "payload": {
+      "rule_content": "白玉片针缝冷白仍只能擦旧水线裂口外侧，必须在灰痕浮起等瞬间撤回；旧水线本章未能吃冷。",
+      "rule_category": "旧水线边界",
+      "scope": "旧水线裂口与白玉片冷白",
+      "source": "第35-41、119-125、137-139行"
+    }
+  },
+  {
+    "event_id": "CH087_EVT_005",
+    "chapter": 87,
+    "event_type": "open_loop_created",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "第二道极浅暗缝已不能稳住水膜，左手也不能；下一息若继续借暗缝，先碎的也许不是湿灰。",
+      "loop_type": "危机钩",
+      "unanswered_question": "暗缝失效时，沈观澜与顾衡气线会先承受什么代价？",
+      "urgency": "immediate",
+      "planted_chapter": 87,
+      "expected_payoff": "第88章承接下一息危机",
+      "source": "第153-169行"
+    }
+  }
+]
