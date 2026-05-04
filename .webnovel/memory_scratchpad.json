@@ -18,246 +18,6 @@
       "updated_at": "2026-05-03T11:14:47"
     },
     {
-      "id": "mem-character_state-1b1dc406d1062b5b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gray_material",
-      "field": "physical.layer_exposure",
-      "value": "Day 7——裂缝口积的这一层是匠师二十年前配的那一批的最后一层——之后涌出来的是配方触及不到的底层灰质——不是匠师配的——是沈鹤亭铺的引子自己生成的。灰质粉末泄漏进入新阶段——匠师的配方层已经全部漏尽——底层自生成灰质开始暴露——粉末堆到小腿高——被风吹入石板缝隙——从可扫除变为不可回收——泄漏的性质从'材料的漏'变为'设计的自我解构'——钟在物理层面完成沈鹤亭预设的全部释放流程",
-      "payload": {
-        "old_value": "Day 6——灰质粉末从裂缝口大量涌出——银灰色粉末像翻倒的沙漏——顺着钟壁往下淌——在钟座石台上积成锥形小堆——泄漏从缓慢均匀变为集中涌出"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:gray_material:physical.layer_exposure:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-cfe1d79e87b78f9c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.temperature_sense",
-      "value": "Day 7——右手指腹感觉不到温度——拇指、食指、无名指的触觉神经已经被灰质同款的东西阻断了——茶的热度只进到左手——然后过不去了。代价新增感官阻断维度——从关节运动受限扩展到温度知觉丧失——神经层面的阻断意味着灰质同款侵蚀已从运动神经扩展到感觉神经——代价的生物学维度在扩大",
-      "payload": {
-        "old_value": "Day 5-6——未明确记录右手指腹触觉状态"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:shen_guanlan:physical.temperature_sense:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-06a785dae2b76841",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "status.departure_plan",
-      "value": "明天——最后一次看钟——后天——去青岚宗。行程已定——离开沈家的时间锚点明确——后天——与沈崇岳的对话中确认——'你明天的安排——去测试广场——最后一次——看钟'。从家族内部行动者变为即将离家的外部行者——身份转换倒计时从'未知'变为'后天'",
-      "payload": {
-        "old_value": "未明确——评判大会结束后去向未定"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:shen_guanlan:status.departure_plan:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-7ab228245af054c0",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "bell_craftsman",
-      "field": "backstory.wrist_scar_origin",
-      "value": "匠师亲口揭示：'不是他捆的——是我自己——铸钟那夜——他把那碗引子倒进去之后说那句话——测的不是资质——是听话——我回去把自己的右手捆在床柱上——捆了一夜——不是怕我打他——是怕我改配方'。旧疤从'可能的受害者标记'反转为'自我约束的物证'——匠师不是被沈鹤亭捆绑的受害者——是知道自己参与了犯罪但不敢推翻配方的自我束缚者——这个反转让匠师从单纯的受害者升格为有罪的沉默者——他在铸钟夜就已经知道配方有问题——但不敢认——二十年后的作证——不是迟来的正义——是迟来的面对自己",
-      "payload": {
-        "old_value": "匠师右手手腕有一道环状旧疤——被注意到但未解释——可能暗示曾被沈鹤亭控制或伤害"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:bell_craftsman:backstory.wrist_scar_origin:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-ff1db3158ed9138f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "bell_craftsman",
-      "field": "backstory.formula_knowledge",
-      "value": "匠师亲口确认：'我知道配方有问题——但不知道问题在引子——我以为我改了比例就够了——我想过把灰质配方整个推翻重配——但推翻了配方就等于承认自己配了二十年错的东西——我没有推翻'。他知道配方有问题——但不知道问题的核心位置（引子）——他用比例调整来自我安慰——但'推翻配方等于承认配错二十年'的心理障碍阻止了他——'我没有推翻'——这五个字是匠师对自己二十年沉默的最终判决——不是帮凶——是沉默的同谋——罪不在动手——在明知有问题而不翻——自我保护的沉默和沈鹤亭的系统性欺骗一样——是让灰质存在了二十年的必要条件",
-      "payload": {
-        "old_value": "匠师承认配了灰质——知道配方有问题——但曾以为改了比例就够了——具体知道多少、何时知道——模糊"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:bell_craftsman:backstory.formula_knowledge:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-0ff815bbff760cb0",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "bell_craftsman",
-      "field": "backstory.shen_qingyuan_refused",
-      "value": "匠师亲口解释：'沈清源二十年前来找我——我拒签了他——不是不信他——是不信他的方案能通过——她的方案只写了症状——没写逻辑'。拒签沈清源的原因不是不信任她的发现——是判断她的论证不完整——'只写了症状——没写逻辑'——匠师是严格的论证者——他要的不仅是真相——是能在制度框架内站住脚的真相对——拒签沈清源不是拒绝真相——是拒绝不完全的真相——这为二十年后沈观澜的完整论证（写了逻辑+拿到三票）提供了对比尺度",
-      "payload": {
-        "old_value": "匠师与沈清源的关系仅知'他拒签了她'——原因不明"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:bell_craftsman:backstory.shen_qingyuan_refused:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-c4c232bb82482db6",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "er_fang_zhanglao",
-      "field": "action.correction_initiative",
-      "value": "Day 7——从大会回去之后做的第一件事——不是写修正意见——是调旧卷——功法阁正本区——调了沈清源二十年前的全部提案——包括被沈鹤亭驳回之后修订过的新版本——禁档柜里的全部版本。他在找沈清源还有没有别的方案——被驳回之后还在写的方案。此人在修正程序启动后是第一个采取实质性行动的长老——行动方向不是被动执行修正——是主动追溯沈清源旧方案——暗示二房的修正立场是'恢复被沈鹤亭封杀的方案'——而非仅仅修补沈鹤亭留下的缺陷",
-      "payload": {
-        "old_value": "Day 6——投票成立——翻沈清源卷宗后落笔——从沉默转到表态"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:er_fang_zhanglao:action.correction_initiative:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-692f40cfd3b48d0c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "legacy.hidden_proposals",
-      "value": "沈清源当年被驳回了——她没有停——她继续写了——所有的修订版都存在功法阁禁档柜里——沈鹤亭不知道——因为禁档柜的钥匙不在沈鹤亭手里——在二房长老手里。沈清源在遭遇制度阻击后没有放弃——而是转入地下——在沈鹤亭视线之外的禁档柜里持续修订她的方案——'被驳回之后还在写'——这个事实将沈清源从'失败的抗议者'升格为'秘密的坚持者'——她的抗争不是以被驳回为终点的——而是以被驳回为新起点的——她在暗处继续写了二十年——直到她不在——直到她的卷宗被二房长老从禁档柜里重新拿出来",
-      "payload": {
-        "old_value": "沈清源的方案被沈鹤亭驳回——已知她提出了反对意见——但驳回后的情况不明"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:shen_qingyuan:legacy.hidden_proposals:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-5bb9e5491ec1b274",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_baiqi",
-      "field": "action.post_verdict",
-      "value": "Day 7——大房长老宣布正式执行方案时——他没有说话——手在袖子里——铜印已经收回去了。离开青石案最后一个——走到广场边缘时停了一步——和昨天一样——回头看了一眼玄钟——裂痕在第八道灵纹下端停着——灰质粉末还在往外涌——然后转进偏廊——不见了。连续两天在同一位置回头看向玄钟——这个重复动作暗示他与玄钟之间存在超越同期长老的深层关系——沉默+收印+回头——三个动作构成他的余波姿态——不是抵抗——是静观——不是合作——是退出——他把自己从修正程序的前台撤回了偏廊——等待——或者放任",
-      "payload": {
-        "old_value": "Day 6——投票成立保留修正意见——投票时笔悬良久——'因为证据成立——但保留修正意见'——完成了从对抗到服从的转身"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:shen_baiqi:action.post_verdict:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-d24f344a7ede95c8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "grand_elder_1st_branch",
-      "field": "action.verdict_execution",
-      "value": "Day 7——把裁决书从青石案上拿起来——他没有画最后一个句号——把裁决书折好——收入袖中——正式宣布执行方案：功法阁沉渊诀第五重归寂段封存——玄钟测试标准暂停——所有以现行标准判定的资质结果暂停效力——看了一眼沈白启——沈白启没有说话——宣布'评判大会——结束'。句号始终未画——这个留白从Day 6延续到Day 7——不是忘记——是制度在等待钟的回应——裁决书的句号需要钟自己画——但钟还在裂——所以句号不能画——制度判定的终点被物理后果的持续推迟了——裁决书被折好收入袖中——不是归档——是暂存——等待修正程序给出一个可以画句号的条件",
-      "payload": {
-        "old_value": "Day 6——书写裁决书——第一百三十七次票决——系统性预设破坏成立——话被钟裂打断——最后一个句号还没画——执行宣读未完成"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:grand_elder_1st_branch:action.verdict_execution:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-9e49a4e0fc259447",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "action.ticket_formalized",
-      "value": "Day 7——从袖子里取出沈观澜签了名的票帖——背面签票依据栏三行填满——宣布'这张票——在大会上递过了——现在是正式票——正式票归档功法阁——后山杂役签的正式票——你是沈家评判大会历史上第一个以后山杂役身份签票的人'——翻过来——'你的签名在卷宗里了——不是杂役——是签票人'。沈崇岳的角色从传递者升格为身份宣告者——不是制度框架内的长老——但他的话完成了沈观澜身份变更的最后一步——将辩论中的身份确认转化为卷宗中的身份记录——他本人也在这一章完成了从后勤执行者到关键信息节点的职能升级",
-      "payload": {
-        "old_value": "评判大会期间——作为三张票帖的收发者——将沈观澜的票帖从后山杂役房收来——递送入大会——角色为中间人/传递者"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:shen_chongyue:action.ticket_formalized:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-ded27226a8c26efd",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "action.intelligence_role",
-      "value": "Day 7下午——端着茶到东院厢房——向沈观澜传递关键情报：二房长老调沈清源旧卷——禁档柜钥匙在二房手里而非沈鹤亭——'他在找沈清源还有没有别的方案——被驳回之后还在写的方案'——精准推测出二房长老的意图。沈崇岳展现了对家族权力结构和信息流向的深度了解——作为信息枢纽——他的情报将长老组核心层的动向实时传递给了沈观澜——使其在离开沈家前掌握修正程序的启动实态——'二房有旧账——沈清源是二房的人'——这句话暗示他对家族历史纵深的理解远超一个普通杂役/执事的身份",
-      "payload": {
-        "old_value": "此前主要作为票帖的物理传递者——信息通道功能未充分展示"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "state_change:shen_chongyue:action.intelligence_role:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-e935f2b776cf2f33",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gray_material",
-      "field": "first_seen",
-      "value": "gray_material",
-      "payload": {
-        "tier": "核心",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "entity_new:gray_material:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-character_state-e96737d4d73472ba",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "first_seen",
-      "value": "shen_qingyuan",
-      "payload": {
-        "tier": "核心",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "entity_new:shen_qingyuan:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
       "id": "mem-character_state-b09aa9dab4b2fc4d",
       "layer": "semantic",
       "category": "character_state",
@@ -5234,7 +4994,211 @@
       "updated_at": "2026-05-04T18:37:31"
     },
     {
-      "id": "mem-character_state-8f275fa2294fee1f",
+      "id": "mem-character_state-49c87d923dcdc231",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "tactics.ch85_half_line_sequence_control",
+      "value": "ch85——半线继续被水洗薄后，沈观澜只能把铜盘虚压、白玉片针缝擦边、散粉旧位薄亮和桌边遮空压成更短的先后；水膜多次不折只偏，章末他只确认仍剩一点极短先后。",
+      "payload": {
+        "old_value": "ch84——半息退为半线后，沈观澜以冷白擦裂口、压力落散粉旧位、遮空吞线头的三半分策略，勉强让水膜折出极短一线。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:shen_guanlan:tactics.ch85_half_line_sequence_control:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-48d673e9f1d3e224",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical_state.left_wrist_right_old_injury_ch85",
+      "value": "ch85——左腕抵盘、腕骨硬顶、掌根悬空和小指扣盘导致痛感转为发木，小指磨出细红；右袖旧伤猛麻如断过经脉被冷线穿过，右手本能想蜷但被压在袖内，明确不能动也未参与。",
+      "payload": {
+        "old_value": "ch84——左腕和腕骨长期维持铜盘虚压，钝痛沿小臂上爬；右袖旧伤被牵动，右手指骨发木并猛麻，但仍未主动用右手。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:shen_guanlan:physical_state.left_wrist_right_old_injury_ch85:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-0b8985d3724c2ef4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque.ch85_usage",
+      "value": "ch85——仍无照缺发动事实；沈观澜只以肉眼观察新暗点先后，并克制不追看、不说出判断，以免薄白顺目光找边。",
+      "payload": {
+        "old_value": "ch84——仍没有照缺发动事实；沈观澜依靠肉眼、分力、短令和位置记忆处理危机。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque.ch85_usage:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-623dc7dd67d045ef",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "state.ch85_breathline_deeper_and_thinner",
+      "value": "ch85——顾衡墙后气线随水膜缩紧，多次喉底抽动或抢气被沈观澜短令压住；他只能把气线往更深处沉、往骨缝里塞，借水膜偏出极细一线躲过正压，章末仍细得几乎没形，未恢复呼吸。",
+      "payload": {
+        "old_value": "ch84——气线发直如快折的针，多次本能抢气被截住；章末细得几乎没形，仍只是没散。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:gu_heng:state.ch85_breathline_deeper_and_thinner:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-7ab3e302e9d11a80",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "status.ch85_almost_centered_pressure",
+      "value": "ch85——水膜没有退，继续合回正中；前段仅因半线被迟滞一下，后段折痕小得几乎没有，最终只偏出极细一线并再次贴回正中，持续压迫顾衡气线。",
+      "payload": {
+        "old_value": "ch84——水膜继续内合并贴顾衡气线擦过；被三半分策略迫出极短一线后又更快合回，章末仍悬在偏出一线外。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:door_moisture_pressure:status.ch85_almost_centered_pressure:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-7241c3e347e4d9ab",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "status.ch85_wet_ash_two_bright_pieces",
+      "value": "ch85——湿白灰层碎成两片薄亮，一片靠散粉旧位、一片靠桌边遮空，中间没有粉、没有干湿差，只剩盘沿虚压拖出的先后；掌根抖动会使两片薄亮同时碎开并让水膜补正。",
+      "payload": {
+        "old_value": "ch84——铜盘不能挡水，只能借盘底虚压、散粉旧位、盘沿半分和腕骨补力拖出半线；湿白灰层薄亮易碎。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:copper_plate_ashes:status.ch85_wet_ash_two_bright_pieces:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-22f98090cb7af7ac",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "white_jade_piece",
+      "field": "status.ch85_pin_slit_needle_point_scrape",
+      "value": "ch85——白玉片针缝短到针尖寒星甚至看不见，只剩冷意贴裂口外侧；冷白反复擦过旧水线裂口外侧再掠向遮空，不能多露一线，也不能让旧水线吃足冷。",
+      "payload": {
+        "old_value": "ch84——针缝短到只剩一点白，冷白不能伸长，只能擦过旧水线裂口外侧并偏向遮空；必须避免旧水线吃足冷。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:white_jade_piece:status.ch85_pin_slit_needle_point_scrape:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-6483e80b309635fa",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_waterline",
+      "field": "status.ch85_crack_under_deeper_cold_shadow",
+      "value": "ch85——旧水线仍不能吃冷，裂口下方更深冷影被第四册冷点反复压出薄白；沈观澜始终只让冷白擦边，未让裂口断开、修复或吃足冷。",
+      "payload": {
+        "old_value": "ch84——旧水线未断，裂口下方更深冷影贴第四册冷点并被压得更深；冷白只擦过外侧，不给裂口吃足冷。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:old_waterline:status.ch85_crack_under_deeper_cold_shadow:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-5ab1707eb3d07ead",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "fourth_volume",
+      "field": "status.ch85_cold_point_presses_deeper_shadow_and_dark_point_edge",
+      "value": "ch85——第四册冷点继续下压旧水线裂口下方更深冷影，压出一圈薄白；新暗点贴在那层白边旁并被冷点压着，但冷点未揭示新暗点本体、来源、第一本或施封者。",
+      "payload": {
+        "old_value": "ch84——第四册冷点压住裂口下方更深冷影并使裂口边缘下凹；其压迫仍未揭示来源或本体。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:fourth_volume:status.ch85_cold_point_presses_deeper_shadow_and_dark_point_edge:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-84f6e770302c5a4c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "half_breath_misalignment",
+      "field": "status.ch85_half_line_almost_gone",
+      "value": "ch85——半线被水洗薄到前段只让水膜中段滞一下，后段几乎没了；水膜没折只偏出极细一线，章末遮空不再够用，只剩冷白、灰痕、遮空、水膜之间一点很短的先后。",
+      "payload": {
+        "old_value": "ch84——半息已退为半线，遮空只拖住水膜中段半线，三半分策略只能制造极短折痕；水膜合回更快。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:half_breath_misalignment:status.ch85_half_line_almost_gone:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-350702172b76486f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "reverse_transverse_cover_trace",
+      "field": "loop.ch85_cover_not_enough",
+      "value": "ch85——遮空仍可吞线头但只吞半截，随后短到不足半粒砂；章末沈观澜判断遮空不再够用。来源、入口、真实口、实体眼、第一本、施封者和最底层均未确认。",
+      "payload": {
+        "old_value": "ch84——遮空只剩半线，不再提供半息；只能吞掉最后一点线头。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:reverse_transverse_cover_trace:loop.ch85_cover_not_enough:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-21d9502513a29033",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "reverse_edge_trace",
+      "field": "loop.ch85_gray_trace_sequence_reference_only",
+      "value": "ch85——反边灰痕继续仅作为低置信参照；沈观澜记录到‘新暗点先，灰痕后’的显影先后反转，但不说出口、不把新暗点变成边，也不确认灰痕来源或用途。",
+      "payload": {
+        "old_value": "ch84——反边灰痕仍为低置信物证参照；新暗点不进入已提交状态。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "state_change:reverse_edge_trace:loop.ch85_gray_trace_sequence_reference_only:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-character_state-87f02e945ea91407",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5245,14 +5209,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:shen_guanlan:84"
+        "entity_new:shen_guanlan:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-be38008340ef438e",
+      "id": "mem-character_state-d88f98acd488df1e",
       "layer": "semantic",
       "category": "character_state",
       "subject": "gu_heng",
@@ -5263,14 +5227,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:gu_heng:84"
+        "entity_new:gu_heng:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-898a436ceafb6f7e",
+      "id": "mem-character_state-fa24e4045177f32f",
       "layer": "semantic",
       "category": "character_state",
       "subject": "door_moisture_pressure",
@@ -5281,14 +5245,14 @@
         "type": "现象"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:door_moisture_pressure:84"
+        "entity_new:door_moisture_pressure:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-a2a0f581bbbb93b8",
+      "id": "mem-character_state-1f4d47ef60e633da",
       "layer": "semantic",
       "category": "character_state",
       "subject": "copper_plate_ashes",
@@ -5299,14 +5263,14 @@
         "type": "物品/媒介"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:copper_plate_ashes:84"
+        "entity_new:copper_plate_ashes:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-2baa6ddee502fea4",
+      "id": "mem-character_state-c361cd0f476fa550",
       "layer": "semantic",
       "category": "character_state",
       "subject": "white_jade_piece",
@@ -5317,14 +5281,14 @@
         "type": "物品/媒介"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:white_jade_piece:84"
+        "entity_new:white_jade_piece:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-11b742d420272340",
+      "id": "mem-character_state-b6d0cf76671922a7",
       "layer": "semantic",
       "category": "character_state",
       "subject": "old_waterline",
@@ -5335,14 +5299,14 @@
         "type": "线索/机制边界"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:old_waterline:84"
+        "entity_new:old_waterline:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-521f33100afd3d9a",
+      "id": "mem-character_state-ee42067c363ac9aa",
       "layer": "semantic",
       "category": "character_state",
       "subject": "fourth_volume",
@@ -5353,14 +5317,14 @@
         "type": "物品/机制现象"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:fourth_volume:84"
+        "entity_new:fourth_volume:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-787e03e862902d15",
+      "id": "mem-character_state-a8b6c70e3dbcfa9b",
       "layer": "semantic",
       "category": "character_state",
       "subject": "half_breath_misalignment",
@@ -5371,14 +5335,14 @@
         "type": "临时机制/战术状态"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:half_breath_misalignment:84"
+        "entity_new:half_breath_misalignment:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-63759808c2a012c7",
+      "id": "mem-character_state-2872f468238166f4",
       "layer": "semantic",
       "category": "character_state",
       "subject": "reverse_transverse_cover_trace",
@@ -5389,14 +5353,14 @@
         "type": "悬念/低置信线索"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:reverse_transverse_cover_trace:84"
+        "entity_new:reverse_transverse_cover_trace:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     },
     {
-      "id": "mem-character_state-1459317589fec7b4",
+      "id": "mem-character_state-c31e5af18f5e9747",
       "layer": "semantic",
       "category": "character_state",
       "subject": "reverse_edge_trace",
@@ -5407,51 +5371,15 @@
         "type": "悬念/低置信线索"
       },
       "status": "active",
-      "source_chapter": 84,
+      "source_chapter": 85,
       "evidence": [
-        "entity_new:reverse_edge_trace:84"
+        "entity_new:reverse_edge_trace:85"
       ],
-      "updated_at": "2026-05-04T18:37:31"
+      "updated_at": "2026-05-04T18:57:52"
     }
   ],
   "story_facts": [],
   "world_rules": [
-    {
-      "id": "mem-world_rule-a7bc997052bd84bd",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "灰质粉末——配方层与设计层的双层结构",
-      "field": "world_rule_revealed",
-      "value": "灰质粉末的生成机制新揭示——①灰质配方由匠师按沈鹤亭给的部件配比混合制成——配方可调比例但不可改设计（核心结构由沈鹤亭预设——匠师只能在比例上微调——增延五年但不改变灰质的根本性质）。②灰质粉末分为两层——上层：匠师按配方配制的灰质——人配的——比例被匠师修改过——用了二十年漏完。下层：沈鹤亭铺的引子（空蝉蜕）自生成的灰质——设计的——配方触及不到——在匠师配的灰质漏完后暴露——是沈鹤亭预设的'设计自我生成层'——属性未知——配比未知——是纯粹的沈鹤亭式物质——不受匠师比例修改的影响。③匠师在配方层面的修正极限——能改比例延五年——但不能推翻设计——推翻设计需要完全重配——等于承认二十年全错——匠师没有推翻——所以设计完好运行了二十年——直到钟自己裂了。④这个两层结构映射了沈鹤亭设计体系的基本逻辑：表层人参与可调——底层设计锁定不可改——人在体系中能做的只有微调比例——破坏核心设计需要一个能'看到设计本源路径'的工具（照缺）和一个敢推翻的人（沈观澜）——匠师有勇气——但没有照缺——所以他只能延五年——不能推翻。",
-      "payload": {
-        "scope": "揭示灰质不是单一物质——是人工配制层（匠师）和预设自生成层（沈鹤亭引子）的叠加——解释为什么灰质泄漏二十年后进入新阶段——不是泄漏速度变了——是泄漏的物质变了——从人配的到了设计自生成的——这层变动意味着灰质对环境和人的影响可能有质的不同",
-        "rule_text": "灰质粉末的生成机制新揭示——①灰质配方由匠师按沈鹤亭给的部件配比混合制成——配方可调比例但不可改设计（核心结构由沈鹤亭预设——匠师只能在比例上微调——增延五年但不改变灰质的根本性质）。②灰质粉末分为两层——上层：匠师按配方配制的灰质——人配的——比例被匠师修改过——用了二十年漏完。下层：沈鹤亭铺的引子（空蝉蜕）自生成的灰质——设计的——配方触及不到——在匠师配的灰质漏完后暴露——是沈鹤亭预设的'设计自我生成层'——属性未知——配比未知——是纯粹的沈鹤亭式物质——不受匠师比例修改的影响。③匠师在配方层面的修正极限——能改比例延五年——但不能推翻设计——推翻设计需要完全重配——等于承认二十年全错——匠师没有推翻——所以设计完好运行了二十年——直到钟自己裂了。④这个两层结构映射了沈鹤亭设计体系的基本逻辑：表层人参与可调——底层设计锁定不可改——人在体系中能做的只有微调比例——破坏核心设计需要一个能'看到设计本源路径'的工具（照缺）和一个敢推翻的人（沈观澜）——匠师有勇气——但没有照缺——所以他只能延五年——不能推翻。"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "memory_facts:world_rule:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
-    {
-      "id": "mem-world_rule-edfe6a3cb6039f29",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "沈鹤亭设计体系——二十年运行的沉默维护机制",
-      "field": "world_rule_revealed",
-      "value": "匠师自述揭示沈鹤亭设计体系的运行必要条件——①沈鹤亭的设计不是单一个人完成的——是分工的——他写引子和结构（核心设计——锁死不可改）——匠师配材料和比例（执行层——可在比例上微调——但不能推翻设计）。②体系之所以能运行二十年——不是因为无人发现——而是因为每一个环节的人都选择了沉默——匠师知道自己配的材料有问题——但'推翻配方=承认配错二十年'的心理障碍阻止了他——沈清源指出了问题——但'只写了症状没写逻辑'的论证缺陷让制度可以驳回她——二房长老保护了禁档柜——但二十年没有公开打开——沈白启昨天还在辩论'不要开审死人的头'。③沈鹤亭设计体系的维护不是靠他个人的权威——是靠体系中每一个参与者的沉默和自我辩护——匠师用'延五年'安慰自己——沈清源在禁档柜里持续修订——二房长老锁着钥匙——沈白启用'制度主语'维护先例——所有人都在用自己的方式'延五年'——沈鹤亭死后——他的体系不是靠他本人运行的——是靠所有人'没推翻'运行的——直到沈观澜——一个不在这个体系权力结构内的后山杂役——用不属于这个体系的工具（照缺）——做了所有人都在'延五年'而没有做的事——推翻。",
-      "payload": {
-        "scope": "揭示沈鹤亭设计体系不是简单的'坏人设计+好人受害'——而是'设计者锁死核心→执行者沉默微调→反对者论证不全→保护者私藏证据→保守者维护先例'的多层沉默维护网——推翻这个体系需要的不是发现真相——是完成'症状+逻辑+制度路径'的完整论证——沈清源有症状——匠师有愧疚——二房有证据——沈白启有原则——但把所有这些整合成一个完整论证——需要照缺——沈观澜的照缺不是武器——是把所有碎片拼成一张完整诊断书的工具",
-        "rule_text": "匠师自述揭示沈鹤亭设计体系的运行必要条件——①沈鹤亭的设计不是单一个人完成的——是分工的——他写引子和结构（核心设计——锁死不可改）——匠师配材料和比例（执行层——可在比例上微调——但不能推翻设计）。②体系之所以能运行二十年——不是因为无人发现——而是因为每一个环节的人都选择了沉默——匠师知道自己配的材料有问题——但'推翻配方=承认配错二十年'的心理障碍阻止了他——沈清源指出了问题——但'只写了症状没写逻辑'的论证缺陷让制度可以驳回她——二房长老保护了禁档柜——但二十年没有公开打开——沈白启昨天还在辩论'不要开审死人的头'。③沈鹤亭设计体系的维护不是靠他个人的权威——是靠体系中每一个参与者的沉默和自我辩护——匠师用'延五年'安慰自己——沈清源在禁档柜里持续修订——二房长老锁着钥匙——沈白启用'制度主语'维护先例——所有人都在用自己的方式'延五年'——沈鹤亭死后——他的体系不是靠他本人运行的——是靠所有人'没推翻'运行的——直到沈观澜——一个不在这个体系权力结构内的后山杂役——用不属于这个体系的工具（照缺）——做了所有人都在'延五年'而没有做的事——推翻。"
-      },
-      "status": "active",
-      "source_chapter": 48,
-      "evidence": [
-        "memory_facts:world_rule:48"
-      ],
-      "updated_at": "2026-05-03T11:14:47"
-    },
     {
       "id": "mem-world_rule-8745b311a35a3fad",
       "layer": "semantic",
@@ -6657,6 +6585,42 @@
         "memory_facts:world_rule:84"
       ],
       "updated_at": "2026-05-04T18:37:31"
+    },
+    {
+      "id": "mem-world_rule-d2aa391bdf03848a",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "临时战术机制——半分里的半分",
+      "field": "world_rule_revealed",
+      "value": "在半线将尽时，铜盘、白玉片和旧水线三处路都窄到只剩半分里的半分；铜盘不能压实，白玉片不能多露一线，旧水线不能吃足冷，只能利用虚压、擦边和遮空之间极短先后让水膜偏一线。",
+      "payload": {
+        "scope": "当前铜盘湿灰、白玉片针缝、旧水线裂口、遮空、水膜和顾衡气线相持。",
+        "rule_text": "在半线将尽时，铜盘、白玉片和旧水线三处路都窄到只剩半分里的半分；铜盘不能压实，白玉片不能多露一线，旧水线不能吃足冷，只能利用虚压、擦边和遮空之间极短先后让水膜偏一线。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "memory_facts:world_rule:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-world_rule-1bfa90a578df844b",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "观察限制——低置信线索不可坐实",
+      "field": "world_rule_revealed",
+      "value": "追看或说出新暗点会把它变成边，使薄白顺着目光找边；在未确认前只能记下显影先后，不能追、不能说、不能当路或祸。",
+      "payload": {
+        "scope": "新暗点、反边灰痕、薄白、水膜和沈观澜当前观察行为。",
+        "rule_text": "追看或说出新暗点会把它变成边，使薄白顺着目光找边；在未确认前只能记下显影先后，不能追、不能说、不能当路或祸。"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "memory_facts:world_rule:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
     }
   ],
   "timeline": [],
@@ -8700,6 +8664,46 @@
         "memory_facts:open_loop:84"
       ],
       "updated_at": "2026-05-04T18:37:31"
+    },
+    {
+      "id": "mem-open_loop-0151346d73690075",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "沈观澜观察到新暗点不是随着反边灰痕显影才出现，而是在第四册冷点压住更深冷影时先从低处顶一下，随后反边灰痕才浮出灰边；他只记下‘新暗点先，灰痕后’，没有说出口。",
+      "field": "status",
+      "value": "沈观澜观察到新暗点不是随着反边灰痕显影才出现，而是在第四册冷点压住更深冷影时先从低处顶一下，随后反边灰痕才浮出灰边；他只记下‘新暗点先，灰痕后’，没有说出口。",
+      "payload": {
+        "urgency": "高——它可作为极短先后参照，但性质未定且追看会引薄白找边。",
+        "planted_chapter": 85,
+        "expected_payoff": "后续只能以新增明确证据推进；不得直接确认本体、救命/陷阱属性、来源、入口、真实口、实体眼、第一本、施封者或最底层。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "memory_facts:open_loop:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
+    },
+    {
+      "id": "mem-open_loop-39999a4cd9962cde",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "半线几乎没了，遮空不再够用；水膜只偏出极细一线，顾衡气线仍细得几乎没形。",
+      "field": "status",
+      "value": "半线几乎没了，遮空不再够用；水膜只偏出极细一线，顾衡气线仍细得几乎没形。",
+      "payload": {
+        "urgency": "极高——章末水膜贴回正中，顾衡未脱险。",
+        "planted_chapter": 85,
+        "expected_payoff": "下一章必须承接遮空不够、旧水线不能吃冷、顾衡气线近乎无形。",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 85,
+      "evidence": [
+        "memory_facts:open_loop:85"
+      ],
+      "updated_at": "2026-05-04T18:57:52"
     }
   ],
   "reader_promises": [
@@ -8960,7 +8964,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-04T18:37:31",
+    "last_updated": "2026-05-04T18:57:52",
     "total_items": 500
   }
 }

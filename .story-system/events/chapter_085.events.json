@@ -1,0 +1,138 @@
+[
+  {
+    "event_id": "EVT_085_001",
+    "chapter": 85,
+    "event_type": "character_state_changed",
+    "subject": "half_breath_misalignment",
+    "payload": {
+      "field": "status",
+      "old": "第84章半息已退为半线，遮空只拖住水膜中段半线，水膜合回更快。",
+      "new": "第85章半线被水洗薄到只让水膜中段滞一下，后段几乎没了；水膜没折，只偏出极细一线。",
+      "content": "半线迟滞继续耗损到近乎失效。"
+    }
+  },
+  {
+    "event_id": "EVT_085_002",
+    "chapter": 85,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "state.breathline",
+      "old": "气线发直如快折的针，多次本能抢气被截住；章末细得几乎没形，仍只是没散。",
+      "new": "气线随水膜缩紧，多次喉底抽动被沈观澜短令压住；只能往更深处沉并借极细一线避开正压，章末仍细得几乎没形且未恢复呼吸。",
+      "content": "顾衡继续在墙后极限压气，仍未脱险。"
+    }
+  },
+  {
+    "event_id": "EVT_085_003",
+    "chapter": 85,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "在半线将尽时，铜盘、白玉片和旧水线三处路都窄到只剩半分里的半分；铜盘不能压实，白玉片不能多露一线，旧水线不能吃足冷，只能利用虚压、擦边和遮空之间极短先后让水膜偏一线。",
+      "rule_category": "临时战术机制——半分里的半分",
+      "scope": "当前铜盘湿灰、白玉片针缝、旧水线裂口、遮空、水膜和顾衡气线相持。",
+      "limitation": "任何一处坐实都会让水膜补正或裂口吃冷；该机制只能维持极短先后，不是稳定解法。"
+    }
+  },
+  {
+    "event_id": "EVT_085_004",
+    "chapter": 85,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "field": "status.wet_ash",
+      "old": "铜盘不能挡水，只能借盘底虚压、散粉旧位、盘沿半分和腕骨补力拖出半线；湿白灰层薄亮易碎。",
+      "new": "湿白灰层碎成两片薄亮，中间没有粉、没有干湿差，只剩盘沿虚压拖出的先后；掌根一抖，两片薄亮同时碎开，水膜立刻补正。",
+      "content": "铜盘湿灰资源进一步退化为仅供先后参照的薄亮。"
+    }
+  },
+  {
+    "event_id": "EVT_085_005",
+    "chapter": 85,
+    "event_type": "character_state_changed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "field": "status.pressure",
+      "old": "水膜被三半分策略迫出极短一线后又更快合回，仍悬在偏出一线外。",
+      "new": "水膜没有退，继续合回正中；多次只被迟滞一下或偏出极细一线，后段几乎不折并再次贴回正中。",
+      "content": "锁孔水膜压力继续逼近正中，半线不足以解危。"
+    }
+  },
+  {
+    "event_id": "EVT_085_006",
+    "chapter": 85,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical_state.left_wrist_right_old_injury",
+      "old": "左腕、腕骨和小指持续分力导致钝痛上爬，右袖旧伤被牵动，右手指骨发木并猛麻；仍未主动使用右手或照缺。",
+      "new": "左腕痛感转木，小指磨出细红，腕骨硬压铜盘；右袖旧伤猛麻如断过经脉被冷线穿过，右手本能想蜷但被压住，明确不能动，仍未开启照缺。",
+      "content": "沈观澜维持极短先后的身体代价继续加重。"
+    }
+  },
+  {
+    "event_id": "EVT_085_007",
+    "chapter": 85,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "field": "status.crack",
+      "old": "旧水线未断，裂口下方更深冷影贴第四册冷点并被压得更深；冷白只擦外侧，不给裂口吃足冷。",
+      "new": "旧水线仍不能吃冷；裂口下方更深冷影被第四册冷点压出薄白，冷白仍只擦裂口外侧，旧水线未断、未修复。",
+      "content": "旧水线吃冷限制持续，裂口下方受压显白。"
+    }
+  },
+  {
+    "event_id": "EVT_085_008",
+    "chapter": 85,
+    "event_type": "character_state_changed",
+    "subject": "fourth_volume",
+    "payload": {
+      "field": "status.cold_point_pressure",
+      "old": "第四册冷点压住裂口下方更深冷影并使裂口边缘下凹；其压迫仍未揭示来源或本体。",
+      "new": "第四册冷点继续下压更深冷影并压出薄白；新暗点贴在白边旁、被冷点压着，但冷点未揭示新暗点本体或来源。",
+      "content": "第四册冷点对更深冷影的压迫持续，并与新暗点相邻但不定性。"
+    }
+  },
+  {
+    "event_id": "EVT_085_009",
+    "chapter": 85,
+    "event_type": "open_loop_created",
+    "subject": "reverse_edge_trace",
+    "payload": {
+      "content": "沈观澜观察到新暗点不是随着反边灰痕显影才出现，而是在第四册冷点压住更深冷影时先从低处顶一下，随后反边灰痕才浮出灰边；他只记下‘新暗点先，灰痕后’，没有说出口。",
+      "loop_type": "低置信物证悬念——新暗点显影先后反转",
+      "unanswered_question": "新暗点为何先于反边灰痕显影，它与更深冷影、反边灰痕、第四册冷点和水膜之间的先后关系意味着什么？",
+      "urgency": "高——它可作为极短先后参照，但性质未定且追看会引薄白找边。",
+      "planted_chapter": 85,
+      "expected_payoff": "后续只能以新增明确证据推进；不得直接确认本体、救命/陷阱属性、来源、入口、真实口、实体眼、第一本、施封者或最底层。"
+    }
+  },
+  {
+    "event_id": "EVT_085_010",
+    "chapter": 85,
+    "event_type": "open_loop_created",
+    "subject": "half_breath_misalignment",
+    "payload": {
+      "content": "半线几乎没了，遮空不再够用；水膜只偏出极细一线，顾衡气线仍细得几乎没形。",
+      "loop_type": "危机延续悬念——半线将尽且遮空失效",
+      "unanswered_question": "半线和遮空都不够用后，沈观澜还能怎样不让水膜压散顾衡气线？",
+      "urgency": "极高——章末水膜贴回正中，顾衡未脱险。",
+      "planted_chapter": 85,
+      "expected_payoff": "下一章必须承接遮空不够、旧水线不能吃冷、顾衡气线近乎无形。"
+    }
+  },
+  {
+    "event_id": "EVT_085_011",
+    "chapter": 85,
+    "event_type": "world_rule_revealed",
+    "subject": "reverse_edge_trace",
+    "payload": {
+      "rule_content": "追看或说出新暗点会把它变成边，使薄白顺着目光找边；在未确认前只能记下显影先后，不能追、不能说、不能当路或祸。",
+      "rule_category": "观察限制——低置信线索不可坐实",
+      "scope": "新暗点、反边灰痕、薄白、水膜和沈观澜当前观察行为。",
+      "limitation": "该规则仅来自当前相持中的保守判断；不确认新暗点本体、来源、入口、真实口、实体眼、第一本、施封者或最底层。"
+    }
+  }
+]

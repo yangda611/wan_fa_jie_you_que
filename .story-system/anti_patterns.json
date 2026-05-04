@@ -48,5 +48,12 @@
     "text": "感悟靠顿悟标签",
     "source_table": "裁决规则",
     "source_id": "RS-002"
+  },
+  {
+    "text": "原文连续三句：\"铜盘不能再压实。\"、\"白玉片不能再露长。\"、\"旧水线不能吃足冷。\"",
+    "source_table": "review_extracted",
+    "source_id": "ch0085_issue_1",
+    "category": "ai_flavor",
+    "added_at": "2026-05-04T18:46:49"
   }
 ]
