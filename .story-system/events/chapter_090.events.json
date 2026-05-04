@@ -1,0 +1,113 @@
+[
+  {
+    "event_id": "CH090_EVT_001",
+    "chapter": 90,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "current_activity",
+      "old": "掌根悬住、腕骨硬顶铜盘斜势，以血痕、红点、湿灰暗处和盘影之间的缺口维持断路，右臂仍被压住不换手，照缺未开",
+      "new": "在薄白追到缺口后，不补、不擦、不落掌根，用铜盘盘影和湿灰暗处每息退半粒，使旧缺不断变成空处；右手仍被肘骨压回袖内，照缺未开",
+      "source": "第2-23、136-145、216-224行"
+    }
+  },
+  {
+    "event_id": "CH090_EVT_002",
+    "chapter": 90,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.left_hand_condition",
+      "old": "小指彻底没知觉并垂在盘边外，腕骨硬顶铜盘发白、小臂力散；小指破口被铜边刮出一粒更暗红点，掌根血痕外侧和红点均受薄白贴压",
+      "new": "左腕被铜沿反复挤压和擦过，整条左臂发空，只剩腕骨还能听令；小指垂在盘边外，破口被湿气浸白，血痕和红点仍被薄白压力牵连",
+      "source": "第40-48、122-130、176-184行"
+    }
+  },
+  {
+    "event_id": "CH090_EVT_003",
+    "chapter": 90,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "breathline.status",
+      "old": "气线按沈观澜命令停止回抢、下少半寸且不要补，从断口下方和缺口另一侧缩回；未断、还活着，但更窄并一度被压得发直",
+      "new": "气线多次听令下坠、停住、从旧边下方和盘影更深处擦过；没有补也没有散，未断、还活着，但比方才更细，章末仍被薄白追到新缺",
+      "source": "第20-23、72-74、86-100、116-120、162-166、208-210、226-228行"
+    }
+  },
+  {
+    "event_id": "CH090_EVT_004",
+    "chapter": 90,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "field": "state",
+      "old": "铜盘由沈观澜腕骨硬顶成斜势，多次滑动、虚提和外拧；三处断亮持续错开，血痕、碎亮、盘影和新红点未合成整边",
+      "new": "铜盘盘影被腕骨抬离、外撤、虚落斜退和边缘扫灰带动，使湿灰暗处每息后撤或偏开半粒；章末盘影几乎退尽，再退会离开湿灰三点",
+      "source": "第26-33、62-67、104-108、156-162、212-215行"
+    }
+  },
+  {
+    "event_id": "CH090_EVT_005",
+    "chapter": 90,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "本章可观察到薄白会贴住旧边、追到断开的盘影前、压到旧缺和新缺；沈观澜通过让缺口每息退半粒来避免薄白在原处补满。此为路径行为观察，不确认水膜本体、来源、智慧、入口、陷阱、救命或真实口。",
+      "rule_category": "水膜路径行为观察",
+      "scope": "薄白、盘影、湿灰暗处、血痕、新红点、顾衡气线之间的这一息",
+      "source": "第68-74、104-108、158-174、222-228行"
+    }
+  },
+  {
+    "event_id": "CH090_EVT_006",
+    "chapter": 90,
+    "event_type": "character_state_changed",
+    "subject": "white_jade_piece",
+    "payload": {
+      "field": "state",
+      "old": "针尖冷白仅擦旧水线裂口外侧更远处，随后被压死或收回指腹；章末不露白",
+      "new": "针缝冷白仍只露针尖擦在旧水线裂口外更远处，并被沈观澜压死或用指腹贴住玉边不露白；不参与补边",
+      "source": "第50-54、78-80、196-197行"
+    }
+  },
+  {
+    "event_id": "CH090_EVT_007",
+    "chapter": 90,
+    "event_type": "world_rule_revealed",
+    "subject": "old_waterline",
+    "payload": {
+      "rule_content": "旧水线裂口在本章仍只能被白玉片冷白擦在外侧更远处或断在裂口外；沈观澜明确判断白玉片不能补、旧水线不能吃冷。未确认旧水线打开、修复、入口或真实口。",
+      "rule_category": "旧水线边界",
+      "scope": "白玉片冷白与旧水线裂口外侧",
+      "source": "第50-54、78-80、214-215行"
+    }
+  },
+  {
+    "event_id": "CH090_EVT_008",
+    "chapter": 90,
+    "event_type": "character_state_changed",
+    "subject": "wet_powder_residue_points",
+    "payload": {
+      "field": "state",
+      "old": "湿灰三点与一粒湿灰暗处隔开掌根血痕、新红点、碎亮和盘影，三处缺口没有合，章末薄白贴到缺口边",
+      "new": "湿灰三点和盘影下半粒新缺成为移动断口；湿灰暗处随盘影后撤或偏开半粒，使旧缺空掉、新缺暂时让顾衡气线擦过，但章末薄白也追到",
+      "source": "第62-70、156-162、196-210、222-228行"
+    }
+  },
+  {
+    "event_id": "CH090_EVT_009",
+    "chapter": 90,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "铜盘已经几乎退不动，再退会离开湿灰三点；新的半粒缺口刚退出来，顾衡还在，下一息薄白也到了。",
+      "loop_type": "危机钩",
+      "unanswered_question": "当盘影退路将尽、薄白追到新缺时，沈观澜还能否继续让缺口不在原处而不让顾衡气线断掉？",
+      "urgency": "immediate",
+      "planted_chapter": 90,
+      "expected_payoff": "第91章承接盘影退尽前的下一息危机",
+      "source": "第212-228行"
+    }
+  }
+]

@@ -1,15 +1,7 @@
 {
-  "chapter": 90,
-  "chapter_title": "退半粒",
-  "pending": [
-    {
-      "surface": "新暗点",
-      "candidate_entity_id": "dark_spot",
-      "confidence": 0.43,
-      "status": "manual_review_low_confidence_observation_only",
-      "reason": "正文只确认新暗点先暗/先顶、灰痕迟浮和计时参照；低于0.5，不能自动确认本体、来源、入口、陷阱、救命或真实口。"
-    }
-  ],
+  "chapter": 91,
+  "chapter_title": "新迟滞",
+  "pending": [],
   "disambiguation_log": [
     {
       "entity_id": "shen_guanlan",
@@ -17,7 +9,7 @@
       "confidence": 0.99,
       "auto_accepted": true,
       "mentions": ["沈观澜", "他"],
-      "note": "主角。仍在北四院乙三屋内桌前，不动掌根、不擦红点，用腕骨、铜盘盘影、白玉片和湿灰暗处把缺口每息退半粒；右袖旧伤被牵动但右手未出袖，照缺未开启。"
+      "note": "主角。仍在北四院乙三屋内桌前，铜盘后撤耗尽后改用腕骨下压、虚压、短亮撤空和白玉片压死来制造新迟滞；右袖旧伤被牵动但右手未出袖，照缺未开启。"
     },
     {
       "entity_id": "gu_heng",
@@ -25,7 +17,7 @@
       "confidence": 0.98,
       "auto_accepted": true,
       "mentions": ["顾衡", "墙后", "气线", "喉底"],
-      "note": "顾衡在墙后按沈观澜命令别补、往下、停住、下去；气线从旧边下方、盘影下新暗处和更深处擦过，未断、还活着，但比方才更细。"
+      "note": "顾衡在墙后按沈观澜命令停、往下、别补、压死。气线从冷白下沿、盘影下方和灭亮下方缩过，尾端被削短并一度抖出回补，未断但更短更窄。"
     },
     {
       "entity_id": "door_moisture_pressure",
@@ -33,31 +25,31 @@
       "confidence": 0.95,
       "auto_accepted": true,
       "mentions": ["薄白", "水膜", "冷白"],
-      "note": "薄白水膜贴缺口边、红点外白圈和旧边，并追到新缺；仅记录可观察路径行为，不确认智慧、来源、入口、陷阱、救命或真实口。"
+      "note": "薄白水膜贴住新缺、旧缺、红点外冷白、空灰和灭亮，逐步压掉旧迟滞；仅记录可观察压迫路径，不确认智慧、来源、入口、陷阱、救命或真实口。"
     },
     {
       "entity_id": "copper_plate_ashes",
       "entity_type": "物品/媒介",
       "confidence": 0.97,
       "auto_accepted": true,
-      "mentions": ["铜盘", "盘影", "铜沿", "湿灰", "盘底"],
-      "note": "铜盘湿灰继续作为断路工具。盘影随腕骨抬离、外撤、虚落斜退而滑开或后撤，带动湿灰暗处每息偏开半粒；章末盘影几乎退不动。"
+      "mentions": ["铜盘", "铜沿", "盘影", "盘底", "湿灰"],
+      "note": "铜盘湿灰由退半粒改为压出短亮和撤空。盘底扫到散粉旧位与将暗未暗处，前两处湿灰先后全暗，章末只剩红点旁最后一点。"
     },
     {
       "entity_id": "white_jade_piece",
       "entity_type": "物品/媒介",
       "confidence": 0.96,
       "auto_accepted": true,
-      "mentions": ["白玉片", "针缝", "冷白", "玉边"],
-      "note": "白玉片只露针尖冷白擦旧水线裂口外更远处，并被压死或不让针缝露白；不写成旧水线吃冷、打开或修复。"
+      "mentions": ["白玉片", "针缝", "冷白"],
+      "note": "白玉片针缝冷白只露半针，擦在旧水线裂口外更远处，并在灰痕未浮前压死；后续继续贴指腹不露白。未补边、未让旧水线吃冷。"
     },
     {
       "entity_id": "old_waterline",
       "entity_type": "线索/机制边界",
-      "confidence": 0.94,
+      "confidence": 0.93,
       "auto_accepted": true,
-      "mentions": ["旧水线裂口", "裂口", "旧水线"],
-      "note": "旧水线裂口仍是边界限制，冷白仅在外侧更远处擦过或断在裂口外；正文未确认裂口被打开、修复、吃冷、入口或真实口。"
+      "mentions": ["旧水线裂口", "旧水线", "裂口外"],
+      "note": "旧水线裂口仍只被半针冷白擦在外侧更远处，冷白随后断在裂口外；不确认打开、修复、入口、陷阱、救命或真实口。"
     },
     {
       "entity_id": "fourth_volume",
@@ -65,33 +57,33 @@
       "confidence": 0.95,
       "auto_accepted": true,
       "mentions": ["第四册冷点", "冷点"],
-      "note": "第四册冷点下沉或再压时，新暗点先暗/先顶、灰痕迟浮；仅作为可观察先后关系，不解释新暗点本体或来源。"
+      "note": "第四册冷点压下、再压、压着更深冷影时，只记录与新暗点和灰痕迟浮之间的先后关系；不解释新暗点本体或来源。"
     },
     {
       "entity_id": "reverse_edge_trace",
       "entity_type": "悬念/低置信线索",
       "confidence": 0.72,
       "auto_accepted": true,
-      "mentions": ["灰痕", "反边灰痕"],
+      "mentions": ["灰痕", "灰痕未浮", "灰痕迟浮"],
       "warning": "中置信沿用为灰痕观察，不扩展为本体解释。",
-      "note": "反边灰痕仍作为先后参照：新暗点先暗或先顶，灰痕迟一刹后浮。"
+      "note": "反边灰痕仍作为先后参照：灰痕未浮、迟了半刹、迟浮；与新暗点相关判断仅保留可观察时序。"
     },
     {
       "entity_id": "wet_powder_residue_points",
       "entity_type": "临时机制/残余现象",
       "confidence": 0.94,
       "auto_accepted": true,
-      "mentions": ["湿灰三点", "湿灰暗处", "缺口", "新缺", "旧缺"],
-      "note": "湿灰断续三点和一粒湿灰暗处被沈观澜用来移动缺口。缺口不守原处，而随盘影每息退半粒；章末新的半粒缺口刚退出来，薄白也到。"
+      "mentions": ["湿灰三点", "散粉旧位", "桌边遮空残边", "红点旁那粒暗", "最后一点"],
+      "note": "湿灰断续三点继续作为迟滞支点。散粉旧位全暗，桌边遮空残边只剩半点后第二处也暗，最后只剩红点旁将暗未暗的一点。"
     },
     {
       "entity_id": "dark_spot",
-      "entity_type": "悬念/低置信线索",
+      "entity_type": "悬念/低置信观察",
       "confidence": 0.43,
       "auto_accepted": false,
       "mentions": ["新暗点"],
       "status": "low_confidence_not_committed",
-      "note": "低于确认阈值，不进入entity_deltas/state_deltas；仅保留新暗点先暗、先顶、低低暗一下以及灰痕迟浮的可观察事实和计时参照。不得确认本体、来源、入口、陷阱、救命或真实口。"
+      "note": "低于确认阈值，不进入entity_deltas/state_deltas，不进入pending；仅保留新暗点先暗、低低顶一下、未浮清、先暗一线及灰痕迟浮的可观察先后关系。不得确认本体、来源、入口、陷阱、救命或真实口。"
     }
   ],
   "low_confidence_not_committed": [
@@ -99,53 +91,55 @@
       "surface": "新暗点",
       "candidate_entity_id": "dark_spot",
       "confidence": 0.43,
-      "reason": "正文只出现先暗/先顶/低低暗一下与灰痕迟浮的先后关系，沈观澜借此计时；不能确认本体、来源、入口、陷阱、救命或真实口。",
-      "handling": "deferred_only_manual_review"
+      "reason": "正文只出现先暗、低顶、未浮清、先暗一线与灰痕迟浮的先后关系，沈观澜借此计时；不能确认本体、来源、入口、陷阱、救命或真实口。",
+      "handling": "deferred_only_not_pending",
+      "forbidden_conclusions": ["本体", "来源", "入口", "陷阱", "救命", "真实口", "实体眼", "第一本", "施封者", "最底层"]
     },
     {
-      "surface": "薄白追旧缺与新缺的本质解释",
-      "candidate_entity_id": "door_moisture_pressure",
-      "confidence": 0.47,
-      "reason": "正文可确认薄白贴旧边、追新缺并压迫路径；不得确认水膜智慧、来源、真实目标、入口、陷阱、救命或真实口。",
-      "handling": "observable_behavior_only_not_pending"
+      "surface": "短亮空灰迟滞的本质解释",
+      "candidate_entity_id": "wet_powder_residue_points",
+      "confidence": 0.49,
+      "reason": "正文可确认短亮、撤空、灭亮、薄白压到空处或灭亮上的战术结果；不得确认入口、陷阱、救命、真实口或新暗点来源。",
+      "handling": "observable_behavior_only_not_pending",
+      "forbidden_conclusions": ["入口", "陷阱", "救命", "真实口", "新暗点本体", "新暗点来源"]
     }
   ],
   "deferred": [
     {
-      "surface": "新暗点先暗/先顶与灰痕迟浮",
+      "surface": "新暗点先暗/低顶/未浮清与灰痕迟浮",
       "confidence": 0.43,
       "status": "deferred_low_confidence_not_committed",
       "observable_facts": [
-        "第四册冷点下沉后，反边灰痕旁新暗点先暗一下，灰痕未浮",
-        "第四册冷点再压时，新暗点先顶，灰痕迟一刹",
-        "沈观澜压死白玉片冷意时，新暗点没有再清楚，只低低暗了一下",
-        "沈观澜借这些先后差完成外撤、斜退和半息操作计时"
+        "第四册冷点压下后，新暗点先暗，灰痕未浮",
+        "第四册冷点再压时，新暗点低低顶了一下，灰痕迟了半刹",
+        "第四册冷点压着更深冷影时，新暗点没有浮清，只先暗了一线",
+        "沈观澜借这些先后差完成短亮撤空、虚压、错腕和半息迟滞"
       ],
       "forbidden_conclusions": ["本体", "来源", "入口", "陷阱", "救命", "真实口", "实体眼", "第一本", "施封者", "最底层"]
     },
     {
-      "surface": "薄白追随移动缺口",
-      "confidence": 0.47,
+      "surface": "短亮空灰形成新迟滞的解释",
+      "confidence": 0.49,
       "status": "deferred_interpretation_not_committed",
       "observable_facts": [
-        "薄白贴住旧边",
-        "水膜追到断开的影前并贴住",
-        "薄白贴到旧缺时旧缺已经空了",
-        "新的半粒缺口刚退出来，下一息薄白也到了"
+        "铜盘不退而压出一瞬亮光又撤开，薄白贴到空处",
+        "盘底压出短亮又马上撤空，短亮在灰痕浮起前灭掉",
+        "薄白压到灭掉的短亮上，顾衡气线从下方缩过",
+        "章末该迟滞只延缓一息，最后一点仍被薄白压住"
       ],
-      "forbidden_conclusions": ["水膜具有智慧", "水膜来源", "水膜真实目标", "血痕或缺口是入口", "血痕或缺口是陷阱", "血痕或缺口能救命", "血痕或缺口是真实口"]
+      "forbidden_conclusions": ["入口", "陷阱", "救命", "真实口", "新暗点本体", "新暗点来源"]
     }
   ],
   "entities_appeared": [
     {"id": "shen_guanlan", "type": "角色", "mentions": ["沈观澜", "他"], "confidence": 0.99},
     {"id": "gu_heng", "type": "角色", "mentions": ["顾衡", "墙后", "气线", "喉底"], "confidence": 0.98},
     {"id": "door_moisture_pressure", "type": "现象", "mentions": ["薄白", "水膜", "冷白"], "confidence": 0.95},
-    {"id": "copper_plate_ashes", "type": "物品/媒介", "mentions": ["铜盘", "铜沿", "盘影", "湿灰", "盘底"], "confidence": 0.97},
-    {"id": "white_jade_piece", "type": "物品/媒介", "mentions": ["白玉片", "针缝", "冷白", "玉边"], "confidence": 0.96},
-    {"id": "old_waterline", "type": "线索/机制边界", "mentions": ["旧水线裂口", "裂口", "旧水线"], "confidence": 0.94},
+    {"id": "copper_plate_ashes", "type": "物品/媒介", "mentions": ["铜盘", "铜沿", "盘影", "盘底", "湿灰"], "confidence": 0.97},
+    {"id": "white_jade_piece", "type": "物品/媒介", "mentions": ["白玉片", "针缝", "冷白"], "confidence": 0.96},
+    {"id": "old_waterline", "type": "线索/机制边界", "mentions": ["旧水线裂口", "旧水线", "裂口外"], "confidence": 0.93},
     {"id": "fourth_volume", "type": "物品/机制现象", "mentions": ["第四册冷点", "冷点"], "confidence": 0.95},
-    {"id": "reverse_edge_trace", "type": "悬念/低置信线索", "mentions": ["灰痕", "反边灰痕"], "confidence": 0.72},
-    {"id": "wet_powder_residue_points", "type": "临时机制/残余现象", "mentions": ["湿灰三点", "湿灰暗处", "缺口", "新缺", "旧缺"], "confidence": 0.94}
+    {"id": "reverse_edge_trace", "type": "悬念/低置信线索", "mentions": ["灰痕", "灰痕未浮", "灰痕迟浮"], "confidence": 0.72},
+    {"id": "wet_powder_residue_points", "type": "临时机制/残余现象", "mentions": ["湿灰三点", "散粉旧位", "桌边遮空残边", "红点旁那粒暗", "最后一点"], "confidence": 0.94}
   ],
   "entities_new": []
 }

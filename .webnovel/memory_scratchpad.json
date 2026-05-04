@@ -69,75 +69,6 @@
       "updated_at": "2026-05-03T12:36:45"
     },
     {
-      "id": "mem-character_state-9e5bd0cacff834e3",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_baiqi",
-      "field": "motivation.reinterpreted",
-      "value": "散修提供了沈白启投票动机的外部解读：沈白启投赞成不是因为证据成立——是因为沈观澜把「审判沈鹤亭」变成了「审判沈鹤亭的制度」——他投的是对制度修正权的保留——不是对证据的认可——「他没输——他只是把你的胜利纳入了他的框架」。沈白启投票后第一件事是起草修正程序边界意见——逐条标注了制度条款不可更动的部分——「他是制度的维护者——以前是沈鹤亭的——以后是他自己的——制度可以改——怎么改——得他点头」。沈白启从「被说服的反对者」重定义为「将变革纳入自己框架的规则制定者」——沈观澜赢了票——沈白启赢了规则",
-      "payload": {
-        "old_value": "Day 5-7——从对抗到沉默到投票成立——表面理由「因为证据成立——但保留修正意见」——Day 7收印沉默——转进偏廊不见"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "state_change:shen_baiqi:motivation.reinterpreted:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
-    {
-      "id": "mem-character_state-a701a0de7eaa650d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "mystic_bell",
-      "field": "physical.visible_state",
-      "value": "清晨——沈观澜从城门回望——玄钟在测试广场上只剩一个轮廓——灰质粉末被晨风卷起——在钟的上方形成了极淡的银灰色雾——裂痕在这个距离已看不见——但沈观澜知道它的精确位置——灰质还在往外涌——长老组的修正程序还在走。玄钟从近距离观察对象转变为远距离记忆中的参照物——钟在物理上越来越远——在意识上——它作为沈家最深之缺的参照物——跟着沈观澜一起上了路",
-      "payload": {
-        "old_value": "Day 7——裂痕在第八道灵纹下端停住——灰质粉末涌出加速——锥堆至小腿高——粉末卷入石板缝隙"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "state_change:mystic_bell:physical.visible_state:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
-    {
-      "id": "mem-character_state-d3df42231508f1ec",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "copper_plate_ashes",
-      "field": "analysis.four_layer_structure",
-      "value": "沈观澜在矮丘暮光中用照缺对铜盘灰质进行了四层深度解析——第一层玄岩粉和灵砂的混合晶格——第二层空蝉蜕的双响应结构——第三层银线藤胶的固化网格被引子腐蚀出微孔——第四层在晶格之下感知到与玄钟第四层相同的空缺——某种键合力的缺失。核心发现：不是灰质吸收了缺——是铜、灰质、空蝉蜕共享同一个底层法则的缺——「万法同源——缺也是同源」。铜盘灰质从「沈家缺体系的物质终端」升级为「跨材料底层法则缺的物质证据」——它携带的不只是沈鹤亭的罪——是比沈鹤亭更根本的、属于整个修炼世界物质底层的东西——一种键合力的系统性缺失",
-      "payload": {
-        "old_value": "匠师告知：铜盘灰质是最后一批配方层灰质——银灰色均匀粉末——作为「缺的参照系」赠予沈观澜"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "state_change:copper_plate_ashes:analysis.four_layer_structure:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
-    {
-      "id": "mem-character_state-b728d93c70a3dd86",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "wandering_cultivator",
-      "field": "first_seen",
-      "value": "wandering_cultivator",
-      "payload": {
-        "tier": "核心",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "entity_new:wandering_cultivator:50"
-      ],
-      "updated_at": "2026-05-03T12:36:45"
-    },
-    {
       "id": "mem-character_state-692648e9e33a6ea0",
       "layer": "semantic",
       "category": "character_state",
@@ -5143,160 +5074,177 @@
       "updated_at": "2026-05-04T19:13:45"
     },
     {
-      "id": "mem-character_state-4f47481b134ef255",
+      "id": "mem-character_state-ba550701c6bff2ac",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
       "field": "location.current",
-      "value": "北四院乙三屋内——掌根悬住、腕骨硬顶铜盘斜势，以血痕、红点、湿灰暗处和盘影之间的缺口维持断路，右臂仍被压住不换手，照缺未开",
+      "value": "北四院乙三屋内——铜盘后撤耗尽后仍守在桌前，借腕骨下压、短亮撤空和压死白玉片制造新迟滞；右手未出袖，照缺未开",
       "payload": {
-        "old_value": "北四院乙三屋内——仍守在桌前拆碎铜盘湿灰边路，以腕骨顶住铜盘，右臂被肘骨压在桌侧，照缺未开"
+        "old_value": "北四院乙三屋内——守在桌前让缺口每息退半粒，借铜盘盘影和湿灰暗处错开旧缺与新缺；右臂仍被肘骨压住，右手未出袖，照缺未开"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:shen_guanlan:location.current:89"
+        "state_change:shen_guanlan:location.current:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-b9dcc3af7fdcf018",
+      "id": "mem-character_state-bbabb0591496d061",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "current_activity",
+      "value": "不再守完整缺口，命顾衡停、往下、别补并压死回补；用腕骨下压、铜盘短亮撤空和灭亮，令薄白迟在空处或灭亮上",
+      "payload": {
+        "old_value": "不补、不擦、不落掌根，命顾衡下坠和停住；用铜盘盘影带动湿灰暗处每息退半粒，让缺口一直不在原处"
+      },
+      "status": "active",
+      "source_chapter": 91,
+      "evidence": [
+        "state_change:shen_guanlan:current_activity:91"
+      ],
+      "updated_at": "2026-05-04T20:54:35"
+    },
+    {
+      "id": "mem-character_state-2f97a481dfdf04cf",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
       "field": "physical.left_hand_condition",
-      "value": "小指彻底没知觉并垂在盘边外，腕骨硬顶铜盘发白、小臂力散；小指破口被铜边刮出一粒更暗红点，掌根血痕外侧和红点均受薄白贴压",
+      "value": "左腕没有退路，腕骨承铜盘反复下压和回弹，骨面被铜沿碾出细响；左手四处不连、四处快断，掌根仍悬在血痕上方",
       "payload": {
-        "old_value": "左手小指破口被盘沿拖过，掌根血痕贴近盘边；左手开始抖并彻底麻，小指扣不住铜盘，只能靠腕骨承重"
+        "old_value": "左腕反复被铜沿挤压和擦过，整条左臂发空；小指垂在盘边外且破口被湿气浸白，掌根血痕仍不能落回去"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:shen_guanlan:physical.left_hand_condition:89"
+        "state_change:shen_guanlan:physical.left_hand_condition:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-b4b88667ab9d179d",
+      "id": "mem-character_state-0ec2add8a92c773b",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
       "field": "ability.zhaoque.current_status",
-      "value": "仍未发动照缺；右袖旧伤被左臂散力牵动，右手指骨蜷起，但沈观澜用肘骨压住右臂，坚持不换手",
+      "value": "仍未发动照缺；右袖旧伤被抬掌根牵得猛跳，右手指骨顶住袖布，沈观澜用肘骨压住桌侧，右手没有动出来",
       "payload": {
-        "old_value": "仍未发动照缺；右袖旧伤猛抽、右手想抬时被沈观澜用肘骨压住，未让右手离袖"
+        "old_value": "仍未发动照缺；右袖旧伤猛扯、右手指骨几乎顶出袖内布料，但沈观澜用肘骨压回桌侧，右手没有出袖"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:shen_guanlan:ability.zhaoque.current_status:89"
+        "state_change:shen_guanlan:ability.zhaoque.current_status:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-6acbc48dbf57a7cd",
+      "id": "mem-character_state-8987e121c55d934d",
       "layer": "semantic",
       "category": "character_state",
       "subject": "gu_heng",
       "field": "breathline.status",
-      "value": "气线按沈观澜命令停止回抢、下少半寸且不要补，从断口下方和缺口另一侧缩回；未断、还活着，但更窄并一度被压得发直",
+      "value": "气线被逼上浮后按令下沉、别补并压死回补；从冷白下沿、两截血痕冷白之间和灭亮下方缩过，尾端被削短半寸，仍活着但短得近乎只剩贴骨冷点",
       "payload": {
-        "old_value": "气线被压短、逼向墙缝正中后又从断亮和错缝中挤回极细一线；还活着、未断，但比前一息更窄"
+        "old_value": "气线按命令往下坠、停住、再下沉，从旧边下方、盘影下新暗处和更深处擦过；没有补也没有散，未断但更细，章末仍在新缺与薄白之间"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:gu_heng:breathline.status:89"
+        "state_change:gu_heng:breathline.status:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-55ba21f0f9a7eeb0",
+      "id": "mem-character_state-f9e33f8546ba2ee9",
       "layer": "semantic",
       "category": "character_state",
       "subject": "door_moisture_pressure",
       "field": "behavior",
-      "value": "没有贴回铜盘，转而贴住掌根血痕外侧、剩余半圈冷白和小指破口新红点外侧；水膜压在保留缺口边缘，章末薄白贴到缺口的边",
+      "value": "贴住新缺边、旧缺、红点外冷白、空灰和灭亮，逐步压掉旧迟滞；迟了一息后重新贴上，章末压住最后一点湿灰边",
       "payload": {
-        "old_value": "沿第二道暗缝下沿贴回；完整暗缝破碎后，表现为贴随碎亮、断亮处、掌根血痕外侧与新边，并停在血痕和碎亮之间等待下一条完整边"
+        "old_value": "贴住旧边、红点外白圈和断开的盘影前端，并追向盘影下不断后撤的半粒新缺；章末新的半粒缺口刚退出来，薄白也到"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:door_moisture_pressure:behavior:89"
+        "state_change:door_moisture_pressure:behavior:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-fe03eb86e9cefbfe",
+      "id": "mem-character_state-01d5463077076d13",
       "layer": "semantic",
       "category": "character_state",
       "subject": "copper_plate_ashes",
       "field": "state",
-      "value": "三处断亮在腕骨外拧、虚提和桌边遮空残边吞影下持续错开；血痕、碎亮、盘影和新红点未合成整边，三处缺口仍未合",
+      "value": "铜盘后撤已经用完；盘底改为下压、虚压、短亮后撤空，先后扫暗散粉旧位和第二处湿灰，章末盘影只剩薄薄一截，只剩红点旁最后一点",
       "payload": {
-        "old_value": "湿灰薄亮被拆为靠散粉旧位、掌根血痕和桌边遮空残边的三处断续碎亮，三点不连"
+        "old_value": "盘影经抬离、外撤、边缘扫灰和虚落斜退制造移动断口；湿灰暗处随盘影后撤或偏开半粒，章末盘影退路将尽，再退会离开湿灰三点"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:copper_plate_ashes:state:89"
+        "state_change:copper_plate_ashes:state:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-930a39378587398e",
+      "id": "mem-character_state-79d199bd971cac18",
       "layer": "semantic",
       "category": "character_state",
       "subject": "white_jade_piece",
       "field": "state",
-      "value": "针尖冷白仅擦旧水线裂口外侧更远处，随后被压死或收回指腹；章末不露白",
+      "value": "针缝冷白只露半针，擦在旧水线裂口外更远处；沈观澜在灰痕未浮前压死白玉片，后续第四册冷点再压时仍不露白",
       "payload": {
-        "old_value": "针缝冷白擦旧水线裂口外侧及更远处，随后被压死"
+        "old_value": "针缝冷白仍只擦旧水线裂口外更远处，随后被压死或由指腹贴住玉边不露白；白玉片不能补边"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:white_jade_piece:state:89"
+        "state_change:white_jade_piece:state:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-1cf596b9fa1026b5",
+      "id": "mem-character_state-9b2a9eaa03fcb045",
       "layer": "semantic",
       "category": "character_state",
       "subject": "old_waterline",
       "field": "boundary",
-      "value": "旧水线裂口仍只接受外侧更远处的冷白擦过；未吃冷、未修复、未打开，不能被确认入口或真实口",
+      "value": "旧水线裂口仍只被半针冷白擦在外侧更远处，且冷白在灰痕未浮前断在裂口外；未吃冷、未补边、未打开、未修复",
       "payload": {
-        "old_value": "旧水线裂口仍只能被冷白擦外侧或更远处；沈观澜继续不让裂口吃进去，未修复、未打开"
+        "old_value": "旧水线裂口仍只被冷白擦外侧更远处或断在裂口外；沈观澜明确维持旧水线不能吃冷，未打开、未修复、非入口或真实口"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:old_waterline:boundary:89"
+        "state_change:old_waterline:boundary:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-9708bf4c3645937c",
+      "id": "mem-character_state-8e9d37962e783874",
       "layer": "semantic",
       "category": "character_state",
       "subject": "wet_powder_residue_points",
       "field": "state",
-      "value": "湿灰三点与一粒湿灰暗处被用来隔开血痕、新红点、碎亮和盘影；三处缺口没有合，章末薄白贴到缺口边",
+      "value": "散粉旧位全暗，桌边遮空残边也在短亮之后暗下；只剩红点旁最后一点将暗未暗，章末被薄白压住边",
       "payload": {
-        "old_value": "铜盘薄亮被沈观澜拆成三处不相连的碎亮：散粉旧位、掌根血痕、桌边遮空残边"
+        "old_value": "湿灰三点与盘影下半粒新缺组成移动断口；旧缺被薄白贴住时已空，新缺每息后撤半粒供顾衡气线擦过，但章末薄白追到新缺"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "state_change:wet_powder_residue_points:state:89"
+        "state_change:wet_powder_residue_points:state:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-ed62ebf09d8c9a2e",
+      "id": "mem-character_state-6b959b0b8eca206d",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5307,14 +5255,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "entity_new:shen_guanlan:89"
+        "entity_new:shen_guanlan:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-9ec14a01ea76efb6",
+      "id": "mem-character_state-993d1b8ed0f5584f",
       "layer": "semantic",
       "category": "character_state",
       "subject": "gu_heng",
@@ -5325,14 +5273,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "entity_new:gu_heng:89"
+        "entity_new:gu_heng:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-dac15207a1a3d62d",
+      "id": "mem-character_state-0248b6c06d4c4bff",
       "layer": "semantic",
       "category": "character_state",
       "subject": "door_moisture_pressure",
@@ -5343,14 +5291,14 @@
         "type": "现象"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "entity_new:door_moisture_pressure:89"
+        "entity_new:door_moisture_pressure:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-32cdd53ac9d69178",
+      "id": "mem-character_state-f03681a4d570212b",
       "layer": "semantic",
       "category": "character_state",
       "subject": "copper_plate_ashes",
@@ -5361,14 +5309,14 @@
         "type": "物品/媒介"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "entity_new:copper_plate_ashes:89"
+        "entity_new:copper_plate_ashes:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-787c8ea4e3be4e69",
+      "id": "mem-character_state-5ca56bc7d749f511",
       "layer": "semantic",
       "category": "character_state",
       "subject": "white_jade_piece",
@@ -5379,14 +5327,14 @@
         "type": "物品/媒介"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "entity_new:white_jade_piece:89"
+        "entity_new:white_jade_piece:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-8a4044a860334df3",
+      "id": "mem-character_state-c8e34581e76ac6fc",
       "layer": "semantic",
       "category": "character_state",
       "subject": "old_waterline",
@@ -5397,14 +5345,14 @@
         "type": "线索/机制边界"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "entity_new:old_waterline:89"
+        "entity_new:old_waterline:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-f4ac98e5642ae38e",
+      "id": "mem-character_state-e5ed4e2cafecd340",
       "layer": "semantic",
       "category": "character_state",
       "subject": "wet_powder_residue_points",
@@ -5415,14 +5363,14 @@
         "type": "临时机制/残余现象"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "entity_new:wet_powder_residue_points:89"
+        "entity_new:wet_powder_residue_points:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     },
     {
-      "id": "mem-character_state-18c86073ffc6cfcf",
+      "id": "mem-character_state-89910f6a9d743ebb",
       "layer": "semantic",
       "category": "character_state",
       "subject": "reverse_edge_trace",
@@ -5433,11 +5381,11 @@
         "type": "悬念/低置信线索"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "entity_new:reverse_edge_trace:89"
+        "entity_new:reverse_edge_trace:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
     }
   ],
   "story_facts": [],
@@ -6649,40 +6597,58 @@
       "updated_at": "2026-05-04T19:36:52"
     },
     {
-      "id": "mem-world_rule-59890226313f9bb9",
+      "id": "mem-world_rule-38173d614837c968",
       "layer": "semantic",
       "category": "world_rule",
       "subject": "水膜路径行为观察",
       "field": "world_rule_revealed",
-      "value": "本章可观察到薄白不再贴回完整铜盘，而会沿掌根血痕外侧、半圈冷白、新红点外侧及保留缺口的边缘压近；这只是路径行为观察，不确认水膜本体、来源、智慧、入口、陷阱、救命或真实口。",
+      "value": "本章可观察到薄白会贴住旧边、追到断开的盘影前、压到旧缺和新缺；沈观澜通过让缺口每息退半粒来避免薄白在原处补满。此为路径行为观察，不确认水膜本体、来源、智慧、入口、陷阱、救命或真实口。",
       "payload": {
-        "scope": "铜盘湿灰、掌根血痕、新红点、缺口与顾衡气线之间的这一息",
-        "rule_text": "本章可观察到薄白不再贴回完整铜盘，而会沿掌根血痕外侧、半圈冷白、新红点外侧及保留缺口的边缘压近；这只是路径行为观察，不确认水膜本体、来源、智慧、入口、陷阱、救命或真实口。"
+        "scope": "薄白、盘影、湿灰暗处、血痕、新红点、顾衡气线之间的这一息",
+        "rule_text": "本章可观察到薄白会贴住旧边、追到断开的盘影前、压到旧缺和新缺；沈观澜通过让缺口每息退半粒来避免薄白在原处补满。此为路径行为观察，不确认水膜本体、来源、智慧、入口、陷阱、救命或真实口。"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 90,
       "evidence": [
-        "memory_facts:world_rule:89"
+        "memory_facts:world_rule:90"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:33:30"
     },
     {
-      "id": "mem-world_rule-93bda2555e44eb56",
+      "id": "mem-world_rule-e0890a4121ce563f",
       "layer": "semantic",
       "category": "world_rule",
       "subject": "旧水线边界",
       "field": "world_rule_revealed",
-      "value": "白玉片冷白仍只能擦在旧水线裂口外侧更远处并被及时压死或收回；本章未确认旧水线吃冷、修复、打开、入口或真实口。",
+      "value": "旧水线裂口在本章仍只允许白玉片半针冷白擦在外侧更远处，且必须在灰痕未浮前压死；冷白断在裂口外，不让旧水线吃冷、补边、打开或修复。",
       "payload": {
         "scope": "白玉片冷白与旧水线裂口外侧",
-        "rule_text": "白玉片冷白仍只能擦在旧水线裂口外侧更远处并被及时压死或收回；本章未确认旧水线吃冷、修复、打开、入口或真实口。"
+        "rule_text": "旧水线裂口在本章仍只允许白玉片半针冷白擦在外侧更远处，且必须在灰痕未浮前压死；冷白断在裂口外，不让旧水线吃冷、补边、打开或修复。"
       },
       "status": "active",
-      "source_chapter": 89,
+      "source_chapter": 91,
       "evidence": [
-        "memory_facts:world_rule:89"
+        "memory_facts:world_rule:91"
       ],
-      "updated_at": "2026-05-04T20:11:58"
+      "updated_at": "2026-05-04T20:54:35"
+    },
+    {
+      "id": "mem-world_rule-0987e650eb221f63",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "迟滞战术观察",
+      "field": "world_rule_revealed",
+      "value": "当半粒后退法耗尽时，可观察到沈观澜改用短亮先出又撤空、在灰痕浮起前熄灭的方式，让薄白压到空处或灭亮上，从而制造半息至一息的新迟滞。此为战术观察，不确认新暗点本体、来源、入口、陷阱、救命或真实口。",
+      "payload": {
+        "scope": "铜盘盘底、湿灰三点、薄白、顾衡气线之间的短暂错位",
+        "rule_text": "当半粒后退法耗尽时，可观察到沈观澜改用短亮先出又撤空、在灰痕浮起前熄灭的方式，让薄白压到空处或灭亮上，从而制造半息至一息的新迟滞。此为战术观察，不确认新暗点本体、来源、入口、陷阱、救命或真实口。"
+      },
+      "status": "active",
+      "source_chapter": 91,
+      "evidence": [
+        "memory_facts:world_rule:91"
+      ],
+      "updated_at": "2026-05-04T20:54:35"
     }
   ],
   "timeline": [],
@@ -8706,6 +8672,46 @@
         "memory_facts:open_loop:89"
       ],
       "updated_at": "2026-05-04T20:11:58"
+    },
+    {
+      "id": "mem-open_loop-90143499ffc5ded4",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "铜盘已经几乎退不动，再退会离开湿灰三点；新的半粒缺口刚退出来，顾衡还在，下一息薄白也到了。",
+      "field": "status",
+      "value": "铜盘已经几乎退不动，再退会离开湿灰三点；新的半粒缺口刚退出来，顾衡还在，下一息薄白也到了。",
+      "payload": {
+        "urgency": "immediate",
+        "planted_chapter": 90,
+        "expected_payoff": "第91章承接盘影退尽前的下一息危机",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 90,
+      "evidence": [
+        "memory_facts:open_loop:90"
+      ],
+      "updated_at": "2026-05-04T20:33:30"
+    },
+    {
+      "id": "mem-open_loop-f15b6752d9c46580",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "旧法和退法都几乎耗尽，湿灰三点只剩红点旁最后一点；薄白迟了一息后重新贴上来，压住那点将暗未暗的灰边。",
+      "field": "status",
+      "value": "旧法和退法都几乎耗尽，湿灰三点只剩红点旁最后一点；薄白迟了一息后重新贴上来，压住那点将暗未暗的灰边。",
+      "payload": {
+        "urgency": "immediate",
+        "planted_chapter": 91,
+        "expected_payoff": "第92章承接最后一点湿灰将被压没的即时危机",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 91,
+      "evidence": [
+        "memory_facts:open_loop:91"
+      ],
+      "updated_at": "2026-05-04T20:54:35"
     }
   ],
   "reader_promises": [
@@ -8948,7 +8954,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-04T20:11:58",
+    "last_updated": "2026-05-04T20:54:35",
     "total_items": 500
   }
 }

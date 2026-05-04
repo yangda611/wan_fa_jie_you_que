@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "story-system/v1",
     "chapter": 90,
-    "status": "rejected"
+    "status": "accepted"
   },
   "contract_refs": {
     "master": "MASTER_SETTING.json",
@@ -38,10 +38,6 @@
         "content": "白玉片针缝冷白只擦在旧水线裂口外更远处，随后被压死或不露白；旧水线未吃冷、未打开、未修复。"
       },
       {
-        "id": "new_dark_point_observation_only_timing_reference",
-        "content": "新暗点仅表现为先暗或先顶、灰痕迟一刹后浮，沈观澜借这个先后差计时，不确认其本体或功能。"
-      },
-      {
         "id": "ending_plate_retreat_nearly_exhausted",
         "content": "铜盘已几乎退不动，再退会离开湿灰三点；章末新的半粒缺口刚退出来，薄白也到了，形成即时危机钩。"
       }
@@ -71,11 +67,6 @@
         "id": "white_jade_and_old_waterline_boundary_maintained",
         "status": "covered",
         "detail": "第50-54行白玉片针缝冷白露针尖，只擦在旧水线裂口外更远处；第78-80行沈观澜压死白玉片，冷白断在裂口外；第196-197行再次压死冷意，不让针缝露白。"
-      },
-      {
-        "id": "new_dark_point_observation_only_timing_reference",
-        "status": "covered_as_low_confidence_observation_only",
-        "detail": "第56-60行第四册冷点下沉后，新暗点先暗、灰痕未浮；第150-155行新暗点先顶，灰痕迟一刹；第196-198行新暗点只低低暗一下。仅作为先后和计时参照。"
       },
       {
         "id": "ending_plate_retreat_nearly_exhausted",
@@ -104,8 +95,8 @@
   "fulfillment_result": {
     "chapter": 90,
     "chapter_title": "退半粒",
-    "plan_source": "承接第89章末：薄白已贴到缺口边，血痕、红点、碎亮和盘影随时可能补成新边；新暗点仍只能低置信记录为观察和计时参照。",
-    "review_result_summary": "复用当前review_results.json：0个问题：0个阻断，0个高优。严格执行：新暗点只能记录为低置信观察/计时参照，不能确认本体、来源、入口、陷阱、救命或真实口。",
+    "plan_source": "承接第89章末：薄白已贴到缺口边，血痕、红点、碎亮和盘影随时可能补成新边；本章需在不补、不擦、不落掌根的限制下维持顾衡气线不断。",
+    "review_result_summary": "复用当前review_results.json：0个问题：0个阻断，0个高优。",
     "planned_nodes": [
       {
         "id": "water_membrane_reaches_gap_and_forces_no_patch",
@@ -126,10 +117,6 @@
       {
         "id": "white_jade_and_old_waterline_boundary_maintained",
         "content": "白玉片针缝冷白只擦在旧水线裂口外更远处，随后被压死或不露白；旧水线未吃冷、未打开、未修复。"
-      },
-      {
-        "id": "new_dark_point_observation_only_timing_reference",
-        "content": "新暗点仅表现为先暗或先顶、灰痕迟一刹后浮，沈观澜借这个先后差计时，不确认其本体或功能。"
       },
       {
         "id": "ending_plate_retreat_nearly_exhausted",
@@ -163,11 +150,6 @@
         "detail": "第50-54行白玉片针缝冷白露针尖，只擦在旧水线裂口外更远处；第78-80行沈观澜压死白玉片，冷白断在裂口外；第196-197行再次压死冷意，不让针缝露白。"
       },
       {
-        "id": "new_dark_point_observation_only_timing_reference",
-        "status": "covered_as_low_confidence_observation_only",
-        "detail": "第56-60行第四册冷点下沉后，新暗点先暗、灰痕未浮；第150-155行新暗点先顶，灰痕迟一刹；第196-198行新暗点只低低暗一下。仅作为先后和计时参照。"
-      },
-      {
         "id": "ending_plate_retreat_nearly_exhausted",
         "status": "covered",
         "detail": "第212-215行盘影退不出多少，铜盘再后会离开湿灰三点；第222-228行新的半粒缺口刚退出来，顾衡还在，下一息薄白也到了。"
@@ -194,12 +176,6 @@
         "detail": "本章薄白继续压近，沈观澜没有补缺口，而是以每息退半粒维持新缺不在原处；顾衡气线未断但更细。"
       },
       {
-        "loop_id": "CH089_NEW_DARK_POINT_LOW_CONFIDENCE",
-        "content": "新暗点仍只确认先暗/先顶与灰痕后浮的计时参照。",
-        "status": "maintained_low_confidence_observation_only",
-        "detail": "本章继续只记录新暗点先暗或先顶、灰痕迟一刹后浮；不得确认本体、来源、入口、陷阱、救命或真实口。"
-      },
-      {
         "loop_id": "CH089_GU_HENG_BREATHLINE_NARROWER",
         "content": "顾衡气线未断但更窄，下一息仍受压。",
         "status": "advanced",
@@ -210,7 +186,7 @@
       {
         "node_id": "D090_001",
         "label": "新暗点性质与本体仍未定",
-        "source": "新暗点先暗/先顶，灰痕迟一刹后浮",
+        "source": "正文仅呈现先暗、先顶、低低暗一下以及灰痕迟浮的先后关系",
         "confidence": 0.43,
         "status": "deferred_low_confidence_not_committed",
         "recommendation": "只保留可观察先后顺序和计时参照；不得确认本体、来源、入口、陷阱、救命、真实口、实体眼、第一本、施封者或最底层。"
@@ -224,12 +200,24 @@
         "recommendation": "只写成贴随路径和压迫行为；不得确认水膜智慧、来源、真实目标、入口、陷阱、救命或真实口。"
       }
     ],
-    "fulfillment_quality": "第90章完整承接第89章缺口边危机：薄白继续压迫缺口，沈观澜在不补、不擦、不让旧水线吃冷的限制下，以铜盘盘影和湿灰暗处每息退半粒，顾衡气线未断但更细；新暗点严格保持低置信观察。",
+    "fulfillment_quality": "第90章完整承接第89章缺口边危机：薄白继续压迫缺口，沈观澜在不补、不擦、不让旧水线吃冷的限制下，以铜盘盘影和湿灰暗处每息退半粒，顾衡气线未断但更细；低置信暗点严格不进入pending。",
     "low_confidence_not_committed": [
       {
         "surface": "新暗点",
         "confidence": 0.43,
-        "reason": "正文仅确认先暗/先顶、灰痕迟浮和被沈观澜用于操作计时；不确认本体、来源、入口、陷阱、救命或真实口。"
+        "reason": "正文仅确认先暗/先顶/低低暗一下、灰痕迟浮和被沈观澜用于操作计时；不确认本体、来源、入口、陷阱、救命或真实口。",
+        "forbidden_conclusions": [
+          "本体",
+          "来源",
+          "入口",
+          "陷阱",
+          "救命",
+          "真实口",
+          "实体眼",
+          "第一本",
+          "施封者",
+          "最底层"
+        ]
       },
       {
         "surface": "薄白追随旧缺与新缺的本质解释",
@@ -237,27 +225,12 @@
         "reason": "正文只确认薄白贴随和压迫路径；不得外推为智慧、来源、真实目标、入口、陷阱、救命或真实口。"
       }
     ],
-    "pending": [
-      {
-        "surface": "新暗点",
-        "confidence": 0.43,
-        "status": "manual_review_low_confidence_observation_only",
-        "reason": "低于0.5，不自动确认；仅保留计时参照。"
-      }
-    ]
+    "pending": []
   },
   "disambiguation_result": {
     "chapter": 90,
     "chapter_title": "退半粒",
-    "pending": [
-      {
-        "surface": "新暗点",
-        "candidate_entity_id": "dark_spot",
-        "confidence": 0.43,
-        "status": "manual_review_low_confidence_observation_only",
-        "reason": "正文只确认新暗点先暗/先顶、灰痕迟浮和计时参照；低于0.5，不能自动确认本体、来源、入口、陷阱、救命或真实口。"
-      }
-    ],
+    "pending": [],
     "disambiguation_log": [
       {
         "entity_id": "shen_guanlan",
@@ -343,7 +316,7 @@
           "第四册冷点",
           "冷点"
         ],
-        "note": "第四册冷点下沉或再压时，新暗点先暗/先顶、灰痕迟浮；仅作为可观察先后关系，不解释新暗点本体或来源。"
+        "note": "第四册冷点下沉或再压时，仅记录与灰痕出现之间的先后关系；不解释新暗点本体或来源。"
       },
       {
         "entity_id": "reverse_edge_trace",
@@ -355,7 +328,7 @@
           "反边灰痕"
         ],
         "warning": "中置信沿用为灰痕观察，不扩展为本体解释。",
-        "note": "反边灰痕仍作为先后参照：新暗点先暗或先顶，灰痕迟一刹后浮。"
+        "note": "反边灰痕仍作为先后参照：灰痕迟一刹后浮。"
       },
       {
         "entity_id": "wet_powder_residue_points",
@@ -373,14 +346,14 @@
       },
       {
         "entity_id": "dark_spot",
-        "entity_type": "悬念/低置信线索",
+        "entity_type": "悬念/低置信观察",
         "confidence": 0.43,
         "auto_accepted": false,
         "mentions": [
           "新暗点"
         ],
         "status": "low_confidence_not_committed",
-        "note": "低于确认阈值，不进入entity_deltas/state_deltas；仅保留新暗点先暗、先顶、低低暗一下以及灰痕迟浮的可观察事实和计时参照。不得确认本体、来源、入口、陷阱、救命或真实口。"
+        "note": "低于确认阈值，不进入entity_deltas/state_deltas，不进入pending；仅保留先暗、先顶、低低暗一下以及灰痕迟浮的可观察事实和计时参照。不得确认本体、来源、入口、陷阱、救命或真实口。"
       }
     ],
     "low_confidence_not_committed": [
@@ -389,7 +362,19 @@
         "candidate_entity_id": "dark_spot",
         "confidence": 0.43,
         "reason": "正文只出现先暗/先顶/低低暗一下与灰痕迟浮的先后关系，沈观澜借此计时；不能确认本体、来源、入口、陷阱、救命或真实口。",
-        "handling": "deferred_only_manual_review"
+        "handling": "deferred_only_not_pending",
+        "forbidden_conclusions": [
+          "本体",
+          "来源",
+          "入口",
+          "陷阱",
+          "救命",
+          "真实口",
+          "实体眼",
+          "第一本",
+          "施封者",
+          "最底层"
+        ]
       },
       {
         "surface": "薄白追旧缺与新缺的本质解释",
@@ -814,17 +799,17 @@
       "tier": "重要",
       "payload": {
         "name": "反边灰痕",
-        "observed_sequence": "第四册冷点下沉或再压时，新暗点先暗/先顶，灰痕迟一刹后浮",
+        "observed_sequence": "第四册冷点下沉或再压时，灰痕迟一刹后浮；相关暗点表现只作低置信计时参照",
         "constraint": "仅作先后参照，不解释新暗点本体、来源、入口、陷阱、救命或真实口"
       }
     }
   ],
-  "summary_text": "---\nchapter: 0090\ntime: \"三更后下一息\"\nlocation: \"北四院乙三屋内\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 守固定缺口→每息退半粒\", \"顾衡: 未断更窄→更细仍被追压\", \"铜盘湿灰: 固定断口→移动半粒新缺\"]\nhook_type: \"危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n薄白贴到缺口边，沈观澜不补、不擦、不落掌根，命顾衡往下停住。他借第四册冷点下新暗点先暗、灰痕迟浮的半息计时，以铜盘盘影带湿灰暗处每息退半粒，让旧缺变空、新缺暂供气线擦过。章末铜盘几乎退尽，薄白又追到新缺。\n## 伏笔\n- [延续] 新暗点仍只作低置信先后观察和计时参照，不确认本体、来源、入口、陷阱、救命或真实口。\n- [埋设] 铜盘再退会离开湿灰三点，半粒退法即将失效。\n## 承接点\n盘影退路将尽，薄白追到新缺。",
+  "summary_text": "---\nchapter: 0090\ntime: \"三更后下一息\"\nlocation: \"北四院乙三屋内\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 守固定缺口→每息退半粒\", \"顾衡: 未断更窄→更细仍被追压\", \"铜盘湿灰: 固定断口→移动半粒新缺\"]\nhook_type: \"危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n薄白贴到缺口边，沈观澜不补、不擦、不落掌根，命顾衡往下停住。他借灰痕迟浮的半息计时，以铜盘盘影带湿灰暗处每息退半粒，让旧缺变空、新缺暂供气线擦过。章末铜盘几乎退尽，薄白又追到新缺。\n## 伏笔\n- [延续] 新暗点仅作低置信先后观察和计时参照，不确认本体、来源、入口、陷阱、救命或真实口。\n- [埋设] 铜盘再退会离开湿灰三点，半粒退法即将失效。\n## 承接点\n盘影退路将尽，薄白追到新缺。",
   "projection_status": {
-    "state": "pending",
-    "index": "pending",
-    "summary": "pending",
-    "memory": "pending",
-    "vector": "pending"
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
   }
 }

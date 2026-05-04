@@ -872,3 +872,27 @@
 {"timestamp": "2026-05-04T20:17:53.082189", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 14, "error_code": "NOT_FOUND", "error_message": "未找到章节: 90"}
 {"timestamp": "2026-05-04T20:21:29.245238", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-04T20:21:34.747485", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:28:12.340228", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-04T20:28:16.420834", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T20:40:30.682278", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T20:40:36.660378", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:40:42.134902", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 23}
+{"timestamp": "2026-05-04T20:40:48.415023", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T20:40:53.143460", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到章节: 90"}
+{"timestamp": "2026-05-04T20:40:57.621197", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到章节: 90"}
+{"timestamp": "2026-05-04T20:41:01.143741", "tool_name": "index_manager:stats", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T20:41:15.627868", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 第四册"}
+{"timestamp": "2026-05-04T20:41:46.779754", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T20:42:07.196870", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:42:11.276390", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T20:47:16.262040", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:47:16.738320", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T20:47:27.748365", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:47:34.008326", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T20:47:34.492605", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:47:34.972725", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:47:35.454250", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T20:47:40.117068", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到章节: 90"}
+{"timestamp": "2026-05-04T20:47:40.664851", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到章节: 91"}
+{"timestamp": "2026-05-04T20:49:51.182488", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T20:49:56.250240", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
