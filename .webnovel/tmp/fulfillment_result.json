@@ -1,197 +1,213 @@
 {
-  "chapter": 80,
-  "chapter_title": "断续假边",
-  "plan_source": "承接第79章末乙二锁孔水膜偏心未消失、桌边旧边痕/断齿风险加重、旧水线缺口未断但将裂、最后一粒干粉仍在、顾衡仍不能吸吐、第四册冷点变大并贴近旧水线缺口的危局。参考review_results.json：第80章通过审查，确认沈观澜以湿白灰斑、铜盘压力和白玉片针缝制造断续假边，暂时阻止潮气沿桌边旧边痕反认整张石桌；不揭露第一本/淡青/潮气来源/实体眼/真实口，也不坐实潮气有智慧记忆。",
+  "chapter": 81,
+  "chapter_title": "两半干粉",
+  "plan_source": "承接第80章末旧水线未断但将裂、最后一粒干粉仍干且只能截一处、乙二锁孔潮气偏心未回正、断续假边不可复用、顾衡仍不能吸吐且未脱险、第四册冷点仍压旧水线缺口、桌边断齿/旧边偏痕更深的危局。参考review_results.json：第81章通过审查，确认旧水线只裂一线未彻底断开，最后一粒干粉被沈观澜分成两半形成短暂双断，顾衡仅勉强撑住一息，干粉迅速湿掉并用尽；反边痕只作为低置信线索保留，不坐实第一本/淡青/潮气来源/实体眼/真实口/施封者。",
   "review_score": 100,
-  "review_result_summary": "第80章修订后通过审查：章节承接第77-79章的石桌旧边痕、旧水线缺口、最后一粒干粉、第四册冷点、乙二锁孔偏心潮气和顾衡不吸不吐压力；沈观澜用断续假边暂时阻止潮气沿桌边旧边痕反认石桌，同时让顾衡只在不吸不吐中少被压断一息。未揭露第一本/淡青/潮气来源，未坐实实体眼/真实口/活物/施封者，未开门，未回沈家评判大会，也未让顾衡脱险或完整解释。已移除元叙事残留，并将潮气记忆/学习类表述降格为偏痕、牵动和失准。",
+  "review_result_summary": "第81章修订后通过审查：旧水线只裂一线未彻底断开，最后一粒干粉被分成两半形成短暂双断，双断仅撑半息且两半迅速湿掉，没有写成稳定有效；顾衡只是勉强撑住一息，未脱险；乙二锁孔潮气未入屋，也未开门；反边痕只保留为更旧、方向相反的低置信线索，未揭露第一本/淡青/潮气来源，未坐实实体眼、真实口、活物或施封者。",
   "planned_nodes": [
     {
-      "id": "moisture_attempts_reverse_recognition",
-      "content": "乙二锁孔水膜偏心未消失，潮气沿桌边旧边痕反摸石桌，若连成旧边、右后侧空白、针孔和旧水线，会把石桌错认成完整面。"
+      "id": "old_waterline_cracks_not_breaks",
+      "content": "旧水线裂开一线，但不是断开，也未让潮气彻底进屋。"
     },
     {
-      "id": "make_discontinuous_false_edge",
-      "content": "沈观澜用湿白灰斑、铜盘压力和白玉片针缝布出不相连的灰、空、白，制造不连锁孔也不连石桌的断续假边。"
+      "id": "last_dry_powder_split_into_two",
+      "content": "沈观澜动用屋里最后一粒干粉，并将其分成两半，分别应对锁孔正中与桌边旧边方向。"
     },
     {
-      "id": "gu_heng_less_crushed_not_breathing",
-      "content": "顾衡仍不能吸也不能吐，只在不吸中少被压断一息，未得气也未脱险。"
+      "id": "brief_double_break_created",
+      "content": "两半干粉形成一处断锁、一处断边的短暂双断，只撑半息到一息，不是稳定解法。"
     },
     {
-      "id": "old_waterline_and_last_powder_preserved",
-      "content": "旧水线缺口未断但更加危险，最后一粒干粉未使用且仍保持干。"
+      "id": "gu_heng_barely_holds_one_breath",
+      "content": "顾衡没有回应、没有脱险，只是借双断空隙勉强撑住一息。"
     },
     {
-      "id": "risks_deepen_after_false_edge",
-      "content": "第四册冷点变大，桌边断齿/旧边偏痕更深，锁孔水膜偏心未回正。"
+      "id": "dry_powder_exhausted",
+      "content": "两半干粉迅速湿掉，屋内最后的干粉用尽，下一息再无干粉可用。"
     },
     {
-      "id": "false_edge_cannot_reuse",
-      "content": "断续假边不能再复用，否则假边可能被牵成真边/真路。"
+      "id": "reverse_edge_trace_low_confidence",
+      "content": "桌边断齿下暴露一小段更旧且方向相反的反边痕，但只作为低置信线索保留。"
     },
     {
-      "id": "do_not_confirm_forbidden_reveals",
-      "content": "不得坐实潮气有智慧记忆、第一本、淡青、潮气来源、实体眼或真实口。"
+      "id": "forbidden_reveals_not_committed",
+      "content": "不得坐实第一本、淡青、潮气来源、实体眼、真实口、活物或施封者；相关判断只能进入开放悬念或低置信未提交。"
+    },
+    {
+      "id": "ending_pressure_between_two_shallow_points",
+      "content": "章末乙二锁孔外潮气压在两半湿粉留下的两个浅压点之间，偏心仍在，危局未解除。"
     }
   ],
   "covered_nodes": [
     {
-      "id": "moisture_attempts_reverse_recognition",
+      "id": "old_waterline_cracks_not_breaks",
       "status": "covered",
-      "detail": "正文第2-34行显示锁孔水膜偏心仍斜向桌边旧边痕，沈观澜判断它正在沿旧边痕往回摸石桌；若连成一圈，石桌所有错位都会被认成完整面。"
+      "detail": "正文第2-8、162-168、222-228行确认旧水线只裂开一线；裂口在但没有继续开，也没有彻底断开。"
     },
     {
-      "id": "make_discontinuous_false_edge",
+      "id": "last_dry_powder_split_into_two",
       "status": "covered",
-      "detail": "正文第46-70、86-97、252-272行显示沈观澜松/压铜盘、调湿白灰斑和白玉片针缝，布出灰、空、白以及后续两段灰白，使白线停在不连锁孔也不连桌边的断续假边上。"
+      "detail": "正文第16-22、64-76行显示沈观澜动用最后一粒仍干的干粉，用白玉片边轻切成两半，一半靠乙二旧脉回牵方向，一半停在旧水线和桌边断齿之间。"
     },
     {
-      "id": "gu_heng_less_crushed_not_breathing",
+      "id": "brief_double_break_created",
       "status": "covered",
-      "detail": "正文第78-106、142-154、214-242、274-280行反复确认顾衡没有吸吐，只是胸口那一下没有破出来，得不到气，只能活在不吸里。"
+      "detail": "正文第82-94行明确两半不连，形成一处断锁、一处断边的双断；第132-144行说明两半太小，撑不住第二个半息，只能让潮气准头再断半分。"
     },
     {
-      "id": "old_waterline_and_last_powder_preserved",
+      "id": "gu_heng_barely_holds_one_breath",
       "status": "covered",
-      "detail": "正文第14、38-44、108-136、186-190、222-230、286-290、312-320行显示旧水线缺口被咬得发白但未断，最后一粒干粉未用且仍干；章末若旧水线断，沈观澜只能在锁孔与桌边之间选一处截。"
+      "detail": "正文第96-106、146-148、186-198行确认顾衡没有余力回应，不是吸回去或吐出来，只是没死在这一瞬，章末被沈观澜判断为勉强撑住这一息。"
     },
     {
-      "id": "risks_deepen_after_false_edge",
+      "id": "dry_powder_exhausted",
       "status": "covered",
-      "detail": "正文第158-164、176-184、198-206、286-296行显示第四册冷点仍比最初大，桌边断齿钝暗和偏痕更清楚、更深，水膜偏心没有回正。"
+      "detail": "正文第148-156、184-200、218-220行确认两半干粉都湿了，屋里最后的干用完，下一息再没有干粉。"
     },
     {
-      "id": "false_edge_cannot_reuse",
-      "status": "covered",
-      "detail": "正文第298-302行明确沈观澜收住左手，不能再用断续假边，再用假边也会变成真边。"
+      "id": "reverse_edge_trace_low_confidence",
+      "status": "covered_as_low_confidence",
+      "detail": "正文第116-128、168-180、202-204行显示桌边断齿下露出朝向相反的一小段反边痕；沈观澜只压在心里，称其为半截疑念，必须等下一次现形。"
     },
     {
-      "id": "do_not_confirm_forbidden_reveals",
+      "id": "forbidden_reveals_not_committed",
       "status": "covered",
-      "detail": "正文多处把‘认’‘钩’等判断压回为先后、偏和失准；全章未揭露第一本、淡青、潮气来源、实体眼或真实口，也未把潮气写成有智慧或实体本体。"
+      "detail": "正文未出现第一本、淡青新出、潮气来源、实体眼、真实口、活物或施封者的直接证据；反边痕只保留为更旧/反向的低置信线索。"
+    },
+    {
+      "id": "ending_pressure_between_two_shallow_points",
+      "status": "covered",
+      "detail": "正文第182-228行确认锁孔水膜重新贴住铜沿，偏心和正中都在，潮气没有进也没有退，章末正压在两个浅压点之间。"
     }
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "id": "last_powder_now_single_cut_choice",
-      "content": "最后一粒干粉只能断一处，而当前锁孔正中与桌边反摸是两处危机；章末若旧水线断，截锁孔则桌边被认，截桌边则锁孔会进。",
-      "integration": "作为下一章高压选择钩提交；不写成干粉已使用或已能解决两处。"
-    },
-    {
-      "id": "table_edge_tail_lingers_longest",
-      "content": "三段断白消失时靠桌边的那段最后才淡，说明假边虽然骗过潮气，却把偏势余痕留在桌边。",
-      "integration": "可作为偏心未回正和桌边风险加重的现象记录；不得表述为潮气具有智慧记忆。"
+      "id": "false_edge_nearly_becomes_true_edge",
+      "content": "章节前段沈观澜尝试断续假边时发现两段灰白之间的空差点被旧边偏痕牵成浅线，进一步确认假边已快成真边、近处会被接起来。",
+      "integration": "作为第80章断续假边不可复用规则的延续验证；不写成潮气学习或智慧。"
     }
   ],
   "nodes": [
     {
-      "node_id": "FUL_080_001",
-      "label": "偏心潮气反摸石桌",
-      "source": "乙二锁孔水膜白线、桌边旧边痕、石桌旧水线",
+      "node_id": "FUL_081_001",
+      "label": "旧水线裂一线未断",
+      "source": "旧水线裂口、第四册冷点、冷白",
       "status": "covered",
-      "detail": "锁孔水膜偏向桌边旧边痕，沈观澜判断危机是旧边、右后侧空白、针孔、旧水线被连成一张完整石桌面。"
+      "detail": "旧水线只裂开一线，第四册冷点贴裂口并咬住，但裂口没有继续开，不是彻底断。"
     },
     {
-      "node_id": "FUL_080_002",
-      "label": "断续假边成立半息",
-      "source": "湿白灰斑、铜盘压力、白玉片针缝",
+      "node_id": "FUL_081_002",
+      "label": "最后干粉一分为二",
+      "source": "白玉片、铜盘边缘、最后一粒干粉",
       "status": "covered",
-      "detail": "沈观澜制造一灰、一空、一白的三段不连，后又给两段灰白不给第三段，使水膜白线在锁孔与桌边之间失准半息。"
+      "detail": "沈观澜把最后一粒干粉切成两半，分别放在锁孔回牵方向与旧水线/桌边断齿之间。"
     },
     {
-      "node_id": "FUL_080_003",
-      "label": "顾衡不吸中少被压断",
-      "source": "顾衡胸口空响、沈观澜短令‘扣’与‘忍’",
+      "node_id": "FUL_081_003",
+      "label": "短暂双断成立",
+      "source": "锁孔水膜、桌边斜白、两半干粉",
       "status": "covered",
-      "detail": "顾衡仍无法吸吐；断续假边只让他少被压一下，章末仍靠胸口最深处的一丝气撑住。"
+      "detail": "一半断锁孔正中，一半断桌边旧边方向，形成半息双断，但马上被潮气重新压迫。"
     },
     {
-      "node_id": "FUL_080_004",
-      "label": "旧水线未断但更危",
-      "source": "第四册冷点、旧水线缺口、石面下旧痕",
+      "node_id": "FUL_081_004",
+      "label": "顾衡只撑一息",
+      "source": "墙后无回应、胸口半口气、沈观澜短令",
       "status": "covered",
-      "detail": "第四册冷点多次咬旧水线缺口，缺口边缘发白并出现将断前的冷意空响；沈观澜压/撤铜盘才暂时保住未断。"
+      "detail": "顾衡没有恢复呼吸或脱险，只是那半口将散未散的气被压住，勉强撑住这一息。"
     },
     {
-      "node_id": "FUL_080_005",
-      "label": "最后一粒干粉仍干",
-      "source": "白玉片旁最后一粒干粉、湿白灰斑",
+      "node_id": "FUL_081_005",
+      "label": "最后干粉耗尽",
+      "source": "两半干粉、湿白点、灰白点",
       "status": "covered",
-      "detail": "沈观澜明确不用最后一粒干粉，章末它仍贴在白玉片旁且仍干，但只剩这一处干粉可截。"
+      "detail": "两半干粉先后湿掉，屋里最后的干用完，章末沈观澜已经没有干粉可用。"
     },
     {
-      "node_id": "FUL_080_006",
-      "label": "第四册冷点与桌边偏痕加重",
-      "source": "第四册右下角水痕、桌边断齿钝暗、锁孔水膜偏心",
-      "status": "covered",
-      "detail": "第四册冷点缩回后仍比最初大；桌边断齿钝暗更清楚、更深，锁孔水膜仍偏向桌边，没有回正。"
+      "node_id": "FUL_081_006",
+      "label": "反边痕低置信现形",
+      "source": "桌边断齿下方、石皮底下旧冷影",
+      "status": "covered_as_low_confidence",
+      "detail": "断齿下方出现更旧、方向相反的一小段反边痕；仅提交为低置信开放线索，不坐实来源或身份。"
     },
     {
-      "node_id": "FUL_080_007",
-      "label": "断续假边不可复用",
-      "source": "沈观澜收住左手后的判断",
+      "node_id": "FUL_081_007",
+      "label": "章末双浅压点危局",
+      "source": "乙二锁孔水膜、两个浅压点、两半湿粉",
       "status": "covered",
-      "detail": "正文明确不能再用断续假边，再用会让假边变成真边；这是本章新的机制代价。"
+      "detail": "水膜被两半湿粉扰成两个浅压点，潮气压在二者之间；两处都没破也都被碰过。"
     }
   ],
   "open_loops_from_prev": [
     {
-      "loop_id": "CH79_TIDE_LEARNS_DESK_EDGE",
-      "content": "潮气被旧边回牵错开后，章末水膜偏心没有消失。",
-      "status": "advanced_reframed",
-      "detail": "第80章将其降格为偏心、偏痕和失准现象：潮气未反认整张石桌，但桌边留得最久、偏痕更深；不得表述为有智慧记忆。"
+      "loop_id": "CH80_LAST_POWDER_ONE_CUT_TWO_DANGERS",
+      "content": "最后一粒干粉未用且仍干，但只能断一处；锁孔与桌边两处同时危险。",
+      "status": "advanced_and_closed_as_resource",
+      "detail": "第81章沈观澜将最后一粒干粉分成两半形成双断，但两半迅速湿掉；作为资源悬念已兑现为用尽，危局仍延续。"
     },
     {
-      "loop_id": "CH79_FOURTH_VOLUME_LEARNS_DESK_EDGE",
-      "content": "第四册冷点变大并贴旧水线缺口，像牵向桌边旧边影位置。",
-      "status": "advanced_reframed",
-      "detail": "第80章确认第四册冷点变大、咬旧水线缺口更重，章末仍比最初大；仅记录冷点扩张和压迫风险，不坐实本体意识。"
+      "loop_id": "CH80_FALSE_EDGE_CANNOT_REUSE",
+      "content": "断续假边已不可复用，再用可能变成真边。",
+      "status": "advanced_reconfirmed",
+      "detail": "第81章开头试用断续假边即差点被旧边偏痕牵成真边，沈观澜确认不能再用。"
     },
     {
-      "loop_id": "CH79_GU_HENG_STILL_UNSAFE",
-      "content": "顾衡只少被压断一息，没有吸吐，仍未脱险。",
-      "status": "maintained_high_risk",
-      "detail": "第80章顾衡仍不能吸吐，只在不吸里保住一丝气，章末仍在危局中。"
-    },
-    {
-      "loop_id": "CH79_LAST_POWDER_AND_OLD_WATERLINE_RISK",
-      "content": "旧水线未断，最后一粒干粉未用，但冷点咬得更深。",
+      "loop_id": "CH80_LOCK_MOISTURE_STILL_BIASED_TO_EDGE",
+      "content": "锁孔水膜偏心没有回正，圆面仍偏向桌边。",
       "status": "advanced_high_risk",
-      "detail": "第80章旧水线缺口仍未断但更危，最后一粒干粉仍干未用；下一息若旧水线断，只能在锁孔与桌边之间选一处截。"
+      "detail": "第81章锁孔正中与桌边旧边方向同时压迫，章末潮气压在两个浅压点之间，偏心仍在。"
     },
     {
-      "loop_id": "CH79_THIN_LONG_COVERING_UNKNOWN",
-      "content": "旧边痕内侧断齿和浅横痕所对应的遮压物身份未知。",
-      "status": "maintained",
-      "detail": "第80章只加深桌边断齿/旧边偏痕风险，未揭露遮压物身份、第一本或碎皮页。"
+      "loop_id": "CH80_TABLE_EDGE_BIAS_DEEPENED",
+      "content": "桌边断齿/旧边偏痕更深，遮压物身份与旧边来历未知。",
+      "status": "advanced_low_confidence",
+      "detail": "第81章断齿下露出一小段方向相反的反边痕，但只作为更旧/反向低置信线索，不确认身份或来源。"
+    },
+    {
+      "loop_id": "CH80_OLD_WATERLINE_NOT_BROKEN_BUT_WORSE",
+      "content": "旧水线缺口没有断，但更危险。",
+      "status": "advanced_high_risk",
+      "detail": "第81章旧水线裂开一线但未彻底断开；裂口已经存在，第四册冷点仍贴住裂口。"
+    },
+    {
+      "loop_id": "CH80_GU_HENG_STILL_CANNOT_BREATHE",
+      "content": "顾衡仍不能吸吐，只靠一丝气撑住。",
+      "status": "maintained_high_risk",
+      "detail": "第81章顾衡借双断只勉强撑住一息，仍未得气或脱险。"
+    },
+    {
+      "loop_id": "CH80_FOURTH_VOLUME_COLD_POINT_LARGER",
+      "content": "第四册冷点继续贴旧水线缺口形成压力。",
+      "status": "maintained_high_risk",
+      "detail": "第81章冷点继续咬旧水线裂口，章末仍亮回半粒米大小。"
     }
   ],
   "deferred_nodes": [
     {
-      "node_id": "D080_001",
-      "label": "潮气为何能沿旧边反认石桌",
-      "source": "水膜偏心、旧边痕、针孔、旧水线",
-      "recommendation": "只记录为可观察反认风险；不得提交潮气有智慧、记忆、本体或来源。"
+      "node_id": "D081_001",
+      "label": "反边痕来历与层级",
+      "source": "桌边断齿下方反向冷影",
+      "recommendation": "只作为低置信开放线索；不得坐实第一本、旧书页边、碎皮页、施封者或潮气来源。"
     },
     {
-      "node_id": "D080_002",
-      "label": "第一本/淡青/碎皮页/真实口关系",
-      "source": "旧边痕、桌边断齿、旧水线缺口、白玉片针缝",
-      "recommendation": "本章没有直接证据；全部保留在低置信未提交或开放悬念。"
+      "node_id": "D081_002",
+      "label": "两个浅压点之间的后续路径",
+      "source": "章末锁孔外潮气、靠锁孔与靠桌边的两个浅压点",
+      "recommendation": "后续应承接潮气未进未退、偏心仍在、干粉已尽的危局；不得写成已破局。"
     },
     {
-      "node_id": "D080_003",
-      "label": "最后一粒干粉的唯一截断选择",
-      "source": "章末截锁孔与截桌边二选一",
-      "recommendation": "作为下一章紧迫选择钩；不得提前写成干粉已用或两处都能截。"
+      "node_id": "D081_003",
+      "label": "无干粉后的下一息处理方式",
+      "source": "屋里最后干粉用尽、顾衡仍未脱险",
+      "recommendation": "作为下一章高压钩；不能再使用干粉作为现有资源，除非后续明确另有来源。"
     },
     {
-      "node_id": "D080_004",
-      "label": "断续假边复用后会如何变真边",
-      "source": "沈观澜对断续假边的限制判断",
-      "recommendation": "可记录不可复用规则；具体变成真边后的后果仍待后续直接验证。"
+      "node_id": "D081_004",
+      "label": "旧水线裂口是否继续扩大",
+      "source": "裂开一线但未断的旧水线",
+      "recommendation": "记录为已裂未断；后续须验证是否继续开裂，不得提前写成已经断开。"
     }
   ],
-  "fulfillment_quality": "第80章完整覆盖本轮事实边界：沈观澜以湿白灰斑、铜盘压力和白玉片针缝制造断续假边，暂时阻止乙二锁孔潮气沿桌边旧边痕反认整张石桌；顾衡仍不能吸吐，只在不吸中少被压断一息；旧水线缺口未断但更危，最后一粒干粉未用且仍干；第四册冷点变大，桌边断齿/旧边偏痕更深，锁孔水膜偏心未回正；断续假边不能再复用。所有关于第一本、淡青、潮气来源、实体眼、真实口、潮气智慧记忆的内容均未提交为事实。"
+  "fulfillment_quality": "第81章完整覆盖事实边界：旧水线只裂一线而未断；沈观澜将最后一粒干粉切成两半，在锁孔正中和桌边旧边方向制造短暂双断；顾衡仅勉强撑住一息，未吸吐也未脱险；两半干粉迅速湿掉，屋里最后干粉用尽；桌边断齿下反边痕仅作为更旧、方向相反的低置信线索，不提交为第一本、淡青、潮气来源、实体眼、真实口或施封者；章末潮气压在两个浅压点之间，危局继续。"
 }

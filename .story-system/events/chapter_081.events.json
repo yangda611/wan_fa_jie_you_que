@@ -1,0 +1,146 @@
+[
+  {
+    "event_id": "EVT_081_001",
+    "chapter": 81,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线裂开一线，但没有彻底断开。",
+      "status": "裂口已经在，第四册冷点仍贴着裂口；章末裂口没有继续开。"
+    }
+  },
+  {
+    "event_id": "EVT_081_002",
+    "chapter": 81,
+    "event_type": "world_rule_revealed",
+    "subject": "double_break_split_powder",
+    "payload": {
+      "rule_content": "最后一粒干粉被切成两半且两半不相连时，可短暂形成一处断锁、一处断边的双断。",
+      "rule_category": "相持机制——分粉双断",
+      "limitation": "只撑半息到一息；两半太小，迅速湿掉，不退潮、不救人脱险，也不是稳定解法。"
+    }
+  },
+  {
+    "event_id": "EVT_081_003",
+    "chapter": 81,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡借双断空出的缝隙勉强撑住一息。",
+      "status": "没有回应，没有吸吐，没有脱险；只是半口将散未散的气没有继续塌。"
+    }
+  },
+  {
+    "event_id": "EVT_081_004",
+    "chapter": 81,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "屋里最后一粒干粉被分成两半并全部湿掉。",
+      "status": "一半湿白，一半灰白；屋里最后的干粉用尽，下一息再没有干粉。"
+    }
+  },
+  {
+    "event_id": "EVT_081_005",
+    "chapter": 81,
+    "event_type": "world_rule_revealed",
+    "subject": "false_edge_discontinuous",
+    "payload": {
+      "rule_content": "断续假边再次使用时，近处痕迹可能被旧边偏痕牵接成浅线，使假边快成真边。",
+      "rule_category": "机制代价——近处会接",
+      "limitation": "这是沈观澜基于本章现象的风险判断；不得写成潮气智慧、学习或记忆。"
+    }
+  },
+  {
+    "event_id": "EVT_081_006",
+    "chapter": 81,
+    "event_type": "character_state_changed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "乙二锁孔潮气被两半干粉扰成两个浅压点后仍未退。",
+      "status": "潮气没有进也没有退，章末压在靠锁孔与靠桌边的两个浅压点之间。"
+    }
+  },
+  {
+    "event_id": "EVT_081_007",
+    "chapter": 81,
+    "event_type": "open_loop_closed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "第80章‘最后一粒干粉只能截一处’的资源选择被兑现：沈观澜将其分成两半形成短暂双断。",
+      "closed_loop_id": "CH80_LAST_POWDER_ONE_CUT_TWO_DANGERS",
+      "closure_type": "resource_used_but_crisis_continues",
+      "result": "干粉最终用尽，未形成稳定破局。"
+    }
+  },
+  {
+    "event_id": "EVT_081_008",
+    "chapter": 81,
+    "event_type": "open_loop_created",
+    "subject": "reverse_edge_trace",
+    "payload": {
+      "content": "桌边断齿下方短暂显出一小段更旧、方向相反的反边痕。",
+      "loop_type": "低置信物证悬念——反边痕来历",
+      "unanswered_question": "反边痕与桌边旧边痕、旧水线、针孔之间是否存在更早的遮压层级？",
+      "urgency": "中——沈观澜只记为半截疑念，需等下一次现形验证。",
+      "planted_chapter": 81,
+      "expected_payoff": "后续只能在新证据出现后推进；不得提前坐实第一本、淡青、潮气来源、实体眼、真实口、活物或施封者。"
+    }
+  },
+  {
+    "event_id": "EVT_081_009",
+    "chapter": 81,
+    "event_type": "open_loop_created",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "屋里最后干粉已经用尽，但顾衡仍未脱险，潮气仍压在锁孔外。",
+      "loop_type": "资源耗尽悬念——下一息无干粉",
+      "unanswered_question": "没有干粉后，沈观澜下一息如何同时处理顾衡、锁孔潮气和桌边旧边方向？",
+      "urgency": "极高——章末明确下一息再没有干粉。",
+      "planted_chapter": 81,
+      "expected_payoff": "后续必须承接无干粉状态，不得凭空继续使用屋内干粉。"
+    }
+  },
+  {
+    "event_id": "EVT_081_010",
+    "chapter": 81,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "潮气压在两半湿粉留下的两个浅压点之间，偏心和正中都还在。",
+      "loop_type": "双浅压点悬念——下一次压向何处",
+      "unanswered_question": "潮气下一次会压向锁孔正中、桌边旧边方向，还是利用两个浅压点之间的空隙？",
+      "urgency": "高——两处都没破，也都被碰过。",
+      "planted_chapter": 81,
+      "expected_payoff": "后续验证两个浅压点对水膜路径的实际影响；不得写成潮气已进屋。"
+    }
+  },
+  {
+    "event_id": "EVT_081_011",
+    "chapter": 81,
+    "event_type": "open_loop_created",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线已裂一线但未断，裂口仍被第四册冷点压住。",
+      "loop_type": "裂而未断悬念——旧水线是否继续开",
+      "unanswered_question": "旧水线裂口下一息会不会继续扩大或彻底断开？",
+      "urgency": "高——裂口已经在，屋内干粉已尽。",
+      "planted_chapter": 81,
+      "expected_payoff": "后续须维持已裂未断边界，直到出现直接断开证据。"
+    }
+  },
+  {
+    "event_id": "EVT_081_012",
+    "chapter": 81,
+    "event_type": "open_loop_created",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡只勉强撑住这一息，未脱险，下一息也没有干粉可帮他截压。",
+      "loop_type": "濒危延续悬念——无干粉下的一息",
+      "unanswered_question": "顾衡在下一息还能否继续扣住那半口气？",
+      "urgency": "极高——他仍无余力回应，墙根冷线只剩极细一丝。",
+      "planted_chapter": 81,
+      "expected_payoff": "后续必须承接顾衡未脱险状态，不得写成恢复呼吸。"
+    }
+  }
+]
