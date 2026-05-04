@@ -710,3 +710,34 @@
 {"timestamp": "2026-05-04T11:15:55.571916", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到别名: 白玉片"}
 {"timestamp": "2026-05-04T11:15:56.727515", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 34}
 {"timestamp": "2026-05-04T11:15:58.018450", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 40}
+{"timestamp": "2026-05-04T11:27:21.301233", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-04T11:30:57.901164", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T11:31:01.632715", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 22}
+{"timestamp": "2026-05-04T11:31:05.963771", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 25}
+{"timestamp": "2026-05-04T11:31:10.553969", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T11:31:11.285687", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 29}
+{"timestamp": "2026-05-04T11:33:12.056350", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 22}
+{"timestamp": "2026-05-04T11:33:16.751883", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T11:33:21.516228", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 22, "error_code": "NOT_FOUND", "error_message": "未找到实体: north_fourth_courtyard"}
+{"timestamp": "2026-05-04T11:33:37.685057", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 37}
+{"timestamp": "2026-05-04T11:34:46.756711", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 25}
+{"timestamp": "2026-05-04T11:34:53.654790", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 26}
+{"timestamp": "2026-05-04T11:34:57.628927", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 22}
+{"timestamp": "2026-05-04T11:35:05.289961", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 31}
+{"timestamp": "2026-05-04T11:35:05.997240", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 26}
+{"timestamp": "2026-05-04T11:37:22.611033", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到章节: 68"}
+{"timestamp": "2026-05-04T11:37:27.107036", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到章节: 68"}
+{"timestamp": "2026-05-04T11:40:07.719657", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T11:40:20.868905", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-04T11:40:28.100372", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-04T11:40:31.600488", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T11:40:35.200488", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-04T11:42:18.189994", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T11:42:18.773796", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 海潮遗卷第四册"}
+{"timestamp": "2026-05-04T11:42:22.071765", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "未找到别名: 第四册"}
+{"timestamp": "2026-05-04T11:43:48.928069", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T11:45:24.028922", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T11:45:27.498682", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T11:46:01.604145", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T11:46:02.227993", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T11:46:02.827923", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 白玉片"}

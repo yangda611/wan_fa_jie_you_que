@@ -1,0 +1,708 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 69,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_069.json",
+    "review": "chapter_069.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "id": "second_strike_recognizes_route",
+        "content": "承接第四册水痕第二下追索，展示其不再找同一个落空位置，而开始借门缝潮气、夜灯阵旧脉和声音确认路径。"
+      },
+      {
+        "id": "shen_maintains_no_zhaoque",
+        "content": "沈观澜继续不开门、不开照缺，不挪动第四册，用铜盘、灰影、灯影和白玉片空白边干扰冷线。"
+      },
+      {
+        "id": "gu_heng_more_knowledge",
+        "content": "顾衡隔墙给出更精确的半句提示，显示他知道灯光、第二声与门外东西的规则，但仍不明说全部。"
+      },
+      {
+        "id": "second_strike_redirects_to_yier",
+        "content": "第二下没有落到沈观澜身上，却也未落空；水痕分出第二道细线转向乙二，危机转移到顾衡。"
+      }
+    ],
+    "covered_nodes": [
+      {
+        "id": "second_strike_recognizes_route",
+        "status": "covered",
+        "evidence": "水痕不再朝白玉片或门，而先嗅门缝残潮、借外面的潮找屋里；远处一滴水声落下时，冷线被声音牵住并拉直。"
+      },
+      {
+        "id": "shen_maintains_no_zhaoque",
+        "status": "covered",
+        "evidence": "沈观澜明确判断不能开门、不能开照缺、不能挪第四册，只用铜盘半分移位、盘底灰影、暗灯斜影和翻起白玉片空白边制造偏差。"
+      },
+      {
+        "id": "gu_heng_more_knowledge",
+        "status": "covered",
+        "evidence": "顾衡先说‘灯别回正’，后又提醒‘别让它听第二声’；沈观澜据此判断顾衡早知道声音也是路，且不是普通新邻居。"
+      },
+      {
+        "id": "second_strike_redirects_to_yier",
+        "status": "covered",
+        "evidence": "冷线退回第四册到一半后分出第二道更细的线，沿桌脚和地面滑向墙根，方向不是门而是乙二；顾衡呼吸同时停住。"
+      }
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "id": "no_second_sound_micro_rule",
+        "content": "白玉片边角一声轻叩几乎引来锁孔潮气，沈观澜停止动作，三息内没有第二声后门外寒意才退开。"
+      },
+      {
+        "id": "blank_jade_edge_misdirection",
+        "content": "翻起白玉片露出的空白玉色可让水痕若认时辰则失望、若认白玉则偏，最终冷线落到空白边缘而非沈观澜。"
+      },
+      {
+        "id": "gu_heng_identity_suspicion_escalates",
+        "content": "沈观澜确认顾衡知道灯不能回正、第二声会被听见、门外东西不是巡夜弟子，因而怀疑他不该只是新邻居。"
+      }
+    ]
+  },
+  "review_result": {
+    "issues": [],
+    "summary": "0个问题：0个阻断，0个高优；上一轮第90-139行动作后解释模板重复问题已复核，原先连续的‘动作展示→不是→是’解释模板已改为结果呈现或单处战术判断，未检出复发；已保存至 C:/Users/Administrator/Desktop/小说/万法皆有缺/.webnovel/tmp/review_results.json。"
+  },
+  "fulfillment_result": {
+    "chapter": 69,
+    "chapter_title": "第二下",
+    "plan_source": "第68章章末错位只骗过一息，门外潮气与第二下追索仍未解除的追踪危机钩",
+    "review_score": 100,
+    "review_result_summary": "0个问题：0个阻断，0个高优；上一轮第90-139行动作后解释模板重复问题已复核，未检出复发。",
+    "planned_nodes": [
+      {
+        "id": "second_strike_recognizes_route",
+        "content": "承接第四册水痕第二下追索，展示其不再找同一个落空位置，而开始借门缝潮气、夜灯阵旧脉和声音确认路径。"
+      },
+      {
+        "id": "shen_maintains_no_zhaoque",
+        "content": "沈观澜继续不开门、不开照缺，不挪动第四册，用铜盘、灰影、灯影和白玉片空白边干扰冷线。"
+      },
+      {
+        "id": "gu_heng_more_knowledge",
+        "content": "顾衡隔墙给出更精确的半句提示，显示他知道灯光、第二声与门外东西的规则，但仍不明说全部。"
+      },
+      {
+        "id": "second_strike_redirects_to_yier",
+        "content": "第二下没有落到沈观澜身上，却也未落空；水痕分出第二道细线转向乙二，危机转移到顾衡。"
+      }
+    ],
+    "covered_nodes": [
+      {
+        "id": "second_strike_recognizes_route",
+        "status": "covered",
+        "evidence": "水痕不再朝白玉片或门，而先嗅门缝残潮、借外面的潮找屋里；远处一滴水声落下时，冷线被声音牵住并拉直。"
+      },
+      {
+        "id": "shen_maintains_no_zhaoque",
+        "status": "covered",
+        "evidence": "沈观澜明确判断不能开门、不能开照缺、不能挪第四册，只用铜盘半分移位、盘底灰影、暗灯斜影和翻起白玉片空白边制造偏差。"
+      },
+      {
+        "id": "gu_heng_more_knowledge",
+        "status": "covered",
+        "evidence": "顾衡先说‘灯别回正’，后又提醒‘别让它听第二声’；沈观澜据此判断顾衡早知道声音也是路，且不是普通新邻居。"
+      },
+      {
+        "id": "second_strike_redirects_to_yier",
+        "status": "covered",
+        "evidence": "冷线退回第四册到一半后分出第二道更细的线，沿桌脚和地面滑向墙根，方向不是门而是乙二；顾衡呼吸同时停住。"
+      }
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "id": "no_second_sound_micro_rule",
+        "content": "白玉片边角一声轻叩几乎引来锁孔潮气，沈观澜停止动作，三息内没有第二声后门外寒意才退开。"
+      },
+      {
+        "id": "blank_jade_edge_misdirection",
+        "content": "翻起白玉片露出的空白玉色可让水痕若认时辰则失望、若认白玉则偏，最终冷线落到空白边缘而非沈观澜。"
+      },
+      {
+        "id": "gu_heng_identity_suspicion_escalates",
+        "content": "沈观澜确认顾衡知道灯不能回正、第二声会被听见、门外东西不是巡夜弟子，因而怀疑他不该只是新邻居。"
+      }
+    ],
+    "deferred_to_volume_2": []
+  },
+  "disambiguation_result": {
+    "chapter": 69,
+    "chapter_title": "第二下",
+    "entity_groups": [
+      {
+        "surface": "沈观澜",
+        "resolved_id": "shen_guanlan",
+        "entity_type": "角色",
+        "mentions": [
+          "沈观澜",
+          "他"
+        ],
+        "confidence": 0.99,
+        "decision": "accepted",
+        "evidence": "全章为乙三屋内沈观澜主视角，继续承接第68章水痕追索危机。"
+      },
+      {
+        "surface": "顾衡",
+        "resolved_id": "gu_heng",
+        "entity_type": "角色",
+        "mentions": [
+          "顾衡",
+          "隔壁乙二",
+          "乙二墙后",
+          "新邻居"
+        ],
+        "confidence": 0.97,
+        "decision": "accepted",
+        "evidence": "正文明确隔壁乙二顾衡低声提示‘灯别回正’和‘别让它听第二声’，章末水痕第二道细线转向乙二时顾衡呼吸停住。"
+      },
+      {
+        "surface": "第四册/旧册/水痕",
+        "resolved_id": "fourth_volume_old_technique",
+        "entity_type": "物品",
+        "mentions": [
+          "第四册",
+          "旧册",
+          "旧皮页",
+          "水痕",
+          "冷线"
+        ],
+        "confidence": 0.97,
+        "decision": "accepted",
+        "evidence": "桌上第四册右下角水痕承接第68章第一下错位后继续发动第二下追索，并分出冷线。"
+      },
+      {
+        "surface": "白玉片",
+        "resolved_id": "beisi_yuan_night_lamp_schedule_jade",
+        "entity_type": "物品",
+        "mentions": [
+          "白玉片",
+          "玉片",
+          "三更刻痕",
+          "空白玉色"
+        ],
+        "confidence": 0.88,
+        "decision": "accepted_with_warning",
+        "warning": "别名查询仍未命中，但第68章已作为北四院夜灯时辰白玉片写入；本章刻痕、翻面和空白边功能连续。",
+        "evidence": "白玉片刻痕朝下，边缘吸夜灯青光；沈观澜用铜盘遮白点并翻起空白边，让水痕若认时辰则失望、若认白玉则偏。"
+      },
+      {
+        "surface": "铜盘/盘底灰质/灰影",
+        "resolved_id": "copper_plate_ashes",
+        "entity_type": "物品",
+        "mentions": [
+          "铜盘",
+          "盘底灰质",
+          "灰影",
+          "粉痕"
+        ],
+        "confidence": 0.9,
+        "decision": "accepted",
+        "evidence": "沈观澜用腕骨推铜盘遮住白玉片反光，盘底灰质拖出的灰影横在水痕和门缝之间，使水痕停顿。"
+      },
+      {
+        "surface": "北四院乙三",
+        "resolved_id": "beisi_yuan_yisan",
+        "entity_type": "地点",
+        "mentions": [
+          "乙三",
+          "屋里",
+          "门槛内侧",
+          "门缝",
+          "锁孔"
+        ],
+        "confidence": 0.94,
+        "decision": "accepted",
+        "evidence": "场景集中在沈观澜居住的乙三屋内与门前，水痕第二下从桌面、门缝、锁孔残潮间寻找路径。"
+      },
+      {
+        "surface": "北四院乙二",
+        "resolved_id": "beisi_yuan_yier",
+        "entity_type": "地点",
+        "mentions": [
+          "乙二",
+          "隔壁乙二",
+          "乙二墙后",
+          "墙根"
+        ],
+        "confidence": 0.93,
+        "decision": "accepted",
+        "evidence": "顾衡所在隔壁房间；章末第四册水痕第二道细线沿地面往墙根去，方向明确是乙二。"
+      },
+      {
+        "surface": "北四院/夜灯阵/基础聚灵纹",
+        "resolved_id": "beisi_yuan",
+        "entity_type": "地点",
+        "mentions": [
+          "北四院",
+          "夜灯阵",
+          "基础聚灵纹",
+          "旧脉",
+          "走廊尽头"
+        ],
+        "confidence": 0.86,
+        "decision": "accepted_with_warning",
+        "warning": "核心实体查询未列出北四院，但第68章已记录该地点与夜灯水阵脉络规则；本章继续推进同一空间规则。",
+        "evidence": "北四院夜灯阵压低，墙内基础聚灵纹被水意擦过而回流滞断，水声和潮气借旧脉牵引水痕。"
+      },
+      {
+        "surface": "门外无脚步的人/门外的东西",
+        "resolved_id": null,
+        "entity_type": "角色",
+        "mentions": [
+          "无脚步的人",
+          "门外的东西",
+          "门外潮气",
+          "那无脚步的人"
+        ],
+        "confidence": 0.46,
+        "decision": "low_confidence_not_committed",
+        "warning": "置信度低于0.5，身份、是否人形实体、是否与水痕操控者同一均无法确定；不自动写入实体。",
+        "evidence": "门外存在无脚步潮气，能贴近锁孔又退开，沈观澜判断它不是巡夜弟子，但正文未给出身份。"
+      }
+    ],
+    "pending": [],
+    "rejected": [
+      {
+        "surface": "门外无脚步的人/门外的东西",
+        "entity_type": "角色",
+        "mentions": [
+          "无脚步的人",
+          "门外的东西",
+          "门外潮气",
+          "那无脚步的人"
+        ],
+        "confidence": 0.46,
+        "reason": "低于0.5，待后续章节揭示身份后再建实体或合并。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "chapter": 69,
+      "payload": {
+        "field": "mental_state",
+        "old": "高度戒备且极度克制——门外人贴近时仍不开照缺，先用铜盘和暗灯错开水痕第一下追索，并保留第二下认人的风险判断",
+        "new": "高度戒备且判断更冷——明确第二下开始认路与声音，确认顾衡掌握不应属于新邻居的夜规知识；第二下未落自身却转向乙二后保持沉默观察",
+        "description": "第二下追索中，沈观澜从水痕借潮、借声和顾衡精准提示中判断规则升级，并怀疑顾衡身份。"
+      },
+      "event_id": "ch0069_state_shen_guanlan_mental"
+    },
+    {
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "chapter": 69,
+      "payload": {
+        "field": "ability.zhaoque.current_cost_baseline",
+        "old": "右手食指表层常态四点五、危急时顶到四点六，骨面四点八贴骨发冷；三更追索全过程仍未开启照缺",
+        "new": "右手食指表层在第二下追索中维持四点六并一度失去指腹触觉，骨面四点八贴骨发冷；仍未开启照缺",
+        "description": "沈观澜以腕骨和指节外侧操作铜盘、白玉片，指腹失觉仍不开照缺。"
+      },
+      "event_id": "ch0069_state_shen_guanlan_zhaoque_cost"
+    },
+    {
+      "event_type": "character_state_changed",
+      "subject": "fourth_volume_old_technique",
+      "chapter": 69,
+      "payload": {
+        "field": "anomaly.water_mark",
+        "old": "水痕三更时先认旧册位置、三更亮点和报出落点；会沿冷线绕过遮挡但可被铜盘与暗灯拖慢半息、骗错第一下，尚未证明会立刻认人或气息",
+        "new": "水痕第二下不再找同一空处，而会借门缝残潮、墙内旧脉与水滴声认路；声音也是路，无第二声会使锁孔潮气退开；冷线可被灰影、斜灯影和白玉空白边暂时偏转",
+        "description": "第四册水痕第二下从认落点升级为认路，门缝潮气、水滴声和第二声都成为追索媒介。"
+      },
+      "event_id": "ch0069_state_fourth_volume_second_route"
+    },
+    {
+      "event_type": "character_state_changed",
+      "subject": "fourth_volume_old_technique",
+      "chapter": 69,
+      "payload": {
+        "field": "risk",
+        "old": "旧册水痕追索至少能在三更向外报出旧册/时辰落点；临时错位只能骗第一下，若第二下改认人、气息或照缺痕仍会暴露沈观澜",
+        "new": "旧册水痕第二下未落沈观澜却未落空；退回旧册中途分出第二道细线沿桌脚和地面转向乙二，表明追索可改向邻近知情者或另一条路径",
+        "description": "第二下被沈观澜诱偏后没有消失，而是分线朝顾衡所在乙二移动。"
+      },
+      "event_id": "ch0069_state_fourth_volume_second_target_yier"
+    },
+    {
+      "event_type": "character_state_changed",
+      "subject": "gu_heng",
+      "chapter": 69,
+      "payload": {
+        "field": "knowledge",
+        "old": "知道灯暗、玉片和旧册水痕三更反应之间存在联系，也知道此刻开门危险",
+        "new": "知道灯不能回正、第二声会被水痕或门外潮气听见，并知道门外的东西不是巡夜弟子；其夜规知识超出普通北四院新邻居",
+        "description": "顾衡连续给出‘灯别回正’和‘别让它听第二声’，暴露更深夜规知识。"
+      },
+      "event_id": "ch0069_state_gu_heng_knowledge"
+    },
+    {
+      "event_type": "relationship_changed",
+      "subject": "gu_heng",
+      "chapter": 69,
+      "payload": {
+        "to_entity": "shen_guanlan",
+        "relationship_type": "半明示预警/隐藏旧因",
+        "description": "顾衡继续隔墙提示沈观澜规避规则，却只说一半；沈观澜据其知识判断他不只是新邻居。"
+      },
+      "event_id": "ch0069_rel_gu_heng_shen_half_warning"
+    },
+    {
+      "event_type": "relationship_changed",
+      "subject": "fourth_volume_old_technique",
+      "chapter": 69,
+      "payload": {
+        "to_entity": "gu_heng",
+        "relationship_type": "追索转向/疑似关联",
+        "description": "第四册水痕第二下未落沈观澜后分出细线转向顾衡所在乙二，显示顾衡与水痕追索或夜规可能存在未明关联。"
+      },
+      "event_id": "ch0069_rel_fourth_volume_gu_heng_target_shift"
+    },
+    {
+      "event_type": "world_rule_revealed",
+      "subject": "fourth_volume_old_technique",
+      "chapter": 69,
+      "payload": {
+        "rule_category": "旧册水痕追索机制",
+        "scope": "第四册旧册/三更第二下/北四院乙三乙二",
+        "rule_content": "第四册水痕第二下不再重复寻找第一下落空位置，而会借门缝残潮、墙内旧脉、水滴声和室内物件声认路；声音也是路，连续第二声会被听见并加速锁定。"
+      },
+      "event_id": "ch0069_rule_watermark_second_route"
+    },
+    {
+      "event_type": "world_rule_revealed",
+      "subject": "beisi_yuan",
+      "chapter": 69,
+      "payload": {
+        "rule_category": "北四院夜灯与水阵脉络",
+        "scope": "北四院夜灯阵/基础聚灵纹旧脉/门缝潮气",
+        "rule_content": "北四院夜灯阵压低后，墙内基础聚灵纹旧脉会被水意擦滞；门缝残潮、锁孔铜沿和走廊水滴声可互相牵引，使水痕追索从桌面延伸到房门、墙根和相邻房间。"
+      },
+      "event_id": "ch0069_rule_beisi_yuan_sound_water_route"
+    },
+    {
+      "event_type": "open_loop_created",
+      "subject": "fourth_volume_old_technique",
+      "chapter": 69,
+      "payload": {
+        "content": "第四册水痕第二下没有落到沈观澜身上，却也没有落空；它退回旧册中途分出第二道细线，沿桌脚和地面往乙二墙根滑去。",
+        "loop_type": "追索目标转移",
+        "unanswered_question": "第二道细线为什么转向顾衡所在乙二？顾衡是下一个目标，还是水痕在寻找真正知情者？",
+        "urgency": 9,
+        "planted_chapter": 69,
+        "expected_payoff": "下一章揭示水痕转向乙二后的落点、顾衡应对和其与旧册夜规的关联"
+      },
+      "event_id": "ch0069_loop_watermark_to_yier"
+    },
+    {
+      "event_type": "open_loop_created",
+      "subject": "gu_heng",
+      "chapter": 69,
+      "payload": {
+        "content": "顾衡知道灯不能回正、第二声会被听见，也知道门外的东西不是巡夜弟子；这些知识不该只属于一个北四院新邻居。",
+        "loop_type": "人物身份悬疑",
+        "unanswered_question": "顾衡究竟经历过什么，为什么懂得第四册水痕第二下和北四院夜间规则？",
+        "urgency": 8,
+        "planted_chapter": 69,
+        "expected_payoff": "后续揭示顾衡旧账、他与第四册或门外无脚步者的关系"
+      },
+      "event_id": "ch0069_loop_gu_heng_not_new_neighbor"
+    },
+    {
+      "event_type": "open_loop_created",
+      "subject": "beisi_yuan_yisan",
+      "chapter": 69,
+      "payload": {
+        "content": "白玉片边角一声轻叩立刻引门外潮气猛贴锁孔，三息无第二声后才退开，说明门外的东西会听声判断屋内路径。",
+        "loop_type": "门外威胁",
+        "unanswered_question": "门外无脚步潮气究竟是什么，它为何能借声音和锁孔靠近乙三？",
+        "urgency": 8,
+        "planted_chapter": 69,
+        "expected_payoff": "后续揭示门外潮气行人的身份和它与水痕第二下的关系"
+      },
+      "event_id": "ch0069_loop_door_thing_hears_sound"
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "location.current",
+      "old": "北四院乙三屋内——三更夜灯降档后以铜盘、白玉片和暗灯完成水痕临时错位，门外无声潮气经过",
+      "new": "北四院乙三屋内——第二下追索中仍守在桌前，不开门不开照缺，用铜盘灰影、暗灯斜影和白玉片空白边偏转冷线；章末冷线转向乙二",
+      "reason": "本章全程发生在乙三屋内，沈观澜没有移动第四册或开门，直到水痕第二道细线沿地面转向乙二。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "mental_state",
+      "old": "高度戒备且极度克制——门外人贴近时仍不开照缺，先用铜盘和暗灯错开水痕第一下追索，并保留第二下认人的风险判断",
+      "new": "高度戒备且判断更冷——明确第二下开始认路与声音，确认顾衡掌握不应属于新邻居的夜规知识；第二下未落自身却转向乙二后保持沉默观察",
+      "reason": "沈观澜从水痕借潮、借声、避开第一落空处的行为中判断其机制升级，并因顾衡两次精准提醒而怀疑其身份。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "ability.zhaoque.current_cost_baseline",
+      "old": "右手食指表层常态四点五、危急时顶到四点六，骨面四点八贴骨发冷；三更追索全过程仍未开启照缺",
+      "new": "右手食指表层在第二下追索中维持四点六并一度失去指腹触觉，骨面四点八贴骨发冷；仍未开启照缺",
+      "reason": "沈观澜用腕骨和指节外侧操作铜盘与白玉片，指腹一瞬失觉，但明确不能开照缺。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "items.night_lamp_schedule_jade",
+      "old": "北四院夜灯时辰白玉片——三更刻痕会被水痕冷线寻找；翻面、遮挡、暗灯和移位可暂时干扰其作为追索亮点的作用",
+      "new": "北四院夜灯时辰白玉片——刻痕朝下时不亮，边缘白点仍可能被水痕寻找；露出空白玉色可让水痕偏向非时辰落点，但碰撞声会引门外潮气贴近锁孔",
+      "reason": "沈观澜用铜盘遮住白玉片边缘白点，又翻起空白边使冷线偏落，但玉片叩声引发门外潮气猛贴锁孔。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "fourth_volume_old_technique",
+      "field": "anomaly.water_mark",
+      "old": "水痕三更时先认旧册位置、三更亮点和报出落点；会沿冷线绕过遮挡但可被铜盘与暗灯拖慢半息、骗错第一下，尚未证明会立刻认人或气息",
+      "new": "水痕第二下不再找同一空处，而会借门缝残潮、墙内旧脉与水滴声认路；声音也是路，无第二声会使锁孔潮气退开；冷线可被灰影、斜灯影和白玉空白边暂时偏转",
+      "reason": "水痕先嗅门缝残潮，又被走廊尽头一滴水声牵直；白玉片轻叩后它停住听声，三息无第二声才退回。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "fourth_volume_old_technique",
+      "field": "risk",
+      "old": "旧册水痕追索至少能在三更向外报出旧册/时辰落点；临时错位只能骗第一下，若第二下改认人、气息或照缺痕仍会暴露沈观澜",
+      "new": "旧册水痕第二下未落沈观澜却未落空；退回旧册中途分出第二道细线沿桌脚和地面转向乙二，表明追索可改向邻近知情者或另一条路径",
+      "reason": "章末冷线方向不是门而是乙二，顾衡呼吸同步停住，形成新的目标转移危机。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "field": "function.watermark_interference",
+      "old": "铜盘本身吸冷，盘底灰质可压散第四册水痕冷潮半分，使冷线绕行慢半息，可作为临时遮挡与错位工具",
+      "new": "铜盘除吸冷遮挡外，盘底灰质拖出的浅灰影能横在水痕与门缝残潮之间造成短暂停顿；铜盘遮白玉片反光、配合暗灯斜影可切慢冷线方向",
+      "reason": "沈观澜微推铜盘带出灰影后水痕和门缝潮气停顿，随后又用铜盘遮光，让灯影切慢被声音牵起的冷线。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "gu_heng",
+      "field": "current_activity",
+      "old": "三更时仍在乙二隔墙关注乙三动静；以咳声迫使门外人退半步，并用‘别换灯’、‘别开门’给沈观澜低声提示",
+      "new": "仍在北四院乙二隔墙压低呼吸，连续提醒沈观澜‘灯别回正’和‘别让它听第二声’；章末水痕第二道细线转向乙二时呼吸停住",
+      "reason": "顾衡在关键节点给出两句规则性提示，且在冷线指向乙二时出现直接反应。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "gu_heng",
+      "field": "knowledge",
+      "old": "知道灯暗、玉片和旧册水痕三更反应之间存在联系，也知道此刻开门危险",
+      "new": "知道灯不能回正、第二声会被水痕或门外潮气听见，并知道门外的东西不是巡夜弟子；其夜规知识超出普通北四院新邻居",
+      "reason": "沈观澜明确推断顾衡早知道声音也是路，也知道门外东西性质异常。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "gu_heng",
+      "field": "attitude_to_shen_guanlan",
+      "old": "仍有试探意味但明显在三更危机中给出避险信号，至少暂时帮助沈观澜不换灯、不冒然开门",
+      "new": "继续给出关键避险提示但只说一半，既帮助沈观澜避开第二声，又隐藏自身与旧册/夜规的更深关联；章末危机转向其所在乙二",
+      "reason": "顾衡提示有效却不解释全部，且水痕最终朝乙二而去。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "beisi_yuan_yisan",
+      "field": "night_condition",
+      "old": "三更时夜灯阵再降一档，基础聚灵纹回流短滞；乙三门外有人贴近到擦响锁孔，随后又有无脚步潮气掠过门缝",
+      "new": "第二下追索时乙三门槛残潮、锁孔铜沿、桌面空冷与灯影均成为路径变量；白玉片一声轻叩会引门外潮气猛贴锁孔，三息无第二声后才退开",
+      "reason": "水痕和门外潮气同时对门缝残潮、锁孔冷意、声音与灯影产生反应。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "beisi_yuan_yier",
+      "field": "night_activity",
+      "old": "三更时顾衡隔墙咳声、问灯并低声提醒沈观澜别开门",
+      "new": "顾衡在乙二隔墙压低呼吸并提示第二下规则；章末第四册水痕第二道细线沿地面向乙二墙根移动，乙二成为下一危机落点",
+      "reason": "冷线明确从乙三桌脚沿地面往墙根、乙二方向而去。",
+      "chapter": 69
+    },
+    {
+      "entity_id": "beisi_yuan",
+      "field": "night_rule.water_lamp_network",
+      "old": "三更夜灯阵降档会牵动基础聚灵纹；远处水属性旧阵基被拨动时，余震可沿同一灵纹脉络传至整条北四院石壁并打断水痕冷线",
+      "new": "北四院夜灯阵压低后，墙内旧脉可被水意擦滞，门缝潮气与走廊水滴声能成为水痕第二下认路媒介；声音也是路，连续声响会加速暴露落点",
+      "reason": "基础聚灵纹旧脉被水意擦过，水滴声落下时水痕冷线被牵起并拉直，顾衡据此提醒不能让它听第二声。",
+      "chapter": 69
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "action": "upsert",
+      "entity_type": "角色",
+      "canonical_name": "沈观澜",
+      "tier": "主要",
+      "is_protagonist": true,
+      "current": {
+        "location.current": "北四院乙三屋内——第二下追索中仍守在桌前，不开门不开照缺，用铜盘灰影、暗灯斜影和白玉片空白边偏转冷线；章末冷线转向乙二",
+        "mental_state": "高度戒备且判断更冷——明确第二下开始认路与声音，确认顾衡掌握不应属于新邻居的夜规知识；第二下未落自身却转向乙二后保持沉默观察",
+        "ability.zhaoque.current_cost_baseline": "右手食指表层在第二下追索中维持四点六并一度失去指腹触觉，骨面四点八贴骨发冷；仍未开启照缺",
+        "items.night_lamp_schedule_jade": "北四院夜灯时辰白玉片——刻痕朝下时不亮，边缘白点仍可能被水痕寻找；露出空白玉色可让水痕偏向非时辰落点，但碰撞声会引门外潮气贴近锁孔"
+      },
+      "chapter": 69
+    },
+    {
+      "entity_id": "fourth_volume_old_technique",
+      "action": "upsert",
+      "entity_type": "物品",
+      "canonical_name": "第四册旧册",
+      "tier": "核心",
+      "desc": "沈观澜从中层上册库借出的旧册，右下角水痕会在三更追索；第一下可被错位骗过，第二下会借潮气、旧脉和声音认路，并在未落沈观澜后分线转向乙二。",
+      "current": {
+        "holder": "shen_guanlan",
+        "location": "beisi_yuan_yisan桌上",
+        "risk": "旧册水痕第二下未落沈观澜却未落空；退回旧册中途分出第二道细线沿桌脚和地面转向乙二，表明追索可改向邻近知情者或另一条路径",
+        "anomaly.water_mark": "水痕第二下不再找同一空处，而会借门缝残潮、墙内旧脉与水滴声认路；声音也是路，无第二声会使锁孔潮气退开；冷线可被灰影、斜灯影和白玉空白边暂时偏转",
+        "temporary_countermeasure": "不挪旧册、不碰水痕；用铜盘灰影挡残潮、铜盘遮白玉片边缘白点、暗灯斜影切慢冷线，再以白玉空白边诱偏，同时避免第二声",
+        "second_strike_result": "没有落到沈观澜身上，也没有落空；第二道细冷线朝北四院乙二移动"
+      },
+      "chapter": 69
+    },
+    {
+      "entity_id": "beisi_yuan_night_lamp_schedule_jade",
+      "action": "upsert",
+      "entity_type": "物品",
+      "canonical_name": "北四院夜灯时辰白玉片",
+      "tier": "次要",
+      "desc": "顾衡赠予沈观澜的北四院夜灯时辰白玉片；三更刻痕与边缘白点都可能成为水痕寻找的亮点，翻出空白玉边可诱偏但声响危险。",
+      "current": {
+        "holder": "shen_guanlan",
+        "source": "gu_heng",
+        "function": "记录北四院夜灯变暗时辰，并作为第四册水痕三更追索的可见落点参照",
+        "relation_to_fourth_volume": "刻痕朝下时不亮，边缘白点仍可被水痕寻找；空白玉色可让认白玉的冷线偏离时辰刻痕",
+        "risk": "白玉片边角撞桌形成的轻叩会被门外潮气/水痕听见，若出现第二声可能暴露路径"
+      },
+      "chapter": 69
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "action": "upsert",
+      "entity_type": "物品",
+      "canonical_name": "铜盘灰质",
+      "tier": "核心",
+      "current": {
+        "holder": "shen_guanlan",
+        "state": "灰质沉底，随铜盘轻移在石桌上留下浅灰影/粉痕",
+        "function.watermark_interference": "铜盘除吸冷遮挡外，盘底灰质拖出的浅灰影能横在水痕与门缝残潮之间造成短暂停顿；铜盘遮白玉片反光、配合暗灯斜影可切慢冷线方向",
+        "relation_to_fourth_volume": "继续作为第四册水痕第二下追索中的临时遮挡、遮光和错路工具"
+      },
+      "chapter": 69
+    },
+    {
+      "entity_id": "gu_heng",
+      "action": "upsert",
+      "entity_type": "角色",
+      "canonical_name": "顾衡",
+      "tier": "重要",
+      "current": {
+        "location.current": "北四院乙二",
+        "current_activity": "仍在北四院乙二隔墙压低呼吸，连续提醒沈观澜‘灯别回正’和‘别让它听第二声’；章末水痕第二道细线转向乙二时呼吸停住",
+        "attitude_to_shen_guanlan": "继续给出关键避险提示但只说一半，既帮助沈观澜避开第二声，又隐藏自身与旧册/夜规的更深关联；章末危机转向其所在乙二",
+        "knowledge": "知道灯不能回正、第二声会被水痕或门外潮气听见，并知道门外的东西不是巡夜弟子；其夜规知识超出普通北四院新邻居",
+        "hidden_history": "不只是普通新邻居的嫌疑加深；可能与第四册水痕、北四院夜规或门外无脚步者有旧关联"
+      },
+      "chapter": 69
+    },
+    {
+      "entity_id": "beisi_yuan_yisan",
+      "action": "upsert",
+      "entity_type": "地点",
+      "canonical_name": "北四院乙三",
+      "tier": "次要",
+      "current": {
+        "resident": "shen_guanlan",
+        "neighbor": "gu_heng所在乙二最近",
+        "night_condition": "第二下追索时乙三门槛残潮、锁孔铜沿、桌面空冷与灯影均成为路径变量；白玉片一声轻叩会引门外潮气猛贴锁孔，三息无第二声后才退开",
+        "current_scene": "沈观澜在桌前用铜盘灰影、暗灯斜影和白玉空白边诱偏第四册水痕第二下，最终冷线转向乙二"
+      },
+      "chapter": 69
+    },
+    {
+      "entity_id": "beisi_yuan_yier",
+      "action": "upsert",
+      "entity_type": "地点",
+      "canonical_name": "北四院乙二",
+      "tier": "次要",
+      "current": {
+        "resident": "gu_heng",
+        "adjacent_to": "beisi_yuan_yisan",
+        "night_activity": "顾衡在乙二隔墙压低呼吸并提示第二下规则；章末第四册水痕第二道细线沿地面向乙二墙根移动，乙二成为下一危机落点"
+      },
+      "chapter": 69
+    },
+    {
+      "entity_id": "beisi_yuan",
+      "action": "upsert",
+      "entity_type": "地点",
+      "canonical_name": "北四院",
+      "tier": "次要",
+      "current": {
+        "night_rule.water_lamp_network": "北四院夜灯阵压低后，墙内旧脉可被水意擦滞，门缝潮气与走廊水滴声能成为水痕第二下认路媒介；声音也是路，连续声响会加速暴露落点",
+        "current_crisis": "无脚步潮气离开乙三门前后拖向乙二；第四册水痕第二道细线也沿地面转向乙二"
+      },
+      "chapter": 69
+    },
+    {
+      "from_entity": "shen_guanlan",
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "持有/第二下规避追索",
+      "description": "沈观澜继续持有第四册旧册，并在第二下追索中不开照缺，只以桌面物件、灯影和无第二声规避自身暴露；危机转向乙二。",
+      "chapter": 69
+    },
+    {
+      "from_entity": "gu_heng",
+      "to_entity": "shen_guanlan",
+      "relationship_type": "半明示预警/隐藏旧因",
+      "description": "顾衡继续隔墙提示沈观澜规避规则，却只说一半；沈观澜据其知识判断他不只是新邻居。",
+      "chapter": 69
+    },
+    {
+      "from_entity": "fourth_volume_old_technique",
+      "to_entity": "gu_heng",
+      "relationship_type": "追索转向/疑似关联",
+      "description": "第四册水痕第二下未落沈观澜后分出细线转向顾衡所在乙二，显示顾衡与水痕追索或夜规可能存在未明关联。",
+      "chapter": 69
+    },
+    {
+      "from_entity": "copper_plate_ashes",
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "遮挡/偏路工具",
+      "description": "铜盘灰影、遮光和斜灯影能让第四册水痕第二下短暂停顿或偏慢，是沈观澜争取半息的关键。",
+      "chapter": 69
+    },
+    {
+      "from_entity": "beisi_yuan_night_lamp_schedule_jade",
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "诱偏落点/声响风险",
+      "description": "白玉片空白边可诱偏认白玉的水痕，但玉片碰桌产生的轻叩会让门外潮气贴近锁孔并带来第二声风险。",
+      "chapter": 69
+    }
+  ],
+  "summary_text": "---\nchapter: 0069\ntime: \"三更后\"\nlocation: \"北四院乙三屋内\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 第一错位后→继续不开照缺应对第二下\", \"第四册旧册: 第一落点追索→第二下借潮与声音认路\", \"顾衡: 含混提醒→暴露更深夜规知识\"]\nhook_type: \"转移危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n第一下错位后，第四册水痕不再寻同一空处，而借门缝残潮、旧脉和水滴声认路。沈观澜不开门不开照缺，用铜盘灰影、暗灯斜影和白玉片空白边诱偏冷线，并避免第二声。顾衡隔墙提醒灯别回正、别让它听第二声，暴露异常知情。冷线最终未落沈观澜，却分出细线转向乙二。\n## 伏笔\n- [推进] 水痕第二下开始认路，声音也是路。\n- [埋设] 顾衡知道门外东西不是巡夜弟子。\n- [埋设] 第二道细线转向乙二，顾衡与旧册关联加深。\n## 承接点\n水痕转向乙二，顾衡将被迫应对或暴露旧因。\n",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}

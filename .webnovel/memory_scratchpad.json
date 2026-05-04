@@ -1,57 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-2968d0cf38fe13ae",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "reputation",
-      "value": "名声实质扩散至全族——管事主动确认、不认识正式弟子下意识让路、长老会议事话题聚焦'那个杂役'。沈观澜认知升级：名声=失去隐身衣，'一个失去隐身衣的人，不会比穿着隐身衣时更安全'。从'名声扩散'进入'名声反噬预警'阶段。",
-      "payload": {
-        "old_value": "公开指点同辈突破瓶颈引修炼场震动-消息传遍全族"
-      },
-      "status": "active",
-      "source_chapter": 29,
-      "evidence": [
-        "state_change:shen_guanlan:reputation:29"
-      ],
-      "updated_at": "2026-05-03T01:17:41"
-    },
-    {
-      "id": "mem-character_state-5f29bf0c9073211b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_qingyuan",
-      "field": "held_bargaining_chips",
-      "value": "持有残卷被撕部分的副本（'被撕掉的部分，不缺，有人留着'——第93行）。该筹码是唯一现存的原版功法完整文本，可证明被撕处的内容。沈清源以此为交易条件——'你需要找支持'暗示只有他愿意站出来。但筹码使用条件未明——是在审查启动后作为保护性证据？还是作为扳倒沈崇岳的武器？",
-      "payload": {
-        "old_value": "未知"
-      },
-      "status": "active",
-      "source_chapter": 29,
-      "evidence": [
-        "state_change:shen_qingyuan:held_bargaining_chips:29"
-      ],
-      "updated_at": "2026-05-03T01:17:41"
-    },
-    {
-      "id": "mem-character_state-a8aeb6778f541f1b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shoudang_laoren",
-      "field": "activity",
-      "value": "第29章下午在后山小路经过沈观澜身边，拎着布袋（轮廓像旧纸），看了沈观澜一眼。行为模式确认——老人所做之事避开白天和正式场合（深夜→后山小路），与查功法问题有关。沈观澜判断'他在查什么'但线与线之间尚未连接——老人的目的、阵营、是否与沈清源（'有人留着被撕掉的部分'）重合，均未明。",
-      "payload": {
-        "old_value": "第27章深夜在功法阁旧档室翻阅页边有批注的功法抄本——抄的不是普通注解"
-      },
-      "status": "active",
-      "source_chapter": 29,
-      "evidence": [
-        "state_change:shoudang_laoren:activity:29"
-      ],
-      "updated_at": "2026-05-03T01:17:41"
-    },
-    {
       "id": "mem-character_state-9b609b204af38c8c",
       "layer": "semantic",
       "category": "character_state",
@@ -5356,194 +5305,228 @@
       "updated_at": "2026-05-04T11:00:07"
     },
     {
-      "id": "mem-character_state-2de7eb0e1f470315",
+      "id": "mem-character_state-41da23071f929bd3",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
       "field": "location.current",
-      "value": "北四院乙三屋内——三更夜灯降档后以铜盘、白玉片和暗灯完成水痕临时错位，门外无声潮气经过",
+      "value": "北四院乙三屋内——第二下追索中仍守在桌前，不开门不开照缺，用铜盘灰影、暗灯斜影和白玉片空白边偏转冷线；章末冷线转向乙二",
       "payload": {
-        "old_value": "北四院乙三屋内——二更至三更前独自布置水痕观察局，隔壁乙二顾衡仍有动静"
+        "old_value": "北四院乙三屋内——三更夜灯降档后以铜盘、白玉片和暗灯完成水痕临时错位，门外无声潮气经过"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:shen_guanlan:location.current:68"
+        "state_change:shen_guanlan:location.current:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-91307d11251cf6c2",
+      "id": "mem-character_state-dd9731e79ef43e7c",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
       "field": "mental_state",
-      "value": "高度戒备且极度克制——门外人贴近时仍不开照缺，先用铜盘和暗灯错开水痕第一下追索，并保留第二下认人的风险判断",
+      "value": "高度戒备且判断更冷——明确第二下开始认路与声音，确认顾衡掌握不应属于新邻居的夜规知识；第二下未落自身却转向乙二后保持沉默观察",
       "payload": {
-        "old_value": "高度戒备且更趋冷静克制——不碰水痕、不急下结论，反复排除风、水、暗扣后确认旧册异常会暴露借书人"
+        "old_value": "高度戒备且极度克制——门外人贴近时仍不开照缺，先用铜盘和暗灯错开水痕第一下追索，并保留第二下认人的风险判断"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:shen_guanlan:mental_state:68"
+        "state_change:shen_guanlan:mental_state:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-a2546501cbbb952a",
+      "id": "mem-character_state-7056cc737e2cbdeb",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
       "field": "ability.zhaoque.current_cost_baseline",
-      "value": "右手食指表层常态四点五、危急时顶到四点六，骨面四点八贴骨发冷；三更追索全过程仍未开启照缺",
+      "value": "右手食指表层在第二下追索中维持四点六并一度失去指腹触觉，骨面四点八贴骨发冷；仍未开启照缺",
       "payload": {
-        "old_value": "右手食指表层凉意四点五，骨面残留四点八；水痕二次动时表层一度顶到四点六但未开启照缺"
+        "old_value": "右手食指表层常态四点五、危急时顶到四点六，骨面四点八贴骨发冷；三更追索全过程仍未开启照缺"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:shen_guanlan:ability.zhaoque.current_cost_baseline:68"
+        "state_change:shen_guanlan:ability.zhaoque.current_cost_baseline:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-4856905c72b08ce4",
+      "id": "mem-character_state-0a2ee9464668a047",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
       "field": "items.night_lamp_schedule_jade",
-      "value": "北四院夜灯时辰白玉片——三更刻痕会被水痕冷线寻找；翻面、遮挡、暗灯和移位可暂时干扰其作为追索亮点的作用",
+      "value": "北四院夜灯时辰白玉片——刻痕朝下时不亮，边缘白点仍可能被水痕寻找；露出空白玉色可让水痕偏向非时辰落点，但碰撞声会引门外潮气贴近锁孔",
       "payload": {
-        "old_value": "北四院夜灯时辰白玉片——确认无灵力暗扣；三更刻痕能与第四册水痕产生冷光/偏移呼应，是判断旧册认时辰的关键参照"
+        "old_value": "北四院夜灯时辰白玉片——三更刻痕会被水痕冷线寻找；翻面、遮挡、暗灯和移位可暂时干扰其作为追索亮点的作用"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:shen_guanlan:items.night_lamp_schedule_jade:68"
+        "state_change:shen_guanlan:items.night_lamp_schedule_jade:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-5ba42951bafbe118",
+      "id": "mem-character_state-6d1e0c08382fc9a5",
       "layer": "semantic",
       "category": "character_state",
       "subject": "fourth_volume_old_technique",
       "field": "anomaly.water_mark",
-      "value": "水痕三更时先认旧册位置、三更亮点和报出落点；会沿冷线绕过遮挡但可被铜盘与暗灯拖慢半息、骗错第一下，尚未证明会立刻认人或气息",
+      "value": "水痕第二下不再找同一空处，而会借门缝残潮、墙内旧脉与水滴声认路；声音也是路，无第二声会使锁孔潮气退开；冷线可被灰影、斜灯影和白玉空白边暂时偏转",
       "payload": {
-        "old_value": "米粒大小，边界清晰，不扩散；冷潮像从封皮内侧细线牵来，朝门外/三更刻痕保持方位感，能认时辰并可能对外暴露借书人"
+        "old_value": "水痕三更时先认旧册位置、三更亮点和报出落点；会沿冷线绕过遮挡但可被铜盘与暗灯拖慢半息、骗错第一下，尚未证明会立刻认人或气息"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:fourth_volume_old_technique:anomaly.water_mark:68"
+        "state_change:fourth_volume_old_technique:anomaly.water_mark:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-c2e6844410108fd9",
+      "id": "mem-character_state-5396744be4ab6873",
       "layer": "semantic",
       "category": "character_state",
       "subject": "fourth_volume_old_technique",
       "field": "risk",
-      "value": "旧册水痕追索至少能在三更向外报出旧册/时辰落点；临时错位只能骗第一下，若第二下改认人、气息或照缺痕仍会暴露沈观澜",
+      "value": "旧册水痕第二下未落沈观澜却未落空；退回旧册中途分出第二道细线沿桌脚和地面转向乙二，表明追索可改向邻近知情者或另一条路径",
       "payload": {
-        "old_value": "旧册借出后可能被水痕标记追索，并自行暴露借书人位置或时辰反应"
+        "old_value": "旧册水痕追索至少能在三更向外报出旧册/时辰落点；临时错位只能骗第一下，若第二下改认人、气息或照缺痕仍会暴露沈观澜"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:fourth_volume_old_technique:risk:68"
+        "state_change:fourth_volume_old_technique:risk:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-8adfa08d429c5865",
+      "id": "mem-character_state-da9a1662af69692b",
       "layer": "semantic",
       "category": "character_state",
       "subject": "copper_plate_ashes",
       "field": "function.watermark_interference",
-      "value": "铜盘本身吸冷，盘底灰质可压散第四册水痕冷潮半分，使冷线绕行慢半息，可作为临时遮挡与错位工具",
+      "value": "铜盘除吸冷遮挡外，盘底灰质拖出的浅灰影能横在水痕与门缝残潮之间造成短暂停顿；铜盘遮白玉片反光、配合暗灯斜影可切慢冷线方向",
       "payload": {
-        "old_value": "无"
+        "old_value": "铜盘本身吸冷，盘底灰质可压散第四册水痕冷潮半分，使冷线绕行慢半息，可作为临时遮挡与错位工具"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:copper_plate_ashes:function.watermark_interference:68"
+        "state_change:copper_plate_ashes:function.watermark_interference:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-2272501311a3f971",
+      "id": "mem-character_state-6d50efef671331eb",
       "layer": "semantic",
       "category": "character_state",
       "subject": "gu_heng",
       "field": "current_activity",
-      "value": "三更时仍在乙二隔墙关注乙三动静；以咳声迫使门外人退半步，并用‘别换灯’、‘别开门’给沈观澜低声提示",
+      "value": "仍在北四院乙二隔墙压低呼吸，连续提醒沈观澜‘灯别回正’和‘别让它听第二声’；章末水痕第二道细线转向乙二时呼吸停住",
       "payload": {
-        "old_value": "门后保持安静却仍有轻咳与低语，疑似关注沈观澜与第四册水痕反应"
+        "old_value": "三更时仍在乙二隔墙关注乙三动静；以咳声迫使门外人退半步，并用‘别换灯’、‘别开门’给沈观澜低声提示"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:gu_heng:current_activity:68"
+        "state_change:gu_heng:current_activity:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-d0fce7966e88b793",
+      "id": "mem-character_state-19a88c430f1ae2eb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "knowledge",
+      "value": "知道灯不能回正、第二声会被水痕或门外潮气听见，并知道门外的东西不是巡夜弟子；其夜规知识超出普通北四院新邻居",
+      "payload": {
+        "old_value": "知道灯暗、玉片和旧册水痕三更反应之间存在联系，也知道此刻开门危险"
+      },
+      "status": "active",
+      "source_chapter": 69,
+      "evidence": [
+        "state_change:gu_heng:knowledge:69"
+      ],
+      "updated_at": "2026-05-04T11:53:17"
+    },
+    {
+      "id": "mem-character_state-3e64378fa1fc3a23",
       "layer": "semantic",
       "category": "character_state",
       "subject": "gu_heng",
       "field": "attitude_to_shen_guanlan",
-      "value": "仍有试探意味但明显在三更危机中给出避险信号，至少暂时帮助沈观澜不换灯、不冒然开门",
+      "value": "继续给出关键避险提示但只说一半，既帮助沈观澜避开第二声，又隐藏自身与旧册/夜规的更深关联；章末危机转向其所在乙二",
       "payload": {
-        "old_value": "表面友善提醒，实则试探沈观澜借出的旧册"
+        "old_value": "仍有试探意味但明显在三更危机中给出避险信号，至少暂时帮助沈观澜不换灯、不冒然开门"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:gu_heng:attitude_to_shen_guanlan:68"
+        "state_change:gu_heng:attitude_to_shen_guanlan:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-7a322792113b4b89",
+      "id": "mem-character_state-fd28522733555681",
       "layer": "semantic",
       "category": "character_state",
       "subject": "beisi_yuan_yisan",
       "field": "night_condition",
-      "value": "三更时夜灯阵再降一档，基础聚灵纹回流短滞；乙三门外有人贴近到擦响锁孔，随后又有无脚步潮气掠过门缝",
+      "value": "第二下追索时乙三门槛残潮、锁孔铜沿、桌面空冷与灯影均成为路径变量；白玉片一声轻叩会引门外潮气猛贴锁孔，三息无第二声后才退开",
       "payload": {
-        "old_value": "二更后天井灵纹灯暗两档，基础聚灵纹降低；三更前灯光更低，走廊几乎无声"
+        "old_value": "三更时夜灯阵再降一档，基础聚灵纹回流短滞；乙三门外有人贴近到擦响锁孔，随后又有无脚步潮气掠过门缝"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:beisi_yuan_yisan:night_condition:68"
+        "state_change:beisi_yuan_yisan:night_condition:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-835471afcb9bb292",
+      "id": "mem-character_state-23eba464e6a00fea",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "beisi_yuan_yier",
+      "field": "night_activity",
+      "value": "顾衡在乙二隔墙压低呼吸并提示第二下规则；章末第四册水痕第二道细线沿地面向乙二墙根移动，乙二成为下一危机落点",
+      "payload": {
+        "old_value": "三更时顾衡隔墙咳声、问灯并低声提醒沈观澜别开门"
+      },
+      "status": "active",
+      "source_chapter": 69,
+      "evidence": [
+        "state_change:beisi_yuan_yier:night_activity:69"
+      ],
+      "updated_at": "2026-05-04T11:53:17"
+    },
+    {
+      "id": "mem-character_state-d947bc5c33c8bbb7",
       "layer": "semantic",
       "category": "character_state",
       "subject": "beisi_yuan",
       "field": "night_rule.water_lamp_network",
-      "value": "三更夜灯阵降档会牵动基础聚灵纹；远处水属性旧阵基被拨动时，余震可沿同一灵纹脉络传至整条北四院石壁并打断水痕冷线",
+      "value": "北四院夜灯阵压低后，墙内旧脉可被水意擦滞，门缝潮气与走廊水滴声能成为水痕第二下认路媒介；声音也是路，连续声响会加速暴露落点",
       "payload": {
-        "old_value": "无"
+        "old_value": "三更夜灯阵降档会牵动基础聚灵纹；远处水属性旧阵基被拨动时，余震可沿同一灵纹脉络传至整条北四院石壁并打断水痕冷线"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "state_change:beisi_yuan:night_rule.water_lamp_network:68"
+        "state_change:beisi_yuan:night_rule.water_lamp_network:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:17"
     },
     {
-      "id": "mem-character_state-e05e7bf77d9b1c3e",
+      "id": "mem-character_state-b506db998637fc17",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5554,14 +5537,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "entity_new:shen_guanlan:68"
+        "entity_new:shen_guanlan:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-character_state-2cbd3392fd53c6dd",
+      "id": "mem-character_state-ca2e039900be5c04",
       "layer": "semantic",
       "category": "character_state",
       "subject": "fourth_volume_old_technique",
@@ -5572,14 +5555,14 @@
         "type": "物品"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "entity_new:fourth_volume_old_technique:68"
+        "entity_new:fourth_volume_old_technique:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-character_state-ff0b7cad0d4f6f13",
+      "id": "mem-character_state-50ae7eda54296a75",
       "layer": "semantic",
       "category": "character_state",
       "subject": "beisi_yuan_night_lamp_schedule_jade",
@@ -5590,14 +5573,14 @@
         "type": "物品"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "entity_new:beisi_yuan_night_lamp_schedule_jade:68"
+        "entity_new:beisi_yuan_night_lamp_schedule_jade:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-character_state-5873b2a12c4159d0",
+      "id": "mem-character_state-84efd6c74ed260dd",
       "layer": "semantic",
       "category": "character_state",
       "subject": "copper_plate_ashes",
@@ -5608,14 +5591,14 @@
         "type": "物品"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "entity_new:copper_plate_ashes:68"
+        "entity_new:copper_plate_ashes:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-character_state-625503a9dfdc06a9",
+      "id": "mem-character_state-7b5ed2df9c953620",
       "layer": "semantic",
       "category": "character_state",
       "subject": "gu_heng",
@@ -5626,14 +5609,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "entity_new:gu_heng:68"
+        "entity_new:gu_heng:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-character_state-65b96aed543feff6",
+      "id": "mem-character_state-e2f05dd1dddbc10e",
       "layer": "semantic",
       "category": "character_state",
       "subject": "beisi_yuan_yisan",
@@ -5644,14 +5627,14 @@
         "type": "地点"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "entity_new:beisi_yuan_yisan:68"
+        "entity_new:beisi_yuan_yisan:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-character_state-30e02966f3ab7683",
+      "id": "mem-character_state-2099ca0d485e4f53",
       "layer": "semantic",
       "category": "character_state",
       "subject": "beisi_yuan_yier",
@@ -5662,14 +5645,14 @@
         "type": "地点"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "entity_new:beisi_yuan_yier:68"
+        "entity_new:beisi_yuan_yier:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-character_state-2edbe746fe70698a",
+      "id": "mem-character_state-b9dba376685579f0",
       "layer": "semantic",
       "category": "character_state",
       "subject": "beisi_yuan",
@@ -5680,11 +5663,11 @@
         "type": "地点"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "entity_new:beisi_yuan:68"
+        "entity_new:beisi_yuan:69"
       ],
-      "updated_at": "2026-05-04T11:19:20"
+      "updated_at": "2026-05-04T11:53:18"
     }
   ],
   "story_facts": [],
@@ -6806,104 +6789,44 @@
       "updated_at": "2026-05-04T11:00:08"
     },
     {
-      "id": "mem-world_rule-2f787caba25245cf",
+      "id": "mem-world_rule-9c29c419951eda21",
       "layer": "semantic",
       "category": "world_rule",
       "subject": "旧册水痕追索机制",
       "field": "world_rule_revealed",
-      "value": "第四册水痕三更第一下先认旧册位置、三更亮点与报出落点，并不会立刻锁定持有人、玄息、血气或照缺痕；通过遮挡、暗灯和移位可临时骗错第一下，但第二下若改认人或气息仍会失效。",
+      "value": "第四册水痕第二下不再重复寻找第一下落空位置，而会借门缝残潮、墙内旧脉、水滴声和室内物件声认路；声音也是路，连续第二声会被听见并加速锁定。",
       "payload": {
-        "scope": "第四册旧册/三更/北四院乙三",
-        "rule_text": "第四册水痕三更第一下先认旧册位置、三更亮点与报出落点，并不会立刻锁定持有人、玄息、血气或照缺痕；通过遮挡、暗灯和移位可临时骗错第一下，但第二下若改认人或气息仍会失效。"
+        "scope": "第四册旧册/三更第二下/北四院乙三乙二",
+        "rule_text": "第四册水痕第二下不再重复寻找第一下落空位置，而会借门缝残潮、墙内旧脉、水滴声和室内物件声认路；声音也是路，连续第二声会被听见并加速锁定。"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "memory_facts:world_rule:68"
+        "memory_facts:world_rule:69"
       ],
-      "updated_at": "2026-05-04T11:19:21"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-world_rule-ce2484ec1cf32223",
+      "id": "mem-world_rule-5843a732f37901bc",
       "layer": "semantic",
       "category": "world_rule",
       "subject": "北四院夜灯与水阵脉络",
       "field": "world_rule_revealed",
-      "value": "北四院三更夜灯阵降档会造成基础聚灵纹回流短滞；远处水属性旧阵基被拨动时，余震能沿同一灵纹脉络传到整条北四院石壁，并可能打断第四册水痕冷线。",
+      "value": "北四院夜灯阵压低后，墙内基础聚灵纹旧脉会被水意擦滞；门缝残潮、锁孔铜沿和走廊水滴声可互相牵引，使水痕追索从桌面延伸到房门、墙根和相邻房间。",
       "payload": {
-        "scope": "北四院夜间灵纹/水属性旧阵基",
-        "rule_text": "北四院三更夜灯阵降档会造成基础聚灵纹回流短滞；远处水属性旧阵基被拨动时，余震能沿同一灵纹脉络传到整条北四院石壁，并可能打断第四册水痕冷线。"
+        "scope": "北四院夜灯阵/基础聚灵纹旧脉/门缝潮气",
+        "rule_text": "北四院夜灯阵压低后，墙内基础聚灵纹旧脉会被水意擦滞；门缝残潮、锁孔铜沿和走廊水滴声可互相牵引，使水痕追索从桌面延伸到房门、墙根和相邻房间。"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "memory_facts:world_rule:68"
+        "memory_facts:world_rule:69"
       ],
-      "updated_at": "2026-05-04T11:19:21"
+      "updated_at": "2026-05-04T11:53:18"
     }
   ],
   "timeline": [],
   "open_loops": [
-    {
-      "id": "mem-open_loop-42c0af200604d99b",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "审查动议联署已完成——沈崇岳和沈崇礼的签名已落在同一份文件上。根据族规，联署是私下进行的，长老会开会之前就能完成。两条签过字的名字放在同一份文件上，审查就启动了——不需要公开表决，不需要站队。与此同时，沈崇岳在灵药坊市设下第二层陷阱——安排丹药观摩并以杂役搬货名义派沈观澜前往，诱其在公开场合展示看穿缺陷能力。若展示——审查有公开依据；若不展示——审查也已在冻结中进行。沈观澜目前仅知联署完成，尚不知坊市陷阱。",
-      "field": "status",
-      "value": "审查动议联署已完成——沈崇岳和沈崇礼的签名已落在同一份文件上。根据族规，联署是私下进行的，长老会开会之前就能完成。两条签过字的名字放在同一份文件上，审查就启动了——不需要公开表决，不需要站队。与此同时，沈崇岳在灵药坊市设下第二层陷阱——安排丹药观摩并以杂役搬货名义派沈观澜前往，诱其在公开场合展示看穿缺陷能力。若展示——审查有公开依据；若不展示——审查也已在冻结中进行。沈观澜目前仅知联署完成，尚不知坊市陷阱。",
-      "payload": {
-        "urgency": "极高",
-        "planted_chapter": 30,
-        "expected_payoff": "审查启动后的首次应对预计1-2章（第31-32章），灵药坊市陷阱兑现预计2-4章内",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 30,
-      "evidence": [
-        "memory_facts:open_loop:30"
-      ],
-      "updated_at": "2026-05-03T01:41:23"
-    },
-    {
-      "id": "mem-open_loop-69f3df9cd4526ed8",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈清源面对沈观澜升级后的交易条件——不是要副本，而是要撕毁功法者的身份。沈清源说'我知道'但没有告知具体名字。这意味着沈清源手中握有两个层次的筹码：1)残卷被撕部分的副本（可证明功法原貌）；2)撕毁正本者的身份（揭示功法缺陷的源头和掩盖链）。给出前者是交易，给出后者是站队。沈清源必须在两个选择之间做出决定——给一半则筹码贬值（沈观澜已明示这是'不完整的筹码'），给全部则彻底绑死在沈观澜的船上。同时沈清源的弃权策略面临被联署机制架空的风险——他可能还不知道沈崇礼已签字。",
-      "field": "status",
-      "value": "沈清源面对沈观澜升级后的交易条件——不是要副本，而是要撕毁功法者的身份。沈清源说'我知道'但没有告知具体名字。这意味着沈清源手中握有两个层次的筹码：1)残卷被撕部分的副本（可证明功法原貌）；2)撕毁正本者的身份（揭示功法缺陷的源头和掩盖链）。给出前者是交易，给出后者是站队。沈清源必须在两个选择之间做出决定——给一半则筹码贬值（沈观澜已明示这是'不完整的筹码'），给全部则彻底绑死在沈观澜的船上。同时沈清源的弃权策略面临被联署机制架空的风险——他可能还不知道沈崇礼已签字。",
-      "payload": {
-        "urgency": "高",
-        "planted_chapter": 30,
-        "expected_payoff": "沈清源的角色定位（交易方/盟友/旁观者）将在审查线和坊市线的压力下被逼出明确立场",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 30,
-      "evidence": [
-        "memory_facts:open_loop:30"
-      ],
-      "updated_at": "2026-05-03T01:41:23"
-    },
-    {
-      "id": "mem-open_loop-b478db0f8e89f3a5",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "搜房者第三次升级手法——从翻被角留褶口（第27章）到门上放头发（第28章）到本章撬门。门框外侧石缝离地三寸处留下细而短的白印——刀尖或金属薄片划过痕迹。门未被撬开——可能因门闩太紧或听到脚步声。沈观澜判断搜房目的已质变——'不是在搜集证据，是在测试容不容易进去。如果哪次门没有闩，下次就不会只搜房'。从信息刺探升级为潜在的人身威胁——搜房者想知道什么时候可以进入房间而不仅仅是看里面有什么。",
-      "field": "status",
-      "value": "搜房者第三次升级手法——从翻被角留褶口（第27章）到门上放头发（第28章）到本章撬门。门框外侧石缝离地三寸处留下细而短的白印——刀尖或金属薄片划过痕迹。门未被撬开——可能因门闩太紧或听到脚步声。沈观澜判断搜房目的已质变——'不是在搜集证据，是在测试容不容易进去。如果哪次门没有闩，下次就不会只搜房'。从信息刺探升级为潜在的人身威胁——搜房者想知道什么时候可以进入房间而不仅仅是看里面有什么。",
-      "payload": {
-        "urgency": "高",
-        "planted_chapter": 30,
-        "expected_payoff": "搜房者身份及目的的揭示将在后续审查/坊市线中交汇",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 30,
-      "evidence": [
-        "memory_facts:open_loop:30"
-      ],
-      "updated_at": "2026-05-03T01:41:23"
-    },
     {
       "id": "mem-open_loop-0980e8ea2734183b",
       "layer": "semantic",
@@ -8523,6 +8446,66 @@
         "memory_facts:open_loop:68"
       ],
       "updated_at": "2026-05-04T11:19:21"
+    },
+    {
+      "id": "mem-open_loop-5b6ac2e60174d7fa",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第四册水痕第二下没有落到沈观澜身上，却也没有落空；它退回旧册中途分出第二道细线，沿桌脚和地面往乙二墙根滑去。",
+      "field": "status",
+      "value": "第四册水痕第二下没有落到沈观澜身上，却也没有落空；它退回旧册中途分出第二道细线，沿桌脚和地面往乙二墙根滑去。",
+      "payload": {
+        "urgency": 9,
+        "planted_chapter": 69,
+        "expected_payoff": "下一章揭示水痕转向乙二后的落点、顾衡应对和其与旧册夜规的关联",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 69,
+      "evidence": [
+        "memory_facts:open_loop:69"
+      ],
+      "updated_at": "2026-05-04T11:53:18"
+    },
+    {
+      "id": "mem-open_loop-f8a36caee370acc4",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "顾衡知道灯不能回正、第二声会被听见，也知道门外的东西不是巡夜弟子；这些知识不该只属于一个北四院新邻居。",
+      "field": "status",
+      "value": "顾衡知道灯不能回正、第二声会被听见，也知道门外的东西不是巡夜弟子；这些知识不该只属于一个北四院新邻居。",
+      "payload": {
+        "urgency": 8,
+        "planted_chapter": 69,
+        "expected_payoff": "后续揭示顾衡旧账、他与第四册或门外无脚步者的关系",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 69,
+      "evidence": [
+        "memory_facts:open_loop:69"
+      ],
+      "updated_at": "2026-05-04T11:53:18"
+    },
+    {
+      "id": "mem-open_loop-60c0ae96cc0e6ab2",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "白玉片边角一声轻叩立刻引门外潮气猛贴锁孔，三息无第二声后才退开，说明门外的东西会听声判断屋内路径。",
+      "field": "status",
+      "value": "白玉片边角一声轻叩立刻引门外潮气猛贴锁孔，三息无第二声后才退开，说明门外的东西会听声判断屋内路径。",
+      "payload": {
+        "urgency": 8,
+        "planted_chapter": 69,
+        "expected_payoff": "后续揭示门外潮气行人的身份和它与水痕第二下的关系",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 69,
+      "evidence": [
+        "memory_facts:open_loop:69"
+      ],
+      "updated_at": "2026-05-04T11:53:18"
     }
   ],
   "reader_promises": [
@@ -8853,81 +8836,99 @@
       "updated_at": "2026-05-04T11:00:08"
     },
     {
-      "id": "mem-relationship-473325f3fbe34ef3",
+      "id": "mem-relationship-27228ed97b431765",
       "layer": "semantic",
       "category": "relationship",
       "subject": "shen_guanlan",
       "field": "fourth_volume_old_technique",
-      "value": "持有/临时规避追索",
+      "value": "持有/第二下规避追索",
       "payload": {
-        "description": "沈观澜仍持有第四册旧册，并通过铜盘、暗灯和白玉片错位暂时骗过水痕第一下追索，但后续认人风险未解除。",
+        "description": "沈观澜继续持有第四册旧册，并在第二下追索中不开照缺，只以桌面物件、灯影和无第二声规避自身暴露；危机转向乙二。",
         "to_entity": "fourth_volume_old_technique"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "relationship:shen_guanlan:fourth_volume_old_technique:68"
+        "relationship:shen_guanlan:fourth_volume_old_technique:69"
       ],
-      "updated_at": "2026-05-04T11:19:21"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-relationship-bbf4027829325492",
+      "id": "mem-relationship-7fc9d14d5e2ec595",
       "layer": "semantic",
       "category": "relationship",
       "subject": "gu_heng",
       "field": "shen_guanlan",
-      "value": "含混预警/疑似协助",
+      "value": "半明示预警/隐藏旧因",
       "payload": {
-        "description": "顾衡隔墙咳声和低语让沈观澜避开换灯、开门等危险动作，表现出比普通旁观者更深的知情。",
+        "description": "顾衡继续隔墙提示沈观澜规避规则，却只说一半；沈观澜据其知识判断他不只是新邻居。",
         "to_entity": "shen_guanlan"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "relationship:gu_heng:shen_guanlan:68"
+        "relationship:gu_heng:shen_guanlan:69"
       ],
-      "updated_at": "2026-05-04T11:19:21"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-relationship-58955b5ad958211c",
+      "id": "mem-relationship-a52559ef773747f4",
+      "layer": "semantic",
+      "category": "relationship",
+      "subject": "fourth_volume_old_technique",
+      "field": "gu_heng",
+      "value": "追索转向/疑似关联",
+      "payload": {
+        "description": "第四册水痕第二下未落沈观澜后分出细线转向顾衡所在乙二，显示顾衡与水痕追索或夜规可能存在未明关联。",
+        "to_entity": "gu_heng"
+      },
+      "status": "active",
+      "source_chapter": 69,
+      "evidence": [
+        "relationship:fourth_volume_old_technique:gu_heng:69"
+      ],
+      "updated_at": "2026-05-04T11:53:18"
+    },
+    {
+      "id": "mem-relationship-d2a6c56171f82108",
       "layer": "semantic",
       "category": "relationship",
       "subject": "copper_plate_ashes",
       "field": "fourth_volume_old_technique",
-      "value": "遮挡/错位工具",
+      "value": "遮挡/偏路工具",
       "payload": {
-        "description": "铜盘可压散并延迟第四册水痕冷线半息，是三更临时错位成功的关键道具。",
+        "description": "铜盘灰影、遮光和斜灯影能让第四册水痕第二下短暂停顿或偏慢，是沈观澜争取半息的关键。",
         "to_entity": "fourth_volume_old_technique"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "relationship:copper_plate_ashes:fourth_volume_old_technique:68"
+        "relationship:copper_plate_ashes:fourth_volume_old_technique:69"
       ],
-      "updated_at": "2026-05-04T11:19:21"
+      "updated_at": "2026-05-04T11:53:18"
     },
     {
-      "id": "mem-relationship-2a95b8a6a335a07e",
+      "id": "mem-relationship-4cc3574008a25bf4",
       "layer": "semantic",
       "category": "relationship",
       "subject": "beisi_yuan_night_lamp_schedule_jade",
       "field": "fourth_volume_old_technique",
-      "value": "三更亮点参照/可被误导落点",
+      "value": "诱偏落点/声响风险",
       "payload": {
-        "description": "白玉片三更刻痕会被水痕寻找；沈观澜通过翻面、暗灯和移位使水痕冷线偏错落点。",
+        "description": "白玉片空白边可诱偏认白玉的水痕，但玉片碰桌产生的轻叩会让门外潮气贴近锁孔并带来第二声风险。",
         "to_entity": "fourth_volume_old_technique"
       },
       "status": "active",
-      "source_chapter": 68,
+      "source_chapter": 69,
       "evidence": [
-        "relationship:beisi_yuan_night_lamp_schedule_jade:fourth_volume_old_technique:68"
+        "relationship:beisi_yuan_night_lamp_schedule_jade:fourth_volume_old_technique:69"
       ],
-      "updated_at": "2026-05-04T11:19:21"
+      "updated_at": "2026-05-04T11:53:18"
     }
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-04T11:19:21",
+    "last_updated": "2026-05-04T11:53:18",
     "total_items": 500
   }
 }

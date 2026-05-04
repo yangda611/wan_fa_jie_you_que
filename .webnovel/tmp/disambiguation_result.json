@@ -1,111 +1,151 @@
 {
-  "chapter": 68,
-  "chapter_title": "三更",
+  "chapter": 69,
+  "chapter_title": "第二下",
   "entity_groups": [
     {
       "surface": "沈观澜",
       "resolved_id": "shen_guanlan",
       "entity_type": "角色",
-      "mentions": ["沈观澜", "他"],
+      "mentions": [
+        "沈观澜",
+        "他"
+      ],
       "confidence": 0.99,
       "decision": "accepted",
-      "evidence": "全章延续第67章乙三屋内主视角，沈观澜继续测试第四册水痕并压住照缺。"
+      "evidence": "全章为乙三屋内沈观澜主视角，继续承接第68章水痕追索危机。"
     },
     {
       "surface": "顾衡",
       "resolved_id": "gu_heng",
       "entity_type": "角色",
-      "mentions": ["顾衡", "隔壁乙二", "乙二墙后"],
-      "confidence": 0.96,
+      "mentions": [
+        "顾衡",
+        "隔壁乙二",
+        "乙二墙后",
+        "新邻居"
+      ],
+      "confidence": 0.97,
       "decision": "accepted",
-      "evidence": "正文明确隔壁乙二顾衡咳嗽、隔墙问灯并提醒别开门；与索引中北四院乙二顾衡连续。"
+      "evidence": "正文明确隔壁乙二顾衡低声提示‘灯别回正’和‘别让它听第二声’，章末水痕第二道细线转向乙二时顾衡呼吸停住。"
     },
     {
-      "surface": "第四册",
+      "surface": "第四册/旧册/水痕",
       "resolved_id": "fourth_volume_old_technique",
       "entity_type": "物品",
-      "mentions": ["第四册", "旧册", "封皮", "水痕"],
-      "confidence": 0.96,
+      "mentions": [
+        "第四册",
+        "旧册",
+        "旧皮页",
+        "水痕",
+        "冷线"
+      ],
+      "confidence": 0.97,
       "decision": "accepted",
-      "evidence": "承接上一章桌上第四册旧册，右下角水痕在三更继续认时辰与落点。"
+      "evidence": "桌上第四册右下角水痕承接第68章第一下错位后继续发动第二下追索，并分出冷线。"
     },
     {
       "surface": "白玉片",
       "resolved_id": "beisi_yuan_night_lamp_schedule_jade",
       "entity_type": "物品",
-      "mentions": ["白玉片", "玉片", "三更刻痕"],
-      "confidence": 0.91,
-      "decision": "accepted",
-      "warning": "别名查询未命中，但上一章 extraction 已记录为北四院夜灯时辰白玉片；本章仍是同一块刻有三更时辰的玉片。",
-      "evidence": "白玉片三更刻痕在夜灯降档时变冷，沈观澜通过翻面、移位和暗灯干扰水痕对它的锁定。"
+      "mentions": [
+        "白玉片",
+        "玉片",
+        "三更刻痕",
+        "空白玉色"
+      ],
+      "confidence": 0.88,
+      "decision": "accepted_with_warning",
+      "warning": "别名查询仍未命中，但第68章已作为北四院夜灯时辰白玉片写入；本章刻痕、翻面和空白边功能连续。",
+      "evidence": "白玉片刻痕朝下，边缘吸夜灯青光；沈观澜用铜盘遮白点并翻起空白边，让水痕若认时辰则失望、若认白玉则偏。"
     },
     {
-      "surface": "铜盘/灰质",
+      "surface": "铜盘/盘底灰质/灰影",
       "resolved_id": "copper_plate_ashes",
       "entity_type": "物品",
-      "mentions": ["铜盘", "灰质", "盘底的灰质"],
-      "confidence": 0.88,
+      "mentions": [
+        "铜盘",
+        "盘底灰质",
+        "灰影",
+        "粉痕"
+      ],
+      "confidence": 0.9,
       "decision": "accepted",
-      "warning": "实体名为铜盘灰质，但本章有效机制主要来自铜盘本身吸冷，灰质仅压散冷潮半分。",
-      "evidence": "铜盘被沈观澜推到第四册与白玉片之间，冷线撞盘散成两缕并慢半息。"
-    },
-    {
-      "surface": "碎皮页旧边",
-      "resolved_id": "beast_skin_scroll_51",
-      "entity_type": "物品",
-      "mentions": ["碎皮页旧边", "旧边"],
-      "confidence": 0.6,
-      "decision": "accepted_with_warning",
-      "warning": "别名未命中；仅作为桌面旧边/兽皮残页连续道具参与遮挡测试，不新增独立实体。",
-      "evidence": "沈观澜用碎皮页旧边放在白玉片和第四册之间，测试结果旧边不动。"
+      "evidence": "沈观澜用腕骨推铜盘遮住白玉片反光，盘底灰质拖出的灰影横在水痕和门缝之间，使水痕停顿。"
     },
     {
       "surface": "北四院乙三",
       "resolved_id": "beisi_yuan_yisan",
       "entity_type": "地点",
-      "mentions": ["乙三", "屋里", "门前", "门缝", "沈观澜房间"],
-      "confidence": 0.93,
+      "mentions": [
+        "乙三",
+        "屋里",
+        "门槛内侧",
+        "门缝",
+        "锁孔"
+      ],
+      "confidence": 0.94,
       "decision": "accepted",
-      "evidence": "场景集中在沈观澜居住的北四院乙三屋内及门外走廊，索引已有地点。"
+      "evidence": "场景集中在沈观澜居住的乙三屋内与门前，水痕第二下从桌面、门缝、锁孔残潮间寻找路径。"
     },
     {
       "surface": "北四院乙二",
       "resolved_id": "beisi_yuan_yier",
       "entity_type": "地点",
-      "mentions": ["乙二", "隔壁乙二", "乙二墙后"],
-      "confidence": 0.9,
+      "mentions": [
+        "乙二",
+        "隔壁乙二",
+        "乙二墙后",
+        "墙根"
+      ],
+      "confidence": 0.93,
       "decision": "accepted",
-      "evidence": "顾衡所在隔壁房间，咳声与低语均从乙二墙后传来；索引已有地点。"
+      "evidence": "顾衡所在隔壁房间；章末第四册水痕第二道细线沿地面往墙根去，方向明确是乙二。"
     },
     {
-      "surface": "北四院",
+      "surface": "北四院/夜灯阵/基础聚灵纹",
       "resolved_id": "beisi_yuan",
       "entity_type": "地点",
-      "mentions": ["北四院", "整条北四院", "天井", "走廊尽头"],
+      "mentions": [
+        "北四院",
+        "夜灯阵",
+        "基础聚灵纹",
+        "旧脉",
+        "走廊尽头"
+      ],
       "confidence": 0.86,
       "decision": "accepted_with_warning",
-      "warning": "核心查询未列出该实体，但上下文中北四院为已反复出现的大地点；用于记录夜灯阵和水属性旧阵基余震的空间规则。",
-      "evidence": "夜灯阵降档、基础聚灵纹降低，整条北四院石壁被远处水属性旧阵基余震牵动。"
+      "warning": "核心实体查询未列出北四院，但第68章已记录该地点与夜灯水阵脉络规则；本章继续推进同一空间规则。",
+      "evidence": "北四院夜灯阵压低，墙内基础聚灵纹被水意擦过而回流滞断，水声和潮气借旧脉牵引水痕。"
     },
     {
-      "surface": "未知门外人/无脚步经过者",
+      "surface": "门外无脚步的人/门外的东西",
       "resolved_id": null,
       "entity_type": "角色",
-      "mentions": ["那个人", "门外脚步", "有人", "无脚步声的人"],
-      "confidence": 0.44,
+      "mentions": [
+        "无脚步的人",
+        "门外的东西",
+        "门外潮气",
+        "那无脚步的人"
+      ],
+      "confidence": 0.46,
       "decision": "low_confidence_not_committed",
-      "warning": "置信度低于0.5，未自动写入实体；仅作为悬念事件记录。",
-      "evidence": "门外人先以脚步停在乙三门前并擦响锁孔，后又无脚步从乙三门前经过，只带潮气，身份无法确认。"
+      "warning": "置信度低于0.5，身份、是否人形实体、是否与水痕操控者同一均无法确定；不自动写入实体。",
+      "evidence": "门外存在无脚步潮气，能贴近锁孔又退开，沈观澜判断它不是巡夜弟子，但正文未给出身份。"
     }
   ],
   "pending": [],
   "rejected": [
     {
-      "surface": "未知门外人/无脚步经过者",
+      "surface": "门外无脚步的人/门外的东西",
       "entity_type": "角色",
-      "mentions": ["那个人", "门外脚步", "有人", "无脚步声的人"],
-      "confidence": 0.44,
-      "reason": "身份、阵营与是否同一人均无法确定且置信度低于0.5，未自动消歧为实体，未写入 entities_appeared/entity_deltas。"
+      "mentions": [
+        "无脚步的人",
+        "门外的东西",
+        "门外潮气",
+        "那无脚步的人"
+      ],
+      "confidence": 0.46,
+      "reason": "低于0.5，待后续章节揭示身份后再建实体或合并。"
     }
   ]
 }
