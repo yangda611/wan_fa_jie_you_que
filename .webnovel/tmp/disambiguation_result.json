@@ -1,6 +1,73 @@
 {
-  "chapter": 65,
-  "chapter_title": "封条之下",
-  "entity_groups": [],
+  "chapter": 66,
+  "chapter_title": "新邻居",
+  "entity_groups": [
+    {
+      "surface": "沈观澜",
+      "resolved_id": "shen_guanlan",
+      "entity_type": "角色",
+      "mentions": ["沈观澜", "他"],
+      "confidence": 0.98,
+      "decision": "accepted",
+      "evidence": "主角视角全章行动与已知主角别名匹配。"
+    },
+    {
+      "surface": "顾衡",
+      "resolved_id": "gu_heng",
+      "entity_type": "角色",
+      "mentions": ["顾衡", "顾师兄", "年轻人", "新邻居"],
+      "confidence": 0.94,
+      "decision": "accepted_new",
+      "evidence": "索引未找到别名顾衡；正文自报北四院乙二顾衡，身份明确。"
+    },
+    {
+      "surface": "北四院乙三",
+      "resolved_id": "beisi_yuan_yisan",
+      "entity_type": "地点",
+      "mentions": ["乙三", "屋里", "门内"],
+      "confidence": 0.86,
+      "decision": "accepted_new",
+      "evidence": "乙三今日换了人，沈观澜从末等院搬入的新居。"
+    },
+    {
+      "surface": "北四院乙二",
+      "resolved_id": "beisi_yuan_yier",
+      "entity_type": "地点",
+      "mentions": ["乙二", "北四院乙二"],
+      "confidence": 0.86,
+      "decision": "accepted_new",
+      "evidence": "顾衡自称北四院乙二，且章末乙二的门合上。"
+    },
+    {
+      "surface": "第四册",
+      "resolved_id": "fourth_volume_old_technique",
+      "entity_type": "物品",
+      "mentions": ["第四册", "旧册", "借出来的那一本"],
+      "confidence": 0.84,
+      "decision": "accepted_new",
+      "warning": "书名和编号未在本章明示，暂以描述性ID记录，后续若揭名需合并。",
+      "evidence": "从中层上册库借出、被顾衡暗示有人等很久且不让人要。"
+    },
+    {
+      "surface": "白玉片",
+      "resolved_id": "beisi_yuan_night_lamp_schedule_jade",
+      "entity_type": "物品",
+      "mentions": ["白玉片", "认门礼"],
+      "confidence": 0.9,
+      "decision": "accepted_new",
+      "evidence": "顾衡递给沈观澜的北四院夜灯时辰玉片。"
+    },
+    {
+      "surface": "铜盘灰质",
+      "resolved_id": "copper_plate_ashes",
+      "entity_type": "物品",
+      "mentions": ["铜盘", "灰质"],
+      "confidence": 0.82,
+      "decision": "accepted",
+      "warning": "别名铜盘灰质未命中，但核心实体 copper_plate_ashes 的 holder 与正文物件一致。",
+      "evidence": "铜盘灰质仍在沈观澜桌上沉底不动。"
+    }
+  ],
+  "pending": [],
   "rejected": []
 }

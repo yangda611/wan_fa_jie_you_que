@@ -1,110 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-053e863783ddf60b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "theory_assessment",
-      "value": "通过沈崇岳单独补考——以信息管理策略（选一遮一藏一）通过。",
-      "payload": {
-        "old_value": "功法理论考核为空（杂役弟子不考）"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "state_change:shen_guanlan:theory_assessment:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
-      "id": "mem-character_state-3a75556033cd0102",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "suspicion_level",
-      "value": "极高危-沈崇岳确信藏拙+看穿信息策略，下令调查入杂役房前全部过往，定性为'这不是眼力是判断力'",
-      "payload": {
-        "old_value": "高危-沈崇岳下令必除"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "state_change:shen_guanlan:suspicion_level:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
-      "id": "mem-character_state-bc86009f01e1077e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "assessment_of_guanlan",
-      "value": "策略性藏拙者-知道比说出来的多-在即时评估对手意图后量刑输出信息。定性升级：'这不是眼力是判断力'。",
-      "payload": {
-        "old_value": "异类杂役弟子-修炼速度异常需尽快处理"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "state_change:shen_chongyue:assessment_of_guanlan:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
-      "id": "mem-character_state-5862cfb4bdd66357",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "intent_toward_guanlan",
-      "value": "先查后定-下令调查背景。从'消除威胁'转为'理解威胁来源'，敌意未减但审慎度升高。",
-      "payload": {
-        "old_value": "必欲除之-拍案下令处理"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "state_change:shen_chongyue:intent_toward_guanlan:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
-      "id": "mem-character_state-88033fba2558b862",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "zayifang_guanshi",
-      "field": "first_seen",
-      "value": "杂役房管事",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "entity_new:zayifang_guanshi:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
-      "id": "mem-character_state-fa32682b85a0845d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "unknown_eavesdropper",
-      "field": "first_seen",
-      "value": "门外偷听者（身份未明）",
-      "payload": {
-        "tier": "装饰",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "entity_new:unknown_eavesdropper:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
       "id": "mem-character_state-3b40f4b83803a2f4",
       "layer": "semantic",
       "category": "character_state",
@@ -153,24 +49,6 @@
       "source_chapter": 27,
       "evidence": [
         "entity_new:gongfage_laoren:27"
-      ],
-      "updated_at": "2026-05-03T00:31:30"
-    },
-    {
-      "id": "mem-character_state-74b423e42553f67c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gongfa_ge",
-      "field": "first_seen",
-      "value": "功法阁",
-      "payload": {
-        "tier": "普通",
-        "type": "地点"
-      },
-      "status": "active",
-      "source_chapter": 27,
-      "evidence": [
-        "entity_new:gongfa_ge:27"
       ],
       "updated_at": "2026-05-03T00:31:30"
     },
@@ -1224,23 +1102,6 @@
       "source_chapter": 36,
       "evidence": [
         "state_change:shen_guanlan:knowledge.第三票执票人:36"
-      ],
-      "updated_at": "2026-05-03T04:55:49"
-    },
-    {
-      "id": "mem-character_state-039211672daa8073",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "mental_state",
-      "value": "晨起右手改善到慢五拍给了行动窗口。从沈清源处获得第三票执票人的行为模式线索并确定此人在复盘会上出现过——但沈清源不直接告诉名字（'没想起来——告诉你名字也没用'）。在测试广场通过照缺发现玄钟胎里缺——信息密度极大（暗纹、内层裂缝、缺失的第十道灵纹）。发现石台上的脚印磨损——第三票执票人的站立场地的物理证据。到东院后沈崇岳告知功法阁记录缺关键页——'公开论证的底气被抽了三分之一'。战略性退让：不再反提一军，而是'让沈崇岳觉得自己已经赢了这一轮'。部分披露照缺——只说'看'不说'修正'，将能力归因于杂役翻东西的经验而非天赋。判断'但退的路上他还要多挖一尺'——以退为进。回杂役房后整合四条线索：功法阁记录缺页、第三票执票人线索、玄钟内层老裂缝、石台上双脚并拢的脚印。计划明天：上午在沈崇岳面前修正功法（修正一次=照缺开一次=玄钟可往深看一层），下午见沈清源拿撕页，晚上再去测试广场。",
-      "payload": {
-        "old_value": "在沈崇岳的棋盘上走了一手反棋——以功法牌将沈崇岳将了一军争取一天时间。认知突破：要推翻的是沈家评判修炼者的规则体系。优势是暂时的——沈崇岳查完功法阁后会获得新筹码。右手慢七拍需左手帮攥。计划三步——今晚休息，明天见沈清源查第三票，后天见沈崇岳。"
-      },
-      "status": "active",
-      "source_chapter": 36,
-      "evidence": [
-        "state_change:shen_guanlan:mental_state:36"
       ],
       "updated_at": "2026-05-03T04:55:49"
     },
@@ -5395,23 +5256,6 @@
       "updated_at": "2026-05-03T18:15:25"
     },
     {
-      "id": "mem-character_state-fba59ac3520d3c67",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "北七院丙十七——金肃季第20天——四下钟响——外门广场集合——小考公告——末等第一个报名——功法殿东侧测试台登记——回北七院——晚上制定小考策略（功法演试七成——双线不展——夹角不露——实战对决两难）——在黑暗中把断潮诀七成骨架又过了一遍——涌泉折返——府窍——停——夹角停半息——肌腱多了半线韧性",
-      "payload": {
-        "old_value": "北七院丙十七——金肃季第16天——方知砚在矮墙外叫住沈观澜——建立合作关系——获知海潮遗卷信息——章末回丙十七——暗红底不退但习惯了——在黑暗中继续夹缝活法循环"
-      },
-      "status": "active",
-      "source_chapter": 61,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:61"
-      ],
-      "updated_at": "2026-05-03T20:43:00"
-    },
-    {
       "id": "mem-character_state-058b79fd98cbc726",
       "layer": "semantic",
       "category": "character_state",
@@ -5633,24 +5477,6 @@
       "updated_at": "2026-05-03T20:43:00"
     },
     {
-      "id": "mem-character_state-178e63d2df1a2f85",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 61,
-      "evidence": [
-        "entity_new:shen_guanlan:61"
-      ],
-      "updated_at": "2026-05-03T20:43:00"
-    },
-    {
       "id": "mem-character_state-90aa10b7c0c4d748",
       "layer": "semantic",
       "category": "character_state",
@@ -5775,64 +5601,203 @@
         "entity_new:bing_shiba:61"
       ],
       "updated_at": "2026-05-03T20:43:01"
+    },
+    {
+      "id": "mem-character_state-0516bc5b7cfbaa55",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "北四院乙三新居——夜里顾衡认门后独处——第四册封皮右下角出现未干水痕",
+      "payload": {
+        "old_value": "北四院乙三新居，桌上有第四册、碎皮页与铜盘灰质"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-a7a6df9b0c697896",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "mental_state",
+      "value": "高度戒备且克制——未开照缺，以鞋底灰、袖口潮、书牌压痕判断顾衡至少知道自己去过中层上册库；章末因第四册异常水痕确认暗处风险逼近",
+      "payload": {
+        "old_value": "研读第四册后因门外敲门保持警惕"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "state_change:shen_guanlan:mental_state:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-4768bfbb02dc195f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque.current_cost_baseline",
+      "value": "右手食指凉意四点五，顾衡上门全过程未开照缺且凉意稳定",
+      "payload": {
+        "old_value": "右手食指凉意四点五"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque.current_cost_baseline:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-efb1f8f74544be33",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "items.night_lamp_schedule_jade",
+      "value": "北四院夜灯时辰白玉片——顾衡赠予，刻有二更、三更、五更灯暗时刻，无灵力暗扣",
+      "payload": {
+        "old_value": "无"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "state_change:shen_guanlan:items.night_lamp_schedule_jade:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-0673f2316756c2b8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "fourth_volume_old_technique",
+      "field": "status",
+      "value": "仍在沈观澜乙三桌上；封皮右下角出现米粒宽、未干的极浅水痕，来源异常",
+      "payload": {
+        "old_value": "沈观澜借出后放在乙三桌上，与碎皮页、铜盘灰质并列"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "state_change:fourth_volume_old_technique:status:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-f32d3cea6710ea13",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "entity_new:shen_guanlan:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-ff0e85603e69f7ed",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "first_seen",
+      "value": "顾衡",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "entity_new:gu_heng:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-5718ba566fc0b9b7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "beisi_yuan_yisan",
+      "field": "first_seen",
+      "value": "北四院乙三",
+      "payload": {
+        "tier": "次要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "entity_new:beisi_yuan_yisan:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-f6dfe7fca0a2b644",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "beisi_yuan_yier",
+      "field": "first_seen",
+      "value": "北四院乙二",
+      "payload": {
+        "tier": "次要",
+        "type": "地点"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "entity_new:beisi_yuan_yier:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-5d532b070a59937b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "fourth_volume_old_technique",
+      "field": "first_seen",
+      "value": "第四册旧册",
+      "payload": {
+        "tier": "核心",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "entity_new:fourth_volume_old_technique:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-character_state-26b877ddb7f375c2",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "beisi_yuan_night_lamp_schedule_jade",
+      "field": "first_seen",
+      "value": "北四院夜灯时辰白玉片",
+      "payload": {
+        "tier": "次要",
+        "type": "物品"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "entity_new:beisi_yuan_night_lamp_schedule_jade:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
     }
   ],
   "story_facts": [],
   "world_rules": [
-    {
-      "id": "mem-world_rule-403956d88c8976f6",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "功法篡改与经脉损害",
-      "field": "world_rule_revealed",
-      "value": "沉渊诀基础行气原理为'引而不发、敛而不急'——所有从沉渊诀分化出来的沈家功法收势都应该是缓的。故意篡改功法可通过三类手法实现隐蔽破坏：1)行气路线微偏移（如尺泽导曲池绕手三里，累积逆行节点）；2)收势原则反转（如'敛而不急'改为'去而不留'，三月后窍穴漏气）；3)关键窍穴处理反向（如肩髎多加'宜放不宜收'，短期气感反馈增强但三月后肩前窍穴漏气蔓延整条经脉）。三处改动叠加可在三个月内废掉修炼者整条手三阴经。改动者需具备远高于立窍境的功法造诣。",
-      "payload": {
-        "scope": "沈家功法通用原理",
-        "rule_text": "沉渊诀基础行气原理为'引而不发、敛而不急'——所有从沉渊诀分化出来的沈家功法收势都应该是缓的。故意篡改功法可通过三类手法实现隐蔽破坏：1)行气路线微偏移（如尺泽导曲池绕手三里，累积逆行节点）；2)收势原则反转（如'敛而不急'改为'去而不留'，三月后窍穴漏气）；3)关键窍穴处理反向（如肩髎多加'宜放不宜收'，短期气感反馈增强但三月后肩前窍穴漏气蔓延整条经脉）。三处改动叠加可在三个月内废掉修炼者整条手三阴经。改动者需具备远高于立窍境的功法造诣。"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "memory_facts:world_rule:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
-      "id": "mem-world_rule-02be1189f2fd5188",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "沉渊诀功法结构与蓄意破坏",
-      "field": "world_rule_revealed",
-      "value": "沉渊诀被蓄意铸造入系统性损伤路线——功法本身在缓慢毁掉修炼者的窍穴根基。损伤从第四重开始出现零星记录（肩髎穴感应迟钝、尺泽至手三里沿线经脉壁变薄、窍穴漏气），到第五重后损伤模式完全一致：手三阴经沿线肩髎/尺泽/曲池/手三里四个位置的经脉壁系统性变薄，窍穴漏气量逐年递增。不是每个人都在同一时间出问题——有人快有人慢——但所有人最终都落入同一种损伤模式。这不是功法修炼的'缺陷'或'副作用'，而是功法在创制时被人蓄意植入了毁坏路线——功法本身是陷阱。",
-      "payload": {
-        "scope": "沈家核心功法沉渊诀——影响所有修炼该功法的族人",
-        "rule_text": "沉渊诀被蓄意铸造入系统性损伤路线——功法本身在缓慢毁掉修炼者的窍穴根基。损伤从第四重开始出现零星记录（肩髎穴感应迟钝、尺泽至手三里沿线经脉壁变薄、窍穴漏气），到第五重后损伤模式完全一致：手三阴经沿线肩髎/尺泽/曲池/手三里四个位置的经脉壁系统性变薄，窍穴漏气量逐年递增。不是每个人都在同一时间出问题——有人快有人慢——但所有人最终都落入同一种损伤模式。这不是功法修炼的'缺陷'或'副作用'，而是功法在创制时被人蓄意植入了毁坏路线——功法本身是陷阱。"
-      },
-      "status": "active",
-      "source_chapter": 27,
-      "evidence": [
-        "memory_facts:world_rule:27"
-      ],
-      "updated_at": "2026-05-03T00:31:30"
-    },
-    {
-      "id": "mem-world_rule-710b7b7e1a50b240",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "沈家信息管理与制度漏洞",
-      "field": "world_rule_revealed",
-      "value": "功法阁作为沈家功法管理系统的结构性漏洞：三层门禁森严（仅长老和嫡系弟子可进）但一层旧档室无人看守、常年不锁。功法正本受严格保护，但记录功法缺陷证据的历史档案却被系统性忽视。这种'重正本轻档案'的管理模式为信息不对称提供了操作空间——管控核心知识的同时放任证据散落。",
-      "payload": {
-        "scope": "沈家功法管理模式",
-        "rule_text": "功法阁作为沈家功法管理系统的结构性漏洞：三层门禁森严（仅长老和嫡系弟子可进）但一层旧档室无人看守、常年不锁。功法正本受严格保护，但记录功法缺陷证据的历史档案却被系统性忽视。这种'重正本轻档案'的管理模式为信息不对称提供了操作空间——管控核心知识的同时放任证据散落。"
-      },
-      "status": "active",
-      "source_chapter": 27,
-      "evidence": [
-        "memory_facts:world_rule:27"
-      ],
-      "updated_at": "2026-05-03T00:31:30"
-    },
     {
       "id": "mem-world_rule-266133072e8f530a",
       "layer": "semantic",
@@ -6930,90 +6895,46 @@
         "memory_facts:world_rule:61"
       ],
       "updated_at": "2026-05-03T20:43:01"
+    },
+    {
+      "id": "mem-world_rule-d8572986bfbe40f4",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "宗门院落规矩",
+      "field": "world_rule_revealed",
+      "value": "北四院过二更后天井灵纹灯会暗两档，基础聚灵纹也会随之降低；中等弟子每月三枚灵石，丹药应亲自去庶务堂领取，托人带常会被少拿或多记账。",
+      "payload": {
+        "scope": "青岚宗北四院",
+        "rule_text": "北四院过二更后天井灵纹灯会暗两档，基础聚灵纹也会随之降低；中等弟子每月三枚灵石，丹药应亲自去庶务堂领取，托人带常会被少拿或多记账。"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "memory_facts:world_rule:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-world_rule-838e42940b3619d3",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "隐性生存规则",
+      "field": "world_rule_revealed",
+      "value": "北四院新晋中等弟子会被人卖消息、卖规矩、卖路；有人教规矩往往会有人收账，不能轻易欠私人账。",
+      "payload": {
+        "scope": "青岚宗北四院中等弟子圈",
+        "rule_text": "北四院新晋中等弟子会被人卖消息、卖规矩、卖路；有人教规矩往往会有人收账，不能轻易欠私人账。"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "memory_facts:world_rule:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
     }
   ],
   "timeline": [],
   "open_loops": [
-    {
-      "id": "mem-open_loop-e964a5e8e0a599a6",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈崇岳下令沈安调查沈观澜入杂役房前的全部过往——每一天、每一件事、每一个见过他的人。他那个眼力不是启息境能有的——要么他藏着什么，要么他这辈子都在藏。",
-      "field": "status",
-      "value": "沈崇岳下令沈安调查沈观澜入杂役房前的全部过往——每一天、每一件事、每一个见过他的人。他那个眼力不是启息境能有的——要么他藏着什么，要么他这辈子都在藏。",
-      "payload": {
-        "urgency": "高",
-        "planted_chapter": 26,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "memory_facts:open_loop:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
-      "id": "mem-open_loop-b82e7bf293a41f34",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈崇岳命沈安排查门外方向能听到书房动静的人，逐个找。同时沈观澜离场走到回廊尽头时有人影一晃——不深，像风吹动树枝投在墙上的影——沈观澜没有停步。门外偷听者/跟踪者的身份成谜。",
-      "field": "status",
-      "value": "沈崇岳命沈安排查门外方向能听到书房动静的人，逐个找。同时沈观澜离场走到回廊尽头时有人影一晃——不深，像风吹动树枝投在墙上的影——沈观澜没有停步。门外偷听者/跟踪者的身份成谜。",
-      "payload": {
-        "urgency": "中高",
-        "planted_chapter": 25,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 26,
-      "evidence": [
-        "memory_facts:open_loop:26"
-      ],
-      "updated_at": "2026-05-03T00:06:54"
-    },
-    {
-      "id": "mem-open_loop-d03df7f92d5d59ae",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈观澜已获取沉渊诀系统性损伤的三代实证——脑中拼出了完整损伤链图谱。现在他需要把这些整理成可以被看懂的证据。但公布时机、方式、对象均未决定——在沈安已经开始秘密搜查的情况下，任何公开行动都可能提前引爆冲突。",
-      "field": "status",
-      "value": "沈观澜已获取沉渊诀系统性损伤的三代实证——脑中拼出了完整损伤链图谱。现在他需要把这些整理成可以被看懂的证据。但公布时机、方式、对象均未决定——在沈安已经开始秘密搜查的情况下，任何公开行动都可能提前引爆冲突。",
-      "payload": {
-        "urgency": "高",
-        "planted_chapter": 27,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 27,
-      "evidence": [
-        "memory_facts:open_loop:27"
-      ],
-      "updated_at": "2026-05-03T00:31:30"
-    },
-    {
-      "id": "mem-open_loop-ba2fe916c543b068",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "功法阁一层旧档室深夜值守的老人身份不明——六旬出头穿褪色灰袍，独自翻阅功法注解旧抄本（页边写满批注）。对沈观澜深夜入档仅问一句便不再关注。是退隐长老？守档杂役？还是与沈观澜目的一致——也在暗中调查什么？",
-      "field": "status",
-      "value": "功法阁一层旧档室深夜值守的老人身份不明——六旬出头穿褪色灰袍，独自翻阅功法注解旧抄本（页边写满批注）。对沈观澜深夜入档仅问一句便不再关注。是退隐长老？守档杂役？还是与沈观澜目的一致——也在暗中调查什么？",
-      "payload": {
-        "urgency": "中",
-        "planted_chapter": 27,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 27,
-      "evidence": [
-        "memory_facts:open_loop:27"
-      ],
-      "updated_at": "2026-05-03T00:31:31"
-    },
     {
       "id": "mem-open_loop-2916c9f4626db4ab",
       "layer": "semantic",
@@ -8633,6 +8554,46 @@
         "memory_facts:open_loop:61"
       ],
       "updated_at": "2026-05-03T20:43:01"
+    },
+    {
+      "id": "mem-open_loop-fcf220569c65d5b8",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "第四册封皮右下角出现米粒宽未干水痕；门开时风向往外，顾衡又不该看见书名，水痕来源不明。",
+      "field": "status",
+      "value": "第四册封皮右下角出现米粒宽未干水痕；门开时风向往外，顾衡又不该看见书名，水痕来源不明。",
+      "payload": {
+        "urgency": 9,
+        "planted_chapter": 66,
+        "expected_payoff": "第67-70章查明水痕与旧册被盯上的机制",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "memory_facts:open_loop:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-open_loop-aee07ff8dc786f7d",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "顾衡承认自己翻过许多不该翻的东西，并对中层上册库旧册的危险过于熟悉。",
+      "field": "status",
+      "value": "顾衡承认自己翻过许多不该翻的东西，并对中层上册库旧册的危险过于熟悉。",
+      "payload": {
+        "urgency": 6,
+        "planted_chapter": 66,
+        "expected_payoff": "后续北四院旧册线或顾衡旧账线揭示",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "memory_facts:open_loop:66"
+      ],
+      "updated_at": "2026-05-04T10:41:14"
     }
   ],
   "reader_promises": [
@@ -8925,10 +8886,47 @@
       "updated_at": "2026-05-03T16:09:05"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "id": "mem-relationship-c82e605ba8c6085d",
+      "layer": "semantic",
+      "category": "relationship",
+      "subject": "shen_guanlan",
+      "field": "gu_heng",
+      "value": "新邻居/试探与被提醒",
+      "payload": {
+        "description": "顾衡以乙二邻居身份认门，表面传授北四院规矩，实际围绕沈观澜借出的旧册进行试探；沈观澜保持门缝距离与信息克制。",
+        "to_entity": "gu_heng"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "relationship:shen_guanlan:gu_heng:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    },
+    {
+      "id": "mem-relationship-ee8f6453c776141c",
+      "layer": "semantic",
+      "category": "relationship",
+      "subject": "gu_heng",
+      "field": "fourth_volume_old_technique",
+      "value": "知情/警告关联",
+      "payload": {
+        "description": "顾衡未见书名却确认沈观澜借了旧册，并警告有些旧册有人不让人要、借出后未必还得回。",
+        "to_entity": "fourth_volume_old_technique"
+      },
+      "status": "active",
+      "source_chapter": 66,
+      "evidence": [
+        "relationship:gu_heng:fourth_volume_old_technique:66"
+      ],
+      "updated_at": "2026-05-04T10:41:13"
+    }
+  ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-03T20:43:01",
+    "last_updated": "2026-05-04T10:41:14",
     "total_items": 500
   }
 }

@@ -1,0 +1,100 @@
+[
+  {
+    "event_id": "ch0066_state_shen_guanlan_mental",
+    "chapter": 66,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "mental_state",
+      "old": "研读第四册后因门外敲门保持警惕",
+      "new": "高度戒备且克制——未开照缺，以细节判断顾衡至少知道自己去过中层上册库；章末因第四册异常水痕确认暗处风险逼近",
+      "description": "沈观澜通过顾衡鞋底灰、袖口潮、书牌压痕和谈话停顿进行推理，没有主动开照缺。"
+    }
+  },
+  {
+    "event_id": "ch0066_rel_shen_guanlan_gu_heng",
+    "chapter": 66,
+    "event_type": "relationship_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "to_entity": "gu_heng",
+      "relationship_type": "新邻居/试探与被提醒",
+      "description": "顾衡以邻居身份认门传规矩，实则试探旧册；沈观澜保持门缝距离并克制回应。"
+    }
+  },
+  {
+    "event_id": "ch0066_rel_gu_heng_fourth_volume",
+    "chapter": 66,
+    "event_type": "relationship_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "知情/警告关联",
+      "description": "顾衡知道沈观澜借了旧册，并警告旧册可能牵涉别人等很久的资格与能否还回去的问题。"
+    }
+  },
+  {
+    "event_id": "ch0066_rule_beisi_yuan_night",
+    "chapter": 66,
+    "event_type": "world_rule_revealed",
+    "subject": "beisi_yuan",
+    "payload": {
+      "rule_category": "宗门院落规矩",
+      "scope": "青岚宗北四院",
+      "rule_content": "北四院过二更后天井灵纹灯会暗两档，基础聚灵纹也会随之降低；中等弟子每月三枚灵石，丹药应亲自去庶务堂领取，托人带常会被少拿或多记账。"
+    }
+  },
+  {
+    "event_id": "ch0066_rule_beisi_yuan_info_trade",
+    "chapter": 66,
+    "event_type": "world_rule_revealed",
+    "subject": "beisi_yuan",
+    "payload": {
+      "rule_category": "隐性生存规则",
+      "scope": "青岚宗北四院中等弟子圈",
+      "rule_content": "北四院新晋中等弟子会被人卖消息、卖规矩、卖路；有人教规矩往往会有人收账，不能轻易欠私人账。"
+    }
+  },
+  {
+    "event_id": "ch0066_loop_fourth_volume_watermark",
+    "chapter": 66,
+    "event_type": "open_loop_created",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "content": "第四册封皮右下角出现米粒宽未干水痕；门开时风向往外，顾衡又不该看见书名，水痕来源不明。",
+      "loop_type": "物证悬疑",
+      "unanswered_question": "谁或什么在顾衡认门期间接触或标记了第四册？顾衡是否与这道水痕有关？",
+      "urgency": 9,
+      "planted_chapter": 66,
+      "expected_payoff": "第67-70章查明水痕与旧册被盯上的机制"
+    }
+  },
+  {
+    "event_id": "ch0066_loop_gu_heng_old_debt",
+    "chapter": 66,
+    "event_type": "open_loop_created",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡承认自己翻过许多不该翻的东西，并对中层上册库旧册的危险过于熟悉。",
+      "loop_type": "人物秘密",
+      "unanswered_question": "顾衡曾翻过什么旧册、欠过谁的账，为什么现在提醒沈观澜？",
+      "urgency": 6,
+      "planted_chapter": 66,
+      "expected_payoff": "后续北四院旧册线或顾衡旧账线揭示"
+    }
+  },
+  {
+    "event_id": "ch0066_artifact_night_lamp_jade",
+    "chapter": 66,
+    "event_type": "artifact_obtained",
+    "subject": "beisi_yuan_night_lamp_schedule_jade",
+    "payload": {
+      "artifact_id": "beisi_yuan_night_lamp_schedule_jade",
+      "name": "北四院夜灯时辰白玉片",
+      "owner": "shen_guanlan",
+      "holder": "shen_guanlan",
+      "type": "物品",
+      "description": "顾衡赠予的认门礼，刻有二更、三更、五更灯暗时刻；沈观澜检查无灵力暗扣。"
+    }
+  }
+]

@@ -1,8 +1,58 @@
 {
-  "chapter": 65,
-  "chapter_title": "封条之下",
-  "plan_source": "ch64承接",
-  "nodes": [],
+  "chapter": 66,
+  "chapter_title": "新邻居",
+  "plan_source": "第65章章末敲门钩子与中层借阅旧册线",
+  "review_score": 100,
+  "planned_nodes": [
+    {
+      "id": "resolve_knock_at_door",
+      "content": "承接第65章章末敲门，揭示来者身份与来意"
+    },
+    {
+      "id": "protect_fourth_volume",
+      "content": "沈观澜在开门前遮蔽第四册，避免暴露书名与编号"
+    },
+    {
+      "id": "new_neighbor_rules_and_warning",
+      "content": "新邻居以规矩提醒切入，透露北四院与借旧册的风险"
+    },
+    {
+      "id": "plant_new_hook_water_mark",
+      "content": "章末以第四册封皮水痕制造新的信息危机钩"
+    }
+  ],
+  "covered_nodes": [
+    {
+      "id": "resolve_knock_at_door",
+      "status": "covered",
+      "evidence": "门外人为北四院乙二顾衡，主动认门并提及沈观澜今日升中等后的名声。"
+    },
+    {
+      "id": "protect_fourth_volume",
+      "status": "covered",
+      "evidence": "沈观澜不急收书，而是调暗灵石灯、用椅背挡住第四册下半边，并以身体挡住顾衡视线。"
+    },
+    {
+      "id": "new_neighbor_rules_and_warning",
+      "status": "covered",
+      "evidence": "顾衡说明夜灯、聚灵纹、灵石丹药领取和北四院信息买卖规矩，并暗示旧册不是人人能借得回。"
+    },
+    {
+      "id": "plant_new_hook_water_mark",
+      "status": "covered",
+      "evidence": "顾衡离开后，第四册右下角出现米粒宽水痕；门开时风向往外，水痕未干。"
+    }
+  ],
   "missed_nodes": [],
+  "extra_nodes": [
+    {
+      "id": "gu_heng_hidden_history",
+      "content": "顾衡承认自己翻过许多不该翻的东西，埋下其过往与旧册体系的隐藏联系。"
+    },
+    {
+      "id": "beisi_yuan_information_economy",
+      "content": "北四院存在卖消息、卖规矩、卖路的隐性账目，新晋弟子易被收账。"
+    }
+  ],
   "deferred_to_volume_2": []
 }

@@ -641,3 +641,25 @@
 {"timestamp": "2026-05-03T22:39:27.841121", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
 {"timestamp": "2026-05-03T22:39:28.461197", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
 {"timestamp": "2026-05-03T22:44:43.454814", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 11}
+{"timestamp": "2026-05-04T02:24:52.744615", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 27}
+{"timestamp": "2026-05-04T02:30:27.304417", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 31}
+{"timestamp": "2026-05-04T02:30:32.058769", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 31}
+{"timestamp": "2026-05-04T02:30:38.962923", "tool_name": "index_manager:get-entities-by-type", "success": true, "elapsed_ms": 27}
+{"timestamp": "2026-05-04T02:30:46.794767", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 65"}
+{"timestamp": "2026-05-04T02:30:51.380597", "tool_name": "index_manager:stats", "success": true, "elapsed_ms": 26}
+{"timestamp": "2026-05-04T02:31:04.217339", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 33}
+{"timestamp": "2026-05-04T10:26:02.433374", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 27}
+{"timestamp": "2026-05-04T10:26:07.274180", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 42}
+{"timestamp": "2026-05-04T10:26:08.005158", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-04T10:27:15.846743", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 24}
+{"timestamp": "2026-05-04T10:27:21.825687", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 24}
+{"timestamp": "2026-05-04T10:27:22.785668", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 89}
+{"timestamp": "2026-05-04T10:27:23.696048", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 41}
+{"timestamp": "2026-05-04T10:27:24.647162", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 43}
+{"timestamp": "2026-05-04T10:33:50.152403", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 28}
+{"timestamp": "2026-05-04T10:33:59.828185", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 42}
+{"timestamp": "2026-05-04T10:34:41.195961", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 23, "error_code": "NOT_FOUND", "error_message": "未找到别名: 顾衡"}
+{"timestamp": "2026-05-04T10:34:46.549743", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 31}
+{"timestamp": "2026-05-04T10:35:04.097086", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 31, "error_code": "NOT_FOUND", "error_message": "未找到别名: 北四院"}
+{"timestamp": "2026-05-04T10:35:07.922585", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 14, "error_code": "NOT_FOUND", "error_message": "未找到别名: 第四册"}
+{"timestamp": "2026-05-04T10:35:11.572064", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 28, "error_code": "NOT_FOUND", "error_message": "未找到别名: 铜盘灰质"}
