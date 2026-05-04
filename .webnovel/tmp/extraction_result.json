@@ -1,6 +1,6 @@
 {
-  "chapter": 79,
-  "chapter_title": "旧边回牵",
+  "chapter": 80,
+  "chapter_title": "断续假边",
   "entities_appeared": [
     {
       "id": "shen_guanlan",
@@ -11,7 +11,7 @@
     {
       "id": "gu_heng",
       "type": "角色",
-      "mentions": ["顾衡", "墙后", "胸口", "空响", "喉间"],
+      "mentions": ["顾衡", "墙后", "胸口", "喉间", "半口气", "一丝气"],
       "confidence": 0.98
     },
     {
@@ -23,133 +23,145 @@
     {
       "id": "stone_table",
       "type": "物件/地点",
-      "mentions": ["石桌", "桌边", "桌面", "石面", "桌沿", "右后侧"],
+      "mentions": ["石桌", "整张石桌", "桌边", "石面", "右后侧空白", "完整的面"],
       "confidence": 0.95
     },
     {
       "id": "desk_old_edge_mark",
       "type": "线索/物证痕迹",
-      "mentions": ["旧边痕", "旧边影", "浅影", "断齿", "横痕", "桌边旧边影"],
-      "confidence": 0.83
+      "mentions": ["旧边痕", "旧边影", "旧边", "桌边断齿", "断齿", "偏痕", "钝暗"],
+      "confidence": 0.86
+    },
+    {
+      "id": "false_edge_discontinuous",
+      "type": "临时机制/战术边界",
+      "mentions": ["断续", "假边", "断续假边", "三段断白", "两段灰白", "一灰一空一白"],
+      "confidence": 0.90
     },
     {
       "id": "fourth_volume",
-      "type": "物品",
-      "mentions": ["第四册", "冷点", "冷白", "右下角水痕"],
+      "type": "物品/机制现象",
+      "mentions": ["第四册", "冷点", "右下角水痕", "冷白"],
       "confidence": 0.97
     },
     {
       "id": "old_waterline",
       "type": "线索/机制边界",
-      "mentions": ["旧水线", "旧水线缺口", "缺口", "将裂未裂"],
-      "confidence": 0.93
+      "mentions": ["旧水线", "旧水线缺口", "缺口", "将裂未裂", "旧痕"],
+      "confidence": 0.94
     },
     {
       "id": "old_pinhole_under_waterline",
-      "type": "悬念/线索",
-      "mentions": ["针孔", "黑点", "淡青"],
-      "confidence": 0.70
+      "type": "悬念/低置信线索",
+      "mentions": ["针孔", "针缝", "淡青"],
+      "confidence": 0.60
     },
     {
       "id": "white_jade_piece",
       "type": "物品/媒介",
-      "mentions": ["白玉片", "针缝", "白点", "一粒白"],
-      "confidence": 0.95
+      "mentions": ["白玉片", "针缝", "一粒白", "白边"],
+      "confidence": 0.96
     },
     {
       "id": "copper_plate_ashes",
       "type": "物品/媒介",
-      "mentions": ["铜盘", "湿白灰斑", "干粉", "最后一粒干粉"],
-      "confidence": 0.96
+      "mentions": ["铜盘", "盘底", "湿白灰斑", "灰斑", "干粉", "最后一粒干粉"],
+      "confidence": 0.97
     },
     {
       "id": "door_moisture_pressure",
       "type": "现象",
-      "mentions": ["潮气", "水膜", "白线", "锁孔外", "锁孔正中", "偏心"],
+      "mentions": ["潮气", "水膜", "白线", "偏心", "锁孔外", "锁孔正中", "三段断白"],
       "confidence": 0.88
     },
     {
       "id": "old_account_line",
       "type": "机制",
       "mentions": ["乙二冷线", "冷线"],
-      "confidence": 0.86
+      "confidence": 0.84
     },
     {
       "id": "unknown_first_book",
-      "type": "悬念",
+      "type": "悬念/未确认",
       "mentions": ["第一本", "旧书页边"],
-      "confidence": 0.22
+      "confidence": 0.10
     },
     {
       "id": "fragment_skin_page",
       "type": "悬念/低置信联想",
-      "mentions": ["碎皮页", "皮", "薄而久", "横痕"],
-      "confidence": 0.20
+      "mentions": ["碎皮页", "皮", "薄而久"],
+      "confidence": 0.10
     }
   ],
   "entities_new": [
     {
-      "id": "desk_old_edge_mark",
-      "type": "线索/物证痕迹",
-      "mentions": ["旧边痕", "旧边影", "断齿", "横痕"],
-      "confidence": 0.83,
-      "note": "第79章明确浮现的桌边长期遮压痕迹。作为痕迹新增，不新增为第一本、碎皮页或潮气来源。"
+      "id": "false_edge_discontinuous",
+      "type": "临时机制/战术边界",
+      "mentions": ["断续", "假边", "断续假边", "三段断白", "两段灰白"],
+      "confidence": 0.90,
+      "note": "第80章新增的短效错位手段：以湿白灰斑、铜盘压力和白玉片针缝制造不连锁孔也不连石桌的假边，使水膜失准半息；不可复用。"
     }
   ],
   "state_deltas": [
     {
       "entity_id": "shen_guanlan",
-      "field": "tactics.ch79_old_edge_pullback",
-      "old": "ch78——沈观澜改为读取乙二锁孔潮气与石桌边外旧压之间的先后错位，只保留同节奏和不再把针孔当唯一口的低置信观察，明确不能说同源，也不落实旧口。",
-      "new": "ch79——沈观澜不追门外源头，而是沿锁孔水膜白线的斜向读到石桌右后侧桌边旧边痕；他用白玉片针缝诱使旧边回牵，让乙二锁孔潮气短暂错开锁孔正中，同时仍压低第一本、碎皮页和来源判断。"
+      "field": "tactics.ch80_discontinuous_false_edge",
+      "old": "ch79——沈观澜用白玉片针缝诱使旧边回牵，让乙二锁孔潮气短暂错开锁孔正中，同时仍压低第一本、碎皮页和来源判断。",
+      "new": "ch80——沈观澜不动最后一粒干粉，改用铜盘压力、湿白灰斑和白玉片针缝布出灰/空/白的断续假边，暂时阻止潮气沿桌边旧边痕反认整张石桌；他明确压住‘看’‘钩’等过度判断，只承认先后、偏和失准。"
     },
     {
       "entity_id": "gu_heng",
-      "field": "state.ch79_breath_status",
-      "old": "ch78——顾衡仍不能再吸也不能吐，只能压住本能追气；在沈观澜制造的潮气半息失准中，他只吸入比尘还细的一丝气，章末靠这一丝气撑住，不能再来一次。",
-      "new": "ch79——顾衡仍不能吸也不能吐。旧边回牵让潮气短暂偏离锁孔正中，他只因此少被压断一息，没有吸、没有吐，也未脱险；章末仍只是活着。"
-    },
-    {
-      "entity_id": "desk_old_edge_mark",
-      "field": "trace.ch79_revealed_edge_mark",
-      "old": "ch78——右后侧边外旧压与乙二潮气出现同节奏的先后错位，青灰先在其靠近桌内一端浮现，章末又像隔着乙二锁孔外潮气轻轻回牵；具体旧口、曾压何物、是否第一本仍未知。",
-      "new": "ch79——锁孔水膜白线回牵到石桌右后侧桌边内侧的一段旧边影。该旧边痕短、不直，内侧有极短断齿，断齿旁有更浅横痕，显示它曾被极薄且长久的东西遮住；遮压物不能坐实。"
+      "field": "state.ch80_breath_status",
+      "old": "ch79——顾衡仍不能吸也不能吐，只借潮气短暂偏离锁孔正中少被压断一息，没有吸、没有吐，也未脱险；章末仍只是活着。",
+      "new": "ch80——顾衡仍不能吸吐，也得不到气；断续假边只让他在不吸中少被压断一息，章末仍把快没的一丝气压在胸口最深处。"
     },
     {
       "entity_id": "door_moisture_pressure",
-      "field": "status.ch79_lock_misaligned_by_old_edge",
-      "old": "ch78——乙二锁孔潮气出现先后错位，不再完全听冷点亮暗，并在沈观澜制造错位后失准停住。章末水膜仍贴锁孔，却向右后侧空白方向偏，一线白像被边外旧压回牵；来源、本体和同源关系仍未知。",
-      "new": "ch79——乙二锁孔潮气可被桌边旧边痕短暂牵偏：水膜白线斜向旧边影，潮气离开锁孔正中半丝/半息。但潮气没有退去，重新压回后会先沿旧边斜线到断齿处再回锁孔正中，章末偏心未消失。"
+      "field": "status.ch80_misaligned_not_recentered",
+      "old": "ch79——乙二锁孔潮气可被桌边旧边痕短暂牵偏，潮气没有退去，章末水膜圆面偏心未消失。",
+      "new": "ch80——锁孔水膜偏心仍斜向桌边，试图沿旧边痕反摸石桌；断续假边使其在锁孔外失准半息，未反认整张石桌，但章末偏心没有回正。"
     },
     {
-      "entity_id": "fourth_volume",
-      "field": "trace.ch79_cold_point_learns_old_edge",
-      "old": "ch78——第四册冷点仍咬旧水线、压住针孔黑点并参与亮暗节奏，但乙二潮气已不再完全听冷点亮暗；沈观澜利用冷点扑空和旧水线暗半分，制造潮气半息失准。",
-      "new": "ch79——第四册冷点被水膜白线和旧边影分走半分冷，随后右下角水痕亮得更深、冷点变大，贴着旧水线缺口迟迟不退；它像记住了桌边旧边影的位置。"
+      "entity_id": "false_edge_discontinuous",
+      "field": "rule.ch80_short_lived_false_edge",
+      "old": "此前未建立为独立机制。",
+      "new": "ch80——断续假边由湿白灰斑、铜盘压力和白玉片针缝制造，依靠灰、空、白不相连让白线断续失准；只能骗半息，不能再复用，否则假边可能变成真边。"
     },
     {
       "entity_id": "old_waterline",
-      "field": "status.ch79_not_broken",
-      "old": "ch78——旧水线被错位操作牵动后裂出一点小缺口，不是断，而是针孔上方那缕旧痕被咬开一小缺；缺口边缘再也合不上，但章末没有继续裂开。",
-      "new": "ch79——旧水线缺口被沈观澜用铜盘压力压在将裂未裂处，章末旧水线没有断；但第四册冷点咬得更深，风险未解除。"
+      "field": "status.ch80_not_broken_more_dangerous",
+      "old": "ch79——旧水线缺口未断，仍被压在将裂未裂处，第四册冷点咬得更深。",
+      "new": "ch80——旧水线缺口多次被第四册冷点咬住，边缘发白并出现将断前的冷意空响；沈观澜暂时保住未断，但章末若断会迫使锁孔和桌边二选一截。"
     },
     {
       "entity_id": "copper_plate_ashes",
-      "field": "function.ch79_last_grain_retained",
-      "old": "ch78——最后一粒干粉始终贴在白玉片针缝旁。沈观澜数次看见它并判断可救顾衡一息，但最终没有使用；章末最后一粒仍在。",
-      "new": "ch79——最后一粒干粉仍未使用。它在冷点亮大时险些被带进湿白灰斑，但沈观澜扣住盘沿把它留在原处；章末仍在。"
+      "field": "status.ch80_last_grain_retained_dry",
+      "old": "ch79——最后一粒干粉仍未使用，章末仍在。",
+      "new": "ch80——最后一粒干粉仍贴在白玉片旁，未用且仍干；它只能断一处，而当前锁孔正中和桌边反摸是两处危机。"
+    },
+    {
+      "entity_id": "fourth_volume",
+      "field": "status.ch80_cold_point_larger",
+      "old": "ch79——第四册冷点变大并贴旧水线缺口不退；记录为风险，不确认本体意识。",
+      "new": "ch80——第四册冷点一度比方才更大，反复咬旧水线缺口；章末从米粒缩回半粒米大小，但仍比最初大。"
+    },
+    {
+      "entity_id": "desk_old_edge_mark",
+      "field": "trace.ch80_edge_bias_deepened",
+      "old": "ch79——桌边旧边痕短、不直，内侧有断齿，断齿旁有更浅横痕；遮压物不能坐实。",
+      "new": "ch80——潮气未认成整张石桌，但桌边断齿处钝暗更清楚、更深，旧边偏痕加重；靠桌边的断白最后才消失，偏势仍留在桌边。"
     },
     {
       "entity_id": "unknown_first_book",
-      "field": "loop.ch79_not_confirmed",
-      "old": "ch78——边外旧压和潮气回牵不能确认为第一本；第一本本体、位置、持有者和真相仍未知。",
-      "new": "ch79——桌边旧边痕像旧书页边，也许与第一本有关，但沈观澜明确不能说、不能定；第一本相关事实仍未确认。"
+      "field": "loop.ch80_not_confirmed",
+      "old": "ch79——桌边旧边痕像旧书页边，也许与第一本有关，但不能定；第一本相关事实仍未确认。",
+      "new": "ch80——本章没有第一本直接证据；桌边旧边、断齿、偏痕不得坐实为第一本。"
     },
     {
       "entity_id": "fragment_skin_page",
-      "field": "loop.ch79_not_confirmed",
-      "old": "此前碎皮页作为低置信悬念，不得由边外旧压直接坐实。",
-      "new": "ch79——断齿旁浅横痕像曾被薄而久的东西遮住，沈观澜短暂联想到碎皮页后否定定案；碎皮页关系仍未确认。"
+      "field": "loop.ch80_not_confirmed",
+      "old": "ch79——断齿旁浅横痕像长期薄物遮压，但碎皮页关系仍未确认。",
+      "new": "ch80——本章没有碎皮页直接证据；旧边偏痕更深不提交为碎皮页或皮页来源。"
     }
   ],
   "entity_deltas": [
@@ -161,8 +173,8 @@
       "is_protagonist": true,
       "payload": {
         "state_update": {
-          "ch79_method": "沈观澜沿水膜白线方向确认回牵指向桌边旧边痕而非门外源头，并用旧边回牵让潮气短暂错开锁孔正中。",
-          "risk_control": "他不让顾衡吸吐，不使用最后一粒干粉，也不坐实第一本、碎皮页、潮气来源或实体口。"
+          "ch80_method": "沈观澜用湿白灰斑、铜盘压力和白玉片针缝制造断续假边，使潮气暂时无法把锁孔、桌边旧边痕和石桌连成完整面。",
+          "risk_control": "他不动最后一粒干粉，不许顾衡吸吐，并将潮气相关判断压低为先后、偏、牵动和失准。"
         }
       }
     },
@@ -173,20 +185,20 @@
       "tier": "重要",
       "payload": {
         "state_update": {
-          "ch79_status": "顾衡仍在墙后窒息危局中，未脱险。",
-          "constraint": "他只借潮气偏心少被压断一息，没有吸、没有吐，只是活着。"
+          "ch80_status": "顾衡仍在墙后窒息危局中，未脱险。",
+          "constraint": "他没有吸也没有吐，只因水膜被断续假边拖住而少被压断一息，章末仍只剩一丝气。"
         }
       }
     },
     {
-      "entity_id": "desk_old_edge_mark",
+      "entity_id": "false_edge_discontinuous",
       "action": "create",
-      "entity_type": "线索/物证痕迹",
+      "entity_type": "临时机制/战术边界",
       "tier": "重要",
       "payload": {
-        "description": "石桌右后侧桌边内侧被水膜白线回牵唤醒的一段旧边痕。",
-        "observed_features": ["短而不直", "内侧有极短断齿", "断齿旁有更浅横痕", "像曾被极薄且长久的东西遮住"],
-        "limits": ["不确认第一本", "不确认碎皮页", "不确认潮气来源", "不确认实体口"]
+        "description": "沈观澜临时制造的不连锁孔也不连石桌的断续假边。",
+        "components": ["湿白灰斑", "铜盘压力", "白玉片针缝", "灰/空/白错位", "两段灰白"],
+        "limits": ["只能骗潮气半息", "顾衡不能趁机吸气", "不能再复用", "再用可能让假边变成真边"]
       }
     },
     {
@@ -195,18 +207,18 @@
       "entity_type": "现象",
       "tier": "重要",
       "payload": {
-        "description": "乙二锁孔潮气被旧边回牵短暂牵偏，离开锁孔正中半丝/半息。",
-        "status_ch79_end": "潮气仍贴锁孔，水膜圆面偏心未消失，且已记住桌边旧边痕方向；来源和本体未知。"
+        "description": "乙二锁孔潮气偏心沿桌边旧边痕反摸石桌，被断续假边暂时拖住。",
+        "status_ch80_end": "潮气没有反认整张石桌，锁孔未压进，但水膜偏心仍未回正；来源、本体、智慧和同源关系未知。"
       }
     },
     {
       "entity_id": "fourth_volume",
       "action": "update",
-      "entity_type": "物品",
+      "entity_type": "物品/机制现象",
       "tier": "重要",
       "payload": {
-        "description": "第四册冷点学习到桌边旧边影位置。",
-        "status_ch79_end": "冷点比之前更大，贴着旧水线缺口迟迟不退，冷点和潮气均在学习桌边旧边影位置。"
+        "description": "第四册冷点继续咬旧水线缺口。",
+        "status_ch80_end": "冷点从米粒缩回半粒米大小，但仍比最初大；只提交冷点变大和压迫风险，不提交意识。"
       }
     },
     {
@@ -215,8 +227,8 @@
       "entity_type": "线索/机制边界",
       "tier": "重要",
       "payload": {
-        "description": "旧水线缺口仍高危但未断。",
-        "status_ch79_end": "被铜盘压力维持在将裂未裂处；第四册冷点咬得更深。"
+        "description": "旧水线缺口仍未断但更危险。",
+        "status_ch80_end": "缺口发白，若下一息断开，最后一粒干粉只能在截锁孔与截桌边之间选择一处。"
       }
     },
     {
@@ -225,265 +237,282 @@
       "entity_type": "物品/媒介",
       "tier": "重要",
       "payload": {
-        "description": "最后一粒干粉未用。",
-        "status_ch79_end": "干粉险些被带入灰斑但被沈观澜扣住保留。"
+        "description": "铜盘压力和湿白灰斑参与断续假边，最后一粒干粉继续保留。",
+        "status_ch80_end": "最后一粒干粉未用且仍干，贴在白玉片旁。"
+      }
+    },
+    {
+      "entity_id": "desk_old_edge_mark",
+      "action": "update",
+      "entity_type": "线索/物证痕迹",
+      "tier": "重要",
+      "payload": {
+        "description": "桌边旧边痕/断齿风险进一步加重。",
+        "status_ch80_end": "潮气未认成石桌，但断齿处钝暗更清楚、更深，旧边偏痕加重；遮压物身份仍未知。"
       }
     }
   ],
   "accepted_events": [
     {
-      "event_id": "EVT_079_001",
-      "chapter": 79,
+      "event_id": "EVT_080_001",
+      "chapter": 80,
+      "event_type": "world_rule_revealed",
+      "subject": "false_edge_discontinuous",
+      "confidence": 0.88,
+      "payload": {
+        "rule_content": "湿白灰斑、铜盘压力和白玉片针缝可临时制造不连锁孔也不连石桌的断续假边，使乙二锁孔水膜在两处之间失准半息。",
+        "rule_category": "相持机制——断续假边错位",
+        "limitation": "只能短暂阻断反认，不退潮、不救人、不确认潮气有智慧或本体。"
+      }
+    },
+    {
+      "event_id": "EVT_080_002",
+      "chapter": 80,
       "event_type": "world_rule_revealed",
       "subject": "door_moisture_pressure",
-      "confidence": 0.86,
-      "payload": {
-        "rule_content": "桌边长期被遮住的旧边痕能让乙二锁孔外潮气短暂错开锁孔正中。",
-        "rule_category": "相持现象——旧边回牵错锁",
-        "limitation": "只能短暂错锁，不能确认退潮、救人、潮气来源、本体、意识、同源或完整机制。"
-      }
-    },
-    {
-      "event_id": "EVT_079_002",
-      "chapter": 79,
-      "event_type": "world_rule_revealed",
-      "subject": "desk_old_edge_mark",
-      "confidence": 0.82,
-      "payload": {
-        "rule_content": "本章观察到回牵指向桌边旧边痕，而不是直接来自门外源头；潮气认到的是痕。",
-        "rule_category": "观察排除——非门外源头直牵",
-        "limitation": "这是排除一个方向，不等于确认旧边痕就是潮气来源，也不确认第一本或碎皮页。"
-      }
-    },
-    {
-      "event_id": "EVT_079_003",
-      "chapter": 79,
-      "event_type": "character_state_changed",
-      "subject": "gu_heng",
-      "confidence": 0.95,
-      "payload": {
-        "content": "顾衡仍未脱险，只借潮气短暂偏离锁孔正中少被压断一息。",
-        "status": "没有吸，没有吐，只是活着；呼吸危局仍持续。"
-      }
-    },
-    {
-      "event_id": "EVT_079_004",
-      "chapter": 79,
-      "event_type": "character_state_changed",
-      "subject": "old_waterline",
-      "confidence": 0.91,
-      "payload": {
-        "content": "旧水线缺口在本章未断。",
-        "status": "仍被压在将裂未裂处，第四册冷点咬得更深，风险未解除。"
-      }
-    },
-    {
-      "event_id": "EVT_079_005",
-      "chapter": 79,
-      "event_type": "character_state_changed",
-      "subject": "copper_plate_ashes",
-      "confidence": 0.93,
-      "payload": {
-        "content": "最后一粒干粉仍未使用。",
-        "status": "干粉险些被带进湿白灰斑，但被沈观澜扣住并留在原处。"
-      }
-    },
-    {
-      "event_id": "EVT_079_006",
-      "chapter": 79,
-      "event_type": "world_rule_revealed",
-      "subject": "fourth_volume",
       "confidence": 0.84,
       "payload": {
-        "rule_content": "第四册冷点会学习并记住桌边旧边影位置。",
-        "rule_category": "风险升级——冷点学习旧边",
-        "limitation": "只记录冷点变大、贴住旧水线缺口且不退的学习风险；不确认第四册本体意识或来源。"
+        "rule_content": "乙二锁孔水膜偏心若沿桌边旧边痕把旧边、右后侧空白、针孔和旧水线连成一圈，会使石桌错位被认成完整面。",
+        "rule_category": "风险机制——桌边反认整面",
+        "limitation": "本章只确认风险判断和反认趋势；潮气没有反认成功，也不确认潮气来源、智慧记忆、实体眼或真实口。"
       }
     },
     {
-      "event_id": "EVT_079_007",
-      "chapter": 79,
-      "event_type": "world_rule_revealed",
-      "subject": "door_moisture_pressure",
-      "confidence": 0.83,
+      "event_id": "EVT_080_003",
+      "chapter": 80,
+      "event_type": "character_state_changed",
+      "subject": "gu_heng",
+      "confidence": 0.96,
       "payload": {
-        "rule_content": "乙二锁孔潮气也会记住旧边回牵路线，压回时先在水膜上拖出斜白到旧边断齿处，再回锁孔正中。",
-        "rule_category": "风险升级——潮气学习旧边",
-        "limitation": "只确认本章观察到的路径记忆和偏心未消失；不确认潮气有独立意识或来源。"
+        "content": "顾衡仍不能吸吐，只在断续假边拖住水膜时少被压断一息。",
+        "status": "没有得气，没有脱险；章末仍把一丝气压在胸口最深处。"
       }
     },
     {
-      "event_id": "EVT_079_008",
-      "chapter": 79,
-      "event_type": "open_loop_created",
+      "event_id": "EVT_080_004",
+      "chapter": 80,
+      "event_type": "character_state_changed",
+      "subject": "old_waterline",
+      "confidence": 0.92,
+      "payload": {
+        "content": "旧水线缺口没有断，但比上一章更危险。",
+        "status": "缺口边缘发白并被第四册冷点反复咬住；下一息若断，只能在锁孔与桌边之间截一处。"
+      }
+    },
+    {
+      "event_id": "EVT_080_005",
+      "chapter": 80,
+      "event_type": "character_state_changed",
+      "subject": "copper_plate_ashes",
+      "confidence": 0.95,
+      "payload": {
+        "content": "最后一粒干粉仍未使用且仍干。",
+        "status": "干粉贴在白玉片旁，离湿白灰斑只有一线，是仅剩的截断资源。"
+      }
+    },
+    {
+      "event_id": "EVT_080_006",
+      "chapter": 80,
+      "event_type": "character_state_changed",
+      "subject": "fourth_volume",
+      "confidence": 0.91,
+      "payload": {
+        "content": "第四册冷点变大并继续压迫旧水线缺口。",
+        "status": "章末冷点从米粒缩回半粒米大小，但仍比最初大；不提交意识或来源。"
+      }
+    },
+    {
+      "event_id": "EVT_080_007",
+      "chapter": 80,
+      "event_type": "character_state_changed",
       "subject": "desk_old_edge_mark",
-      "confidence": 0.72,
+      "confidence": 0.89,
       "payload": {
-        "content": "桌边旧边痕内侧有极短断齿，断齿旁有更浅横痕，像曾被极薄且长久的东西遮住。",
-        "loop_type": "物证痕迹悬念——旧边遮压物",
-        "unanswered_question": "长期遮住旧边痕的薄物究竟是什么，它为何会留下断齿旁的浅横痕？",
-        "urgency": "中高——该痕迹关系到旧边回牵为何能错开锁孔潮气。",
-        "planted_chapter": 79,
-        "expected_payoff": "后续用直接证据确认遮压物身份与旧边痕来历；当前不得坐实第一本或碎皮页。"
+        "content": "桌边断齿/旧边偏痕进一步加深。",
+        "status": "潮气没有认成整张石桌，但断齿处钝暗更清楚、更深，靠桌边的断白最后才消失。"
       }
     },
     {
-      "event_id": "EVT_079_009",
-      "chapter": 79,
+      "event_id": "EVT_080_008",
+      "chapter": 80,
+      "event_type": "world_rule_revealed",
+      "subject": "false_edge_discontinuous",
+      "confidence": 0.90,
+      "payload": {
+        "rule_content": "断续假边不能再复用，再用可能让假边被连成真边。",
+        "rule_category": "机制代价——假边不可复用",
+        "limitation": "只确认本章沈观澜作出的复用风险判断；具体变成真边后的完整后果仍待后续验证。"
+      }
+    },
+    {
+      "event_id": "EVT_080_009",
+      "chapter": 80,
+      "event_type": "open_loop_created",
+      "subject": "copper_plate_ashes",
+      "confidence": 0.82,
+      "payload": {
+        "content": "最后一粒干粉只能断一处，但下一息旧水线若断，锁孔与桌边会同时成为危点。",
+        "loop_type": "高压选择悬念——唯一干粉截哪一处",
+        "unanswered_question": "沈观澜若必须动用最后一粒干粉，究竟截锁孔还是截桌边？另一处会如何破局？",
+        "urgency": "极高——章末明确截锁孔则桌边会被认，截桌边则锁孔会进。",
+        "planted_chapter": 80,
+        "expected_payoff": "后续必须处理旧水线将断和最后一粒干粉只能截一处的选择。"
+      }
+    },
+    {
+      "event_id": "EVT_080_010",
+      "chapter": 80,
       "event_type": "open_loop_created",
       "subject": "door_moisture_pressure",
-      "confidence": 0.74,
+      "confidence": 0.78,
       "payload": {
-        "content": "旧边回牵虽然能短暂错锁，却也让潮气记住桌边，章末水膜偏心未消失。",
-        "loop_type": "机制代价悬念——错锁后的记忆风险",
-        "unanswered_question": "继续利用旧边回牵会不会让潮气进一步认定桌边旧边痕，造成更难压回的偏心或新锁眼？",
-        "urgency": "高——直接影响顾衡是否能继续撑住和旧水线是否会断。",
-        "planted_chapter": 79,
-        "expected_payoff": "后续验证旧边回牵是否还能安全使用，以及潮气记住桌边的代价。"
+        "content": "潮气未反认整张石桌，但锁孔水膜偏心未回正，且桌边留得最久。",
+        "loop_type": "偏心未回正悬念——下次可能先走桌边",
+        "unanswered_question": "下一次潮气是否会绕开锁孔正中，先沿桌边旧边偏痕压进？",
+        "urgency": "高——断续假边已不可复用，顾衡也不能再让气顶动。",
+        "planted_chapter": 80,
+        "expected_payoff": "后续验证偏心未回正的实际路径；不得将其写成潮气智慧记忆。"
       }
     },
     {
-      "event_id": "EVT_079_010",
-      "chapter": 79,
+      "event_id": "EVT_080_011",
+      "chapter": 80,
       "event_type": "open_loop_created",
-      "subject": "unknown_first_book",
-      "confidence": 0.44,
+      "subject": "false_edge_discontinuous",
+      "confidence": 0.80,
       "payload": {
-        "content": "旧边痕像旧书页边，也许与第一本有关，但本章明确不能定。",
-        "loop_type": "低置信物证悬念——第一本关系未定",
-        "unanswered_question": "桌边旧边痕是否与第一本有关，还是只是压住第一本痕迹的另一层东西？",
-        "urgency": "中——该线索可能影响石桌旧痕的来源判断，但当前证据不足。",
-        "planted_chapter": 79,
-        "expected_payoff": "后续出现直接证据前，不提交第一本本体、位置、作用或持有者。"
-      }
-    },
-    {
-      "event_id": "EVT_079_011",
-      "chapter": 79,
-      "event_type": "open_loop_created",
-      "subject": "fragment_skin_page",
-      "confidence": 0.38,
-      "payload": {
-        "content": "断齿旁浅横痕像一片长期不动的薄皮压过，但沈观澜立刻否定定案，不能确认碎皮页。",
-        "loop_type": "低置信物证悬念——碎皮页关系未定",
-        "unanswered_question": "浅横痕所暗示的薄而久的遮压物是否与碎皮页有关，还是另一层更早旧边？",
-        "urgency": "中——该线索可后续推进，但当前不可落定。",
-        "planted_chapter": 79,
-        "expected_payoff": "后续用直接证据确认薄物身份；当前仅保留低置信悬念。"
+        "content": "断续假边已经不能再用，再用可能变成真边。",
+        "loop_type": "机制代价悬念——假边成真风险",
+        "unanswered_question": "如果断续假边被迫复用，假边会如何变成真边，并把锁孔、桌边或石桌连成什么后果？",
+        "urgency": "高——本章解决手段已经封死，后续必须另找办法。",
+        "planted_chapter": 80,
+        "expected_payoff": "后续通过新证据或新操作解释假边成真的具体风险。"
       }
     }
   ],
   "open_loops": [
     {
-      "loop_id": "CH79_OLD_EDGE_PULLS_TIDE_OFF_LOCK",
-      "chapter": 79,
+      "loop_id": "CH80_LAST_POWDER_ONE_CUT_TWO_DANGERS",
+      "chapter": 80,
+      "subject": "copper_plate_ashes",
+      "content": "最后一粒干粉未用且仍干，但只能断一处；若旧水线下一息断开，截锁孔会让桌边被认，截桌边会让锁孔进。",
+      "status": "open",
+      "confidence": 0.88
+    },
+    {
+      "loop_id": "CH80_FALSE_EDGE_CANNOT_REUSE",
+      "chapter": 80,
+      "subject": "false_edge_discontinuous",
+      "content": "断续假边已不可复用，再用可能变成真边；本章临时解法被封死。",
+      "status": "open",
+      "confidence": 0.86
+    },
+    {
+      "loop_id": "CH80_LOCK_MOISTURE_STILL_BIASED_TO_EDGE",
+      "chapter": 80,
+      "subject": "door_moisture_pressure",
+      "content": "潮气未反认整张石桌，但锁孔水膜偏心没有回正，圆面仍偏向桌边。",
+      "status": "open",
+      "confidence": 0.82
+    },
+    {
+      "loop_id": "CH80_TABLE_EDGE_BIAS_DEEPENED",
+      "chapter": 80,
       "subject": "desk_old_edge_mark",
-      "content": "桌边旧边痕能让乙二锁孔潮气短暂错开锁孔正中，但不能退潮。",
+      "content": "桌边断齿处钝暗更清楚、更深，旧边偏痕被压得更重；遮压物身份与旧边来历仍未知。",
       "status": "open",
       "confidence": 0.78
     },
     {
-      "loop_id": "CH79_THIN_LONG_COVERING_UNKNOWN",
-      "chapter": 79,
-      "subject": "desk_old_edge_mark",
-      "content": "旧边痕内侧有断齿，旁有更浅横痕，像被极薄且长久的东西遮住；遮压物身份未知。",
-      "status": "open",
-      "confidence": 0.66
-    },
-    {
-      "loop_id": "CH79_TIDE_LEARNS_DESK_EDGE",
-      "chapter": 79,
-      "subject": "door_moisture_pressure",
-      "content": "潮气被旧边回牵错开后也记住了桌边，章末水膜偏心没有消失。",
-      "status": "open",
-      "confidence": 0.76
-    },
-    {
-      "loop_id": "CH79_FOURTH_VOLUME_LEARNS_DESK_EDGE",
-      "chapter": 79,
-      "subject": "fourth_volume",
-      "content": "第四册冷点变大并贴住旧水线缺口，像记住了桌边旧边影位置。",
-      "status": "open",
-      "confidence": 0.74
-    },
-    {
-      "loop_id": "CH79_GU_HENG_STILL_UNSAFE",
-      "chapter": 79,
-      "subject": "gu_heng",
-      "content": "顾衡只少被压断一息，没有吸吐，仍未脱险。",
-      "status": "open",
-      "confidence": 0.91
-    },
-    {
-      "loop_id": "CH79_LAST_POWDER_AND_OLD_WATERLINE_RISK",
-      "chapter": 79,
+      "loop_id": "CH80_OLD_WATERLINE_NOT_BROKEN_BUT_WORSE",
+      "chapter": 80,
       "subject": "old_waterline",
-      "content": "旧水线未断，最后一粒干粉未用，但冷点咬得更深，缺口仍将裂未裂。",
+      "content": "旧水线缺口没有断，但缺口发白并被冷点咬住，章末进入若断则二选一截断的危局。",
       "status": "open",
-      "confidence": 0.84
+      "confidence": 0.86
     },
     {
-      "loop_id": "CH79_UNKNOWN_FIRST_BOOK_STILL_UNCONFIRMED",
-      "chapter": 79,
+      "loop_id": "CH80_GU_HENG_STILL_CANNOT_BREATHE",
+      "chapter": 80,
+      "subject": "gu_heng",
+      "content": "顾衡仍不能吸吐，只在不吸中少被压断一息，章末仍靠一丝气撑住。",
+      "status": "open",
+      "confidence": 0.92
+    },
+    {
+      "loop_id": "CH80_FOURTH_VOLUME_COLD_POINT_LARGER",
+      "chapter": 80,
+      "subject": "fourth_volume",
+      "content": "第四册冷点缩回后仍比最初大，继续贴旧水线缺口形成压力。",
+      "status": "open",
+      "confidence": 0.80
+    },
+    {
+      "loop_id": "CH80_UNKNOWN_FIRST_BOOK_STILL_UNCONFIRMED",
+      "chapter": 80,
       "subject": "unknown_first_book",
-      "content": "旧边痕像旧书页边但不能定第一本；第一本本体、位置、作用和真相仍未知。",
+      "content": "本章没有第一本直接证据；桌边旧边、断齿和偏痕仍不能定为第一本。",
       "status": "open",
-      "confidence": 0.42
+      "confidence": 0.30
     },
     {
-      "loop_id": "CH79_FRAGMENT_SKIN_PAGE_UNCONFIRMED",
-      "chapter": 79,
+      "loop_id": "CH80_FRAGMENT_SKIN_PAGE_STILL_UNCONFIRMED",
+      "chapter": 80,
       "subject": "fragment_skin_page",
-      "content": "浅横痕像薄皮长期遮压，但碎皮页关系不能定。",
+      "content": "本章没有碎皮页直接证据；旧边偏痕更深不能定为碎皮页或皮页来源。",
       "status": "open",
-      "confidence": 0.36
+      "confidence": 0.25
     }
   ],
   "low_confidence_not_committed": [
     {
-      "mention": "旧边痕属于第一本",
-      "reason": "正文明确不能说第一本旧边，这道痕也未必属于第一本；只能作为低置信悬念。"
+      "mention": "潮气有智慧或记忆",
+      "reason": "正文虽有‘认’字，但沈观澜明确不把这个字放长，并压住‘会看’‘钩住’等比喻；应记录为偏心、牵动、失准和偏痕，不提交智慧记忆。"
     },
     {
-      "mention": "浅横痕是碎皮页",
-      "reason": "沈观澜想到碎皮页后立即否定‘不能定’，并提出也许是更早压在桌边的某个旧边。"
+      "mention": "第一本/旧书页边",
+      "reason": "本章没有第一本事实；桌边旧边和断齿只作为旧边痕风险延续。"
     },
     {
-      "mention": "旧边痕是潮气来源",
-      "reason": "本章只确认回牵不是门外源头直来、潮气认的是痕；没有确认潮气来源。"
+      "mention": "淡青来源或针孔真实口",
+      "reason": "本章未揭示淡青；针孔仅作为可能被连成完整石桌面的一处错位，不确认来源或口。"
     },
     {
-      "mention": "旧边回牵能退潮或稳定救人",
-      "reason": "正文明确回牵不一定能退潮，只能让锁孔外潮气短短不知道该压锁还是认旧边。"
+      "mention": "潮气来源、本体、实体眼、真实口或活物",
+      "reason": "本章只有锁孔水膜、白线、偏心和失准现象，没有来源、本体、实体眼、真实口或活物证据。"
     },
     {
-      "mention": "顾衡脱险或恢复呼吸",
-      "reason": "顾衡没有吸、没有吐，只少被压断一息，仍未脱险。"
+      "mention": "顾衡恢复呼吸或脱险",
+      "reason": "正文明确顾衡得不到气，沈观澜仍不让他吸；他只能活在不吸里。"
     },
     {
-      "mention": "旧水线风险解除",
-      "reason": "旧水线未断但缺口仍被冷点咬住，处于将裂未裂状态。"
+      "mention": "旧水线已断或风险解除",
+      "reason": "旧水线缺口没有断，但更危，章末仍处将裂未裂。"
     },
     {
-      "mention": "第四册或潮气具有明确意识/本体",
-      "reason": "‘学得更快’和‘记住’只能记录为现象与风险，不提交本体意识。"
+      "mention": "最后一粒干粉已使用或被湿灰带湿",
+      "reason": "最后一粒干粉未用且仍干，虽离湿白灰斑只有一线但没有被带湿。"
     },
     {
-      "mention": "实体眼/真实口/活物",
-      "reason": "本章只有旧边痕、断齿、横痕和遮压，不出现实体眼或真实入口事实。"
+      "mention": "断续假边可以继续作为稳定解法",
+      "reason": "正文明确不能再用断续假边，再用假边也会变成真边。"
+    },
+    {
+      "mention": "潮气已经反认整张石桌",
+      "reason": "正文明确潮气没有反认整张石桌；只是桌边断齿钝暗和偏痕更重。"
     }
   ],
-  "summary_text": "---\nchapter: 0079\ntime: \"三更后续——旧边回牵错锁半息\"\nlocation: \"青岚宗外门乙三石桌/乙二墙侧\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 沿乙二锁孔水膜白线确认回牵指向桌边旧边痕而非门外源头，并用白玉片针缝短暂错开潮气\", \"顾衡: 仍不能吸吐——只因潮气偏离锁孔正中少被压断一息，未脱险\", \"桌边旧边痕: 被水膜白线回牵唤醒——内侧有断齿，旁有更浅横痕，像被薄而久的东西遮住\", \"门外潮气: 短暂离开锁孔正中——随后仍贴锁孔并记住桌边，水膜偏心未消失\", \"第四册冷点: 变大并贴旧水线缺口不退——像记住桌边旧边影位置\", \"旧水线: 未断——仍处将裂未裂风险\", \"铜盘余灰: 最后一粒干粉未用——险些被带动但被扣住\"]\nhook_type: \"旧边回牵错锁钩+薄久遮压痕钩+潮气/冷点学习风险钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n乙二锁孔水膜上的白线斜住不散，像被门外轻轻拉住。沈观澜没有追源头，因为追源头等于给源头路；他只看白线斜向，发现白线不往门外深处，也不往乙二墙根，而是拖向石桌右后侧桌边外看不见的空处，在桌边内侧唤出一段短而不直的旧边影。沈观澜把‘旧边痕’三字压在舌底，明确不能说第一本，也不能定这道痕属于第一本。\n\n他判断回牵能错锁，未必能退潮。于是用白玉片针缝斜向旧水线缺口和桌边浅影之间，诱使第四册冷点和水膜白线偏开。潮气短暂离开锁孔正中，只偏一丝，却足够让顾衡胸口空响松开一线。沈观澜不许顾衡吸，因为顾衡若趁偏心吸气，潮气会把人的气认成新锁眼。顾衡没有吸，也没有吐，只借第二次偏开把散到喉间的气重新扣回去一点，少被压断一息。\n\n白线最细时，旧边影显出更清楚的内侧断齿；之后水膜斜白回折，断齿旁又露出一条更浅横痕，像曾被一片极薄且长久不动的东西遮住。沈观澜短暂联想到碎皮页，又立刻否定定案：它也许与第一本有关，也许只是压住第一本痕迹的另一层东西；当前只能确认旧边痕曾被长期遮住，遮住它的东西很薄，也很久。\n\n第四册冷点亮到米粒大小，旧水线缺口被咬得发白，最后一粒干粉险些被带进湿白灰斑。沈观澜扣住盘沿，没有让干粉动。旧水线没有断，潮气却趁旧边回牵被错开半息，顾衡压回喉间空响，没有吸吐，只是活着。章末潮气仍贴锁孔，水膜圆面偏心没有消失；它已经记住桌边旧边痕，第四册冷点也记住了那个位置。\n## 伏笔\n- [推进] 旧边回牵错锁：桌边旧边痕能让乙二锁孔潮气短暂偏离锁孔正中，但不能退潮。\n- [新增] 薄久遮压痕：旧边痕内侧有断齿，旁有更浅横痕，像被极薄且长久的东西遮住；遮压物身份未知。\n- [升级] 潮气学习风险：潮气重新压回时先沿旧边斜线到断齿处再回锁孔，章末偏心未消失。\n- [升级] 第四册学习风险：第四册冷点变大，贴旧水线缺口不退，记住桌边旧边影位置。\n- [延续] 顾衡危局：只少被压断一息，仍未脱险，不能吸吐。\n- [延续] 旧水线与干粉：旧水线未断，最后一粒干粉未用，但风险更紧。\n- [保留] 未知项：不坐实第一本、碎皮页、潮气来源、实体眼、真实口、活物或同源。\n## 承接点\n下一章应承接顾衡仍未脱险、旧水线未断但冷点咬深、最后一粒干粉仍在、潮气和第四册冷点都已记住桌边旧边影位置，以及旧边断齿/浅横痕暗示薄久遮压物的低置信悬念；不得直接揭露第一本、碎皮页、潮气来源、淡青来源、实体眼或真实口，除非出现新的直接证据。",
+  "summary_text": "---\nchapter: 0080\ntime: \"三更后续——断续假边失准半息\"\nlocation: \"青岚宗外门乙三石桌/乙二墙侧\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 以湿白灰斑、铜盘压力和白玉片针缝制造断续假边，暂时阻止乙二锁孔潮气反认整张石桌\", \"顾衡: 仍不能吸吐——只在不吸中少被压断一息，未得气也未脱险\", \"断续假边: 新增临时手段——一灰一空一白/两段灰白使水膜失准半息，但不能再复用，否则可能变成真边\", \"门外潮气: 未反认整张石桌——锁孔外仍在，水膜偏心未回正且偏向桌边\", \"第四册冷点: 变大并反复咬旧水线缺口——章末仍比最初大\", \"旧水线: 未断但更危——若下一息断，最后干粉只能截一处\", \"铜盘余灰: 最后一粒干粉未用且仍干——贴在白玉片旁\", \"桌边旧边痕: 断齿钝暗和偏痕更深——遮压物/第一本/碎皮页仍未确认\"]\nhook_type: \"断续假边禁复用钩+最后干粉二选一钩+偏心未回正钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n乙二锁孔水膜的偏心没有消失，白线仍斜向桌边旧边痕。沈观澜判断这次潮气不是借旧边痕错开锁孔，而是沿旧边痕往回摸石桌：一旦旧边、右后侧空白、针孔和旧水线被连成一圈，整张石桌的错位都会被认成完整的面。最后一粒干粉只能断一处，而眼下锁孔正中和桌边反摸是两处危机，他不能动干粉。\n\n沈观澜改用铜盘压力、湿白灰斑和白玉片针缝制造断续假边。他先斜露针缝再收回，让白线悬在锁孔与桌边之间；又以一灰、一空、一白三处不连，拖出三段断白，使潮气认不到完整边。顾衡胸口那一下没有破出来，不是得了气，而是少被压了一下；沈观澜仍不让他吸，因为若在半息里吸，人的气会把假边连成真路。\n\n第四册冷点转而咬旧水线缺口，缺口边缘发白，像旧痕将断。沈观澜用铜盘压力和湿白灰斑一压一撤，勉强让旧水线没有立刻裂，也让水膜没有压回锁孔。顾衡只能短促扣住喉间动静；断白消失时，锁孔旁先淡，白玉片旁其次，靠桌边的最后才淡，说明偏势仍留在桌边。\n\n之后潮气又沿刚才假边留下的空隙反认。沈观澜只给两段灰白，不给第三段，让水膜再次在锁孔外失准半息。旧水线缺口没有断，最后一粒干粉没有湿，潮气没有反认整张石桌；但桌边断齿处钝暗又深一点，第四册冷点仍比最初大，锁孔水膜偏心没有回正。沈观澜确认不能再用断续假边，再用假边会变成真边。章末顾衡仍在，潮气仍在，第四册冷点仍在；若下一息旧水线断，最后一粒干粉只能在截锁孔和截桌边之间选一处。\n## 伏笔\n- [新增] 断续假边：湿白灰斑、铜盘压力和白玉片针缝可制造不连锁孔也不连石桌的假边，使水膜失准半息。\n- [新增] 假边禁复用：断续假边不能再用，否则假边可能变成真边。\n- [升级] 最后干粉二选一：最后一粒干粉仍干未用，但只能截一处；旧水线若断，截锁孔则桌边被认，截桌边则锁孔会进。\n- [升级] 偏心未回正：潮气没有反认整张石桌，但水膜圆面仍偏向桌边，桌边断齿/旧边偏痕更深。\n- [升级] 第四册冷点：冷点缩回后仍比最初大，继续压迫旧水线缺口。\n- [延续] 顾衡危局：仍不能吸吐，只在不吸中少被压断一息。\n- [保留] 未知项：不坐实潮气智慧记忆、第一本、淡青、潮气来源、实体眼、真实口、活物或同源。\n## 承接点\n下一章应承接：顾衡仍不能吸吐且只剩一丝气；旧水线缺口未断但将裂；最后一粒干粉未用且仍干、只能截一处；锁孔潮气偏心未回正且可能先走桌边；第四册冷点仍比最初大；桌边断齿/偏痕更深；断续假边不能复用。不得直接揭露第一本、淡青、潮气来源、碎皮页、实体眼或真实口，除非出现新的直接证据。",
   "scenes_chunked": 3,
   "timing_ms": {
-    "entity_lookup": 132,
-    "text_analysis": 1488,
-    "json_construction": 1875,
-    "total": 3495
+    "entity_lookup": 118,
+    "text_analysis": 1564,
+    "json_construction": 1908,
+    "total": 3590
   },
   "bottlenecks_top3": [
-    "text_analysis: 需要严格区分旧边痕可错锁这一可记录现象，与第一本、碎皮页、潮气来源等不可提交结论。",
-    "json_construction: accepted_events.event_type必须限制在允许枚举内，并避免character_action、plot_revelation、object_function_revealed。",
-    "disambiguation: 断齿和浅横痕只能确认薄久遮压痕迹，不得把遮压物身份坐实。"
+    "event_typing: accepted_events.event_type严格限制在允许枚举内，避免character_action、plot_revelation、object_function_revealed。",
+    "disambiguation: 必须把潮气‘认’降格为偏心、牵动和失准，不提交智慧记忆。",
+    "fact_boundary: 断续假边、最后干粉、旧水线和顾衡状态可提交；第一本、淡青、潮气来源、实体眼、真实口只能放入低置信未提交。"
   ]
 }

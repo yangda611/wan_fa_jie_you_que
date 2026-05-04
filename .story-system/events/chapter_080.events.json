@@ -1,0 +1,127 @@
+[
+  {
+    "event_id": "EVT_080_001",
+    "chapter": 80,
+    "event_type": "world_rule_revealed",
+    "subject": "false_edge_discontinuous",
+    "payload": {
+      "rule_content": "湿白灰斑、铜盘压力和白玉片针缝可临时制造不连锁孔也不连石桌的断续假边，使乙二锁孔水膜在两处之间失准半息。",
+      "rule_category": "相持机制——断续假边错位",
+      "limitation": "只能短暂阻断反认，不退潮、不救人、不确认潮气有智慧或本体。"
+    }
+  },
+  {
+    "event_id": "EVT_080_002",
+    "chapter": 80,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "乙二锁孔水膜偏心若沿桌边旧边痕把旧边、右后侧空白、针孔和旧水线连成一圈，会使石桌错位被认成完整面。",
+      "rule_category": "风险机制——桌边反认整面",
+      "limitation": "本章只确认风险判断和反认趋势；潮气没有反认成功，也不确认潮气来源、智慧记忆、实体眼或真实口。"
+    }
+  },
+  {
+    "event_id": "EVT_080_003",
+    "chapter": 80,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡仍不能吸吐，只在断续假边拖住水膜时少被压断一息。",
+      "status": "没有得气，没有脱险；章末仍把一丝气压在胸口最深处。"
+    }
+  },
+  {
+    "event_id": "EVT_080_004",
+    "chapter": 80,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线缺口没有断，但比上一章更危险。",
+      "status": "缺口边缘发白并被第四册冷点反复咬住；下一息若断，只能在锁孔与桌边之间截一处。"
+    }
+  },
+  {
+    "event_id": "EVT_080_005",
+    "chapter": 80,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "最后一粒干粉仍未使用且仍干。",
+      "status": "干粉贴在白玉片旁，离湿白灰斑只有一线，是仅剩的截断资源。"
+    }
+  },
+  {
+    "event_id": "EVT_080_006",
+    "chapter": 80,
+    "event_type": "character_state_changed",
+    "subject": "fourth_volume",
+    "payload": {
+      "content": "第四册冷点变大并继续压迫旧水线缺口。",
+      "status": "章末冷点从米粒缩回半粒米大小，但仍比最初大；不提交意识或来源。"
+    }
+  },
+  {
+    "event_id": "EVT_080_007",
+    "chapter": 80,
+    "event_type": "character_state_changed",
+    "subject": "desk_old_edge_mark",
+    "payload": {
+      "content": "桌边断齿/旧边偏痕进一步加深。",
+      "status": "潮气没有认成整张石桌，但断齿处钝暗更清楚、更深，靠桌边的断白最后才消失。"
+    }
+  },
+  {
+    "event_id": "EVT_080_008",
+    "chapter": 80,
+    "event_type": "world_rule_revealed",
+    "subject": "false_edge_discontinuous",
+    "payload": {
+      "rule_content": "断续假边不能再复用，再用可能让假边被连成真边。",
+      "rule_category": "机制代价——假边不可复用",
+      "limitation": "只确认本章沈观澜作出的复用风险判断；具体变成真边后的完整后果仍待后续验证。"
+    }
+  },
+  {
+    "event_id": "EVT_080_009",
+    "chapter": 80,
+    "event_type": "open_loop_created",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "最后一粒干粉只能断一处，但下一息旧水线若断，锁孔与桌边会同时成为危点。",
+      "loop_type": "高压选择悬念——唯一干粉截哪一处",
+      "unanswered_question": "沈观澜若必须动用最后一粒干粉，究竟截锁孔还是截桌边？另一处会如何破局？",
+      "urgency": "极高——章末明确截锁孔则桌边会被认，截桌边则锁孔会进。",
+      "planted_chapter": 80,
+      "expected_payoff": "后续必须处理旧水线将断和最后一粒干粉只能截一处的选择。"
+    }
+  },
+  {
+    "event_id": "EVT_080_010",
+    "chapter": 80,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "潮气未反认整张石桌，但锁孔水膜偏心未回正，且桌边留得最久。",
+      "loop_type": "偏心未回正悬念——下次可能先走桌边",
+      "unanswered_question": "下一次潮气是否会绕开锁孔正中，先沿桌边旧边偏痕压进？",
+      "urgency": "高——断续假边已不可复用，顾衡也不能再让气顶动。",
+      "planted_chapter": 80,
+      "expected_payoff": "后续验证偏心未回正的实际路径；不得将其写成潮气智慧记忆。"
+    }
+  },
+  {
+    "event_id": "EVT_080_011",
+    "chapter": 80,
+    "event_type": "open_loop_created",
+    "subject": "false_edge_discontinuous",
+    "payload": {
+      "content": "断续假边已经不能再用，再用可能变成真边。",
+      "loop_type": "机制代价悬念——假边成真风险",
+      "unanswered_question": "如果断续假边被迫复用，假边会如何变成真边，并把锁孔、桌边或石桌连成什么后果？",
+      "urgency": "高——本章解决手段已经封死，后续必须另找办法。",
+      "planted_chapter": 80,
+      "expected_payoff": "后续通过新证据或新操作解释假边成真的具体风险。"
+    }
+  }
+]
