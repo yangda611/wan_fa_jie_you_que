@@ -1,217 +1,208 @@
 {
-  "chapter": 85,
-  "chapter_title": "新暗点",
-  "plan_source": "承接第84章末：半息错位已退为半线且还在被水洗薄；顾衡气线细得几乎无形但未散；旧水线裂口不能吃足冷，第四册冷点持续压迫更深冷影；横压影消失后的遮空只剩半线且不够用；新暗点低置信浮起但不得确认本体、属性、来源、入口、真实口、实体眼、第一本、施封者或最底层。",
-  "review_result_summary": "复用当前review_results.json：0个问题：0个阻断，0个高优。本章事实提取按正文保守处理；水膜未退，顾衡未脱险，沈观澜未开启照缺、未主动用右手；新暗点仅记录可观察先后与位置，不提交定性结论。",
+  "chapter": 86,
+  "chapter_title": "一点先后",
+  "plan_source": "承接第85章末：水膜近乎回正，半线几乎耗尽，遮空不再够用；顾衡墙后气线细得几乎没形且不能抢气；旧水线裂口仍不能吃冷；沈观澜右手不能参与且照缺未发动；新暗点仍为低置信未定线索，只能观察显影先后与反边灰痕旁、更低处的位置参照，不得确认本体、来源、救命/陷阱、入口、真实口、实体眼、第一本、施封者或最底层。",
+  "review_result_summary": "复用当前review_results.json：0个问题：0个阻断，0个高优。本章事实提取保守处理；水膜未退，顾衡未脱险，沈观澜未开启照缺、未主动用右手；新暗点只进入low_confidence_not_committed/deferred，pending保持为空。",
   "planned_nodes": [
     {
-      "id": "half_line_washed_thinner",
-      "content": "半线继续被水膜洗薄，从可拖半线退到只能让水膜中段迟滞一下。"
+      "id": "water_membrane_closes_center_again",
+      "content": "水膜贴回正中并多次重新合正，先前偏出的半线被合没，危机没有解除。"
     },
     {
-      "id": "gu_heng_no_breath_only_deeper_pressure",
-      "content": "顾衡仍不能吸吐，多次喉底抽动或抢气被沈观澜短令压住，只能把气线往更深处沉。"
+      "id": "three_point_left_hand_control",
+      "content": "沈观澜左手分在铜盘、白玉片和盘沿三处，每处都不能落满，右手仍不能参与。"
     },
     {
-      "id": "three_paths_narrower",
-      "content": "铜盘、白玉片、旧水线三处都窄到只剩半分里的半分，任何一处坐实都会让水膜找正或裂口吃冷。"
+      "id": "old_waterline_cannot_eat_cold",
+      "content": "白玉片冷白只能擦旧水线裂口外侧，第四册冷点压更深冷影，旧水线仍不能吃冷。"
     },
     {
-      "id": "two_wet_ash_bright_pieces_sequence_only",
-      "content": "湿白灰层碎成两片薄亮，不再提供粉或干湿差，只剩铜盘虚压拖出的先后。"
+      "id": "new_dark_point_sequence_only",
+      "content": "新暗点先从反边灰痕旁更低处顶起，灰痕随后才浮；只可作为先暗后灰的计时参照，不确认任何本体或属性。"
     },
     {
-      "id": "right_hand_forbidden_left_wrist_cost",
-      "content": "沈观澜左腕、腕骨和小指代价加重，右袖旧伤发麻但右手不能参与。"
+      "id": "gu_heng_breathline_still_extreme",
+      "content": "顾衡气线被水膜逼到喉底更深处，多次险些抢气但被短令压住，只能从折痕或暗缝下方缩过，仍未脱险。"
     },
     {
-      "id": "new_dark_point_sequence_observed_only",
-      "content": "新暗点更清楚并出现‘新暗点先、灰痕后’的先后反转，但仍只可作为低置信未定线索观察，不确认本体或属性。"
+      "id": "left_hand_cost_worsens",
+      "content": "沈观澜左腕、小指、掌根代价加重，小指破开、左手发木；右袖旧伤发麻但他不换手。"
     },
     {
-      "id": "cover_empty_not_enough",
-      "content": "遮空只吞半截或不足半粒砂，已不再够用，水膜几乎不折只偏一线。"
+      "id": "dark_seam_pause_temporary",
+      "content": "掌根贴住铜盘边压出极窄暗缝，水膜碰到暗缝短暂停顿，顾衡气线借缝未散，但下一次薄白已直贴气线。"
     },
     {
       "id": "forbidden_reveals_not_committed",
-      "content": "不得确认新暗点本体、救命/陷阱属性、来源、入口、真实口、实体眼、第一本、施封者或最底层；不得把顾衡写成脱险或把水膜写成退去。"
+      "content": "不得确认新暗点本体、来源、救命/陷阱、入口、真实口、实体眼、第一本、施封者或最底层；不得写成顾衡脱险、水膜退去、旧水线可吃冷、右手参与或照缺发动。"
     }
   ],
   "covered_nodes": [
     {
-      "id": "half_line_washed_thinner",
+      "id": "water_membrane_closes_center_again",
       "status": "covered",
-      "detail": "第10-14行写半线被水洗薄，只让水膜中段滞了一下；第132-142行半线几乎没了，水膜没折只偏出极细一线。"
+      "detail": "第3-5行水膜贴回正中，偏出的线被合没；第103-105行水膜绕回且改变先后；第157-159行第三次合正更快；第209行下一次合正时薄白直贴顾衡气线。"
     },
     {
-      "id": "gu_heng_no_breath_only_deeper_pressure",
+      "id": "three_point_left_hand_control",
       "status": "covered",
-      "detail": "第16-24行顾衡气线缩紧、抢气抽动被‘停’压住；第68-76行再次抽动后被‘别抢’压下；第144-158行借一线躲过正压后仍须‘压回去’；章末第184-186行气线细得几乎没形。"
+      "detail": "第9-17行沈观澜左手分在小指扣铜盘、食指压白玉片、腕骨抵盘沿且掌根悬空，每处不能落满；第97-99行明确右手不能参与。"
     },
     {
-      "id": "three_paths_narrower",
+      "id": "old_waterline_cannot_eat_cold",
       "status": "covered",
-      "detail": "第28-32行直接说明铜盘压实、白玉片露多、旧水线吃冷三路都窄到半分里的半分；后文持续执行擦边、虚压、悬掌三分力。"
+      "detail": "第31-39行冷白只贴裂口外侧，第四册冷点压下更深冷影，旧水线不能吃；第135-136行冷白擦在裂口外半粒砂；第205行第四册冷点仍压裂口下方。"
     },
     {
-      "id": "two_wet_ash_bright_pieces_sequence_only",
-      "status": "covered",
-      "detail": "第60-64行湿白灰层碎成两片薄亮，一片靠散粉旧位、一片靠桌边遮空，中间没有粉和干湿差，只剩盘沿虚压拖出的先后。"
+      "id": "new_dark_point_sequence_only",
+      "status": "covered_as_low_confidence_observation_only",
+      "detail": "第51-69行沈观澜不追新暗点本身，只看它与反边灰痕先后；新暗点先从反边灰痕旁更低处顶起，灰痕随后才浮，文本明确‘这不是答案，只是计时’。第161-162行继续强调仍不判断它是什么，只用顶起瞬间。"
     },
     {
-      "id": "right_hand_forbidden_left_wrist_cost",
+      "id": "gu_heng_breathline_still_extreme",
       "status": "covered",
-      "detail": "第88-102行左手抖、腕骨硬压铜盘并牵动右袖旧伤，右手本能想蜷但被压住；第162-164行左腕发木、小指磨红、右袖旧伤催换手但他没有换。"
+      "detail": "第21-27行顾衡喉底抽动后气线下沉；第83-89行气线贴着错开的薄白滑过但没有松；第107-115行抢气被‘压’压到更深；第195-197行借暗缝下方缩过但未散；第209-217行下一次薄白已直贴气线，危机延续。"
     },
     {
-      "id": "new_dark_point_sequence_observed_only",
-      "status": "covered_as_low_confidence_observation",
-      "detail": "第42-52行新暗点在反边灰痕旁更清楚；第116-130行确认先从低处顶一下、反边灰痕后浮出，沈观澜只记‘新暗点先，灰痕后’；第166-178行明确没有破桌、没有伸向锁孔/水膜/顾衡，不当路也不当祸。"
+      "id": "left_hand_cost_worsens",
+      "status": "covered",
+      "detail": "第93-99行左腕磨开冷缝、小指细红疼痛、右袖旧伤牵动且右手不能参与；第163-177行小指细红破开，右袖旧伤麻到肘下但不换手；第199-203行左手彻底发木仍不抬。"
     },
     {
-      "id": "cover_empty_not_enough",
+      "id": "dark_seam_pause_temporary",
       "status": "covered",
-      "detail": "第78-84行遮空吞掉线头但只吞半截，水膜折痕几乎没有；第136-142行遮空吞线头短到不足半粒砂，水膜不折只偏；第194-196行明确旧水线不能吃冷，遮空不再够用。"
+      "detail": "第189-197行沈观澜以掌根皮肉贴住铜盘边，让腕骨退出一点，湿灰未碎却压出极窄暗缝；水膜碰缝短暂停顿，顾衡气线从暗缝下方缩过，没散。"
     },
     {
       "id": "forbidden_reveals_not_committed",
       "status": "covered",
-      "detail": "正文只写可见位置、先后和未伸展事实；没有确认新暗点本体、救命/陷阱属性、来源、入口、真实口、实体眼、第一本、施封者或最底层；也没有让水膜退去或顾衡恢复呼吸。"
+      "detail": "正文只写新暗点的显影先后和反边灰痕旁、更低处的位置参照，并明确不是答案、沈观澜仍不判断它是什么；没有确认本体、来源、救命/陷阱、入口、真实口、实体眼、第一本、施封者或最底层，也没有让水膜退去、顾衡脱险、旧水线吃冷、右手参与或照缺发动。"
     }
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "id": "gaze_can_make_edge_risk",
-      "content": "沈观澜判断不能追看新暗点，因为薄白会顺着目光找边。",
-      "integration": "作为当前相持中的观察限制和操作禁忌记录；不写成照缺或目光能力发动。"
+      "id": "water_membrane_sequence_changes",
+      "content": "水膜下一轮没有完全照前一轮先后走，薄白先压散粉旧位再斜向遮空，中间少半拍。",
+      "integration": "记录为水膜对临时错位的适应性变化，使沈观澜只能继续等待‘先暗后灰’的一刹。"
     },
     {
-      "id": "sequence_used_not_committed",
-      "content": "沈观澜只借新暗点的位置确认冷白、灰痕、遮空、水膜之间仍有极短先后。",
-      "integration": "只作为战术参照，不提交新暗点性质。"
+      "id": "palm_root_dark_seam",
+      "content": "沈观澜以掌根半落制造极窄暗缝，使水膜短暂停顿。",
+      "integration": "作为一次临时战术代价记录；不写成稳定解法或新暗点定性。"
     }
   ],
   "nodes": [
     {
-      "node_id": "FUL_085_001",
-      "label": "半线被洗到只剩一下",
-      "source": "半线正在被水洗薄、只让水膜中段滞了一下",
+      "node_id": "FUL_086_001",
+      "label": "水膜合没半线",
+      "source": "水膜贴回正中，偏出的那一线被合没了",
       "status": "covered",
-      "detail": "半线迟滞继续衰退，已不足以形成明显折痕。"
+      "detail": "危机继续逼近正中，没有退去。"
     },
     {
-      "node_id": "FUL_085_002",
-      "label": "顾衡继续压气不散",
-      "source": "喉底抽动、别抢、压回去、气线细得几乎没了形",
+      "node_id": "FUL_086_002",
+      "label": "左手三处分力",
+      "source": "小指扣铜盘边，食指压白玉片，腕骨抵着盘沿，掌根悬空",
       "status": "covered",
-      "detail": "顾衡仍在墙后极限配合，不能抢气，未脱险。"
+      "detail": "每一处都不能落满，右手仍被排除。"
     },
     {
-      "node_id": "FUL_085_003",
-      "label": "三处分力半分里的半分",
-      "source": "三处路都窄到只剩半分里的半分",
+      "node_id": "FUL_086_003",
+      "label": "旧水线仍不能吃冷",
+      "source": "旧水线不能吃；冷白断在裂口外",
       "status": "covered",
-      "detail": "铜盘虚压、白玉片擦边、旧水线避冷三者继续收窄。"
+      "detail": "白玉片冷白反复只擦裂口外侧。"
     },
     {
-      "node_id": "FUL_085_004",
-      "label": "湿灰只剩两片薄亮",
-      "source": "没有粉，没有干湿差，只剩被盘沿虚压拖出的先后",
-      "status": "covered",
-      "detail": "散粉旧位只能当先后坐标，资源没有恢复。"
-    },
-    {
-      "node_id": "FUL_085_005",
-      "label": "新暗点先于灰痕",
-      "source": "新暗点先，灰痕后",
+      "node_id": "FUL_086_004",
+      "label": "新暗点先灰痕后",
+      "source": "先暗，后灰；这不是答案，只是计时",
       "status": "covered_low_confidence_observation_only",
-      "detail": "只确认观察到的显影先后反转，不确认新暗点是什么或其善恶属性。"
+      "detail": "只确认显影先后和位置参照，低置信不提交。"
     },
     {
-      "node_id": "FUL_085_006",
-      "label": "遮空不再够用",
-      "source": "只吞了半截、不足半粒砂、遮空不再够用",
+      "node_id": "FUL_086_005",
+      "label": "顾衡借折痕和暗缝未散",
+      "source": "顾衡气线从折痕下方躲过；贴着暗缝下方缩过，没散",
       "status": "covered",
-      "detail": "遮空功能继续衰退，章末水膜近乎回正。"
+      "detail": "顾衡仍未恢复呼吸或脱险。"
+    },
+    {
+      "node_id": "FUL_086_006",
+      "label": "代价转为左手发木",
+      "source": "左手却彻底发木，小指已经感觉不到盘沿",
+      "status": "covered",
+      "detail": "左手代价继续加重，右手旧伤催动但不抬。"
     }
   ],
   "open_loops_from_prev": [
     {
-      "loop_id": "CH84_HALF_LINE_WILL_SHORTEN",
-      "content": "半息错位退为半线，水膜合回更快，顾衡气线细得几乎没形。",
-      "status": "advanced_to_almost_none",
-      "detail": "第85章半线被洗薄到只造成一下迟滞，后续水膜不折只偏极细一线。"
+      "loop_id": "CH85_HALF_LINE_ALMOST_GONE",
+      "content": "半线被水洗薄到几乎没了，水膜只偏极细一线，遮空不再够用。",
+      "status": "advanced_to_dark_seam_only",
+      "detail": "本章半线被合没后，沈观澜只能借先暗后灰的一刹和掌根暗缝让水膜短暂停顿；章末下一次薄白已直贴顾衡气线。"
     },
     {
-      "loop_id": "CH84_NEW_LOWER_DARK_POINT_LOW_CONFIDENCE",
-      "content": "反边灰痕旁更低的新暗点贴着更深冷影边缘浮起；不像救命也不像陷阱，还不能判断。",
+      "loop_id": "CH85_NEW_DARK_POINT_SEQUENCE_LOW_CONFIDENCE",
+      "content": "新暗点先于反边灰痕显影，但只确认先后；它未破桌，未伸向锁孔、水膜或顾衡气线。",
       "status": "advanced_observation_only_low_confidence",
-      "detail": "本章只新增可观察事实：新暗点先于灰痕显影、未破桌、未伸向锁孔/水膜/顾衡；仍低置信未提交。"
+      "detail": "本章仅强化‘新暗点先、灰痕后’和反边灰痕旁更低处的位置参照；正文明确这不是答案、只是计时，且沈观澜仍不判断它是什么。"
     },
     {
-      "loop_id": "CH84_GU_HENG_BREATHLINE_ALMOST_FORMLESS",
-      "content": "顾衡气线只够不散，仍不能吸吐或移动。",
+      "loop_id": "CH85_GU_HENG_BREATHLINE_STILL_FORMLESS",
+      "content": "顾衡气线继续细得几乎没形，只能压回更深处，仍不能吸吐。",
       "status": "maintained_extreme_risk",
-      "detail": "顾衡多次喉底抽动但被压住，章末气线仍细得几乎没形。"
+      "detail": "顾衡多次喉底抽动或将抢气，被沈观澜短令压住，只能借折痕、暗缝从下方缩过，章末薄白已直贴气线。"
     },
     {
-      "loop_id": "CH84_OLD_WATERLINE_SCRAPE_ONLY",
-      "content": "旧水线裂口不能吃足冷，只能被冷白擦过外侧。",
+      "loop_id": "CH85_OLD_WATERLINE_CANNOT_EAT_COLD",
+      "content": "旧水线仍不能吃冷，第四册冷点压着更深冷影，冷白只能擦外侧。",
       "status": "maintained_high_risk",
-      "detail": "本章多次只让冷白擦过裂口外侧，旧水线仍不能吃冷。"
+      "detail": "白玉片冷白多次擦旧水线裂口外侧即被压回，旧水线未断、未修复、未能吃冷。"
     },
     {
-      "loop_id": "CH84_REVERSE_COVER_ONLY_HALF_LINE",
-      "content": "横压影消失处遮空仍能吞线头，但只剩半线。",
-      "status": "depleted_further",
-      "detail": "遮空只吞半截，后续短到不足半粒砂，章末明确不再够用。"
-    },
-    {
-      "loop_id": "CH84_NO_ZHAOQUE_NO_RIGHT_HAND_USE",
-      "content": "沈观澜右袖旧伤被牵动但没有主动用右手，也没有开启照缺。",
-      "status": "maintained",
-      "detail": "右手本能想蜷但被压在袖内，明确右手不能动；正文无照缺发动。"
+      "loop_id": "CH85_NO_ZHAOQUE_NO_RIGHT_HAND_USE",
+      "content": "沈观澜右袖旧伤被牵动但右手明确不能动，照缺仍未开启。",
+      "status": "maintained_with_cost_worse",
+      "detail": "右袖旧伤麻到肘下并催他抬手，但他不换手、不抬手；正文无照缺发动。"
     }
   ],
   "deferred_nodes": [
     {
-      "node_id": "D085_001",
-      "label": "新暗点性质与本体",
-      "source": "新暗点先，灰痕后；没有判断",
+      "node_id": "D086_001",
+      "label": "新暗点性质与本体仍未定",
+      "source": "先暗，后灰；这不是答案，只是计时；沈观澜仍不判断它是什么",
       "confidence": 0.45,
-      "recommendation": "后续必须继续以新证据推进；不得直接定义为本体、救命、陷阱、来源、入口、真实口、实体眼、第一本、施封者或最底层。"
+      "status": "deferred_low_confidence_not_committed",
+      "recommendation": "后续只能继续用明确新证据推进；不得确认本体、来源、救命/陷阱、入口、真实口、实体眼、第一本、施封者或最底层。"
     },
     {
-      "node_id": "D085_002",
-      "label": "半线彻底耗尽后的下一息",
-      "source": "半线几乎没了、水膜没折只偏、遮空不再够用",
-      "recommendation": "下一章须承接水膜近乎回正、半线不足、顾衡气线仍不能散。"
+      "node_id": "D086_002",
+      "label": "下一次薄白直贴顾衡气线",
+      "source": "水膜下一次合正时，薄白已经绕过散粉旧位，直贴顾衡气线",
+      "confidence": 0.92,
+      "recommendation": "下一章必须承接顾衡仍未脱险，且先暗后灰也许只能再借一次。"
     },
     {
-      "node_id": "D085_003",
-      "label": "顾衡气线极限",
-      "source": "气线细得几乎没了形",
-      "recommendation": "除非出现明确机制或代价，不得让顾衡恢复呼吸、移动或脱险。"
-    },
-    {
-      "node_id": "D085_004",
-      "label": "旧水线吃冷限制",
-      "source": "旧水线不能吃冷",
-      "recommendation": "仍只能擦边使用旧水线裂口；不得写成已断、已修复或可吃足冷。"
+      "node_id": "D086_003",
+      "label": "掌根暗缝是否还能复用",
+      "source": "还能借一次。也许不能。",
+      "confidence": 0.74,
+      "recommendation": "只作为临时战术的不稳定承接，不写成稳定方法。"
     }
   ],
-  "fulfillment_quality": "第85章完整承接第84章危局：半线继续被洗薄，遮空从半线退到只吞半截/不足半粒砂，水膜几乎不折只偏；顾衡多次险些抢气但被压到更深处，仍未脱险；沈观澜以左腕、腕骨、小指和白玉片维持三处分力，右袖旧伤加重但右手不动。新暗点只推进到‘先于灰痕显影、未破桌、未伸向锁孔/水膜/顾衡’的可观察事实，仍低置信未定，不进入pending、不提交本体或属性。",
+  "fulfillment_quality": "第86章完整承接第85章危机：水膜重新合正并逐次逼近顾衡气线，半线与遮空都不够用；沈观澜以左手三处分力、白玉片擦边、铜盘湿灰薄亮和掌根暗缝维持极短先后，代价从左腕疼痛推进到小指破开、左手发木，右手旧伤加重但仍不参与。新暗点只推进为‘反边灰痕旁更低处，先暗后灰’的计时参照，明确不是答案、不判断本体，低于确认阈值，放入low_confidence_not_committed/deferred，pending为空。",
   "low_confidence_not_committed": [
     {
-      "surface": "新暗点/更低的新暗点/一粒暗砂",
+      "surface": "新暗点/一点暗/一粒暗砂",
       "confidence": 0.45,
-      "reason": "正文只确认其在反边灰痕旁、更低处、贴更深冷影白边浮起，且显影先于灰痕；同时明确没有破开桌面、没有伸向锁孔/水膜/顾衡，沈观澜没有判断、没当路也没当祸。不得作为pending阻断项，不创建确认实体，不写入state/entity_deltas定性。"
+      "reason": "正文只确认其在反边灰痕旁更低处出现，第四册冷点压更深冷影时先顶起，灰痕随后才浮；沈观澜明确不追本身、不判断它是什么，并认为这不是答案、只是计时。不得作为pending阻断项，不创建确认实体，不写入state/entity_deltas定性。"
     },
     {
-      "surface": "新暗点是本体、救命、陷阱、来源、入口、真实口、实体眼、第一本、施封者或最底层",
+      "surface": "新暗点本体、来源、救命/陷阱、入口、真实口、实体眼、第一本、施封者或最底层已确认",
       "confidence": 0.2,
-      "reason": "正文没有给出上述任何确认信息，用户要求禁止确认。"
+      "reason": "正文没有上述任何确认信息，且用户明确要求禁止确认。"
     }
   ],
   "pending": []
