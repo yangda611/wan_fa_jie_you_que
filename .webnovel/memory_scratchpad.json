@@ -1,195 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-c70bd9d7ccda80d8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "privilege.偏厅案使用权",
-      "value": "东院偏厅白天随时可用案查阅功法副本",
-      "payload": {
-        "old_value": "无——被禁止进入功法阁"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:privilege.偏厅案使用权:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-b0f20013015b5606",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "privilege.照缺使用权限",
-      "value": "被沈崇岳明确禁止开照缺修复——'分析完《沉渊诀》之前不让你开照缺修任何东西'",
-      "payload": {
-        "old_value": "自行决定是否使用"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:privilege.照缺使用权限:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-cd1ddec9fb622b32",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.青云诀八条支路",
-      "value": "完整掌握八条支路设计逻辑——第一条安全优先绕过中庭、第二条切换顺序反常规先重后轻、第四条安全网未预留第三条出错空间、第五条分流被改中枢缓冲断、第六七八条正常",
-      "payload": {
-        "old_value": "已知两条（第三条、第五条）有缺陷"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.青云诀八条支路:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-d3c6861924b2bb29",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.沈清源真实立场",
-      "value": "沈清源二十年前已知'沉渊归寂'核心定义可能是陷阱——但选择将'功法否定'软化为'功法补充'以求通过。驳回者不在乎他软不软。",
-      "payload": {
-        "old_value": "沈清源二十年前提交功法补充被驳回"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.沈清源真实立场:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-6da87904573e471f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.玄钟裂缝状态",
-      "value": "裂缝已扩展——第九道灵纹光闪烁节奏不均匀，'深水翻动'伴生声响",
-      "payload": {
-        "old_value": "灰质老化临界——裂缝即将再扩展"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.玄钟裂缝状态:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-4080cb9e015bcc93",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "strategy.反打路径",
-      "value": "明确反打方向——在技术上让沈崇岳算出来'这个人的价值毁不起'。第一步已兑现。",
-      "payload": {
-        "old_value": "表面配合积攒筹码"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_guanlan:strategy.反打路径:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-89aaef7878924b92",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "knowledge.沈观澜能力评估",
-      "value": "确认沈观澜不是背答案——是从设计逻辑层面理解功法。功法阁记录无人做到过。'沉渊诀的缺陷——你能分析到同样的程度。'（陈述句不是问句）",
-      "payload": {
-        "old_value": "确认沈观澜有照缺能力，但不确定其分析深度"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_chongyue:knowledge.沈观澜能力评估:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-62932e2024e1fab1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "strategy.沈观澜处置方针",
-      "value": "保护性管控——给予偏厅案使用权和厢房居住权，禁止开照缺修复以保护余量。从威胁评估者转向资产保护者。",
-      "payload": {
-        "old_value": "审查/测试/控制——评估照缺的威胁和价值"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_chongyue:strategy.沈观澜处置方针:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-16d312ef2f756e8d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "attitude.算盘方向",
-      "value": "'我需要重新算了'——沈观澜的价值核算被彻底重构",
-      "payload": {
-        "old_value": "前两次——'我收到了'"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "state_change:shen_chongyue:attitude.算盘方向:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-89d1c29d3836f842",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_erfang_vote_holder",
-      "field": "first_seen",
-      "value": "二房执票人",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "entity_new:shen_erfang_vote_holder:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
-      "id": "mem-character_state-36362da908d8a109",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "qingyun_jue",
-      "field": "first_seen",
-      "value": "青云诀",
-      "payload": {
-        "tier": "次要",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 38,
-      "evidence": [
-        "entity_new:qingyun_jue:38"
-      ],
-      "updated_at": "2026-05-03T06:08:30"
-    },
-    {
       "id": "mem-character_state-f2a20df08763f6fa",
       "layer": "semantic",
       "category": "character_state",
@@ -5273,23 +5084,6 @@
       "updated_at": "2026-05-04T14:46:58"
     },
     {
-      "id": "mem-character_state-4bbca813791953f1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.right_hand",
-      "value": "ch74——右手仍在袖底发木；沈观澜全程继续用左手、腕骨、掌根、铜盘和白玉片完成控制，未开启照缺。",
-      "payload": {
-        "old_value": "ch73——右手仍在袖底发木，沈观澜继续不启用右手和照缺；关键操作全部由左手、腕骨、掌根、铜盘和白玉片完成。"
-      },
-      "status": "active",
-      "source_chapter": 74,
-      "evidence": [
-        "state_change:shen_guanlan:physical.right_hand:74"
-      ],
-      "updated_at": "2026-05-04T14:46:58"
-    },
-    {
       "id": "mem-character_state-50399d0ae28dd696",
       "layer": "semantic",
       "category": "character_state",
@@ -5443,60 +5237,6 @@
       "updated_at": "2026-05-04T14:46:59"
     },
     {
-      "id": "mem-character_state-b2f79d999fb962bc",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 74,
-      "evidence": [
-        "entity_new:shen_guanlan:74"
-      ],
-      "updated_at": "2026-05-04T14:46:59"
-    },
-    {
-      "id": "mem-character_state-5e42ee2b75c557f5",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gu_heng",
-      "field": "first_seen",
-      "value": "gu_heng",
-      "payload": {
-        "tier": "重要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 74,
-      "evidence": [
-        "entity_new:gu_heng:74"
-      ],
-      "updated_at": "2026-05-04T14:46:59"
-    },
-    {
-      "id": "mem-character_state-69f20cc2d467dbe9",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "old_waterline",
-      "field": "first_seen",
-      "value": "old_waterline",
-      "payload": {
-        "tier": "重要",
-        "type": "线索/机制边界"
-      },
-      "status": "active",
-      "source_chapter": 74,
-      "evidence": [
-        "entity_new:old_waterline:74"
-      ],
-      "updated_at": "2026-05-04T14:46:59"
-    },
-    {
       "id": "mem-character_state-0447eb141e3a5e68",
       "layer": "semantic",
       "category": "character_state",
@@ -5515,25 +5255,213 @@
       "updated_at": "2026-05-04T14:46:59"
     },
     {
-      "id": "mem-character_state-b58f2351af9cfadd",
+      "id": "mem-character_state-ac56cf07958ac9d0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "tactics.ch75_pinhole_half_line_control",
+      "value": "ch75——沈观澜在针孔显露后进一步收窄控制：不碰孔、不久盯孔，改用铜盘灰斑截在冷点与旧孔之间，并通过收短/放长白玉片针缝让冷点退回旧水线或失去乙二方向干净边。他只把旧孔像泄冷口的判断压在舌底，明确未定死。",
+      "payload": {
+        "old_value": "ch74——沈观澜确认不能选一边，只能让每一边都差一点：通过压低铜盘、拉长/压短白玉片针缝、挤散余灰，引导第四册冷点继续咬旧水线边缘，而不回牵乙二旧脉、不越界咬书角压痕。他把‘旧边是界’判断压住不说出口。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:shen_guanlan:tactics.ch75_pinhole_half_line_control:75"
+      ],
+      "updated_at": "2026-05-04T15:01:33"
+    },
+    {
+      "id": "mem-character_state-3a71cc14ea111225",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.right_hand",
+      "value": "ch75——右手仍未启用，照缺未开；关键操作继续由左手、掌根、铜盘余灰和白玉片针缝完成。",
+      "payload": {
+        "old_value": "ch74——右手仍在袖底发木；沈观澜全程继续用左手、腕骨、掌根、铜盘和白玉片完成控制，未开启照缺。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:shen_guanlan:physical.right_hand:75"
+      ],
+      "updated_at": "2026-05-04T15:01:33"
+    },
+    {
+      "id": "mem-character_state-375d4e35b0914d08",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "state.ch75_breath_status",
+      "value": "ch75——顾衡墙后气息仍扣在胸口，沈观澜只能从墙根冷线松紧判断其存活；他胸口气颤时被沈观澜喝止‘别吐’，后又因失力用指节碰墙牵动冷线与潮气。沈观澜用最后一粒干灰让冷点偏开，顾衡吸到比上一章更短但足以不倒的一丝气，并被立即要求停住。",
+      "payload": {
+        "old_value": "ch74——顾衡胸口空响、水珠下坠时仍把半口气扣住；沈观澜利用灰珠塌粉和旧水线吃冷让乙二冷线两次松开半线，使顾衡活过一息，并在潮气退回锁孔外后吸到极窄一丝气。顾衡只挤出‘边’一字即被截停。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:gu_heng:state.ch75_breath_status:75"
+      ],
+      "updated_at": "2026-05-04T15:01:33"
+    },
+    {
+      "id": "mem-character_state-b3cac39868a7662f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_waterline",
+      "field": "status.ch75_pinhole_exposure",
+      "value": "ch75——旧水线继续被第四册冷点咬薄，显出针眼旧孔更多黑边；当灰斑逼近时旧孔不亮，反而使旧水线暗得更快，表现为这一息像把冷顺旧水线往右后侧带走。旧水线来源仍未确认。",
+      "payload": {
+        "old_value": "ch74——旧水线被进一步确认能吃冷但吃不完：每次吃暗第四册冷点半分，第四册又补亮半分。沈观澜据水线两侧痕迹和顾衡‘边’字确认‘第一本旧边不是答案，旧边是界’；界另一侧才是不能让第四册水痕越过去的地方。代价是旧水线被冷点咬薄。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:old_waterline:status.ch75_pinhole_exposure:75"
+      ],
+      "updated_at": "2026-05-04T15:01:33"
+    },
+    {
+      "id": "mem-character_state-097226c0d1cc5039",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_pinhole_under_waterline",
+      "field": "loop.ch75_shape_and_reaction",
+      "value": "ch75——旧孔形态进一步明确：边缘无裂纹和新凿毛口，不是圆孔，内侧有一道朝右后侧的更细斜缺，像曾有针从右后侧斜钉入石后被拔走；它这一息不像进水口，更像把冷往右后侧泄，但沈观澜明确没有定死。章末旧孔渗出极淡青色，被冷点舔住后冷点暗、潮气贴回锁孔。",
+      "payload": {
+        "old_value": "ch74——旧水线被第四册冷点咬薄后露出一粒细得像针眼的黑点；沈观澜确认这是石面下的旧孔，旧水线原来盖着这个孔。旧孔来源和功能未知。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:old_pinhole_under_waterline:loop.ch75_shape_and_reaction:75"
+      ],
+      "updated_at": "2026-05-04T15:01:33"
+    },
+    {
+      "id": "mem-character_state-d223875462baf828",
       "layer": "semantic",
       "category": "character_state",
       "subject": "right_rear_blank_space",
-      "field": "first_seen",
-      "value": "right_rear_blank_space",
+      "field": "loop.ch75_dry_edge_and_notch",
+      "value": "ch75——右后侧空白仍无书角、纸边或灰粉压痕，但灯影斜照时边缘显出极淡干白，说明不像没有东西，而像曾有东西压得太久、痕迹被压平，只剩边缘干白；其轮廓缺了一角，缺角正对旧孔斜缺。曾压何物仍未知。",
       "payload": {
-        "tier": "重要",
-        "type": "悬念/空间线索"
+        "old_value": "ch74——桌面右后侧空白比白玉片空白更旧，不冷不亮，没有书角痕、碎皮页浅痕或铜盘灰粉；旧水线被咬薄后露出的反向水痕指向该处。沈观澜判断空白也是痕，但只提出从未放物或有物长期压平两种可能，未确认具体物件。"
       },
       "status": "active",
-      "source_chapter": 74,
+      "source_chapter": 75,
       "evidence": [
-        "entity_new:right_rear_blank_space:74"
+        "state_change:right_rear_blank_space:loop.ch75_dry_edge_and_notch:75"
       ],
-      "updated_at": "2026-05-04T14:46:59"
+      "updated_at": "2026-05-04T15:01:34"
     },
     {
-      "id": "mem-character_state-514df8c39836cf6e",
+      "id": "mem-character_state-7c3c0f11ca0e1750",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "fourth_volume",
+      "field": "trace.ch75_pinhole_interaction",
+      "value": "ch75——第四册冷点贴旧孔旁旧水线继续咬薄水痕；灰斑一度挡住冷点，第四册右下角水痕随即补亮推动。章末旧孔渗出淡青后，冷点舔住青色并暗了一下。",
+      "payload": {
+        "old_value": "ch74——第四册右下角持续补亮被旧水线吃暗的冷点，使冷点能继续咬旧水线边界。冷点若越过旧水线会咬到界另一侧，若回牵乙二则顾衡撑不住；因此只能被引导在旧水线边缘相持。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:fourth_volume:trace.ch75_pinhole_interaction:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-443b6ffe8f71de13",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "status.ch75_lockhole_reaction",
+      "value": "ch75——门外潮气开章仍在锁孔外退半线；顾衡气颤或失力碰墙时，水膜鼓粒、锁孔铜沿发白，潮气猛地贴回锁孔；旧孔与右后侧方向牵动时潮气短暂失准，淡青被冷点舔住后又贴回锁孔。来源与同源关系仍未知。",
+      "payload": {
+        "old_value": "ch74——门外潮气一度贴紧锁孔，水珠多次鼓出或下坠半线但未落入屋内；在旧水线吃冷与第四册补冷拖住乙二旧脉后，潮气从要落进屋的位置退回锁孔外半线。它并未离开，来源仍未知。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:door_moisture_pressure:status.ch75_lockhole_reaction:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-a9f4dd4f1e669fe6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "function.ch75_remaining_ash",
+      "value": "ch75——盘底余灰只剩两处可用：一处湿白、一处还干。沈观澜把未湿灰珠压成灰斑，截在冷点和旧孔之间；后又挤出最后一粒干灰落在白玉片针缝旁，用来让冷点偏离乙二压门准头，为顾衡争出一丝气。",
+      "payload": {
+        "old_value": "ch74——沈观澜以腕骨和掌根稳定铜盘，挤散靠近旧水线的一粒余灰，使其塌成粉以引偏冷点。断续灰珠只剩三粒，第一粒湿白、第二粒发冷、第三粒还干；三粒之后就是书角压痕，不能再消耗。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:copper_plate_ashes:function.ch75_remaining_ash:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-1489e3d4988abc4c",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "white_jade_piece",
+      "field": "function.ch75_needle_slit_adjustment",
+      "value": "ch75——白玉片空白边被压成针缝，横在乙二旧脉回牵方向；沈观澜先收短针缝使冷点失去乙二方向干净边，后在顾衡失力碰墙时放长半线，让冷点从旧孔边退回旧水线外侧，松开乙二旧脉半分。",
+      "payload": {
+        "old_value": "ch74——白玉片针缝被沈观澜精细调长或压短：拉长时横在冷点回头牵乙二旧脉的方向，压短时让冷点失去乙二方向干净边并继续贴旧水线咬。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "state_change:white_jade_piece:function.ch75_needle_slit_adjustment:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-5cfb5a469dc940bf",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "entity_new:shen_guanlan:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-5f6d13400a86a168",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "first_seen",
+      "value": "gu_heng",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "entity_new:gu_heng:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-e1a5e679b0ed68f0",
       "layer": "semantic",
       "category": "character_state",
       "subject": "old_pinhole_under_waterline",
@@ -5544,14 +5472,50 @@
         "type": "悬念/线索"
       },
       "status": "active",
-      "source_chapter": 74,
+      "source_chapter": 75,
       "evidence": [
-        "entity_new:old_pinhole_under_waterline:74"
+        "entity_new:old_pinhole_under_waterline:75"
       ],
-      "updated_at": "2026-05-04T14:46:59"
+      "updated_at": "2026-05-04T15:01:34"
     },
     {
-      "id": "mem-character_state-ff4d5f10a0d4099d",
+      "id": "mem-character_state-3b116de1b667ee26",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "right_rear_blank_space",
+      "field": "first_seen",
+      "value": "right_rear_blank_space",
+      "payload": {
+        "tier": "重要",
+        "type": "悬念/空间线索"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "entity_new:right_rear_blank_space:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-414e19f2b6134870",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_waterline",
+      "field": "first_seen",
+      "value": "old_waterline",
+      "payload": {
+        "tier": "重要",
+        "type": "线索/机制边界"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "entity_new:old_waterline:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-cb6fc250301cb043",
       "layer": "semantic",
       "category": "character_state",
       "subject": "door_moisture_pressure",
@@ -5562,11 +5526,29 @@
         "type": "现象"
       },
       "status": "active",
-      "source_chapter": 74,
+      "source_chapter": 75,
       "evidence": [
-        "entity_new:door_moisture_pressure:74"
+        "entity_new:door_moisture_pressure:75"
       ],
-      "updated_at": "2026-05-04T14:46:59"
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-character_state-ad45bc2f407a8c15",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "sealed_eye_hook",
+      "field": "first_seen",
+      "value": "sealed_eye_hook",
+      "payload": {
+        "tier": "重要",
+        "type": "悬念/类比"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "entity_new:sealed_eye_hook:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
     }
   ],
   "story_facts": [],
@@ -5617,42 +5599,6 @@
       "payload": {
         "scope": "玄钟裂缝原因分析",
         "rule_text": "敲钟导致裂缝重现的真实原因不是外力敲裂——而是灰质在铸造裂缝中膨胀将裂缝从内部往外顶，铜壁被从内部撑开后剩余抗力只够顶住日常温度变化而不够顶住钟声振动。不是沈观澜把钟敲裂了。"
-      },
-      "status": "active",
-      "source_chapter": 39,
-      "evidence": [
-        "memory_facts:world_rule:39"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
-    {
-      "id": "mem-world_rule-3c2ef075dc0bd52a",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "玄钟损耗模式",
-      "field": "world_rule_revealed",
-      "value": "灰质不止在腔隙里老化——是在往外掉。玄钟底部与石台接触处每日落一层深灰色粉末，集中在第九道灵纹裂痕正下方位置。粉末掉够一定量之后，灰质在第九道灵纹根基下的厚度撑不住一次正常灵纹微振动。不用敲钟——灵纹运转本身就有微振动，在灰质薄到一定程度之后就是一台磨。",
-      "payload": {
-        "scope": "灰质持续消耗加速灵纹失效",
-        "rule_text": "灰质不止在腔隙里老化——是在往外掉。玄钟底部与石台接触处每日落一层深灰色粉末，集中在第九道灵纹裂痕正下方位置。粉末掉够一定量之后，灰质在第九道灵纹根基下的厚度撑不住一次正常灵纹微振动。不用敲钟——灵纹运转本身就有微振动，在灰质薄到一定程度之后就是一台磨。"
-      },
-      "status": "active",
-      "source_chapter": 39,
-      "evidence": [
-        "memory_facts:world_rule:39"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
-    {
-      "id": "mem-world_rule-615e1f5530ac52eb",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "玄钟内部材料科学",
-      "field": "world_rule_revealed",
-      "value": "灰质灌进铸造裂缝的部分和灌进腔隙的部分是同一批材料——但裂缝里的灰质老化物和腔隙里的不同。腔隙里的灰质在收缩，裂缝里的灰质在膨胀。这不是同一方向的形变。天然老化的材料不会在同一时间往两个方向形变——灰质是被两种不同环境条件同时作用的。预设好的失效模式。",
-      "payload": {
-        "scope": "二十年前灌入时就已设计好失效时间表——两个环境条件（灵纹玄息+空气反应）各司其职",
-        "rule_text": "灰质灌进铸造裂缝的部分和灌进腔隙的部分是同一批材料——但裂缝里的灰质老化物和腔隙里的不同。腔隙里的灰质在收缩，裂缝里的灰质在膨胀。这不是同一方向的形变。天然老化的材料不会在同一时间往两个方向形变——灰质是被两种不同环境条件同时作用的。预设好的失效模式。"
       },
       "status": "active",
       "source_chapter": 39,
@@ -6848,70 +6794,46 @@
         "memory_facts:world_rule:74"
       ],
       "updated_at": "2026-05-04T14:46:59"
+    },
+    {
+      "id": "mem-world_rule-9d786c650f2e0f35",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "针孔现象——疑似泄冷而非进水",
+      "field": "world_rule_revealed",
+      "value": "旧水线下的针孔这一息对湿白灰斑不像进水口：灰斑逼近时针孔不亮，反而让旧水线更快暗下，并把一线冷往右后侧带动。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "旧水线下的针孔这一息对湿白灰斑不像进水口：灰斑逼近时针孔不亮，反而让旧水线更快暗下，并把一线冷往右后侧带动。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "memory_facts:world_rule:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-world_rule-524e74cadc653455",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "桌面空间痕迹——长期压物边缘",
+      "field": "world_rule_revealed",
+      "value": "右后侧空白边缘的极淡干白显示它不像从未受压，而像曾有东西压得太久，痕迹被压平后只剩边缘轮廓；该轮廓缺角正对针孔斜缺。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "右后侧空白边缘的极淡干白显示它不像从未受压，而像曾有东西压得太久，痕迹被压平后只剩边缘轮廓；该轮廓缺角正对针孔斜缺。"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "memory_facts:world_rule:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
     }
   ],
   "timeline": [],
   "open_loops": [
-    {
-      "id": "mem-open_loop-46ac4e3d0d9927b0",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "灰质厚度仅剩三成不到。第九道灵纹根基正下方灰质薄得可透见腔隙底部铜面——颜色从深灰变浅灰，灰质从表面一颗一颗分解。颗粒脱离速度约在五到七天之间——根基正下方灰质将在三到五天内完全消失。根基失去灰质支撑后灵纹不会立刻全断——但弓弦拆了弓身，张力还在约束没了。第九道灵纹约束的是玄钟最深层震动——灰质崩了、根基悬空、灵纹失去约束、震动从约束变成自由振荡、裂缝从第九道往第八道第七道蔓延——一道一道地撕。",
-      "field": "status",
-      "value": "灰质厚度仅剩三成不到。第九道灵纹根基正下方灰质薄得可透见腔隙底部铜面——颜色从深灰变浅灰，灰质从表面一颗一颗分解。颗粒脱离速度约在五到七天之间——根基正下方灰质将在三到五天内完全消失。根基失去灰质支撑后灵纹不会立刻全断——但弓弦拆了弓身，张力还在约束没了。第九道灵纹约束的是玄钟最深层震动——灰质崩了、根基悬空、灵纹失去约束、震动从约束变成自由振荡、裂缝从第九道往第八道第七道蔓延——一道一道地撕。",
-      "payload": {
-        "urgency": "critical",
-        "planted_chapter": 39,
-        "expected_payoff": "三到五天内——灰质根基消失前必须解决第三票问题",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 39,
-      "evidence": [
-        "memory_facts:open_loop:39"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
-    {
-      "id": "mem-open_loop-1f9cfe5b9afecd24",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈观澜回东院厢房后精确计算：灰质根基三到五天内完全消失——这个时间窗口内必须拿到第三票。《沉渊诀》分析尚未完成。灰质在往外漏——不快但均匀。第三天到第五天之间第九道灵纹根基金悬空——悬空不是爆炸但爆炸是迟早的。",
-      "field": "status",
-      "value": "沈观澜回东院厢房后精确计算：灰质根基三到五天内完全消失——这个时间窗口内必须拿到第三票。《沉渊诀》分析尚未完成。灰质在往外漏——不快但均匀。第三天到第五天之间第九道灵纹根基金悬空——悬空不是爆炸但爆炸是迟早的。",
-      "payload": {
-        "urgency": "critical",
-        "planted_chapter": 39,
-        "expected_payoff": "必须在灰质根基消失前——三到五天内拿到第三票",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 39,
-      "evidence": [
-        "memory_facts:open_loop:39"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
-    {
-      "id": "mem-open_loop-44f68d99f6c94e02",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "神秘人匠人袖出现在晨光树林边——距离比昨晚近了至少一半（二十几步空地）。逆光中可见袖口收紧贴手腕——沈家不论内门外门袖口都是散的。此人站立的位置角度正对第九道灵纹裂痕。沉默二十几步后抬起右手指向玄钟底部基座——不是铜壁裂缝，而是玄钟和石台接触的位置。然后转身走入树林——每一步在同一个间隔落地。沈观澜未追。随后蹲下发现：石台上玄钟底部有一层淡得几乎看不见的深灰色粉末——集中在第九道灵纹裂痕正下方。灰质在从底部漏出来。此人知道灰质存在——也知道灰质在漏。",
-      "field": "status",
-      "value": "神秘人匠人袖出现在晨光树林边——距离比昨晚近了至少一半（二十几步空地）。逆光中可见袖口收紧贴手腕——沈家不论内门外门袖口都是散的。此人站立的位置角度正对第九道灵纹裂痕。沉默二十几步后抬起右手指向玄钟底部基座——不是铜壁裂缝，而是玄钟和石台接触的位置。然后转身走入树林——每一步在同一个间隔落地。沈观澜未追。随后蹲下发现：石台上玄钟底部有一层淡得几乎看不见的深灰色粉末——集中在第九道灵纹裂痕正下方。灰质在从底部漏出来。此人知道灰质存在——也知道灰质在漏。",
-      "payload": {
-        "urgency": "high",
-        "planted_chapter": 39,
-        "expected_payoff": null,
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 39,
-      "evidence": [
-        "memory_facts:open_loop:39"
-      ],
-      "updated_at": "2026-05-03T06:37:21"
-    },
     {
       "id": "mem-open_loop-e15323cfbfa546e9",
       "layer": "semantic",
@@ -8531,6 +8453,86 @@
         "memory_facts:open_loop:74"
       ],
       "updated_at": "2026-05-04T14:46:59"
+    },
+    {
+      "id": "mem-open_loop-34749a6e1b8670bf",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "旧水线下针孔显出非圆形斜缺，疑似把冷往右后侧泄，并在章末渗出极淡青色；沈观澜只确认它不像普通破口。",
+      "field": "status",
+      "value": "旧水线下针孔显出非圆形斜缺，疑似把冷往右后侧泄，并在章末渗出极淡青色；沈观澜只确认它不像普通破口。",
+      "payload": {
+        "urgency": "高——针孔已直接影响旧水线、第四册冷点、门外潮气和右后侧空白方向。",
+        "planted_chapter": 75,
+        "expected_payoff": "后续揭示针孔来源、泄冷路径或与封过之物的关系",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "memory_facts:open_loop:75"
+      ],
+      "updated_at": "2026-05-04T15:01:34"
+    },
+    {
+      "id": "mem-open_loop-3f983a36d2dea37d",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "针孔渗出极淡青色，被第四册冷点舔住后冷点暗、潮气贴回锁孔；沈观澜判断它更像曾被封过的一只眼。",
+      "field": "status",
+      "value": "针孔渗出极淡青色，被第四册冷点舔住后冷点暗、潮气贴回锁孔；沈观澜判断它更像曾被封过的一只眼。",
+      "payload": {
+        "urgency": "高——该现象在章末触发第四册冷点与门外潮气联动。",
+        "planted_chapter": 75,
+        "expected_payoff": "后续通过青色、封痕或右后侧缺角揭示封过之物",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "memory_facts:open_loop:75"
+      ],
+      "updated_at": "2026-05-04T15:01:35"
+    },
+    {
+      "id": "mem-open_loop-de8d61363fec220c",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "右后侧空白边缘显出长期压物留下的干白轮廓，轮廓缺了一角，缺角正对针孔斜缺。",
+      "field": "status",
+      "value": "右后侧空白边缘显出长期压物留下的干白轮廓，轮廓缺了一角，缺角正对针孔斜缺。",
+      "payload": {
+        "urgency": "高——针孔泄冷假设和门外潮气短暂失准均指向右后侧。",
+        "planted_chapter": 75,
+        "expected_payoff": "后续验证右后侧空白曾压物、缺口用途及其与第一本旧边的关系",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "memory_facts:open_loop:75"
+      ],
+      "updated_at": "2026-05-04T15:01:35"
+    },
+    {
+      "id": "mem-open_loop-680c0ba02497733b",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "门外潮气不仅受顾衡气息牵动，也会在针孔方向牵动、淡青被冷点舔住时失准或贴回锁孔；但来源仍未知。",
+      "field": "status",
+      "value": "门外潮气不仅受顾衡气息牵动，也会在针孔方向牵动、淡青被冷点舔住时失准或贴回锁孔；但来源仍未知。",
+      "payload": {
+        "urgency": "中高——潮气仍在锁孔外，随细微变化即可再次压门。",
+        "planted_chapter": 75,
+        "expected_payoff": "后续通过潮气来源揭示或乙二门缝危机解除时确认其关联",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 75,
+      "evidence": [
+        "memory_facts:open_loop:75"
+      ],
+      "updated_at": "2026-05-04T15:01:35"
     }
   ],
   "reader_promises": [
@@ -8935,7 +8937,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-04T14:46:59",
+    "last_updated": "2026-05-04T15:01:35",
     "total_items": 500
   }
 }

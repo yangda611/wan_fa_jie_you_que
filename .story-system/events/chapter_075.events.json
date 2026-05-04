@@ -1,0 +1,116 @@
+[
+  {
+    "event_id": "EVT_075_001",
+    "chapter": 75,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜进入针孔读取与牵制状态：不碰孔、不盯孔过久，以铜盘灰斑、最后干灰和白玉片针缝控制冷点在旧孔、旧水线和乙二旧脉之间的半线位置。",
+      "constraints": [
+        "不碰针孔",
+        "不久盯针孔",
+        "不启用右手/照缺",
+        "不把泄冷判断定死",
+        "不让顾衡吐气或多吸"
+      ]
+    }
+  },
+  {
+    "event_id": "EVT_075_002",
+    "chapter": 75,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡墙后气息继续濒危，胸口气颤和失力碰墙都牵动乙二冷线与门外潮气；沈观澜通过干灰和针缝引偏后，顾衡吸到比上一章更短但足以不倒的一丝气。",
+      "status": "仍未恢复正常呼吸，必须停住，不能吐也不能多吸。"
+    }
+  },
+  {
+    "event_id": "EVT_075_003",
+    "chapter": 75,
+    "event_type": "world_rule_revealed",
+    "subject": "old_pinhole_under_waterline",
+    "payload": {
+      "rule_content": "旧水线下的针孔这一息对湿白灰斑不像进水口：灰斑逼近时针孔不亮，反而让旧水线更快暗下，并把一线冷往右后侧带动。",
+      "rule_category": "针孔现象——疑似泄冷而非进水",
+      "limitation": "沈观澜明确判断不够稳、没有定死；只能按当前现象记录，不能确认完整功能或来源。"
+    }
+  },
+  {
+    "event_id": "EVT_075_004",
+    "chapter": 75,
+    "event_type": "world_rule_revealed",
+    "subject": "right_rear_blank_space",
+    "payload": {
+      "rule_content": "右后侧空白边缘的极淡干白显示它不像从未受压，而像曾有东西压得太久，痕迹被压平后只剩边缘轮廓；该轮廓缺角正对针孔斜缺。",
+      "rule_category": "桌面空间痕迹——长期压物边缘",
+      "limitation": "曾压何物、是否第一本、与针孔的完整出入方向均未确认。"
+    }
+  },
+  {
+    "event_id": "EVT_075_005",
+    "chapter": 75,
+    "event_type": "character_state_changed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "乙二门外潮气从锁孔外退半线的状态转为反复贴回锁孔：顾衡失力碰墙时水膜鼓粒、铜沿发白，针孔青色被冷点舔住时潮气同时贴回锁孔。",
+      "status": "压门危机仍在但未入屋；潮气来源和同源关系未知。"
+    }
+  },
+  {
+    "event_id": "EVT_075_006",
+    "chapter": 75,
+    "event_type": "open_loop_created",
+    "subject": "old_pinhole_under_waterline",
+    "payload": {
+      "content": "旧水线下针孔显出非圆形斜缺，疑似把冷往右后侧泄，并在章末渗出极淡青色；沈观澜只确认它不像普通破口。",
+      "loop_type": "物证机制悬念——针孔来源与功能",
+      "unanswered_question": "针孔是谁留下的、为何从右后侧斜入、泄出的究竟是什么、淡青色来自哪里、它为何被旧水线盖住？",
+      "urgency": "高——针孔已直接影响旧水线、第四册冷点、门外潮气和右后侧空白方向。",
+      "planted_chapter": 75,
+      "expected_payoff": "后续揭示针孔来源、泄冷路径或与封过之物的关系"
+    }
+  },
+  {
+    "event_id": "EVT_075_007",
+    "chapter": 75,
+    "event_type": "open_loop_created",
+    "subject": "sealed_eye_hook",
+    "payload": {
+      "content": "针孔渗出极淡青色，被第四册冷点舔住后冷点暗、潮气贴回锁孔；沈观澜判断它更像曾被封过的一只眼。",
+      "loop_type": "悬疑类比钩——封过的眼",
+      "unanswered_question": "‘眼’是否只是形态类比，还是指某种被封住的观察/孔窍/旧账节点？封它的人和目的是什么？",
+      "urgency": "高——该现象在章末触发第四册冷点与门外潮气联动。",
+      "planted_chapter": 75,
+      "expected_payoff": "后续通过青色、封痕或右后侧缺角揭示封过之物"
+    }
+  },
+  {
+    "event_id": "EVT_075_008",
+    "chapter": 75,
+    "event_type": "open_loop_created",
+    "subject": "right_rear_blank_space",
+    "payload": {
+      "content": "右后侧空白边缘显出长期压物留下的干白轮廓，轮廓缺了一角，缺角正对针孔斜缺。",
+      "loop_type": "空间线索悬念——右后侧空白缺角",
+      "unanswered_question": "右后侧曾压着什么，为什么有缺角，缺角与针孔斜缺之间是出路、入口还是封口关系？",
+      "urgency": "高——针孔泄冷假设和门外潮气短暂失准均指向右后侧。",
+      "planted_chapter": 75,
+      "expected_payoff": "后续验证右后侧空白曾压物、缺口用途及其与第一本旧边的关系"
+    }
+  },
+  {
+    "event_id": "EVT_075_009",
+    "chapter": 75,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "门外潮气不仅受顾衡气息牵动，也会在针孔方向牵动、淡青被冷点舔住时失准或贴回锁孔；但来源仍未知。",
+      "loop_type": "低置信现象悬念——门外潮气与针孔/右后侧关联",
+      "unanswered_question": "门外潮气与针孔、旧水线、右后侧空白是否同源，还是只被同一方向牵制？",
+      "urgency": "中高——潮气仍在锁孔外，随细微变化即可再次压门。",
+      "planted_chapter": 75,
+      "expected_payoff": "后续通过潮气来源揭示或乙二门缝危机解除时确认其关联"
+    }
+  }
+]

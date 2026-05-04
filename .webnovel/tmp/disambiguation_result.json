@@ -1,6 +1,6 @@
 {
-  "chapter": 74,
-  "chapter_title": "旧边是界",
+  "chapter": 75,
+  "chapter_title": "针孔",
   "pending": [],
   "disambiguation_log": [
     {
@@ -8,127 +8,124 @@
       "confidence": 0.99,
       "auto_accepted": true,
       "mentions": ["沈观澜"],
-      "note": "主角，持续以左手、铜盘、白玉片针缝和目光控制桌面平衡；不说出完整判断，避免让冷点或潮气认路。"
+      "note": "主角，继续以左手、铜盘、白玉片针缝和视线控制桌面半线平衡；不碰针孔、不盯孔过久，并压低泄冷判断强度。"
     },
     {
       "entity_id": "gu_heng",
       "confidence": 0.98,
       "auto_accepted": true,
       "mentions": ["顾衡", "墙后"],
-      "note": "乙二墙后靠半口气支撑者；本章一度胸口空响，后在沈观澜牵制下活过一息，并只挤出‘边’一字。"
+      "note": "乙二墙后仍靠极窄气息支撑；胸口气颤和失力碰墙都会牵动冷线与门外潮气，最终只吸到足够不倒的一丝气。"
     },
     {
       "entity_id": "yi_er_room",
       "confidence": 0.94,
       "auto_accepted": true,
       "mentions": ["乙二", "门缝", "锁孔", "墙根", "乙二旧脉"],
-      "note": "相邻房间/旧账节点；乙二冷线和门外潮气继续压迫顾衡，但章末潮气退回锁孔外半线。"
+      "note": "相邻房间/旧账节点；乙二门外潮气与墙根冷线继续随顾衡气息、冷点和旧孔方向变化而反应。"
     },
     {
       "entity_id": "stone_table",
       "confidence": 0.93,
       "auto_accepted": true,
-      "mentions": ["桌面", "石面", "水线两侧", "右后侧", "空白边"],
-      "note": "本章核心物证面：旧水线两侧痕迹差异、右后侧过度干净的空白和针眼旧孔共同推进‘旧边是界’判断。"
+      "mentions": ["石面", "石桌", "桌面", "右后侧", "空白边缘"],
+      "note": "本章核心物证面：旧水线下针孔、右后侧空白干白轮廓和缺角共同推进空间线索。"
     },
     {
       "entity_id": "fourth_volume",
       "confidence": 0.97,
       "auto_accepted": true,
       "mentions": ["第四册", "第四册右下角", "冷点", "水痕"],
-      "note": "冷点贴旧水线咬边，被旧水线吃暗后又由第四册补亮；其持续咬噬使旧水线变薄并暴露反向水痕和针眼旧孔。"
+      "note": "冷点继续贴旧水线咬薄水痕；在旧孔渗出淡青时舔住青色并暗了一下。"
     },
     {
       "entity_id": "old_waterline",
-      "confidence": 0.90,
+      "confidence": 0.91,
       "auto_accepted": true,
-      "mentions": ["旧水线", "水线", "旧边", "界", "反向水痕"],
-      "note": "已确认功能为吃冷但吃不完；本章被沈观澜进一步判断为界而非答案，并在被咬薄后露出朝右后侧的反向水痕。来源仍未知。"
+      "mentions": ["旧水线", "水线", "旧水痕"],
+      "note": "旧水线仍是界与吃冷介质，继续被冷点咬薄；其下旧孔露出更多黑边，但旧水线来源仍未知。"
+    },
+    {
+      "entity_id": "old_pinhole_under_waterline",
+      "confidence": 0.74,
+      "auto_accepted": false,
+      "mentions": ["黑点", "针眼", "旧孔", "针孔", "斜缺"],
+      "note": "低置信悬念推进：旧孔不是圆孔，内侧有朝右后侧斜缺；这一息表现得不像进水口、更像泄冷，但文本明确未定死。来源和完整功能未知，仅作open_loop/low_confidence_not_committed。"
+    },
+    {
+      "entity_id": "right_rear_blank_space",
+      "confidence": 0.70,
+      "auto_accepted": false,
+      "mentions": ["右后侧空白", "空白边缘", "干白", "缺角", "右后侧空白桌面"],
+      "note": "低置信空间悬念推进：空白边缘显出长期压物后的干白轮廓和缺角，缺角正对针孔斜缺；仍不确认曾压何物或是否为第一本。"
     },
     {
       "entity_id": "white_jade_piece",
       "confidence": 0.95,
       "auto_accepted": true,
       "mentions": ["白玉片", "空白边", "针缝"],
-      "note": "沈观澜通过拉长或压短针缝，切断/放开冷点回牵乙二方向的干净边，维持各方只差半分的平衡。"
+      "note": "沈观澜通过收短、放长针缝改变冷点回牵乙二方向的干净边，防止旧孔继续牵动顾衡或门外潮气。"
     },
     {
       "entity_id": "copper_plate_ashes",
       "confidence": 0.95,
       "auto_accepted": true,
-      "mentions": ["铜盘", "盘底余灰", "灰珠", "塌粉", "灰粉"],
-      "note": "铜盘继续作为有限操作媒介；沈观澜以压力挤散余灰，使靠近旧水线的一粒灰珠塌粉，引走冷点，为顾衡争取半息。"
+      "mentions": ["铜盘", "盘底余灰", "灰珠", "灰斑", "干灰", "湿白灰斑"],
+      "note": "铜盘余灰只剩两处可用，一处湿白、一处还干；沈观澜用灰斑卡住冷点与旧孔，并用最后一粒干灰为顾衡争出一丝气。"
     },
     {
       "entity_id": "door_moisture_pressure",
-      "confidence": 0.85,
+      "confidence": 0.86,
       "auto_accepted": true,
-      "mentions": ["门外潮气", "潮气", "锁孔", "铜沿", "水珠"],
-      "note": "现象明确但来源未知；本章从差半线入屋退回锁孔外半线，仍未离开。仅记录状态，不实体化来源。"
+      "mentions": ["门外潮气", "潮气", "锁孔", "铜沿", "水膜", "水珠"],
+      "note": "现象明确但来源未知；潮气起初退半线，后随顾衡失力、旧孔方向和淡青被冷点舔住而贴回锁孔或短暂失准。仅记录状态和反应，不实体化来源。"
     },
     {
       "entity_id": "old_account_line",
       "confidence": 0.90,
       "auto_accepted": true,
       "mentions": ["冷线", "乙二旧脉", "旧脉"],
-      "note": "乙二旧脉继续与顾衡气息、第四册冷点和桌面边界相互牵动；旧水线咬冷与第四册补冷形成来回拖住旧脉的窄空隙。"
+      "note": "乙二旧脉/墙根冷线继续与顾衡气息、第四册冷点、针缝和旧孔方向相互牵动；顾衡碰墙时冷线立刻亮起。"
     },
     {
-      "entity_id": "hard_book_corner_imprint",
-      "confidence": 0.82,
-      "auto_accepted": true,
-      "mentions": ["书角压痕", "书角拖痕", "书角痕"],
-      "note": "旧水线左侧的书角相关痕迹被确认留在界的一侧；三粒灰珠之后就是书角压痕，不能再让冷点咬到。"
-    },
-    {
-      "entity_id": "torn_skin_page",
-      "confidence": 0.80,
-      "auto_accepted": true,
-      "mentions": ["碎皮页", "碎皮页旧边", "碎皮页浅痕"],
-      "note": "作为旧水线左侧被盖过的浅痕继续出现；与右后侧空白形成对照。"
-    },
-    {
-      "entity_id": "right_rear_blank_space",
-      "confidence": 0.62,
+      "entity_id": "sealed_eye_hook",
+      "confidence": 0.55,
       "auto_accepted": false,
-      "mentions": ["桌面右后侧", "右后侧空白", "空白边", "太干净的空处"],
-      "note": "低置信悬念：右后侧没有散痕，可能从未放物，也可能被某物长期压平；仅作为open_loop/low_confidence_not_committed，不进入pending。"
-    },
-    {
-      "entity_id": "old_pinhole_under_waterline",
-      "confidence": 0.66,
-      "auto_accepted": false,
-      "mentions": ["针眼", "旧孔", "石面下的旧孔"],
-      "note": "章末新钩子：旧水线下盖着细小旧孔。功能、来源和归属未知，仅作悬念/低置信未提交项。"
+      "mentions": ["曾被封过的一只眼", "封过的眼"],
+      "note": "章末悬疑类比，不能确认为真实眼睛、具体存在或完整世界规则；仅作为open_loop/low_confidence_not_committed。"
     },
     {
       "entity_id": "unknown_first_book",
-      "confidence": 0.59,
+      "confidence": 0.40,
       "auto_accepted": false,
       "mentions": ["第一本"],
-      "note": "仍只确认与旧边/界相关，不确认第一本身份、持有者、位置或具体答案。"
+      "note": "本章未直接出现第一本新事实；右后侧空白和针孔不能被确认为第一本位置或本体。"
     }
   ],
   "low_confidence_not_committed": [
     {
       "surface": "第一本",
-      "reason": "本章明确‘第一本若在水线左侧’是假设推理，并进一步说第一本旧边不是答案；不确认第一本身份、位置、持有者。"
+      "reason": "本章无第一本直接揭示；不可把右后侧空白、长期压物痕迹或针孔等同为第一本。"
     },
     {
       "surface": "门外潮气",
-      "reason": "潮气压近与退回均有表现，但来源/本体未知；只作为现象状态和悬念处理。"
+      "reason": "潮气与顾衡气息、旧孔方向和青色渗出有反应关联，但来源/本体/同源关系未知；只作为现象状态与open_loop处理。"
     },
     {
       "surface": "旧水线来源",
-      "reason": "旧水线能吃冷且盖着旧孔，但形成原因、留下者、与第一本/潮气关系仍未知。"
+      "reason": "旧水线继续盖孔、吃冷并被咬薄，但形成原因、留下者和与门外潮气/针孔关系未确认。"
     },
     {
-      "surface": "针眼旧孔",
-      "reason": "章末仅揭露旧水线盖着一个细小旧孔；旧孔用途、来源、通向何处均未确认。"
+      "surface": "针孔来源",
+      "reason": "旧孔有斜缺、疑似泄冷和淡青渗出表现，但谁留下、通向何处、为何被封均未知。"
+    },
+    {
+      "surface": "封过的眼",
+      "reason": "章末只说‘更像曾被封过的一只眼’，是悬疑类比，不提交为真实眼睛或确定设定。"
     },
     {
       "surface": "右后侧空白位置",
-      "reason": "右后侧太干净并被反向水痕指向，但只提出两种可能：从未放物或有物长期压平；不确认具体物件。"
+      "reason": "空白边缘干白和缺角显示长期压物痕迹，但不确认压过何物、是否第一本或与针孔的完整路径。"
     }
   ],
   "entity_groups": [
@@ -139,44 +136,53 @@
       "mentions": ["沈观澜"],
       "confidence": 0.99,
       "decision": "accepted",
-      "evidence": "本章观察并操作铜盘、白玉片、旧水线平衡的主体。"
+      "evidence": "本章观察旧孔、右后侧空白并操作铜盘/白玉片维持平衡的主体。"
     },
     {
-      "surface": "顾衡",
+      "surface": "顾衡/墙后气息",
       "resolved_id": "gu_heng",
       "entity_type": "角色",
-      "mentions": ["顾衡", "墙后"],
+      "mentions": ["顾衡", "墙后", "胸口那点气"],
       "confidence": 0.98,
       "decision": "accepted",
-      "evidence": "墙后扣气、濒危，并提示‘边’一字。"
+      "evidence": "顾衡胸口气颤、失力碰墙、吸到极细一丝气，仍未完全恢复。"
     },
     {
-      "surface": "旧水线/旧边/界",
+      "surface": "旧水线/旧水痕",
       "resolved_id": "old_waterline",
       "entity_type": "线索/机制边界",
-      "mentions": ["旧水线", "旧边", "界", "反向水痕"],
-      "confidence": 0.90,
+      "mentions": ["旧水线", "旧水痕"],
+      "confidence": 0.91,
       "decision": "accepted_as_clue_and_boundary",
-      "evidence": "旧水线吃冷但被咬薄，沈观澜据此确认旧边是界。"
+      "evidence": "旧水线继续被冷点咬薄并与针孔发生吃冷/泄冷反应。"
+    },
+    {
+      "surface": "针孔/旧孔",
+      "resolved_id": "old_pinhole_under_waterline",
+      "entity_type": "悬念/线索",
+      "mentions": ["针眼", "旧孔", "针孔", "斜缺"],
+      "confidence": 0.74,
+      "decision": "open_loop_only",
+      "evidence": "旧孔形态和反应推进明显，但来源、功能和是否封眼均未确认。"
     },
     {
       "surface": "右后侧空白",
       "resolved_id": "right_rear_blank_space",
       "entity_type": "悬念/空间线索",
-      "mentions": ["桌面右后侧", "太干净的空处"],
-      "confidence": 0.62,
+      "mentions": ["右后侧空白", "空白边缘", "干白", "缺角"],
+      "confidence": 0.70,
       "decision": "open_loop_only",
-      "evidence": "反向水痕指向该处，但文本未确认曾压放何物。"
+      "evidence": "空白边缘显出干白轮廓和缺角，但具体压物未知。"
     },
     {
-      "surface": "针眼旧孔",
-      "resolved_id": "old_pinhole_under_waterline",
-      "entity_type": "悬念/线索",
-      "mentions": ["针眼", "旧孔"],
-      "confidence": 0.66,
-      "decision": "open_loop_only",
-      "evidence": "旧水线被咬薄后暴露一粒黑点，章末确认是石面下旧孔。"
+      "surface": "封过的眼",
+      "resolved_id": "sealed_eye_hook",
+      "entity_type": "悬念/类比",
+      "mentions": ["曾被封过的一只眼"],
+      "confidence": 0.55,
+      "decision": "low_confidence_not_committed",
+      "evidence": "章末类比提供钩子，不足以提交为实体或规则。"
     }
   ],
-  "disambiguation_summary": "第74章可接受实体包括沈观澜、顾衡、乙二、石桌/桌面、第四册、旧水线、白玉片、铜盘灰珠、门外潮气现象、乙二旧脉、书角压痕与碎皮页浅痕。‘第一本/门外潮气/旧水线来源/针眼旧孔/右后侧空白位置’均作为open_loop或low_confidence_not_committed处理，pending为空，chapter-commit可接受。"
+  "disambiguation_summary": "第75章可接受实体包括沈观澜、顾衡、乙二/乙二旧脉、石桌、第四册、旧水线、白玉片、铜盘余灰、门外潮气现象，以及作为悬念推进的针孔/旧孔和右后侧空白。‘第一本/门外潮气/旧水线来源/针孔来源/封过的眼/右后侧空白位置’均作为open_loop或low_confidence_not_committed处理，pending为空，chapter-commit可接受。"
 }
