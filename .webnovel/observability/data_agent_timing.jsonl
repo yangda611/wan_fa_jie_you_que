@@ -954,3 +954,28 @@
 {"timestamp": "2026-05-04T22:16:51.081550", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到章节: 93"}
 {"timestamp": "2026-05-04T22:19:56.904532", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-04T22:20:01.151703", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T22:35:54.093882", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T22:36:10.784289", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T22:36:18.784055", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T22:36:19.250595", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-04T22:36:19.704420", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 21, "error_code": "NOT_FOUND", "error_message": "未找到实体: night_lamp_schedule_jade"}
+{"timestamp": "2026-05-04T22:36:20.154382", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到实体: copper_plate_gray_powder"}
+{"timestamp": "2026-05-04T22:36:20.600562", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T22:36:27.655740", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T22:36:28.219618", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T22:36:28.768532", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T22:43:34.418610", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-04T22:43:43.684793", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-04T22:43:48.273095", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T22:43:53.071430", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-04T22:43:58.638688", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 23, "error_code": "NOT_FOUND", "error_message": "未找到章节: 94"}
+{"timestamp": "2026-05-04T22:44:04.815693", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 12, "error_code": "NOT_FOUND", "error_message": "未找到章节: 94"}
+{"timestamp": "2026-05-04T22:44:59.457507", "tool_name": "index_manager:get-entities-by-type", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-04T22:45:08.059653", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T22:45:08.519700", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T22:46:01.664269", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T22:46:02.178793", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T22:50:54.906654", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T22:51:00.564429", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T22:53:59.453625", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T22:54:03.606241", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
