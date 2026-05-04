@@ -1,0 +1,139 @@
+[
+  {
+    "event_id": "EVT_073_001",
+    "chapter": 73,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜执行‘问桌子’策略：不问顾衡、不摸旧痕，只用观察、斜光、铜盘余灰和白玉片针缝读取石桌痕迹顺序，并把完整判断压住不出声。",
+      "constraints": [
+        "不开乙二门",
+        "不启用右手/照缺",
+        "不摸水线或压痕",
+        "不让顾衡吐气或继续吸气",
+        "不把灰粉拖成连线"
+      ]
+    }
+  },
+  {
+    "event_id": "EVT_073_002",
+    "chapter": 73,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡半口气进入更危险状态：喉间晃动、胸腔空响和低气音都会牵动旧脉冷线与门外潮气。沈观澜要求他别吐气，顾衡最终仍只能把半口气扣在胸口。",
+      "status": "仍被乙二旧脉和门外潮气压制，未恢复自由呼吸。"
+    }
+  },
+  {
+    "event_id": "EVT_073_003",
+    "chapter": 73,
+    "event_type": "world_rule_revealed",
+    "subject": "old_account_line",
+    "payload": {
+      "rule_content": "在乙二/石桌局中，顾衡不能吐气，也不能再吸；吐气会成为路径，再吸会压动锁孔潮气。低声提示若不是问题，只给顾衡动作约束，相对不向冷线提供答案。",
+      "rule_category": "旧账机制——气息成路的双向限制",
+      "scope": "本章在顾衡半口气濒危、乙二锁孔潮气压近时验证。"
+    }
+  },
+  {
+    "event_id": "EVT_073_004",
+    "chapter": 73,
+    "event_type": "world_rule_revealed",
+    "subject": "old_waterline",
+    "payload": {
+      "rule_content": "石桌左侧极旧水线能吸暗第四册冷点的一部分冷白，不是把冷散开，而是‘吃冷’；但冷点随后会重新亮回，表现为持续咬噬。",
+      "rule_category": "旧水线机制——吸冷/被咬",
+      "limitation": "旧水线来源未知，能否长期承受冷点未知；沈观澜认为必须先保住这道边。"
+    }
+  },
+  {
+    "event_id": "EVT_073_005",
+    "chapter": 73,
+    "event_type": "world_rule_revealed",
+    "subject": "stone_table",
+    "payload": {
+      "rule_content": "石桌痕迹可按遮盖、深浅、新旧和方向排列：书角压痕在里且先出现，碎皮页浅痕在外且后盖，书角拖痕向桌心，较新磕点显示旧册曾被轻动，旧水线横切拖痕。",
+      "rule_category": "物证读取——桌面痕迹排序",
+      "implication": "旧账摆法经历多次改动，不在同一夜，也不只在一个人手里。"
+    }
+  },
+  {
+    "event_id": "EVT_073_006",
+    "chapter": 73,
+    "event_type": "world_rule_revealed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "rule_content": "余灰可压碎成不相连的断点卡住冷点路径，但灰粉不足时继续拖动会把断口磨成连线，反而可能把危险路径连通。",
+      "rule_category": "桌面媒介——余灰断点限制",
+      "limitation": "只能短时卡位，不能大量使用或拉成长线。"
+    }
+  },
+  {
+    "event_id": "EVT_073_007",
+    "chapter": 73,
+    "event_type": "world_rule_revealed",
+    "subject": "white_jade_piece",
+    "payload": {
+      "rule_content": "白玉片空白边在针缝状态下短露半分，可牵住第四册冷点，使其不冲乙二旧脉，也不越过灰珠咬书角痕。",
+      "rule_category": "桌面媒介——短线牵制",
+      "limitation": "牵制需要与断续灰珠、旧水线和压痕保持半分平衡，任一处差错都会让潮气入屋。"
+    }
+  },
+  {
+    "event_id": "EVT_073_008",
+    "chapter": 73,
+    "event_type": "open_loop_created",
+    "subject": "unknown_first_book",
+    "payload": {
+      "content": "沈观澜判断旧水线不是第一本的答案，却是第一本留下的边；第四册冷点正贴着旧水线咬噬，必须先保住这道边。",
+      "loop_type": "旧账悬念——第一本边界",
+      "unanswered_question": "第一本是什么、在哪里、由谁持有？旧水线为何是第一本留下的边，它与书角压痕和第四册当前桌心位置如何对应？",
+      "urgency": "高——冷点正在咬旧水线，若旧水线被吃完，第一本线索可能消失。",
+      "planted_chapter": 73,
+      "expected_payoff": "后续围绕旧水线与书角拖痕继续追查第一本"
+    }
+  },
+  {
+    "event_id": "EVT_073_009",
+    "chapter": 73,
+    "event_type": "open_loop_created",
+    "subject": "unknown_original_account_position",
+    "payload": {
+      "content": "石桌痕迹显示更硬旧册先压、旧水线横切书角拖痕、碎皮页后来盖住浅痕外侧、乙二墙又是后补压账墙；这些事不在同一夜，也不只在一个人手里。",
+      "loop_type": "空间/时间结构悬念——原始压账位置与经手人",
+      "unanswered_question": "最初压账发生在哪里？哪些人在不同时间移动、遮盖或后补了这些痕迹？乙二后补墙与石桌旧摆法如何连接？",
+      "urgency": "高——多时段物证已出现，但不能用完整问答确认。",
+      "planted_chapter": 73,
+      "expected_payoff": "后续通过保住旧水线、读取拖痕与桌心第四册关系继续追查"
+    }
+  },
+  {
+    "event_id": "EVT_073_010",
+    "chapter": 73,
+    "event_type": "open_loop_created",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线很旧，像潮物长期压在石桌左侧后渗出并干在石里；它横切书角拖痕并能吃冷，但来源、形成者和与门外潮气的关系未明。",
+      "loop_type": "低置信机制悬念——旧水线来源",
+      "unanswered_question": "旧水线来自什么潮物或旧账媒介？它为何能吃冷？它与第一本、门外潮气是否同源？",
+      "urgency": "中高——冷点正在咬旧水线，若不保住可能失去线索。",
+      "planted_chapter": 73,
+      "expected_payoff": "后续揭示旧水线来源或利用/保护旧水线"
+    }
+  },
+  {
+    "event_id": "EVT_073_011",
+    "chapter": 73,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "乙二门外潮气仍贴锁孔，铜沿白色内扩，门缝水珠差半线入屋；旧水线吸冷与白玉片牵制暂时卡住水珠，但潮气来源仍未明。",
+      "loop_type": "低置信现象悬念——门外潮气来源",
+      "unanswered_question": "门外潮气究竟来自旧账机制、旧水线同源潮物，还是其它未知压力？它何时会真正入屋？",
+      "urgency": "中高——水珠已差半线入屋，任何平衡失误都可能触发。",
+      "planted_chapter": 73,
+      "expected_payoff": "后续潮气来源揭示或乙二门缝危机解除时再确认"
+    }
+  }
+]
