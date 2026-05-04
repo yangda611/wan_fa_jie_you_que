@@ -1,0 +1,161 @@
+[
+  {
+    "event_id": "ch0068_state_shen_guanlan_mental",
+    "chapter": 68,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "mental_state",
+      "old": "高度戒备且更趋冷静克制——不碰水痕、不急下结论，反复排除风、水、暗扣后确认旧册异常会暴露借书人",
+      "new": "高度戒备且极度克制——门外人贴近时仍不开照缺，先用铜盘和暗灯错开水痕第一下追索，并保留第二下认人的风险判断",
+      "description": "三更追索逼近时，沈观澜没有开照缺或开门，而是以桌面物件和灯光完成低成本错位。"
+    }
+  },
+  {
+    "event_id": "ch0068_state_shen_guanlan_zhaoque_cost",
+    "chapter": 68,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.zhaoque.current_cost_baseline",
+      "old": "右手食指表层凉意四点五，骨面残留四点八；水痕二次动时表层一度顶到四点六但未开启照缺",
+      "new": "右手食指表层常态四点五、危急时顶到四点六，骨面四点八贴骨发冷；三更追索全过程仍未开启照缺",
+      "description": "门外脚步贴近、锁孔擦响和潮气掠过时，沈观澜右手凉意反复上顶，但始终压住照缺。"
+    }
+  },
+  {
+    "event_id": "ch0068_state_fourth_volume_water_mark_rule",
+    "chapter": 68,
+    "event_type": "character_state_changed",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "field": "anomaly.water_mark",
+      "old": "米粒大小，边界清晰，不扩散；冷潮像从封皮内侧细线牵来，朝门外/三更刻痕保持方位感，能认时辰并可能对外暴露借书人",
+      "new": "水痕三更时先认旧册位置、三更亮点和报出落点；会沿冷线绕过遮挡但可被铜盘与暗灯拖慢半息、骗错第一下，尚未证明会立刻认人或气息",
+      "description": "冷线绕铜盘、寻三更刻痕，因灯暗和玉片移位落空；沈观澜据此判断水痕第一下不是直接认人。"
+    }
+  },
+  {
+    "event_id": "ch0068_state_copper_plate_interference",
+    "chapter": 68,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "field": "function.watermark_interference",
+      "old": "无",
+      "new": "铜盘本身吸冷，盘底灰质可压散第四册水痕冷潮半分，使冷线绕行慢半息，可作为临时遮挡与错位工具",
+      "description": "沈观澜发现铜盘能遮一线，并借半息延迟让水痕落到白玉片原位。"
+    }
+  },
+  {
+    "event_id": "ch0068_rel_shen_guanlan_fourth_volume_misdirect",
+    "chapter": 68,
+    "event_type": "relationship_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "持有/临时规避追索",
+      "description": "沈观澜仍持有第四册旧册，并通过铜盘、暗灯和白玉片错位暂时骗过水痕第一下追索，但后续认人风险未解除。"
+    }
+  },
+  {
+    "event_id": "ch0068_rel_gu_heng_shen_warning",
+    "chapter": 68,
+    "event_type": "relationship_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "to_entity": "shen_guanlan",
+      "relationship_type": "含混预警/疑似协助",
+      "description": "顾衡隔墙咳声和低语让沈观澜避开换灯、开门等危险动作，表现出比普通旁观者更深的知情。"
+    }
+  },
+  {
+    "event_id": "ch0068_rel_copper_plate_fourth_volume",
+    "chapter": 68,
+    "event_type": "relationship_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "遮挡/错位工具",
+      "description": "铜盘可压散并延迟第四册水痕冷线半息，是三更临时错位成功的关键道具。"
+    }
+  },
+  {
+    "event_id": "ch0068_rule_watermark_first_target",
+    "chapter": 68,
+    "event_type": "world_rule_revealed",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "rule_category": "旧册水痕追索机制",
+      "scope": "第四册旧册/三更/北四院乙三",
+      "rule_content": "第四册水痕三更第一下先认旧册位置、三更亮点与报出落点，并不会立刻锁定持有人、玄息、血气或照缺痕；通过遮挡、暗灯和移位可临时骗错第一下，但第二下若改认人或气息仍会失效。"
+    }
+  },
+  {
+    "event_id": "ch0068_rule_beisi_yuan_water_lamp_network",
+    "chapter": 68,
+    "event_type": "world_rule_revealed",
+    "subject": "beisi_yuan",
+    "payload": {
+      "rule_category": "北四院夜灯与水阵脉络",
+      "scope": "北四院夜间灵纹/水属性旧阵基",
+      "rule_content": "北四院三更夜灯阵降档会造成基础聚灵纹回流短滞；远处水属性旧阵基被拨动时，余震能沿同一灵纹脉络传到整条北四院石壁，并可能打断第四册水痕冷线。"
+    }
+  },
+  {
+    "event_id": "ch0068_loop_watermark_second_target",
+    "chapter": 68,
+    "event_type": "open_loop_created",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "content": "沈观澜用错位骗过第四册水痕三更第一下，但他明确判断这只够骗第一下；若水痕第二下改认人、气息、血气或照缺痕，仍会暴露他。",
+      "loop_type": "追索机制升级",
+      "unanswered_question": "第四册水痕第二下会不会改认沈观澜本人或照缺痕？错位局还能撑多久？",
+      "urgency": 9,
+      "planted_chapter": 68,
+      "expected_payoff": "后续三更危机继续升级或揭示水痕第二重锁定规则"
+    }
+  },
+  {
+    "event_id": "ch0068_loop_beisi_yuan_water_drip",
+    "chapter": 68,
+    "event_type": "open_loop_created",
+    "subject": "beisi_yuan",
+    "payload": {
+      "content": "北四院天井没有石槽，走廊尽头却连续传来水滴声，并牵动整条北四院石壁和水痕冷线；水声越来越近。",
+      "loop_type": "环境危机",
+      "unanswered_question": "没有石槽的北四院为何会有水滴声？远处水属性旧阵基被谁拨动，水声靠近意味着什么？",
+      "urgency": 9,
+      "planted_chapter": 68,
+      "expected_payoff": "揭示水滴声来源、旧阵基与门外无声潮气行人的关系"
+    }
+  },
+  {
+    "event_id": "ch0068_loop_silent_wet_passer",
+    "chapter": 68,
+    "event_type": "open_loop_created",
+    "subject": "beisi_yuan_yisan",
+    "payload": {
+      "content": "顾衡提醒‘现在，别开门’后，有人无脚步从乙三门前走过，只带起一点潮气；门外未知者身份和目的仍未显明。",
+      "loop_type": "门外威胁",
+      "unanswered_question": "无脚步经过乙三门前的潮气行人是谁？顾衡为何知道此刻不能开门？",
+      "urgency": 8,
+      "planted_chapter": 68,
+      "expected_payoff": "后续揭示北四院夜间巡行者、水痕追索者或顾衡旧账"
+    }
+  },
+  {
+    "event_id": "ch0068_loop_gu_heng_deeper_knowledge",
+    "chapter": 68,
+    "event_type": "open_loop_created",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡既能用咳声让门外人退半步，又知道不要换灯、不要开门，却仍不明说旧册水痕机制，显示他在旧册与北四院夜规中另有旧账。",
+      "loop_type": "人物意图悬疑",
+      "unanswered_question": "顾衡到底是在保护沈观澜、试探他，还是借他处理自己不敢碰的旧册问题？",
+      "urgency": 7,
+      "planted_chapter": 68,
+      "expected_payoff": "后续揭示顾衡与第四册、水属性旧阵基及北四院夜间规则的关系"
+    }
+  }
+]
