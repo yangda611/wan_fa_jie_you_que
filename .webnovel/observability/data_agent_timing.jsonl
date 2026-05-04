@@ -780,3 +780,26 @@
 {"timestamp": "2026-05-04T17:47:54.546881", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
 {"timestamp": "2026-05-04T17:51:13.718859", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-04T17:51:14.172741", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T18:15:50.007374", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-04T18:15:56.486250", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T18:15:57.006035", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T18:15:57.483965", "tool_name": "index_manager:get-entities-by-type", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T18:16:08.552019", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T18:16:09.032597", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T18:16:09.503805", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到章节: 83"}
+{"timestamp": "2026-05-04T18:19:45.468622", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T18:19:46.220210", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T18:20:59.476253", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T18:20:59.945213", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 新暗点"}
+{"timestamp": "2026-05-04T18:27:35.897732", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 21, "error_code": "NOT_FOUND", "error_message": "未找到章节: 83"}
+{"timestamp": "2026-05-04T18:28:05.072216", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T18:28:05.554335", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T18:28:06.031021", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 20, "error_code": "NOT_FOUND", "error_message": "未找到实体: 乙二"}
+{"timestamp": "2026-05-04T18:28:18.549082", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T18:28:19.032728", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T18:28:19.509059", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 乙二"}
+{"timestamp": "2026-05-04T18:28:41.177445", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-04T18:28:41.653042", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T18:28:42.137605", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T18:32:37.416801", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T18:32:37.969008", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}

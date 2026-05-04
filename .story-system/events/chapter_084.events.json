@@ -1,0 +1,140 @@
+[
+  {
+    "event_id": "EVT_084_001",
+    "chapter": 84,
+    "event_type": "character_state_changed",
+    "subject": "half_breath_misalignment",
+    "payload": {
+      "field": "status",
+      "old": "第83章末半息错位悬在水膜中间并正在变短。",
+      "new": "第84章半息错位短了一截，遮空只剩半线，不是半息；水膜合回更快。",
+      "content": "半息错位退化为半线迟滞。"
+    }
+  },
+  {
+    "event_id": "EVT_084_002",
+    "chapter": 84,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "state.breathline",
+      "old": "气线没有长，甚至更细，只是没有散；仍不能吸吐。",
+      "new": "气线发直如快折的针，多次本能抢气被沈观澜截住；章末细得几乎没形，仍只是没散。",
+      "content": "顾衡气线濒临极限但未散，仍未脱险。"
+    }
+  },
+  {
+    "event_id": "EVT_084_003",
+    "chapter": 84,
+    "event_type": "world_rule_revealed",
+    "subject": "old_waterline",
+    "payload": {
+      "rule_content": "旧水线裂口在第四册冷点压迫下不能再吃足冷；冷白只能擦过裂口外侧，否则裂口下方更深冷影会被压得更深。",
+      "rule_category": "相持机制——旧水线裂口吃冷限制",
+      "scope": "当前旧水线裂口、第四册冷点、白玉片冷白和锁孔水膜相持。",
+      "limitation": "不吃冷则水膜找正，吃足冷则裂口加深；只能采用擦边半分。"
+    }
+  },
+  {
+    "event_id": "EVT_084_004",
+    "chapter": 84,
+    "event_type": "world_rule_revealed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "rule_content": "在半息退为半线后，必须让冷白擦裂口、压力落散粉旧位、遮空吞线头三者都不满、都只给半分，才能让水膜在半路折出极短一线。",
+      "rule_category": "临时战术机制——三半分分力",
+      "scope": "当前铜盘湿灰、白玉片针缝、旧水线裂口、散粉旧位与遮空组合。",
+      "limitation": "只能维持一线偏移，不是稳定解法；任一处多半线水膜都会找回正中。"
+    }
+  },
+  {
+    "event_id": "EVT_084_005",
+    "chapter": 84,
+    "event_type": "character_state_changed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "field": "status.pressure",
+      "old": "水膜从两处散粉位置之间重新找正，受半息错位影响短暂停顿。",
+      "new": "水膜继续内合并贴顾衡气线擦过；被迫偏出极短一线后又更快合回，章末仍悬在偏出一线外。",
+      "content": "锁孔水膜压力继续增强，半线偏移不足以解危。"
+    }
+  },
+  {
+    "event_id": "EVT_084_006",
+    "chapter": 84,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical_state.left_wrist_and_right_old_injury",
+      "old": "右手旧伤被牵醒但未主动使用；沈观澜未开启照缺。",
+      "new": "左腕、腕骨和小指持续分力导致钝痛上爬，右袖旧伤被牵动，右手指骨发木并猛麻如断过经脉被拉直；仍未主动使用右手或照缺。",
+      "content": "沈观澜维持半线相持的身体代价加重。"
+    }
+  },
+  {
+    "event_id": "EVT_084_007",
+    "chapter": 84,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "field": "status.crack",
+      "old": "裂口继续吃冷后边缘更薄，浮出更深冷影；不能逼它继续吃冷。",
+      "new": "旧水线没有断，但裂口下更深冷影贴第四册冷点并被压得更深；沈观澜只让冷白擦外侧，避免吃足。",
+      "content": "旧水线裂口风险延续并被严格限制使用。"
+    }
+  },
+  {
+    "event_id": "EVT_084_008",
+    "chapter": 84,
+    "event_type": "character_state_changed",
+    "subject": "fourth_volume",
+    "payload": {
+      "field": "status.cold_point_pressure",
+      "old": "第四册冷点持续贴住旧水线裂口，压出更深冷影。",
+      "new": "第四册冷点压住裂口下方更深冷影并使裂口边缘下凹；其压迫仍未揭示来源或本体。",
+      "content": "第四册冷点对旧水线下方更深冷影的压迫继续加深。"
+    }
+  },
+  {
+    "event_id": "EVT_084_009",
+    "chapter": 84,
+    "event_type": "open_loop_created",
+    "subject": "reverse_edge_trace",
+    "payload": {
+      "content": "反边灰痕旁出现更低的新暗点，贴在旧水线裂口下方更深冷影边缘，被第四册冷点压着，正在从石桌更低处往上浮起。",
+      "loop_type": "低置信物证悬念——新暗点浮起",
+      "unanswered_question": "新暗点究竟是什么，它为何贴着更深冷影边缘浮起，并与反边灰痕、第四册冷点、旧水线裂口有何关系？",
+      "urgency": "高——章末新暗点正在浮起，但沈观澜无法判断救命或陷阱。",
+      "planted_chapter": 84,
+      "expected_payoff": "后续必须继续保守观察；不得直接坐实救命、陷阱、入口、第一本、真实口、实体眼、施封者或最底层。"
+    }
+  },
+  {
+    "event_id": "EVT_084_010",
+    "chapter": 84,
+    "event_type": "open_loop_created",
+    "subject": "half_breath_misalignment",
+    "payload": {
+      "content": "半息错位已经退成半线，三半分策略也只能让水膜偏出极短一线；顾衡气线细得几乎没形。",
+      "loop_type": "危机延续悬念——半线也将耗尽",
+      "unanswered_question": "半线迟滞继续变短后，沈观澜还能怎样不让水膜压散顾衡气线？",
+      "urgency": "极高——章末水膜仍悬在偏出一线外，顾衡未脱险。",
+      "planted_chapter": 84,
+      "expected_payoff": "下一章必须承接半线耗尽、水膜更快合回、顾衡气线几乎无形。"
+    }
+  },
+  {
+    "event_id": "EVT_084_011",
+    "chapter": 84,
+    "event_type": "open_loop_created",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线裂口不能吃足冷，但不让它吃冷，水膜就会找正；第四册冷点仍把更深冷影压向裂口下方。",
+      "loop_type": "两难危机悬念——擦边不足与吃足代价",
+      "unanswered_question": "旧水线只能擦冷不能吃足时，三半分策略还能维持多久？",
+      "urgency": "极高——旧水线与水膜两边都在收紧。",
+      "planted_chapter": 84,
+      "expected_payoff": "后续须维持旧水线未断但不能吃足冷的限制，除非出现明确新代价或转机。"
+    }
+  }
+]
