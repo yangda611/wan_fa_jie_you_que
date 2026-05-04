@@ -937,3 +937,20 @@
 {"timestamp": "2026-05-04T21:51:31.520435", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-04T21:55:29.234731", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 15}
 {"timestamp": "2026-05-04T21:55:33.664228", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T22:09:30.380066", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T22:09:39.054533", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 32}
+{"timestamp": "2026-05-04T22:09:39.528082", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T22:09:39.994126", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T22:09:40.472352", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 22}
+{"timestamp": "2026-05-04T22:11:43.736930", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T22:11:44.228582", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T22:11:44.722912", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T22:15:47.245267", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T22:16:02.404210", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T22:16:11.108413", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T22:16:17.722539", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T22:16:26.383065", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T22:16:34.714995", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T22:16:51.081550", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到章节: 93"}
+{"timestamp": "2026-05-04T22:19:56.904532", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T22:20:01.151703", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}

@@ -3,7 +3,7 @@
     "schema_version": "story-system/v1",
     "contract_type": "MASTER_SETTING",
     "generator_version": "phase1",
-    "query": "原线和第一道偏线均被薄白压住，第二点余冷也将被追上；沈观澜必须让顾衡的错位从单点变成断续两点而非成线。"
+    "query": "薄白压向两点之间，顾衡后半冷点和散冷点开始散；沈观澜必须阻止断续两点散成无气，同时又不能让它们连成线。"
   },
   "route": {
     "primary_genre": "传统修真",
