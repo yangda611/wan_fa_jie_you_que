@@ -985,3 +985,13 @@
 {"timestamp": "2026-05-04T23:35:54.534476", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 76}
 {"timestamp": "2026-05-04T23:41:44.400955", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 16}
 {"timestamp": "2026-05-04T23:41:45.064701", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T23:55:38.654659", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 30, "error_code": "NOT_FOUND", "error_message": "未找到实体: van"}
+{"timestamp": "2026-05-04T23:56:20.533390", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T23:56:21.057733", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T23:56:21.577346", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T23:56:29.978031", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T23:56:30.512049", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T23:56:37.830165", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 16, "error_code": "NOT_FOUND", "error_message": "未找到章节: 96"}
+{"timestamp": "2026-05-04T23:56:38.415889", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到章节: 95"}
+{"timestamp": "2026-05-04T23:58:21.561471", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T23:58:22.226871", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}

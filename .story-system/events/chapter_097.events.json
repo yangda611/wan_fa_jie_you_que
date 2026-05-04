@@ -1,0 +1,149 @@
+[
+  {
+    "event_id": "CH097_EVT_001",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "current_activity",
+      "old": "判断薄白追的是旧空白痕与白钩留下的形后，改令顾衡从同偏转为空迟、空断；同时以腕骨控盘、食指压白玉片，维持桌面与针缝冷意断续",
+      "new": "压住‘断开’后半字，改令顾衡‘短’、‘吞’与‘半字’，通过缩短白钩尾端、挤碎半丝空和制造不直不连的碎白屑，暂时让薄白偏离第二段空痕；同时继续控盘压玉防止第二条路生成",
+      "source": "第3-13、67-83、153-164、211-229行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_002",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.left_hand_condition",
+      "old": "左腕几乎被铜沿咬进骨缝，铜沿嵌进皮肉并刮破腕侧；指腹裂口被玉边和冷意反复顶开，血珠被压住未滑向旧水线裂口，右袖旧伤抽动但右手仍未动",
+      "new": "左腕旧口被铜沿反复刮开并麻到失痛，沈观澜主动撞腕骨以疼意破麻、重新稳住盘影；食指指腹被白玉片针缝冷意磨出第二道口子，血珠被刮破在玉边上，右袖旧伤抽紧但右手仍未用",
+      "source": "第37-41、99-113、141-149、195-203、253-263行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_003",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.zhaoque.current_status",
+      "old": "仍未发动照缺；右袖旧伤在袖底抽动，右手指骨顶着袖布，但沈观澜没有动右手，也没开照缺",
+      "new": "仍未发动照缺；右袖旧伤在袖底抽紧，指骨顶住袖布，但沈观澜明确没有用右手，只用左腕、铜盘、白玉片和口令维持断续",
+      "source": "第147-151行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_004",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "breathline.status",
+      "old": "同偏会搬长白路，空迟/空断可让薄白在断暗前短暂停顿，但停顿越来越短且薄白开始贴断边；仍只记录为临时气线战术与可观察压迫，不确认稳定机制、入口、陷阱、救命本体或真实口",
+      "new": "在沈观澜‘短’、‘吞’、‘半字’与‘再短’指令下，后半冷点悬住不合，散冷点内收并被擦掉一角、缺口发淡；半丝空被挤成两点、三点乃至一片不直不长不连的碎白屑，顾衡残气接近气线断散边缘但尚未合也未散完",
+      "source": "第15-21、67-83、153-189、213-229、247-251、267-273行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_005",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "breathline.risk",
+      "old": "只剩半口残气，章末两粒碎冷仍未合也未散尽，但薄白已重新找边",
+      "new": "顾衡吞气与再短使散冷点外缘淡薄、缺口外散；他明确警告再短气线会断，沈观澜回应‘不断，断的是边’，当前只确认残气未断、后半冷点未补角、散冷点未散完",
+      "source": "第177-189、213-219、225-229、247-251、267-273行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_006",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "field": "behavior",
+      "old": "薄白沿旧空白痕、白钩和新空白痕压行；遇到空迟/空断留下的断暗会短暂停顿，但停顿迅速变短，并开始贴每一处断开的边重新找路",
+      "new": "薄白改沿短边、碎白点与白屑压行；短边不够直不够长时会让它偏斜或在空旁停一刹，但它开始把每一粒碎白压平并从尾处找下一粒，章末在碎边旁生出更淡的白，开始试着学习短边",
+      "source": "第23-35、65-91、131-137、165-191、231-245、275-303行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_007",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "field": "observable_pressure",
+      "old": "空处压迫升级为断续空痕追压：薄白会利用旧空白痕、白钩、新空边缘和断边；断暗只能令其停一刹且越来越短，不确认稳定机制、入口、陷阱、救命本体或真实口",
+      "new": "断续空痕追压进一步升级为短边学习压力：薄白暂未完整压住第二段空痕，白钩尾端也不再直指那里，但碎边旁生出更淡的白；不确认稳定机制、入口、陷阱、救命本体或真实口",
+      "source": "第241-245、283-303行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_008",
+    "chapter": 97,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "薄白不仅会追完整的旧空白痕、白钩与断边，还能逐粒压平短边产生的碎白点和白屑，并尝试从被压平的尾处寻找下一粒；不直、不长、不连的短边可令其偏斜或短暂停顿，但并不能阻止其学习。",
+      "rule_category": "临时压迫机制/可观察规则",
+      "scope": "北四院乙三桌前与乙二墙后这一轮旧册水痕追索；仅限第97章可观察行为，不确认来源、入口、陷阱、救命本体、稳定机制或真实口",
+      "source": "第131-137、165-191、229-245、283-303行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_009",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "field": "state",
+      "old": "铜盘没有退，盘影持续斜切或横住红点外白圈与血痕冷白之间；数次被左腕塌动压偏又被腕骨硬顶回去，铜沿嵌入皮肉并刮破腕侧，只维持临时断路",
+      "new": "铜盘继续斜压并遮住红点外白圈、血痕冷白与桌面旧水线之间的潜在连路；盘影数次因腕麻偏移又被沈观澜压回，铜沿反复咬破旧口并被他用撞痛方式重新稳住",
+      "source": "第37-45、99-113、141-145、253-263行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_010",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "white_jade_piece",
+    "payload": {
+      "field": "state",
+      "old": "白玉片继续被沈观澜食指压住，针缝冷意多次顶到指腹裂口；他短抽半线制造一粒细小空断后立刻压回，血珠被压在玉边内侧，冷意没有露白",
+      "new": "白玉片被沈观澜扣死在指腹下，针缝冷意被血热短暂烫住并被压成细钉，随后磨出第二道指腹裂口；血珠被刮破在玉边内侧，白玉片没有吐白",
+      "source": "第53-55、141-145、195-203、287-289行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_011",
+    "chapter": 97,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "field": "observable_state",
+      "old": "旧水线裂口外侧冷影继续被第四册冷点压低；沈观澜把指腹血珠压在玉边内侧，不让其滑向旧水线裂口，章中确认旧水线裂口没有吃冷",
+      "new": "旧水线裂口仍被沈观澜重点避开：血线与血珠没有滑入裂口，桌面没有替薄白补路，章中再次确认旧水线裂口没有吃冷；不代表风险解除",
+      "source": "第43-45、195-203、263-265行"
+    }
+  },
+  {
+    "event_id": "CH097_EVT_012",
+    "chapter": 97,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "短边、碎白与白屑只让薄白偏离或停一刹；章末第二段空痕未被完整压住、白钩尾端也不再直指那里，但碎边旁生出一点更淡的白，下一次薄白要学的已经不是长边。",
+      "loop_type": "危机钩",
+      "unanswered_question": "沈观澜还能如何应对薄白开始学习短边的下一轮压迫？顾衡气线已接近断散，沈观澜左腕与指腹继续失血，铜盘、白玉片和旧水线还能撑多久？",
+      "urgency": "immediate",
+      "planted_chapter": 97,
+      "expected_payoff": "第98章承接薄白学习短边后的即时危机",
+      "source": "第283-303行"
+    }
+  }
+]

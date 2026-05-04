@@ -82,6 +82,13 @@
       ]
     }
   },
-  "hotPaths": [],
+  "hotPaths": [
+    {
+      "path": "",
+      "accessCount": 1,
+      "lastAccessed": 1777910439282,
+      "type": "directory"
+    }
+  ],
   "userDirectives": []
 }

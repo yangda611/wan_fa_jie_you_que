@@ -105,24 +105,6 @@
       "updated_at": "2026-05-03T13:40:02"
     },
     {
-      "id": "mem-character_state-e6b334b3fc16c312",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "qinglan_technique_repository_lower",
-      "field": "first_seen",
-      "value": "qinglan_technique_repository_lower",
-      "payload": {
-        "tier": "核心",
-        "type": "地点"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "entity_new:qinglan_technique_repository_lower:51"
-      ],
-      "updated_at": "2026-05-03T13:40:02"
-    },
-    {
       "id": "mem-character_state-7a998bfe67e361cb",
       "layer": "semantic",
       "category": "character_state",
@@ -5058,91 +5040,6 @@
       "updated_at": "2026-05-04T22:26:25"
     },
     {
-      "id": "mem-character_state-1ccb80de56b4c97c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "北四院乙三屋内——薄白沿断续空痕重新找边时仍守在桌前，左腕反压铜盘、食指压白玉片，指挥顾衡空迟、空断；右手未动，照缺未开",
-      "payload": {
-        "old_value": "北四院乙三屋内——薄白追压旧空白痕和白钩时仍守在桌前，左腕与腕骨控制铜盘、食指扣死白玉片，指挥顾衡让后半冷点、散冷点与半丝空同偏；右手未出袖，照缺未开"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:96"
-      ],
-      "updated_at": "2026-05-04T23:47:48"
-    },
-    {
-      "id": "mem-character_state-5d4acf157d03b3ee",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "current_activity",
-      "value": "判断薄白追的是旧空白痕与白钩留下的形后，改令顾衡从同偏转为空迟、空断；同时以腕骨控盘、食指压白玉片，维持桌面与针缝冷意断续",
-      "payload": {
-        "old_value": "薄白追压旧空白痕和白钩时仍守在桌前，先截住只移两点的错法，再命顾衡同偏后半冷点、散冷点与半丝空；用铜盘盘影切短桌面牵连，压回白玉片针缝冷意"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:shen_guanlan:current_activity:96"
-      ],
-      "updated_at": "2026-05-04T23:47:48"
-    },
-    {
-      "id": "mem-character_state-8e168ca9a268acad",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.left_hand_condition",
-      "value": "左腕几乎被铜沿咬进骨缝，铜沿嵌进皮肉并刮破腕侧；指腹裂口被玉边和冷意反复顶开，血珠被压住未滑向旧水线裂口，右袖旧伤抽动但右手仍未动",
-      "payload": {
-        "old_value": "左腕持续以腕骨和肘骨控制铜盘，数次下塌、反顶和拧动盘影；铜沿擦过腕骨，掌根悬得更高，右袖旧伤猛抽但右手仍未出袖"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:shen_guanlan:physical.left_hand_condition:96"
-      ],
-      "updated_at": "2026-05-04T23:47:48"
-    },
-    {
-      "id": "mem-character_state-d2e90c35fefcdb44",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.zhaoque.current_status",
-      "value": "仍未发动照缺；右袖旧伤在袖底抽动，右手指骨顶着袖布，但沈观澜没有动右手，也没开照缺",
-      "payload": {
-        "old_value": "仍未发动照缺；右袖旧伤在袖底猛抽，右手指骨顶出袖布一块硬角，但沈观澜以肘骨压下，右手没出袖"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:shen_guanlan:ability.zhaoque.current_status:96"
-      ],
-      "updated_at": "2026-05-04T23:47:49"
-    },
-    {
-      "id": "mem-character_state-2440a33cdf94122e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gu_heng",
-      "field": "breathline.status",
-      "value": "同偏被证明会把旧空、新空和白钩搬成更长白路；在沈观澜指令下，后半冷点停/下、散冷点撤/停，半丝空迟滞并裂为两段断空，章末两粒碎冷仍未合也未散尽",
-      "payload": {
-        "old_value": "后半冷点、散冷点与半丝空被迫同偏，短暂让薄白压到旧位而不接两点；但旧空白痕和迟偏留下的白钩未退，散冷点外缘被削薄、后半冷点暗一圈"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:gu_heng:breathline.status:96"
-      ],
-      "updated_at": "2026-05-04T23:47:49"
-    },
-    {
       "id": "mem-character_state-7941b0c83b5747e4",
       "layer": "semantic",
       "category": "character_state",
@@ -5156,91 +5053,6 @@
       "source_chapter": 96,
       "evidence": [
         "state_change:gu_heng:breathline.temporary_state:96"
-      ],
-      "updated_at": "2026-05-04T23:47:49"
-    },
-    {
-      "id": "mem-character_state-2f09a850ee034b0a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "door_moisture_pressure",
-      "field": "behavior",
-      "value": "薄白沿旧空白痕、白钩和新空白痕压行；遇到空迟/空断留下的断暗会短暂停顿，但停顿迅速变短，并开始贴每一处断开的边重新找路",
-      "payload": {
-        "old_value": "薄白继续追压空处留下的形：旧空白痕和白钩没有冷点、没有线，却被它压住并沿痕拖向新空；章末它压着没有东西的地方，而非直接压中两粒碎冷"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:door_moisture_pressure:behavior:96"
-      ],
-      "updated_at": "2026-05-04T23:47:49"
-    },
-    {
-      "id": "mem-character_state-5ae2a9c7abfd2d7f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "door_moisture_pressure",
-      "field": "observable_pressure",
-      "value": "空处压迫升级为断续空痕追压：薄白会利用旧空白痕、白钩、新空边缘和断边；断暗只能令其停一刹且越来越短，不确认稳定机制、入口、陷阱、救命本体或真实口",
-      "payload": {
-        "old_value": "空处压迫升级为旧空白痕和白钩残留；仅为可观察压迫，不确认稳定机制、入口、陷阱、救命本体或真实口"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:door_moisture_pressure:observable_pressure:96"
-      ],
-      "updated_at": "2026-05-04T23:47:49"
-    },
-    {
-      "id": "mem-character_state-6e8a73183e77f4b3",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "copper_plate_ashes",
-      "field": "state",
-      "value": "铜盘没有退，盘影持续斜切或横住红点外白圈与血痕冷白之间；数次被左腕塌动压偏又被腕骨硬顶回去，铜沿嵌入皮肉并刮破腕侧，只维持临时断路",
-      "payload": {
-        "old_value": "铜盘仍被沈观澜以腕骨、掌根和肘骨控制，盘影多次横过红点外白圈与血痕断处之间，切短桌面牵连；盘边不能靠桌边，铜盘没有退"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:copper_plate_ashes:state:96"
-      ],
-      "updated_at": "2026-05-04T23:47:49"
-    },
-    {
-      "id": "mem-character_state-d6d628be8bc18dd1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "white_jade_piece",
-      "field": "state",
-      "value": "白玉片继续被沈观澜食指压住，针缝冷意多次顶到指腹裂口；他短抽半线制造一粒细小空断后立刻压回，血珠被压在玉边内侧，冷意没有露白",
-      "payload": {
-        "old_value": "白玉片先在食指下滑动，针缝冷意要露不露，被沈观澜猛扣压回玉内；后又因扣得太死使指腹破开一点，但冷意最终没有露白"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:white_jade_piece:state:96"
-      ],
-      "updated_at": "2026-05-04T23:47:49"
-    },
-    {
-      "id": "mem-character_state-5b47a2b10efd2cf8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "old_waterline",
-      "field": "observable_state",
-      "value": "旧水线裂口外侧冷影继续被第四册冷点压低；沈观澜把指腹血珠压在玉边内侧，不让其滑向旧水线裂口，章中确认旧水线裂口没有吃冷",
-      "payload": {
-        "old_value": "旧水线裂口外侧冷影被第四册冷点压低，像要从桌底往上钉，随即被沈观澜压回；仅记录即时受压现象，不确认入口、陷阱、稳定机制或真实口"
-      },
-      "status": "active",
-      "source_chapter": 96,
-      "evidence": [
-        "state_change:old_waterline:observable_state:96"
       ],
       "updated_at": "2026-05-04T23:47:49"
     },
@@ -5262,7 +5074,194 @@
       "updated_at": "2026-05-04T23:47:49"
     },
     {
-      "id": "mem-character_state-e5d9cac012122cd7",
+      "id": "mem-character_state-05c8887f8d7b35a3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "北四院乙三屋内——白钩重新找边后仍守在桌前，压住‘断开’改用‘短’、‘吞’、‘半字’指挥顾衡缩短半丝空；继续以左腕控铜盘、食指压白玉片，右手未用，照缺未开",
+      "payload": {
+        "old_value": "北四院乙三屋内——薄白沿断续空痕重新找边时仍守在桌前，左腕反压铜盘、食指压白玉片，指挥顾衡空迟、空断；右手未动，照缺未开"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-8a5aae240c0d417d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "current_activity",
+      "value": "压住‘断开’后半字，改令顾衡‘短’、‘吞’与‘半字’，通过缩短白钩尾端、挤碎半丝空和制造不直不连的碎白屑，暂时让薄白偏离第二段空痕；同时继续控盘压玉防止第二条路生成",
+      "payload": {
+        "old_value": "判断薄白追的是旧空白痕与白钩留下的形后，改令顾衡从同偏转为空迟、空断；同时以腕骨控盘、食指压白玉片，维持桌面与针缝冷意断续"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:shen_guanlan:current_activity:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-c45521bad3fc7cb8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.left_hand_condition",
+      "value": "左腕旧口被铜沿反复刮开并麻到失痛，沈观澜主动撞腕骨以疼意破麻、重新稳住盘影；食指指腹被白玉片针缝冷意磨出第二道口子，血珠被刮破在玉边上，右袖旧伤抽紧但右手仍未用",
+      "payload": {
+        "old_value": "左腕几乎被铜沿咬进骨缝，铜沿嵌进皮肉并刮破腕侧；指腹裂口被玉边和冷意反复顶开，血珠被压住未滑向旧水线裂口，右袖旧伤抽动但右手仍未动"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:shen_guanlan:physical.left_hand_condition:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-1252781a7ad344ac",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque.current_status",
+      "value": "仍未发动照缺；右袖旧伤在袖底抽紧，指骨顶住袖布，但沈观澜明确没有用右手，只用左腕、铜盘、白玉片和口令维持断续",
+      "payload": {
+        "old_value": "仍未发动照缺；右袖旧伤在袖底抽动，右手指骨顶着袖布，但沈观澜没有动右手，也没开照缺"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque.current_status:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-164788f8f03116dc",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "breathline.status",
+      "value": "在沈观澜‘短’、‘吞’、‘半字’与‘再短’指令下，后半冷点悬住不合，散冷点内收并被擦掉一角、缺口发淡；半丝空被挤成两点、三点乃至一片不直不长不连的碎白屑，顾衡残气接近气线断散边缘但尚未合也未散完",
+      "payload": {
+        "old_value": "同偏会搬长白路，空迟/空断可让薄白在断暗前短暂停顿，但停顿越来越短且薄白开始贴断边；仍只记录为临时气线战术与可观察压迫，不确认稳定机制、入口、陷阱、救命本体或真实口"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:gu_heng:breathline.status:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-5e0cfd9b92640053",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "breathline.risk",
+      "value": "顾衡吞气与再短使散冷点外缘淡薄、缺口外散；他明确警告再短气线会断，沈观澜回应‘不断，断的是边’，当前只确认残气未断、后半冷点未补角、散冷点未散完",
+      "payload": {
+        "old_value": "只剩半口残气，章末两粒碎冷仍未合也未散尽，但薄白已重新找边"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:gu_heng:breathline.risk:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-da3bf08ecc36a7bb",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "behavior",
+      "value": "薄白改沿短边、碎白点与白屑压行；短边不够直不够长时会让它偏斜或在空旁停一刹，但它开始把每一粒碎白压平并从尾处找下一粒，章末在碎边旁生出更淡的白，开始试着学习短边",
+      "payload": {
+        "old_value": "薄白沿旧空白痕、白钩和新空白痕压行；遇到空迟/空断留下的断暗会短暂停顿，但停顿迅速变短，并开始贴每一处断开的边重新找路"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:door_moisture_pressure:behavior:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-c9b17b93659949d8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "observable_pressure",
+      "value": "断续空痕追压进一步升级为短边学习压力：薄白暂未完整压住第二段空痕，白钩尾端也不再直指那里，但碎边旁生出更淡的白；不确认稳定机制、入口、陷阱、救命本体或真实口",
+      "payload": {
+        "old_value": "空处压迫升级为断续空痕追压：薄白会利用旧空白痕、白钩、新空边缘和断边；断暗只能令其停一刹且越来越短，不确认稳定机制、入口、陷阱、救命本体或真实口"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:door_moisture_pressure:observable_pressure:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-40eafab9d941413b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "state",
+      "value": "铜盘继续斜压并遮住红点外白圈、血痕冷白与桌面旧水线之间的潜在连路；盘影数次因腕麻偏移又被沈观澜压回，铜沿反复咬破旧口并被他用撞痛方式重新稳住",
+      "payload": {
+        "old_value": "铜盘没有退，盘影持续斜切或横住红点外白圈与血痕冷白之间；数次被左腕塌动压偏又被腕骨硬顶回去，铜沿嵌入皮肉并刮破腕侧，只维持临时断路"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:copper_plate_ashes:state:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-3844de3b3f4f72f8",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "white_jade_piece",
+      "field": "state",
+      "value": "白玉片被沈观澜扣死在指腹下，针缝冷意被血热短暂烫住并被压成细钉，随后磨出第二道指腹裂口；血珠被刮破在玉边内侧，白玉片没有吐白",
+      "payload": {
+        "old_value": "白玉片继续被沈观澜食指压住，针缝冷意多次顶到指腹裂口；他短抽半线制造一粒细小空断后立刻压回，血珠被压在玉边内侧，冷意没有露白"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:white_jade_piece:state:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-55b868ecdc0dc87d",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_waterline",
+      "field": "observable_state",
+      "value": "旧水线裂口仍被沈观澜重点避开：血线与血珠没有滑入裂口，桌面没有替薄白补路，章中再次确认旧水线裂口没有吃冷；不代表风险解除",
+      "payload": {
+        "old_value": "旧水线裂口外侧冷影继续被第四册冷点压低；沈观澜把指腹血珠压在玉边内侧，不让其滑向旧水线裂口，章中确认旧水线裂口没有吃冷"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "state_change:old_waterline:observable_state:97"
+      ],
+      "updated_at": "2026-05-05T00:03:52"
+    },
+    {
+      "id": "mem-character_state-56308a3fe09d1209",
       "layer": "semantic",
       "category": "character_state",
       "subject": "shen_guanlan",
@@ -5273,14 +5272,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 96,
+      "source_chapter": 97,
       "evidence": [
-        "entity_new:shen_guanlan:96"
+        "entity_new:shen_guanlan:97"
       ],
-      "updated_at": "2026-05-04T23:47:50"
+      "updated_at": "2026-05-05T00:03:52"
     },
     {
-      "id": "mem-character_state-bab17b823ec72190",
+      "id": "mem-character_state-78597ff0a56538b5",
       "layer": "semantic",
       "category": "character_state",
       "subject": "gu_heng",
@@ -5291,14 +5290,14 @@
         "type": "角色"
       },
       "status": "active",
-      "source_chapter": 96,
+      "source_chapter": 97,
       "evidence": [
-        "entity_new:gu_heng:96"
+        "entity_new:gu_heng:97"
       ],
-      "updated_at": "2026-05-04T23:47:50"
+      "updated_at": "2026-05-05T00:03:52"
     },
     {
-      "id": "mem-character_state-3a4a655e41553d8c",
+      "id": "mem-character_state-9e1652437df1918e",
       "layer": "semantic",
       "category": "character_state",
       "subject": "door_moisture_pressure",
@@ -5309,14 +5308,14 @@
         "type": "现象"
       },
       "status": "active",
-      "source_chapter": 96,
+      "source_chapter": 97,
       "evidence": [
-        "entity_new:door_moisture_pressure:96"
+        "entity_new:door_moisture_pressure:97"
       ],
-      "updated_at": "2026-05-04T23:47:50"
+      "updated_at": "2026-05-05T00:03:52"
     },
     {
-      "id": "mem-character_state-61502a69b8b7eae6",
+      "id": "mem-character_state-a0c4db9ab68c5f3e",
       "layer": "semantic",
       "category": "character_state",
       "subject": "copper_plate_ashes",
@@ -5327,14 +5326,14 @@
         "type": "物品/媒介"
       },
       "status": "active",
-      "source_chapter": 96,
+      "source_chapter": 97,
       "evidence": [
-        "entity_new:copper_plate_ashes:96"
+        "entity_new:copper_plate_ashes:97"
       ],
-      "updated_at": "2026-05-04T23:47:50"
+      "updated_at": "2026-05-05T00:03:52"
     },
     {
-      "id": "mem-character_state-711a48b20ba08f48",
+      "id": "mem-character_state-25cf93b67c5822a9",
       "layer": "semantic",
       "category": "character_state",
       "subject": "white_jade_piece",
@@ -5345,14 +5344,14 @@
         "type": "物品/媒介"
       },
       "status": "active",
-      "source_chapter": 96,
+      "source_chapter": 97,
       "evidence": [
-        "entity_new:white_jade_piece:96"
+        "entity_new:white_jade_piece:97"
       ],
-      "updated_at": "2026-05-04T23:47:50"
+      "updated_at": "2026-05-05T00:03:52"
     },
     {
-      "id": "mem-character_state-e45710577281991b",
+      "id": "mem-character_state-a222ebc3574954f7",
       "layer": "semantic",
       "category": "character_state",
       "subject": "old_waterline",
@@ -5363,14 +5362,14 @@
         "type": "线索/机制边界"
       },
       "status": "active",
-      "source_chapter": 96,
+      "source_chapter": 97,
       "evidence": [
-        "entity_new:old_waterline:96"
+        "entity_new:old_waterline:97"
       ],
-      "updated_at": "2026-05-04T23:47:50"
+      "updated_at": "2026-05-05T00:03:52"
     },
     {
-      "id": "mem-character_state-13c7ed54b9c346ab",
+      "id": "mem-character_state-f3554e2e9b7fea93",
       "layer": "semantic",
       "category": "character_state",
       "subject": "old_account_line",
@@ -5381,33 +5380,15 @@
         "type": "机制/线索"
       },
       "status": "active",
-      "source_chapter": 96,
+      "source_chapter": 97,
       "evidence": [
-        "entity_new:old_account_line:96"
+        "entity_new:old_account_line:97"
       ],
-      "updated_at": "2026-05-04T23:47:50"
+      "updated_at": "2026-05-05T00:03:53"
     }
   ],
   "story_facts": [],
   "world_rules": [
-    {
-      "id": "mem-world_rule-2f2a79d8aeb30341",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "青岚宗功法殿试炼——下层功法阁残缺功法选择与七日小成考核",
-      "field": "world_rule_revealed",
-      "value": "青岚宗入门考核规则——功法殿试炼：从下层功法阁任选一门功法——七日内修至小成——按时修成者通过——未按时修成者自行离宗。下层功法阁残本率超过九成——这是青岚宗有意维持的状态——完整功法在中层以上——入门考核只能选下层残缺功法。筛选逻辑：不全功法修至小成比完整功法更难——修成说明有补全功法的能力——不能修成说明不适合青岚宗。青岚宗的入门筛选标准不是天赋高低——而是在残缺条件下自主补全的能力——这反映了青岚宗对自己宗门修炼环境的基本认知：青岚宗的修炼体系本身就是建立在大量残缺功法基础上的——能够在此环境中存活的弟子——不是天赋最高的——是能在残缺中自己找到路的——适合青岚宗的定义不是足够强——是能在缺里活",
-      "payload": {
-        "scope": "为青岚宗篇建立了核心的游戏规则——七日时间限制创造了叙事紧迫感——残缺功法筛选定义了青岚宗的修炼哲学——与沈家的制度能消化任何漏洞形成对照——在沈家缺是被掩盖的——在青岚宗缺是摊开的、被用作筛选工具的——但摊开的缺不等于被解决的缺——它只是被制度重新定义为试炼材料",
-        "rule_text": "青岚宗入门考核规则——功法殿试炼：从下层功法阁任选一门功法——七日内修至小成——按时修成者通过——未按时修成者自行离宗。下层功法阁残本率超过九成——这是青岚宗有意维持的状态——完整功法在中层以上——入门考核只能选下层残缺功法。筛选逻辑：不全功法修至小成比完整功法更难——修成说明有补全功法的能力——不能修成说明不适合青岚宗。青岚宗的入门筛选标准不是天赋高低——而是在残缺条件下自主补全的能力——这反映了青岚宗对自己宗门修炼环境的基本认知：青岚宗的修炼体系本身就是建立在大量残缺功法基础上的——能够在此环境中存活的弟子——不是天赋最高的——是能在残缺中自己找到路的——适合青岚宗的定义不是足够强——是能在缺里活"
-      },
-      "status": "active",
-      "source_chapter": 51,
-      "evidence": [
-        "memory_facts:world_rule:51"
-      ],
-      "updated_at": "2026-05-03T13:40:03"
-    },
     {
       "id": "mem-world_rule-70471188491c6c1d",
       "layer": "semantic",
@@ -6633,22 +6614,22 @@
       "updated_at": "2026-05-04T21:15:57"
     },
     {
-      "id": "mem-world_rule-12abf89198d652fb",
+      "id": "mem-world_rule-855e33cf34f7cf11",
       "layer": "semantic",
       "category": "world_rule",
       "subject": "临时压迫机制/可观察规则",
       "field": "world_rule_revealed",
-      "value": "薄白在本次追压中不只追冷点或气线，还会追被挪走后仍留在原处的形；旧空、旧边、白钩等残痕会被它沿形压白。",
+      "value": "薄白不仅会追完整的旧空白痕、白钩与断边，还能逐粒压平短边产生的碎白点和白屑，并尝试从被压平的尾处寻找下一粒；不直、不长、不连的短边可令其偏斜或短暂停顿，但并不能阻止其学习。",
       "payload": {
-        "scope": "北四院乙三桌前与乙二墙后这一轮旧册水痕追索；仅限可观察行为，不确认来源、入口、陷阱、救命本体、稳定机制或真实口",
-        "rule_text": "薄白在本次追压中不只追冷点或气线，还会追被挪走后仍留在原处的形；旧空、旧边、白钩等残痕会被它沿形压白。"
+        "scope": "北四院乙三桌前与乙二墙后这一轮旧册水痕追索；仅限第97章可观察行为，不确认来源、入口、陷阱、救命本体、稳定机制或真实口",
+        "rule_text": "薄白不仅会追完整的旧空白痕、白钩与断边，还能逐粒压平短边产生的碎白点和白屑，并尝试从被压平的尾处寻找下一粒；不直、不长、不连的短边可令其偏斜或短暂停顿，但并不能阻止其学习。"
       },
       "status": "active",
-      "source_chapter": 96,
+      "source_chapter": 97,
       "evidence": [
-        "memory_facts:world_rule:96"
+        "memory_facts:world_rule:97"
       ],
-      "updated_at": "2026-05-04T23:47:50"
+      "updated_at": "2026-05-05T00:03:53"
     }
   ],
   "timeline": [],
@@ -8752,6 +8733,26 @@
         "memory_facts:open_loop:96"
       ],
       "updated_at": "2026-05-04T23:47:50"
+    },
+    {
+      "id": "mem-open_loop-93ab8277597ee18a",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "短边、碎白与白屑只让薄白偏离或停一刹；章末第二段空痕未被完整压住、白钩尾端也不再直指那里，但碎边旁生出一点更淡的白，下一次薄白要学的已经不是长边。",
+      "field": "status",
+      "value": "短边、碎白与白屑只让薄白偏离或停一刹；章末第二段空痕未被完整压住、白钩尾端也不再直指那里，但碎边旁生出一点更淡的白，下一次薄白要学的已经不是长边。",
+      "payload": {
+        "urgency": "immediate",
+        "planted_chapter": 97,
+        "expected_payoff": "第98章承接薄白学习短边后的即时危机",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 97,
+      "evidence": [
+        "memory_facts:open_loop:97"
+      ],
+      "updated_at": "2026-05-05T00:03:53"
     }
   ],
   "reader_promises": [
@@ -8958,7 +8959,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-04T23:47:50",
+    "last_updated": "2026-05-05T00:03:53",
     "total_items": 500
   }
 }

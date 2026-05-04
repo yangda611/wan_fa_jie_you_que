@@ -12,7 +12,9 @@
       "Bash(command -v omc)",
       "Bash(omc --version)",
       "Bash(command -v npm)",
-      "Bash(npm install *)"
+      "Bash(npm install *)",
+      "Bash(claude mcp *)",
+      "Bash(gh auth *)"
     ]
   }
 }
