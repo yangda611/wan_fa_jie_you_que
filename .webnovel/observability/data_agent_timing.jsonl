@@ -979,3 +979,9 @@
 {"timestamp": "2026-05-04T22:51:00.564429", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
 {"timestamp": "2026-05-04T22:53:59.453625", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
 {"timestamp": "2026-05-04T22:54:03.606241", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-04T23:32:51.537124", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 24, "error_code": "NOT_FOUND", "error_message": "未找到实体: all"}
+{"timestamp": "2026-05-04T23:35:51.368246", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 43}
+{"timestamp": "2026-05-04T23:35:52.683793", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 61}
+{"timestamp": "2026-05-04T23:35:54.534476", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 76}
+{"timestamp": "2026-05-04T23:41:44.400955", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-04T23:41:45.064701", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}

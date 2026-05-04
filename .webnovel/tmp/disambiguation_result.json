@@ -1,6 +1,6 @@
 {
-  "chapter": 95,
-  "chapter_title": "空处更白",
+  "chapter": 96,
+  "chapter_title": "空痕断续",
   "pending": [],
   "disambiguation_log": [
     {
@@ -9,23 +9,23 @@
       "confidence": 0.99,
       "auto_accepted": true,
       "mentions": ["沈观澜", "他"],
-      "note": "主角。仍在北四院乙三屋内桌前，左腕压铜盘、食指扣死白玉片，发现只移两点会留下旧空，改令顾衡让后半冷点、散冷点与半丝空同偏；右手未出袖，照缺未开。"
+      "note": "主角。仍在北四院乙三屋内桌前，以左腕反压铜盘、食指压死白玉片，指挥顾衡从同偏改为空迟、空断；右手未动，照缺未开。"
     },
     {
       "entity_id": "gu_heng",
       "entity_type": "角色",
       "confidence": 0.98,
       "auto_accepted": true,
-      "mentions": ["顾衡", "墙后", "后半冷点", "散冷点", "两粒碎冷", "喉底"],
-      "note": "顾衡在乙二墙后受压。两粒碎冷多次本能想靠合或散开，被沈观澜截住；按令让后半冷点、散冷点与半丝空同偏，但同偏迟滞会留下白钩，章末下一口气未落。"
+      "mentions": ["顾衡", "墙后", "后半冷点", "散冷点", "两粒碎冷", "喉底", "半口气"],
+      "note": "顾衡在乙二墙后以半口气维持后半冷点、散冷点和半丝空；先同偏导致白路变长，后按令空迟、空断，使半丝空裂成两段但散冷点外缘被削薄。"
     },
     {
       "entity_id": "door_moisture_pressure",
       "entity_type": "现象",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "auto_accepted": true,
-      "mentions": ["薄白", "白意", "白痕", "白钩", "冷白", "空白"],
-      "note": "薄白压住旧空和空角留下的形，追压没有冷点、没有线的空处；它不直接压中两点，却让旧空白痕和白钩保留。只记录可观察压迫，不确认来源、入口、陷阱、救命或真实口。"
+      "mentions": ["薄白", "白意", "白痕", "白钩", "冷白", "细白", "平白"],
+      "note": "薄白继续压旧空白痕与白钩，正文明确其追的是被挪走后留在原处的形；在断暗处会短暂停顿，但随后停顿变短并开始贴每一处断边。只记录可观察压迫，不确认来源、入口、陷阱、救命或真实口。"
     },
     {
       "entity_id": "copper_plate_ashes",
@@ -33,15 +33,15 @@
       "confidence": 0.97,
       "auto_accepted": true,
       "mentions": ["铜盘", "铜沿", "盘影", "红点", "白圈", "血痕"],
-      "note": "铜盘仍被沈观澜左腕与腕骨控制，盘影多次横过红点外白圈与血痕断处之间，切短桌面牵连；铜盘不能退，盘边也不能让桌面冷白连路。"
+      "note": "铜盘继续由沈观澜左腕和腕骨控制，盘影切住红点外白圈与血痕冷白之间；铜沿嵌入皮肉并刮破腕侧，仍只是临时遮断桌面冷白连路。"
     },
     {
       "entity_id": "white_jade_piece",
       "entity_type": "物品/媒介",
       "confidence": 0.96,
       "auto_accepted": true,
-      "mentions": ["白玉片", "针缝冷意", "玉内"],
-      "note": "白玉片在食指下滑动，针缝冷意要露不露；沈观澜猛扣并压回玉内，后又扣得太死导致指腹破开一点，但冷意最终没有露白。未吐白，未补边。"
+      "mentions": ["白玉片", "针缝冷意", "玉边", "指腹裂口"],
+      "note": "白玉片继续被食指压住，针缝冷意多次顶到指腹裂口；沈观澜短抽半线再压回以制造冷意断点，血珠被压在玉边内侧，没有让冷意露白或滑向旧水线裂口。"
     },
     {
       "entity_id": "fourth_volume",
@@ -49,7 +49,15 @@
       "confidence": 0.95,
       "auto_accepted": true,
       "mentions": ["第四册冷点", "冷点"],
-      "note": "第四册冷点下沉，作为反边灰痕旁新暗点低低顶一下、灰痕迟一瞬的触发参照；不解释为新暗点本体、来源、入口、陷阱、救命或真实口。"
+      "note": "第四册冷点仍参与压低旧水线裂口外侧冷影，并在下沉时再次触发反边灰痕旁新暗点低顶的观察；不解释为新暗点本体或真实口。"
+    },
+    {
+      "entity_id": "old_waterline",
+      "entity_type": "线索/机制边界",
+      "confidence": 0.88,
+      "auto_accepted": true,
+      "mentions": ["旧水线裂口", "旧水线", "血珠", "冷影"],
+      "note": "旧水线裂口外侧冷影被压低，章中沈观澜阻止血珠滑向裂口，章末确认旧水线裂口没有吃冷。只记录本章未被喂冷/喂血，不确认风险解除。"
     },
     {
       "entity_id": "reverse_edge_trace",
@@ -58,15 +66,7 @@
       "auto_accepted": true,
       "mentions": ["反边灰痕", "灰痕"],
       "warning": "中置信沿用为灰痕观察，不扩展为新暗点解释。",
-      "note": "灰痕继续作为低置信时序参照：新暗点低低顶一下后，灰痕迟了一瞬。只记录迟滞现象，不确认新暗点本体、来源、入口、陷阱、救命或真实口。"
-    },
-    {
-      "entity_id": "old_waterline",
-      "entity_type": "线索/机制边界",
-      "confidence": 0.86,
-      "auto_accepted": true,
-      "mentions": ["旧水线裂口", "冷影"],
-      "note": "旧水线裂口外侧冷影被第四册冷点压低，像要从桌底往上钉，随后被沈观澜压回。仅记录即时受压现象，不解释为入口、陷阱、稳定机制或真实口。"
+      "note": "灰痕继续作为低置信时序参照：第四册冷点下沉后，新暗点低顶一下，灰痕迟了一瞬。只记录迟滞现象。"
     },
     {
       "entity_id": "dark_spot",
@@ -78,13 +78,21 @@
       "note": "低于确认阈值，不进入entity_deltas/state_deltas，不进入accepted_events，不进入pending；仅保留新暗点低低顶一下、灰痕迟一瞬的可观察先后关系。不得确认本体、来源、入口、陷阱、救命或真实口。"
     },
     {
+      "entity_id": "old_account_line",
+      "entity_type": "机制/线索",
+      "confidence": 0.84,
+      "auto_accepted": true,
+      "mentions": ["旧账", "旧阵", "旧边", "旧空", "会记形"],
+      "note": "本章明确旧空、旧边等旧痕会记形，且顾衡未说完‘旧——’即被沈观澜截住。可记录为旧因线索与形痕规则；不确认旧账主体、第一借书人、施封者或真实口。"
+    },
+    {
       "entity_id": "same_offset_empty_space_observation",
       "entity_type": "低置信机制观察",
-      "confidence": 0.74,
+      "confidence": 0.78,
       "auto_accepted": true,
-      "mentions": ["同偏", "空处更白", "半丝空", "旧空白痕", "白钩"],
-      "warning": "仅采用为临时气线状态与可观察压迫，不写为稳定机制。",
-      "note": "正文确认三者同偏可行但一次只够一息，薄白会追旧空白痕与白钩。只记录顾衡临时气线状态与压迫升级，不外推为稳定机制、入口、陷阱、救命本体或真实口。"
+      "mentions": ["同偏", "空迟", "空断", "断暗", "半丝空", "旧空白痕", "白钩"],
+      "warning": "仅采用为临时战术状态与可观察压迫，不写为稳定机制。",
+      "note": "正文确认同偏会把白路搬长；空迟、空断能让薄白短暂停顿，但停顿变短且薄白开始贴断边。只记录临时战术边界，不外推为稳定机制、入口、陷阱、救命本体或真实口。"
     }
   ],
   "low_confidence_not_committed": [
@@ -110,27 +118,28 @@
       "forbidden_conclusions": ["本体", "来源", "入口", "陷阱", "救命", "真实口", "实体眼", "第一本", "施封者", "最底层"]
     },
     {
-      "surface": "空处更白/三者同偏临时状态",
-      "confidence": 0.74,
+      "surface": "空迟/空断临时战术",
+      "confidence": 0.78,
       "status": "deferred_interpretation_not_committed",
       "observable_facts": [
-        "只移动两点会留下旧空，薄白仍沿旧空白痕追压",
-        "后半冷点、散冷点与半丝空同偏时，薄白暂时压到旧位而没有接到两点",
-        "沈观澜判断三者同偏可行，但一次只够一息",
-        "迟偏会留下白钩，章末薄白压住没有东西的地方"
+        "三者同偏会让旧空、新空与白钩几乎接成一条白路",
+        "空迟使薄白在白钩尾端与新空之间的暗处停一刹",
+        "空断使半丝空裂成两段，中间隔极细暗点",
+        "薄白随后停顿变短并开始贴每一处断开的边"
       ],
       "forbidden_conclusions": ["稳定机制", "新机制", "入口", "陷阱", "救命本体", "稳定救法", "真实口"]
     }
   ],
   "entities_appeared": [
     {"id": "shen_guanlan", "type": "角色", "mentions": ["沈观澜", "他"], "confidence": 0.99},
-    {"id": "gu_heng", "type": "角色", "mentions": ["顾衡", "墙后", "后半冷点", "散冷点", "两粒碎冷", "喉底"], "confidence": 0.98},
-    {"id": "door_moisture_pressure", "type": "现象", "mentions": ["薄白", "白意", "白痕", "白钩", "冷白", "空白"], "confidence": 0.97},
+    {"id": "gu_heng", "type": "角色", "mentions": ["顾衡", "墙后", "后半冷点", "散冷点", "两粒碎冷", "喉底", "半口气"], "confidence": 0.98},
+    {"id": "door_moisture_pressure", "type": "现象", "mentions": ["薄白", "白意", "白痕", "白钩", "冷白", "细白", "平白"], "confidence": 0.98},
     {"id": "copper_plate_ashes", "type": "物品/媒介", "mentions": ["铜盘", "铜沿", "盘影", "红点", "白圈", "血痕"], "confidence": 0.97},
-    {"id": "white_jade_piece", "type": "物品/媒介", "mentions": ["白玉片", "针缝冷意", "玉内"], "confidence": 0.96},
+    {"id": "white_jade_piece", "type": "物品/媒介", "mentions": ["白玉片", "针缝冷意", "玉边", "指腹裂口"], "confidence": 0.96},
     {"id": "fourth_volume", "type": "物品/机制现象", "mentions": ["第四册冷点", "冷点"], "confidence": 0.95},
+    {"id": "old_waterline", "type": "线索/机制边界", "mentions": ["旧水线裂口", "旧水线", "血珠", "冷影"], "confidence": 0.88},
     {"id": "reverse_edge_trace", "type": "悬念/低置信线索", "mentions": ["反边灰痕", "灰痕"], "confidence": 0.72},
-    {"id": "old_waterline", "type": "线索/机制边界", "mentions": ["旧水线裂口", "冷影"], "confidence": 0.86}
+    {"id": "old_account_line", "type": "机制/线索", "mentions": ["旧账", "旧阵", "旧边", "旧空", "会记形"], "confidence": 0.84}
   ],
   "entities_new": []
 }

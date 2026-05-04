@@ -1,0 +1,87 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777908906932,
+  "projectRoot": "C:\\Users\\Administrator\\Desktop\\小说\\万法皆有缺",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "大纲": {
+      "path": "大纲",
+      "purpose": null,
+      "fileCount": 31,
+      "lastAccessed": 1777908906893,
+      "keyFiles": [
+        "总纲.md",
+        "第1卷-总纲写回.json",
+        "第1卷-时间线.md",
+        "第1卷-节拍表.md",
+        "第1卷-详细大纲.md"
+      ]
+    },
+    "审查报告": {
+      "path": "审查报告",
+      "purpose": null,
+      "fileCount": 88,
+      "lastAccessed": 1777908906893,
+      "keyFiles": [
+        "第0002章-审查报告.md",
+        "第0003章-审查报告.md",
+        "第0004章审查报告.md",
+        "第0005章审查报告.md",
+        "第0006章审查报告.md"
+      ]
+    },
+    "正文": {
+      "path": "正文",
+      "purpose": null,
+      "fileCount": 96,
+      "lastAccessed": 1777908906894,
+      "keyFiles": [
+        "第0001章-玄钟九响.md",
+        "第0002章-杂役房.md",
+        "第0003章-残卷.md",
+        "第0004章-第一处缺.md",
+        "第0005章-暗中修炼.md"
+      ]
+    },
+    "设定集": {
+      "path": "设定集",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1777908906895,
+      "keyFiles": [
+        "世界观.md",
+        "主角卡.md",
+        "力量体系.md",
+        "反派设计.md",
+        "女主卡.md"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}

@@ -1,43 +1,48 @@
 [
   {
-    "text": "境界突破无代价",
+    "text": "打脸不能软收尾",
     "source_table": "题材与调性推理",
-    "source_id": "GR-011"
+    "source_id": "GR-001"
   },
   {
-    "text": "闭关流水账",
+    "text": "主角还没兑现就被配角代打",
     "source_table": "题材与调性推理",
-    "source_id": "GR-011"
+    "source_id": "GR-001"
   },
   {
-    "text": "因果规则失效",
-    "source_table": "题材与调性推理",
-    "source_id": "GR-011"
+    "text": "全书只有一种爽法",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-044"
   },
   {
-    "text": "物件名膨胀",
-    "source_table": "命名规则",
-    "source_id": "NR-077"
+    "text": "换挡过猛丢掉主卖点",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-044"
   },
   {
-    "text": "只会嘲讽主角",
-    "source_table": "人设与关系",
-    "source_id": "CH-072"
+    "text": "为了换而换却不服务主线",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-044"
   },
   {
-    "text": "失败后立刻消失",
-    "source_table": "人设与关系",
-    "source_id": "CH-072"
+    "text": "没有铺垫直接爆",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-061"
   },
   {
-    "text": "天才身份没有任何压力",
-    "source_table": "人设与关系",
-    "source_id": "CH-072"
+    "text": "兑现不改局面",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-061"
   },
   {
-    "text": "两人互相说大道至理，旁人不停惊叹但读者不知道赢在哪里。",
+    "text": "微反转和前文无关",
+    "source_table": "爽点与节奏",
+    "source_id": "PA-061"
+  },
+  {
+    "text": "刚被嘲讽完立刻无代价开挂秒杀，全程没有铺垫和反转支点",
     "source_table": "场景写法",
-    "source_id": "SP-087"
+    "source_id": "SP-004"
   },
   {
     "text": "修炼变流水账",
@@ -45,8 +50,27 @@
     "source_id": "RS-002"
   },
   {
+    "text": "境界突破无代价",
+    "source_table": "裁决规则",
+    "source_id": "RS-002"
+  },
+  {
     "text": "感悟靠顿悟标签",
     "source_table": "裁决规则",
     "source_id": "RS-002"
+  },
+  {
+    "text": "原文第187-213段：\"后冷停。\"、\"散冷短撤。\"、\"空迟半线。\"、\"后冷下。\"、\"散停。\"、\"空断。\"；第253-259段再次写：\"后半冷点停住。散冷点短撤。半丝空迟半线。薄白压到第一段旧空……\"；第299-313段第三次推进同一结构：\"后冷别下。\"、\"散冷停。\"、\"空——\"、\"薄白前端忽然变细。\"",
+    "source_table": "review_extracted",
+    "source_id": "ch0096_issue_1",
+    "category": "ai_flavor",
+    "added_at": "2026-05-04T23:39:16"
+  },
+  {
+    "text": "原文第67-75段先展示\"旧空白痕、白钩、新空白痕三段几乎接成一条线\"，随后直接解释\"这样不行。三者同偏只是把路往下搬……留得越多，薄白下一次越有路。\"；第131-223段通过\"冷停/散撤/空迟/空断\"展示折断路径，随后第237-241段总结\"这不是解法。只是把一条路折成几截，让薄白不能沿着旧形一口气拖到底。每折一次，都要……\"",
+    "source_table": "review_extracted",
+    "source_id": "ch0096_issue_2",
+    "category": "ai_flavor",
+    "added_at": "2026-05-04T23:39:16"
   }
 ]

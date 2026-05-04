@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"CONFIG_FILE=\\\"${CLAUDE_CONFIG_DIR:-$HOME/.claude}/.omc-config.json\\\" && mkdir -p \\\"$(dirname \\\"$CONFIG_FILE\\\")\\\" && if [ -f \\\"$CONFIG_FILE\\\" ]; then EXISTING=$(cat \\\"$CONFIG_FILE\\\"); else ...",
+  "error": "Exit code 127\n/usr/bin/bash: line 1: jq: command not found",
+  "timestamp": "2026-05-04T15:45:35.581Z",
+  "retry_count": 1
+}

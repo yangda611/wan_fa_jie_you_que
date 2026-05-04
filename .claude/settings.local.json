@@ -3,7 +3,16 @@
     "allow": [
       "Bash(claude plugins *)",
       "Bash(claude plugin *)",
-      "Bash(python *)"
+      "Bash(python *)",
+      "Bash(bash *)",
+      "Bash(node *)",
+      "Bash(mkdir -p __TRACKED_VAR__/lib)",
+      "Bash(cp C:/Users/Administrator/.claude/plugins/cache/omc/oh-my-claudecode/4.13.6/scripts/lib/hud-wrapper-template.txt __TRACKED_VAR__/omc-hud.mjs)",
+      "Bash(cp C:/Users/Administrator/.claude/plugins/cache/omc/oh-my-claudecode/4.13.6/scripts/lib/config-dir.mjs __TRACKED_VAR__/lib/config-dir.mjs)",
+      "Bash(command -v omc)",
+      "Bash(omc --version)",
+      "Bash(command -v npm)",
+      "Bash(npm install *)"
     ]
   }
 }
