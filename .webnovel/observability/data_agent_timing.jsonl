@@ -995,3 +995,20 @@
 {"timestamp": "2026-05-04T23:56:38.415889", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到章节: 95"}
 {"timestamp": "2026-05-04T23:58:21.561471", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-04T23:58:22.226871", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-05T00:10:38.332939", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 20, "error_code": "NOT_FOUND", "error_message": "未找到实体: xuanchen"}
+{"timestamp": "2026-05-05T00:10:58.469853", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 143}
+{"timestamp": "2026-05-05T00:11:00.516554", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 154, "error_code": "NOT_FOUND", "error_message": "未找到实体: guheng"}
+{"timestamp": "2026-05-05T00:11:16.300536", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 22}
+{"timestamp": "2026-05-05T00:11:17.154223", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-05T00:11:30.130327", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-05T00:11:31.095843", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 17, "error_code": "NOT_FOUND", "error_message": "未找到章节: 98"}
+{"timestamp": "2026-05-05T00:12:07.790451", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-05T00:12:08.438330", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 32}
+{"timestamp": "2026-05-05T00:17:48.562993", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 71}
+{"timestamp": "2026-05-05T00:17:49.825986", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 29}
+{"timestamp": "2026-05-05T00:19:27.985062", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-05T00:19:28.740569", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 12}
+{"timestamp": "2026-05-05T00:19:29.416792", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-05T00:20:57.083456", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-05T00:20:57.725634", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-05T00:20:58.381498", "tool_name": "index_manager:get-aliases", "success": true, "elapsed_ms": 15}

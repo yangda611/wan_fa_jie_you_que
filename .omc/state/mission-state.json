@@ -1,0 +1,271 @@
+{
+  "updatedAt": "2026-05-04T16:26:59.441Z",
+  "missions": [
+    {
+      "id": "session:16ff10c0-4524-4efd-99c9-011798eb61ee:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-05-04T16:15:41.506Z",
+      "updatedAt": "2026-05-04T16:26:59.441Z",
+      "status": "done",
+      "workerCount": 18,
+      "taskCounts": {
+        "total": 18,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 0,
+        "completed": 18,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "reviewer-2:a366d14",
+          "role": "reviewer-2",
+          "ownership": "a366d14ceb848b8e0",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:24:39.857Z"
+        },
+        {
+          "name": "reviewer-3:af6caf6",
+          "role": "reviewer-3",
+          "ownership": "af6caf6862bbd5f97",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:21:28.506Z"
+        },
+        {
+          "name": "reviewer-4:a3dbdaa",
+          "role": "reviewer-4",
+          "ownership": "a3dbdaaf5e4ea1a26",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:20:26.890Z"
+        },
+        {
+          "name": "reviewer-1:a770ecc",
+          "role": "reviewer-1",
+          "ownership": "a770eccfe267dd12d",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:24:36.644Z"
+        },
+        {
+          "name": "reviewer-5:af0cff9",
+          "role": "reviewer-5",
+          "ownership": "af0cff9248d3c8504",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:21:46.842Z"
+        },
+        {
+          "name": "reviewer-4:a11e4a8",
+          "role": "reviewer-4",
+          "ownership": "a11e4a875cdab6243",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:25:32.917Z"
+        },
+        {
+          "name": "reviewer-3:a2367ac",
+          "role": "reviewer-3",
+          "ownership": "a2367ac3ee808e03d",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:21:43.785Z"
+        },
+        {
+          "name": "reviewer-5:afd79f5",
+          "role": "reviewer-5",
+          "ownership": "afd79f57c167179fb",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:22:18.396Z"
+        },
+        {
+          "name": "reviewer-1:af95f25",
+          "role": "reviewer-1",
+          "ownership": "af95f25a9b5d92dae",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:10.182Z"
+        },
+        {
+          "name": "reviewer-2:ac2d7e1",
+          "role": "reviewer-2",
+          "ownership": "ac2d7e1223ac5fed8",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:11.787Z"
+        },
+        {
+          "name": "reviewer-3:ad56c88",
+          "role": "reviewer-3",
+          "ownership": "ad56c88e31d6f9d46",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:06.784Z"
+        },
+        {
+          "name": "reviewer-4:a539da3",
+          "role": "reviewer-4",
+          "ownership": "a539da3a6c08cb568",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:12.162Z"
+        },
+        {
+          "name": "reviewer-5:a016199",
+          "role": "reviewer-5",
+          "ownership": "a016199cdb1375cc1",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:12.226Z"
+        },
+        {
+          "name": "reviewer-1:ab7d6f1",
+          "role": "reviewer-1",
+          "ownership": "ab7d6f1dd54f434c6",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:54.051Z"
+        },
+        {
+          "name": "reviewer-2:a60e7b9",
+          "role": "reviewer-2",
+          "ownership": "a60e7b9cc86b0572d",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:52.154Z"
+        },
+        {
+          "name": "reviewer-3:a7ca588",
+          "role": "reviewer-3",
+          "ownership": "a7ca588f4df5509e3",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:52.552Z"
+        },
+        {
+          "name": "reviewer-4:a1eb4db",
+          "role": "reviewer-4",
+          "ownership": "a1eb4db5eb7bb28f2",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:59.441Z"
+        },
+        {
+          "name": "reviewer-5:a06e210",
+          "role": "reviewer-5",
+          "ownership": "a06e210e4c4950e0f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-05-04T16:26:56.822Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:a7ca588f4df5509e3:2026-05-04T16:26:41.188Z",
+          "at": "2026-05-04T16:26:41.188Z",
+          "kind": "update",
+          "agent": "reviewer-3:a7ca588",
+          "detail": "started reviewer-3:a7ca588",
+          "sourceKey": "session-start:a7ca588f4df5509e3"
+        },
+        {
+          "id": "session-start:a1eb4db5eb7bb28f2:2026-05-04T16:26:43.384Z",
+          "at": "2026-05-04T16:26:43.384Z",
+          "kind": "update",
+          "agent": "reviewer-4:a1eb4db",
+          "detail": "started reviewer-4:a1eb4db",
+          "sourceKey": "session-start:a1eb4db5eb7bb28f2"
+        },
+        {
+          "id": "session-start:a06e210e4c4950e0f:2026-05-04T16:26:45.273Z",
+          "at": "2026-05-04T16:26:45.273Z",
+          "kind": "update",
+          "agent": "reviewer-5:a06e210",
+          "detail": "started reviewer-5:a06e210",
+          "sourceKey": "session-start:a06e210e4c4950e0f"
+        },
+        {
+          "id": "session-stop:a60e7b9cc86b0572d:2026-05-04T16:26:52.154Z",
+          "at": "2026-05-04T16:26:52.154Z",
+          "kind": "completion",
+          "agent": "reviewer-2:a60e7b9",
+          "detail": "completed",
+          "sourceKey": "session-stop:a60e7b9cc86b0572d"
+        },
+        {
+          "id": "session-stop:a7ca588f4df5509e3:2026-05-04T16:26:52.552Z",
+          "at": "2026-05-04T16:26:52.552Z",
+          "kind": "completion",
+          "agent": "reviewer-3:a7ca588",
+          "detail": "completed",
+          "sourceKey": "session-stop:a7ca588f4df5509e3"
+        },
+        {
+          "id": "session-stop:ab7d6f1dd54f434c6:2026-05-04T16:26:54.051Z",
+          "at": "2026-05-04T16:26:54.051Z",
+          "kind": "completion",
+          "agent": "reviewer-1:ab7d6f1",
+          "detail": "completed",
+          "sourceKey": "session-stop:ab7d6f1dd54f434c6"
+        },
+        {
+          "id": "session-stop:a06e210e4c4950e0f:2026-05-04T16:26:56.822Z",
+          "at": "2026-05-04T16:26:56.822Z",
+          "kind": "completion",
+          "agent": "reviewer-5:a06e210",
+          "detail": "completed",
+          "sourceKey": "session-stop:a06e210e4c4950e0f"
+        },
+        {
+          "id": "session-stop:a1eb4db5eb7bb28f2:2026-05-04T16:26:59.441Z",
+          "at": "2026-05-04T16:26:59.441Z",
+          "kind": "completion",
+          "agent": "reviewer-4:a1eb4db",
+          "detail": "completed",
+          "sourceKey": "session-stop:a1eb4db5eb7bb28f2"
+        }
+      ]
+    }
+  ]
+}

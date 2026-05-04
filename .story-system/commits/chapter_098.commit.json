@@ -1,0 +1,818 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 98,
+    "status": "rejected"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_098.json",
+    "review": "chapter_098.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "id": "thin_white_uses_short_edges",
+        "content": "薄白承接上一章结尾，开始逐粒压平碎白与白屑，短边战术失效。"
+      },
+      {
+        "id": "shen_switches_to_timing_misalignment",
+        "content": "沈观澜判断不能再用短，改令顾衡合半粒、后冷下、散冷停、空迟半线，用先后差制造没有边的虚处。"
+      },
+      {
+        "id": "gu_heng_obeys_order_not_breath",
+        "content": "沈观澜要求顾衡不要听残气本能补缺，而是听令错开散冷、空处与后半冷点。"
+      },
+      {
+        "id": "misalignment_delays_thin_white_with_cost",
+        "content": "先后错位短暂让薄白找不到边，并悬出最长一息；但顾衡残气和沈观澜左腕伤势继续恶化。"
+      },
+      {
+        "id": "thin_white_learns_sequence_then_retention",
+        "content": "薄白先学会追先后，随后在消失落点留下自己的白点，学会‘留’。"
+      },
+      {
+        "id": "breathline_breaks_and_blood_bead_becomes_target",
+        "content": "散冷点旧位被钉死后碎裂，顾衡气线崩开；白玉片短暂吐出微白，血珠滑落到旧水线旁，薄白三点白影转向那粒红。"
+      },
+      {
+        "id": "right_hand_refused_deadlock_hook",
+        "content": "顾衡最后提示右手，沈观澜仍拒绝动右手/照缺；危机钉成死局。"
+      }
+    ],
+    "covered_nodes": [
+      {
+        "id": "thin_white_uses_short_edges",
+        "status": "covered",
+        "detail": "第3-15行薄白贴着每一粒被压过的边找下一粒，碎边越多路越稳；第21-23行沈观澜明确判断不能再用短。"
+      },
+      {
+        "id": "shen_switches_to_timing_misalignment",
+        "status": "covered",
+        "detail": "第25-39、51-77行沈观澜先令顾衡合半粒，再让后冷下、散冷停、空迟半线，把原本要合拢的势拽成没有边的先后差。"
+      },
+      {
+        "id": "gu_heng_obeys_order_not_breath",
+        "status": "covered",
+        "detail": "第109-124行沈观澜要求顾衡别听气、听令，指出本能补缺会让动作齐，一齐就失去先后，薄白就能摸到边。"
+      },
+      {
+        "id": "misalignment_delays_thin_white_with_cost",
+        "status": "covered",
+        "detail": "第125-157行散冷先下、空停、后冷迟半线，三者不齐不留直弧，薄白停了整整一息；第159-171行沈观澜左腕出血加剧。"
+      },
+      {
+        "id": "thin_white_learns_sequence_then_retention",
+        "status": "covered",
+        "detail": "第99-108行薄白不再追边、改追先后；第181-197行它浮起三点白影试时间差；第223-237、263-277行它钉死散冷旧位并学会在错开的瞬间留下自己的点。"
+      },
+      {
+        "id": "breathline_breaks_and_blood_bead_becomes_target",
+        "status": "covered",
+        "detail": "第233-241行散冷点碎、气线崩开；第243-261行铜盘滑动、白玉片短吐微白、血珠落到旧水线旁；第263-268行薄白三点白影转向那粒红。"
+      },
+      {
+        "id": "right_hand_refused_deadlock_hook",
+        "status": "covered",
+        "detail": "第279-293行沈观澜意识到走过的每一处都会变成薄白的点，顾衡挤出‘右手’，沈观澜没有动右手，只回‘不准’，危机钉成死局。"
+      }
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "id": "reverse_trace_delay_observed_again",
+        "content": "第四册冷点下沉时，反边灰痕旁新暗点低顶一下，灰痕迟得更久。",
+        "integration": "中置信记录反边灰痕迟滞观察；新暗点本体仍低置信待人工，不写入投影。"
+      },
+      {
+        "id": "blood_source_importance_reconfirmed",
+        "content": "红点外白圈与血痕冷白被明确为桌面冷白源头，只要不露桌面就断。",
+        "integration": "更新铜盘遮断功能与风险；仍为临时遮断，不确认稳定解法。"
+      }
+    ]
+  },
+  "review_result": {
+    "issues": [
+      {
+        "severity": "medium",
+        "category": "ai_flavor",
+        "location": "第195行",
+        "description": "出现模板化神态描写，属于AI味词汇层的个别命中。",
+        "evidence": "原文第195行：\"沈观澜眼神一凝。\"",
+        "fix_hint": "改为与当前动作压力直接相关的具体反应，或删除该句并让后续判断动作承接。",
+        "blocking": false
+      }
+    ],
+    "summary": "1个问题：0个阻断，0个高优"
+  },
+  "fulfillment_result": {
+    "chapter": 98,
+    "chapter_title": "追不到的先后",
+    "plan_source": "承接第97章末：薄白已开始学习短边，顾衡气线濒断，沈观澜左腕与指腹伤势加深；铜盘、白玉片、血痕冷白与旧水线裂口仍不能连成第二条路。",
+    "review_result_summary": "未额外调用评审；本次依据第98章正文、既有索引与第97章 artifact 抽取。履约重点为承接‘薄白学短边’后的即时危机，并记录沈观澜转用先后错位、薄白进一步学会‘留’导致死局。",
+    "planned_nodes": [
+      {
+        "id": "thin_white_uses_short_edges",
+        "content": "薄白承接上一章结尾，开始逐粒压平碎白与白屑，短边战术失效。"
+      },
+      {
+        "id": "shen_switches_to_timing_misalignment",
+        "content": "沈观澜判断不能再用短，改令顾衡合半粒、后冷下、散冷停、空迟半线，用先后差制造没有边的虚处。"
+      },
+      {
+        "id": "gu_heng_obeys_order_not_breath",
+        "content": "沈观澜要求顾衡不要听残气本能补缺，而是听令错开散冷、空处与后半冷点。"
+      },
+      {
+        "id": "misalignment_delays_thin_white_with_cost",
+        "content": "先后错位短暂让薄白找不到边，并悬出最长一息；但顾衡残气和沈观澜左腕伤势继续恶化。"
+      },
+      {
+        "id": "thin_white_learns_sequence_then_retention",
+        "content": "薄白先学会追先后，随后在消失落点留下自己的白点，学会‘留’。"
+      },
+      {
+        "id": "breathline_breaks_and_blood_bead_becomes_target",
+        "content": "散冷点旧位被钉死后碎裂，顾衡气线崩开；白玉片短暂吐出微白，血珠滑落到旧水线旁，薄白三点白影转向那粒红。"
+      },
+      {
+        "id": "right_hand_refused_deadlock_hook",
+        "content": "顾衡最后提示右手，沈观澜仍拒绝动右手/照缺；危机钉成死局。"
+      }
+    ],
+    "covered_nodes": [
+      {
+        "id": "thin_white_uses_short_edges",
+        "status": "covered",
+        "detail": "第3-15行薄白贴着每一粒被压过的边找下一粒，碎边越多路越稳；第21-23行沈观澜明确判断不能再用短。"
+      },
+      {
+        "id": "shen_switches_to_timing_misalignment",
+        "status": "covered",
+        "detail": "第25-39、51-77行沈观澜先令顾衡合半粒，再让后冷下、散冷停、空迟半线，把原本要合拢的势拽成没有边的先后差。"
+      },
+      {
+        "id": "gu_heng_obeys_order_not_breath",
+        "status": "covered",
+        "detail": "第109-124行沈观澜要求顾衡别听气、听令，指出本能补缺会让动作齐，一齐就失去先后，薄白就能摸到边。"
+      },
+      {
+        "id": "misalignment_delays_thin_white_with_cost",
+        "status": "covered",
+        "detail": "第125-157行散冷先下、空停、后冷迟半线，三者不齐不留直弧，薄白停了整整一息；第159-171行沈观澜左腕出血加剧。"
+      },
+      {
+        "id": "thin_white_learns_sequence_then_retention",
+        "status": "covered",
+        "detail": "第99-108行薄白不再追边、改追先后；第181-197行它浮起三点白影试时间差；第223-237、263-277行它钉死散冷旧位并学会在错开的瞬间留下自己的点。"
+      },
+      {
+        "id": "breathline_breaks_and_blood_bead_becomes_target",
+        "status": "covered",
+        "detail": "第233-241行散冷点碎、气线崩开；第243-261行铜盘滑动、白玉片短吐微白、血珠落到旧水线旁；第263-268行薄白三点白影转向那粒红。"
+      },
+      {
+        "id": "right_hand_refused_deadlock_hook",
+        "status": "covered",
+        "detail": "第279-293行沈观澜意识到走过的每一处都会变成薄白的点，顾衡挤出‘右手’，沈观澜没有动右手，只回‘不准’，危机钉成死局。"
+      }
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "id": "reverse_trace_delay_observed_again",
+        "content": "第四册冷点下沉时，反边灰痕旁新暗点低顶一下，灰痕迟得更久。",
+        "integration": "中置信记录反边灰痕迟滞观察；新暗点本体仍低置信待人工，不写入投影。"
+      },
+      {
+        "id": "blood_source_importance_reconfirmed",
+        "content": "红点外白圈与血痕冷白被明确为桌面冷白源头，只要不露桌面就断。",
+        "integration": "更新铜盘遮断功能与风险；仍为临时遮断，不确认稳定解法。"
+      }
+    ],
+    "open_loops_from_prev": [
+      {
+        "loop_id": "CH097_EVT_012",
+        "content": "短边、碎白与白屑只让薄白偏离或停一刹；章末更淡的白开始学习短边。",
+        "status": "paid_off_and_escalated",
+        "detail": "第98章开篇即确认薄白学会短边，沈观澜被迫改用先后错位；随后薄白又学会追先后并进一步学会在错位瞬间‘留’点，危机升级为死局。"
+      }
+    ],
+    "deferred_nodes": [
+      {
+        "node_id": "D098_001",
+        "label": "新暗点本体仍未定",
+        "source": "正文仅确认第93-98行第四册冷点下沉、反边灰痕旁新暗点低顶一下、灰痕迟得更久。",
+        "confidence": 0.44,
+        "status": "pending_manual_low_confidence_not_committed",
+        "recommendation": "不得确认新暗点本体、来源、入口、陷阱、救命、真实口、实体眼、第一本、施封者或最底层。"
+      },
+      {
+        "node_id": "D098_002",
+        "label": "先后错位不是稳定解法",
+        "source": "正文确认先后差能让薄白短暂停顿一息，但薄白很快改追先后，最后学会在消失落点留下自己的点。",
+        "confidence": 0.87,
+        "status": "accepted_as_failed_temporary_tactic",
+        "recommendation": "可记录为临时战术与失败过程；不得写成稳定机制、入口、陷阱、救命本体或真实口。"
+      },
+      {
+        "node_id": "D098_003",
+        "label": "血珠落在旧水线旁而非确认入裂口",
+        "source": "第259-261行只写血珠顺指节缝隙滑落，砸在旧水线旁。",
+        "confidence": 0.76,
+        "status": "accepted_with_warning_observable_only",
+        "recommendation": "只记录血珠落在旧水线旁并吸引薄白视线；不确认旧水线吃血、开启、闭合或解除风险。"
+      }
+    ],
+    "fulfillment_quality": "第98章完整承接第97章‘薄白学短边’的即时危机：沈观澜迅速判断短边不可再用，转以散冷、空处、后半冷点的先后错位短暂拖住薄白，并让顾衡残气悬出一息。但薄白先学会追先后，继而学会在消失落点留下自己的白点，钉碎散冷点并使顾衡气线崩开；血珠落到旧水线旁后成为新目标，章末顾衡提示右手而沈观澜拒绝，形成强危机钩。",
+    "low_confidence_not_committed": [
+      {
+        "surface": "新暗点",
+        "confidence": 0.44,
+        "reason": "本章只有反边灰痕旁低顶一下及灰痕迟滞的可观察现象，不足以确认其本体或作用。",
+        "forbidden_conclusions": [
+          "本体",
+          "来源",
+          "入口",
+          "陷阱",
+          "救命",
+          "真实口",
+          "实体眼",
+          "第一本",
+          "施封者",
+          "最底层"
+        ],
+        "handling": "pending_manual_low_confidence_not_committed"
+      }
+    ],
+    "pending": [
+      {
+        "surface": "新暗点",
+        "candidate_entity_id": "dark_spot",
+        "confidence": 0.44,
+        "reason": "低于0.5，仅能记录为待人工；不进入 state_deltas、entity_deltas 或 accepted_events。"
+      }
+    ]
+  },
+  "disambiguation_result": {
+    "chapter": 98,
+    "chapter_title": "追不到的先后",
+    "pending": [
+      {
+        "surface": "新暗点",
+        "candidate_entity_id": "dark_spot",
+        "confidence": 0.44,
+        "status": "pending_manual_low_confidence_not_committed",
+        "reason": "正文仅写第四册冷点下沉后反边灰痕旁新暗点低顶一下、灰痕迟得更久，不能确认其本体、来源或功能。"
+      }
+    ],
+    "disambiguation_log": [
+      {
+        "entity_id": "shen_guanlan",
+        "entity_type": "角色",
+        "confidence": 0.99,
+        "auto_accepted": true,
+        "mentions": [
+          "沈观澜",
+          "他",
+          "左腕",
+          "食指",
+          "右手",
+          "右袖旧伤"
+        ],
+        "note": "主角。仍在北四院乙三屋内桌前，判断短边会让碎白更多、薄白路更稳，改用散冷点、空处、后半冷点的先后错位拖住薄白；持续以左腕控铜盘、食指压白玉片，右手未用，照缺未开。章末顾衡提示右手，他仍拒绝。"
+      },
+      {
+        "entity_id": "gu_heng",
+        "entity_type": "角色",
+        "confidence": 0.98,
+        "auto_accepted": true,
+        "mentions": [
+          "顾衡",
+          "墙后",
+          "后半冷点",
+          "散冷点",
+          "两粒碎冷",
+          "半口气",
+          "气线",
+          "喉底"
+        ],
+        "note": "顾衡在乙二墙后按沈观澜口令合半粒、散冷先下、空停、后冷迟半线等，把两粒碎冷与空处错开；残气一度悬出最长一息，但散冷点旧位被薄白钉死后散冷点碎、气线崩开，章末失声后挤出‘右手’。"
+      },
+      {
+        "entity_id": "door_moisture_pressure",
+        "entity_type": "现象",
+        "confidence": 0.98,
+        "auto_accepted": true,
+        "mentions": [
+          "薄白",
+          "白意",
+          "白影",
+          "白点",
+          "淡白",
+          "冷白"
+        ],
+        "note": "薄白开篇已学会短边，会贴每一粒被压过的边找下一粒；随后被先后差短暂拖住，又改追先后、试时间差，最后在消失的散冷点旧位上留下自己的白点，学会‘留’。只记录可观察压迫与学习升级，不确认来源、入口、陷阱、救命或真实口。"
+      },
+      {
+        "entity_id": "copper_plate_ashes",
+        "entity_type": "物品/媒介",
+        "confidence": 0.97,
+        "auto_accepted": true,
+        "mentions": [
+          "铜盘",
+          "铜沿",
+          "盘影",
+          "红点",
+          "白圈",
+          "血痕冷白",
+          "桌面冷白"
+        ],
+        "note": "铜盘继续由沈观澜左腕/腕骨控制，盘影遮住红点外白圈、血痕冷白与桌面冷白源，维持断路；左腕被铜沿咬到骨并涌血，铜盘一度滑向血痕冷白又被硬拽回。仍只是临时遮断。"
+      },
+      {
+        "entity_id": "white_jade_piece",
+        "entity_type": "物品/媒介",
+        "confidence": 0.96,
+        "auto_accepted": true,
+        "mentions": [
+          "白玉片",
+          "针缝冷意",
+          "玉边",
+          "指腹",
+          "第二道裂口",
+          "血珠",
+          "微白"
+        ],
+        "note": "白玉片仍被沈观澜食指压住，针缝冷意顶住第二道裂口；章中血珠被挂在玉边与指节缝里，未滑向旧水线，后因铜盘滑动与食指短暂落空，针缝冷意吐出一点微白，血珠最终滑落到旧水线旁。"
+      },
+      {
+        "entity_id": "fourth_volume",
+        "entity_type": "物品/机制现象",
+        "confidence": 0.94,
+        "auto_accepted": true,
+        "mentions": [
+          "第四册冷点",
+          "冷点"
+        ],
+        "note": "第四册冷点下沉，与反边灰痕、新暗点低顶及灰痕迟滞形成相对时序；本章不新增第四册旧账主体信息，只记录冷点作为桌面追索中的压力节点。"
+      },
+      {
+        "entity_id": "old_waterline",
+        "entity_type": "线索/机制边界",
+        "confidence": 0.9,
+        "auto_accepted": true,
+        "mentions": [
+          "旧水线裂口",
+          "旧水线",
+          "旧水线旁",
+          "血珠"
+        ],
+        "note": "旧水线裂口仍是沈观澜避免连路的关键位置；前半章血珠被挂住没有滑向裂口，后半章血珠顺指节缝隙砸在旧水线旁。只确认在旁边，不确认旧水线吃血、开启、解除风险或成为入口。"
+      },
+      {
+        "entity_id": "reverse_edge_trace",
+        "entity_type": "悬念/低置信线索",
+        "confidence": 0.72,
+        "auto_accepted": true,
+        "mentions": [
+          "反边灰痕",
+          "灰痕"
+        ],
+        "warning": "中置信沿用为灰痕迟滞观察，不扩展为新暗点解释。",
+        "note": "第93-98行第四册冷点下沉时，反边灰痕旁新暗点低顶一下，这一次灰痕迟得更久。只记录迟滞现象。"
+      },
+      {
+        "entity_id": "dark_spot",
+        "entity_type": "悬念/低置信观察",
+        "confidence": 0.44,
+        "auto_accepted": false,
+        "mentions": [
+          "新暗点",
+          "暗点"
+        ],
+        "status": "pending_manual_low_confidence_not_committed",
+        "note": "低于0.5，不进入 entity_deltas/state_deltas/accepted_events；仅保留低顶一下及灰痕迟滞的可观察关系。不得确认本体、来源、入口、陷阱、救命或真实口。"
+      },
+      {
+        "entity_id": "old_account_line",
+        "entity_type": "机制/线索",
+        "confidence": 0.82,
+        "auto_accepted": true,
+        "mentions": [
+          "边",
+          "空",
+          "落点",
+          "旧位",
+          "先后差",
+          "时间差"
+        ],
+        "warning": "本章没有新增旧账主体信息；只延续旧边/旧位/落点可被薄白利用的可观察规则。",
+        "note": "薄白从追边升级为追先后、再到在旧位留下白点，延续了旧痕和落点会被利用的压迫机制；不确认旧账主体、第一借书人、施封者或真实口。"
+      },
+      {
+        "entity_id": "timing_misalignment_tactic",
+        "entity_type": "临时机制/战术状态",
+        "confidence": 0.88,
+        "auto_accepted": true,
+        "mentions": [
+          "先后",
+          "迟半线",
+          "迟一息",
+          "错位",
+          "时间差",
+          "不齐"
+        ],
+        "warning": "仅采用为临时战术与失败过程，不写为稳定机制。",
+        "note": "沈观澜通过散冷点、空处、后半冷点的不齐与迟滞制造没有边的先后差，短暂让薄白停一息；但薄白很快学会追先后并学会‘留’，故该战术已失效。"
+      }
+    ],
+    "low_confidence_not_committed": [
+      {
+        "surface": "新暗点",
+        "candidate_entity_id": "dark_spot",
+        "confidence": 0.44,
+        "reason": "正文仅呈现新暗点低顶一下与灰痕迟滞更久，不能确认本体、来源、入口、陷阱、救命或真实口。",
+        "handling": "pending_manual_low_confidence_not_committed",
+        "forbidden_conclusions": [
+          "本体",
+          "来源",
+          "入口",
+          "陷阱",
+          "救命",
+          "真实口",
+          "实体眼",
+          "第一本",
+          "施封者",
+          "最底层"
+        ]
+      }
+    ],
+    "deferred": [
+      {
+        "surface": "新暗点低顶/灰痕迟滞",
+        "confidence": 0.44,
+        "status": "pending_manual_low_confidence_not_committed",
+        "observable_facts": [
+          "第四册冷点下沉",
+          "反边灰痕旁新暗点低低顶了一下",
+          "这一次灰痕迟得更久"
+        ],
+        "forbidden_conclusions": [
+          "本体",
+          "来源",
+          "入口",
+          "陷阱",
+          "救命",
+          "真实口",
+          "实体眼",
+          "第一本",
+          "施封者",
+          "最底层"
+        ]
+      },
+      {
+        "surface": "先后错位战术",
+        "confidence": 0.88,
+        "status": "accepted_as_failed_temporary_tactic",
+        "observable_facts": [
+          "散冷、空处、后半冷点不齐时薄白短暂停顿",
+          "薄白随后改追先后并浮起三点白影试时间差",
+          "散冷点旧位被薄白钉死后碎裂，说明先后错位已被破解"
+        ],
+        "forbidden_conclusions": [
+          "稳定机制",
+          "入口",
+          "陷阱",
+          "救命本体",
+          "稳定救法",
+          "真实口"
+        ]
+      }
+    ],
+    "entities_appeared": [
+      {
+        "id": "shen_guanlan",
+        "type": "角色",
+        "mentions": [
+          "沈观澜",
+          "他",
+          "左腕",
+          "食指",
+          "右手"
+        ],
+        "confidence": 0.99
+      },
+      {
+        "id": "gu_heng",
+        "type": "角色",
+        "mentions": [
+          "顾衡",
+          "墙后",
+          "后半冷点",
+          "散冷点",
+          "两粒碎冷",
+          "半口气",
+          "气线"
+        ],
+        "confidence": 0.98
+      },
+      {
+        "id": "door_moisture_pressure",
+        "type": "现象",
+        "mentions": [
+          "薄白",
+          "白意",
+          "白影",
+          "白点",
+          "淡白"
+        ],
+        "confidence": 0.98
+      },
+      {
+        "id": "copper_plate_ashes",
+        "type": "物品/媒介",
+        "mentions": [
+          "铜盘",
+          "铜沿",
+          "盘影",
+          "红点",
+          "白圈",
+          "血痕冷白"
+        ],
+        "confidence": 0.97
+      },
+      {
+        "id": "white_jade_piece",
+        "type": "物品/媒介",
+        "mentions": [
+          "白玉片",
+          "针缝冷意",
+          "玉边",
+          "血珠",
+          "微白"
+        ],
+        "confidence": 0.96
+      },
+      {
+        "id": "fourth_volume",
+        "type": "物品/机制现象",
+        "mentions": [
+          "第四册冷点",
+          "冷点"
+        ],
+        "confidence": 0.94
+      },
+      {
+        "id": "old_waterline",
+        "type": "线索/机制边界",
+        "mentions": [
+          "旧水线裂口",
+          "旧水线",
+          "旧水线旁"
+        ],
+        "confidence": 0.9
+      },
+      {
+        "id": "reverse_edge_trace",
+        "type": "悬念/低置信线索",
+        "mentions": [
+          "反边灰痕",
+          "灰痕"
+        ],
+        "confidence": 0.72
+      },
+      {
+        "id": "old_account_line",
+        "type": "机制/线索",
+        "mentions": [
+          "边",
+          "空",
+          "落点",
+          "旧位",
+          "先后差",
+          "时间差"
+        ],
+        "confidence": 0.82
+      }
+    ],
+    "entities_new": [
+      {
+        "suggested_id": "timing_misalignment_tactic",
+        "name": "先后错位战术",
+        "type": "临时机制/战术状态",
+        "tier": "重要",
+        "confidence": 0.88,
+        "note": "本章新形成的临时战术状态：通过散冷点、空处、后半冷点的不齐与迟滞制造无边先后差；已被薄白破解。"
+      }
+    ]
+  },
+  "accepted_events": [
+    {
+      "event_id": "CH098_EVT_001",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.98,
+      "payload": {
+        "field": "current_activity",
+        "old": "压住‘断开’后半字，改令顾衡‘短’、‘吞’与‘半字’，通过缩短白钩尾端、挤碎半丝空和制造不直不连的碎白屑，暂时让薄白偏离第二段空痕；同时继续控盘压玉防止第二条路生成",
+        "new": "判断短边会让薄白路更稳，迅速弃用‘短’，改用‘先后’错位战术：命令顾衡合半粒、后冷下、散冷停、空迟半线，以没有边的先后差制造虚处，并要求顾衡听令不听气；章末面对顾衡‘右手’提示选择拒绝并锁定死局",
+        "source": "第21-39、109-137、201-221、285-293行"
+      }
+    },
+    {
+      "event_id": "CH098_EVT_002",
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.98,
+      "payload": {
+        "field": "physical.left_hand_condition",
+        "old": "左腕旧口被铜沿反复刮开并麻到失痛，沈观澜主动撞腕骨以疼意破麻、重新稳住盘影；食指指腹被白玉片针缝冷意磨出第二道口子，血珠被刮破在玉边上，右袖旧伤抽紧但右手仍未用",
+        "new": "左腕被铜沿咬到骨，血从腕侧旧口涌出，沈观澜以此代价死顶盘影遮断源头；食指指腹疼痛转木，血珠从指节缝隙滑落至旧水线旁；右手明确未出，未开启照缺",
+        "source": "第17-19、85-91、159-171、243-261、285-287行"
+      }
+    },
+    {
+      "event_id": "CH098_EVT_003",
+      "event_type": "character_state_changed",
+      "subject": "gu_heng",
+      "confidence": 0.98,
+      "payload": {
+        "field": "breathline.status",
+        "old": "在沈观澜‘短’、‘吞’、‘半字’与‘再短’指令下，后半冷点悬住不合，散冷点内收并被擦掉一角、缺口发淡；半丝空被挤成碎白屑，残气接近断散边缘",
+        "new": "按令错开三处落点先后，残气在沈观澜拉开的时间差里悬出最长一息；随后散冷点旧位被薄白钉死，散冷点碎裂，气线崩开；章末仅能挤出‘右手’提示",
+        "source": "第37-39、125-157、233-241、283行"
+      }
+    },
+    {
+      "event_id": "CH098_EVT_004",
+      "event_type": "character_state_changed",
+      "subject": "door_moisture_pressure",
+      "confidence": 0.98,
+      "payload": {
+        "field": "behavior",
+        "old": "薄白改沿短边、碎白点与白屑压行；章末在碎边旁生出更淡的白，开始试着学习短边",
+        "new": "薄白学会短边后开始逐粒压平碎白并贴边寻找下一粒；随后学会追‘先后’，在消失的落点旧位上留下自己的白点，钉死散冷点并转向沈观澜血珠。学会了‘留’。",
+        "source": "第5-15、99-108、181-193、231-241、265-281行"
+      }
+    },
+    {
+      "event_id": "CH098_EVT_005",
+      "event_type": "world_rule_revealed",
+      "subject": "door_moisture_pressure",
+      "confidence": 0.92,
+      "payload": {
+        "rule_content": "薄白不仅能学习实体的长边、短边与碎白，还能通过试探时间差学会追‘先后’；最终它能在消失的落点上留下自己的白点（‘留’），从而钉死变动的路径；凡是走过的每一处都会变成薄白的点。",
+        "rule_category": "临时压迫机制/可观察规则",
+        "scope": "北四院乙三桌前本轮追索",
+        "source": "第231-237、273-281行"
+      }
+    },
+    {
+      "event_id": "CH098_EVT_006",
+      "event_type": "character_state_changed",
+      "subject": "copper_plate_ashes",
+      "confidence": 0.96,
+      "payload": {
+        "field": "state",
+        "old": "铜盘继续斜压并遮住红点外白圈、血痕冷白与桌面旧水线之间的潜在连路；盘影数次因腕麻偏移又被沈观澜压回，铜沿反复咬破旧口",
+        "new": "铜盘被沈观澜以此代价死死顶住，盘影横过红点外白圈，将桌面冷白源头截断；章末铜盘猛地一塌导致红点外白圈猛亮，随即又被硬拽回",
+        "source": "第45-49、165-167、243-253行"
+      }
+    },
+    {
+      "event_id": "CH098_EVT_007",
+      "event_type": "character_state_changed",
+      "subject": "white_jade_piece",
+      "confidence": 0.96,
+      "payload": {
+        "field": "state",
+        "old": "白玉片被沈观澜扣死在指腹下，针缝冷意被血热短暂烫住并被压成细钉，随后磨出第二道指腹裂口；血珠被刮破在玉边内侧，白玉片没有吐白",
+        "new": "白玉片在食指下空了一刹并吐出一丝微白；血珠顺着指节缝隙滑落，砸在旧水线旁。薄白三点白影随即转向血珠。",
+        "source": "第255-268行"
+      }
+    },
+    {
+      "event_id": "CH098_EVT_008",
+      "event_type": "open_loop_created",
+      "subject": "shen_guanlan",
+      "confidence": 0.98,
+      "payload": {
+        "content": "薄白学会‘留’并钉死散冷点旧位使气线崩开，沈观澜血珠滑落到旧水线旁成为新目标，顾衡最后提示‘右手’，沈观澜拒绝并称‘不准’，危机钉成死局。",
+        "loop_type": "危机钩",
+        "unanswered_question": "沈观澜为何拒绝动用右手？在气线崩开、血珠落地、薄白学会钉死旧位的死局下，他还有何后手？",
+        "urgency": "critical",
+        "planted_chapter": 98,
+        "expected_payoff": "后续章节揭示死局下的后手或右手真相",
+        "source": "第273-293行"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "current_activity",
+      "old": "压住‘断开’后半字，改令顾衡‘短’、‘吞’与‘半字’，通过缩短白钩尾端、挤碎半丝空和制造不直不连的碎白屑，暂时让薄白偏离第二段空痕；同时继续控盘压玉防止第二条路生成",
+      "new": "判断短边会让薄白路更稳，迅速弃用‘短’，改用‘先后’错位战术：命令顾衡合半粒、后冷下、散冷停、空迟半线，以没有边的先后差制造虚处，并要求顾衡听令不听气；章末面对顾衡‘右手’提示选择拒绝并锁定死局",
+      "confidence": 0.98
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "physical.left_hand_condition",
+      "old": "左腕旧口被铜沿反复刮开并麻到失痛，沈观澜主动撞腕骨以疼意破麻、重新稳住盘影；食指指腹被白玉片针缝冷意磨出第二道口子，血珠被刮破在玉边上，右袖旧伤抽紧但右手仍未用",
+      "new": "左腕被铜沿咬到骨，血从腕侧旧口涌出，沈观澜以此代价死顶盘影遮断源头；食指指腹疼痛转木，血珠从指节缝隙滑落至旧水线旁；右手明确未出，未开启照缺",
+      "confidence": 0.98
+    },
+    {
+      "entity_id": "gu_heng",
+      "field": "breathline.status",
+      "old": "在沈观澜‘短’、‘吞’、‘半字’与‘再短’指令下，后半冷点悬住不合，散冷点内收并被擦掉一角、缺口发淡；半丝空被挤成碎白屑，残气接近断散边缘",
+      "new": "按令错开三处落点先后，残气在沈观澜拉开的时间差里悬出最长一息；随后散冷点旧位被薄白钉死，散冷点碎裂，气线崩开；章末仅能挤出‘右手’提示",
+      "confidence": 0.98
+    },
+    {
+      "entity_id": "door_moisture_pressure",
+      "field": "behavior",
+      "old": "薄白改沿短边、碎白点与白屑压行；章末在碎边旁生出更淡的白，开始试着学习短边",
+      "new": "薄白学会短边后开始逐粒压平碎白并贴边寻找下一粒；随后学会追‘先后’，在消失的落点旧位上留下自己的白点，钉死散冷点并转向沈观澜血珠。学会了‘留’。",
+      "confidence": 0.98
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "field": "state",
+      "old": "铜盘继续斜压并遮住红点外白圈、血痕冷白与桌面旧水线之间的潜在连路；盘影数次因腕麻偏移又被沈观澜压回，铜沿反复咬破旧口",
+      "new": "铜盘被沈观澜以此代价死死顶住，盘影横过红点外白圈，将桌面冷白源头截断；章末铜盘猛地一塌导致红点外白圈猛亮，随即又被硬拽回",
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "white_jade_piece",
+      "field": "state",
+      "old": "白玉片被沈观澜扣死在指腹下，针缝冷意被血热短暂烫住并被压成细钉，随后磨出第二道指腹裂口；血珠被刮破在玉边内侧，白玉片没有吐白",
+      "new": "白玉片在食指下空了一刹并吐出一丝微白；血珠顺着指节缝隙滑落，砸在旧水线旁。薄白三点白影随即转向血珠。",
+      "confidence": 0.96
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "主要",
+      "is_protagonist": true,
+      "payload": {
+        "name": "沈观澜",
+        "current_activity": "弃用‘短’，改用‘先后’错位战术制造虚处拖延薄白；在散冷碎裂、气线崩开、血珠坠地且被薄白盯上的死局下，拒绝动用右手",
+        "physical.left_hand_condition": "左腕被铜沿咬骨出血，指腹由疼转木，血珠坠地；右手明确未使用，照缺未开",
+        "status": "拒绝顾衡右手提示，危机钉成死局"
+      }
+    },
+    {
+      "entity_id": "gu_heng",
+      "action": "upsert",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "name": "顾衡",
+        "breathline.status": "先后错位虽悬出一息但被薄白破解；散冷点旧位被钉死，散冷点碎裂，气线崩开",
+        "current_activity": "气线崩开后失声，最后挤出‘右手’两个字提示沈观澜",
+        "risk": "气线已崩开，暂时失声"
+      }
+    },
+    {
+      "entity_id": "door_moisture_pressure",
+      "action": "upsert",
+      "entity_type": "现象",
+      "tier": "重要",
+      "payload": {
+        "name": "薄白水膜/门缝潮气压力",
+        "behavior": "学会短边；学会追‘先后’时间差；学会钉死消失落点旧位（‘留’）；三点白影转向坠地的血珠",
+        "observed_rule": "走过的每一处都会变成薄白的点；薄白能钉死变动落点的旧位。"
+      }
+    },
+    {
+      "entity_id": "timing_misalignment_tactic",
+      "action": "upsert",
+      "entity_type": "临时机制/战术状态",
+      "tier": "重要",
+      "payload": {
+        "name": "先后错位战术",
+        "status": "已被薄白学习并破解",
+        "description": "通过散冷点、空处、后半冷点不齐的时间差制造虚处，曾让薄白停顿一息"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0098\ntime: \"三更后连续数息\"\nlocation: \"北四院乙三屋内\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 短边战术→先后错位战术，左腕咬骨涌血，拒绝右手提示\", \"顾衡: 残气悬出一息→散冷点碎裂，气线崩开\", \"薄白: 学会短边→学会追先后并学会钉死旧位(留)，转向血珠\"]\nhook_type: \"死局钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n薄白学会短边，沈观澜转用“先后”错位战术，令顾衡不听气、听令错开三处落点，在拉开的时间差里悬出最长一息。薄白随即学会追先后，并进一步在消失的落点旧位留下白点（学会“留”），钉碎散冷点，使顾衡气线崩开。沈观澜左腕咬骨涌血，血珠坠于旧水线旁引得薄白转向。面对死局，沈观澜拒绝顾衡动用右手的提示。\n## 伏笔\n- [揭示] 凡是走过的地方都会变成薄白的点，“留”机制破解了变动路径。\n- [关键] 沈观澜在死局下严令“不准”动右手，右手或照缺或有更大忌讳。\n## 承接点\n薄白转向落在旧水线旁的血珠，沈观澜死守右手不用。",
+  "projection_status": {
+    "state": "pending",
+    "index": "pending",
+    "summary": "pending",
+    "memory": "pending",
+    "vector": "pending"
+  }
+}

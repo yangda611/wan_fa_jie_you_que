@@ -1,127 +1,138 @@
 {
-  "chapter": 97,
-  "chapter_title": "白钩再短",
-  "plan_source": "承接第96章末：细直白钩越过上一处断暗并重新找边，沈观澜的‘断开’尚未出口；顾衡后半冷点、散冷点与半丝空仍被薄白压迫，铜盘、白玉片、血痕冷白与旧水线裂口都不能连成第二条路。",
-  "review_result_summary": "未直接调用额外评审；本次仅依据第97章正文与既有索引抽取。履约重点为承接第96章即时危机，并记录‘短边’战术与薄白适应短边的新危机。",
+  "chapter": 98,
+  "chapter_title": "追不到的先后",
+  "plan_source": "承接第97章末：薄白已开始学习短边，顾衡气线濒断，沈观澜左腕与指腹伤势加深；铜盘、白玉片、血痕冷白与旧水线裂口仍不能连成第二条路。",
+  "review_result_summary": "未额外调用评审；本次依据第98章正文、既有索引与第97章 artifact 抽取。履约重点为承接‘薄白学短边’后的即时危机，并记录沈观澜转用先后错位、薄白进一步学会‘留’导致死局。",
   "planned_nodes": [
     {
-      "id": "stop_saying_break_and_switch_to_short",
-      "content": "沈观澜压住‘断开’后半字，改令顾衡‘短’，避免完整断令中的停顿被薄白顺着找过去。"
+      "id": "thin_white_uses_short_edges",
+      "content": "薄白承接上一章结尾，开始逐粒压平碎白与白屑，短边战术失效。"
     },
     {
-      "id": "shorten_white_hook_tail",
-      "content": "顾衡照令掐短半丝空尾端，使白钩尾部短一截，不形成完整新空，只剩不够长的碎白。"
+      "id": "shen_switches_to_timing_misalignment",
+      "content": "沈观澜判断不能再用短，改令顾衡合半粒、后冷下、散冷停、空迟半线，用先后差制造没有边的虚处。"
     },
     {
-      "id": "prevent_second_path_via_blood_plate_jade",
-      "content": "沈观澜继续以铜盘盘影压回红点外白圈与血痕冷白，用食指压白玉片针缝冷意，阻止血线、玉边与旧水线裂口给薄白补路。"
+      "id": "gu_heng_obeys_order_not_breath",
+      "content": "沈观澜要求顾衡不要听残气本能补缺，而是听令错开散冷、空处与后半冷点。"
     },
     {
-      "id": "gu_heng_swallow_and_half_word",
-      "content": "沈观澜命顾衡‘吞’气、只做半下，让后半冷点悬住、散冷点内收，半丝空被挤成两点、三点乃至一片不直不连的白屑。"
+      "id": "misalignment_delays_thin_white_with_cost",
+      "content": "先后错位短暂让薄白找不到边，并悬出最长一息；但顾衡残气和沈观澜左腕伤势继续恶化。"
     },
     {
-      "id": "short_edges_delay_thin_white_but_hurt_gu_heng",
-      "content": "短边与碎白屑让薄白偏离第二段空痕并短暂停顿，但散冷点被擦掉一角，顾衡残气接近极限，气线濒临断散。"
+      "id": "thin_white_learns_sequence_then_retention",
+      "content": "薄白先学会追先后，随后在消失落点留下自己的白点，学会‘留’。"
     },
     {
-      "id": "thin_white_starts_learning_short_edges",
-      "content": "章末第二段空痕未被完整压住、白钩尾端不再直指那里，但薄白在碎边旁生出更淡的白，开始试着学习短到不能再短的边。"
+      "id": "breathline_breaks_and_blood_bead_becomes_target",
+      "content": "散冷点旧位被钉死后碎裂，顾衡气线崩开；白玉片短暂吐出微白，血珠滑落到旧水线旁，薄白三点白影转向那粒红。"
+    },
+    {
+      "id": "right_hand_refused_deadlock_hook",
+      "content": "顾衡最后提示右手，沈观澜仍拒绝动右手/照缺；危机钉成死局。"
     }
   ],
   "covered_nodes": [
     {
-      "id": "stop_saying_break_and_switch_to_short",
+      "id": "thin_white_uses_short_edges",
       "status": "covered",
-      "detail": "第3-13行沈观澜把‘断——’压在齿后，判断说全‘断开’会让薄白顺令中停顿找过去，改吐‘短’。"
+      "detail": "第3-15行薄白贴着每一粒被压过的边找下一粒，碎边越多路越稳；第21-23行沈观澜明确判断不能再用短。"
     },
     {
-      "id": "shorten_white_hook_tail",
+      "id": "shen_switches_to_timing_misalignment",
       "status": "covered",
-      "detail": "第15-33行顾衡掐去半丝空尾端，白钩尾部短了一截，没有断暗也没有完整新空，只剩不够长的碎白，薄白只能顿后旁铺。"
+      "detail": "第25-39、51-77行沈观澜先令顾衡合半粒，再让后冷下、散冷停、空迟半线，把原本要合拢的势拽成没有边的先后差。"
     },
     {
-      "id": "prevent_second_path_via_blood_plate_jade",
+      "id": "gu_heng_obeys_order_not_breath",
       "status": "covered",
-      "detail": "第37-55、99-113、141-145、195-203、253-265行反复写沈观澜压铜盘、压玉片、刮破血珠，不让血线滑到旧水线裂口，也不让白玉片吐白。"
+      "detail": "第109-124行沈观澜要求顾衡别听气、听令，指出本能补缺会让动作齐，一齐就失去先后，薄白就能摸到边。"
     },
     {
-      "id": "gu_heng_swallow_and_half_word",
+      "id": "misalignment_delays_thin_white_with_cost",
       "status": "covered",
-      "detail": "第67-83行命顾衡‘吞’并再次‘短’，第153-164行提出‘半字’只吐气音，顾衡只做半下，半丝空被挤成三处不成线的碎白。"
+      "detail": "第125-157行散冷先下、空停、后冷迟半线，三者不齐不留直弧，薄白停了整整一息；第159-171行沈观澜左腕出血加剧。"
     },
     {
-      "id": "short_edges_delay_thin_white_but_hurt_gu_heng",
+      "id": "thin_white_learns_sequence_then_retention",
       "status": "covered",
-      "detail": "第165-191、225-251行薄白压碎白后偏离或停一刹，没能一口压到第二段空痕；但散冷点少角、缺口发淡，顾衡警告再短气线会断。"
+      "detail": "第99-108行薄白不再追边、改追先后；第181-197行它浮起三点白影试时间差；第223-237、263-277行它钉死散冷旧位并学会在错开的瞬间留下自己的点。"
     },
     {
-      "id": "thin_white_starts_learning_short_edges",
+      "id": "breathline_breaks_and_blood_bead_becomes_target",
       "status": "covered",
-      "detail": "第275-303行沈观澜一句完整解释使薄白又细一线；章末第二段空痕未完整压住、白钩不再直指，但碎边旁生出更淡的白，下一次它要学的已不是长边。"
+      "detail": "第233-241行散冷点碎、气线崩开；第243-261行铜盘滑动、白玉片短吐微白、血珠落到旧水线旁；第263-268行薄白三点白影转向那粒红。"
+    },
+    {
+      "id": "right_hand_refused_deadlock_hook",
+      "status": "covered",
+      "detail": "第279-293行沈观澜意识到走过的每一处都会变成薄白的点，顾衡挤出‘右手’，沈观澜没有动右手，只回‘不准’，危机钉成死局。"
     }
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "id": "gu_heng_must_not_look_at_bloodline",
-      "content": "顾衡气线顺着沈观澜血线看向这边时，两粒碎冷会本能借靠，形成薄白第二条路；沈观澜命他别看我、看空。",
-      "integration": "记录为本轮临时风险规则：气线不能借沈观澜血线找稳；不外推为稳定机制或真实入口。"
+      "id": "reverse_trace_delay_observed_again",
+      "content": "第四册冷点下沉时，反边灰痕旁新暗点低顶一下，灰痕迟得更久。",
+      "integration": "中置信记录反边灰痕迟滞观察；新暗点本体仍低置信待人工，不写入投影。"
     },
     {
-      "id": "pain_used_to_restore_plate_control",
-      "content": "沈观澜左腕麻到无痛后故意把腕骨撞向铜沿，以疼意破开麻意并重新稳住盘影。",
-      "integration": "更新沈观澜左腕伤势与控盘代价，照缺仍未开启、右手仍未使用。"
-    },
-    {
-      "id": "new_dark_point_absent_this_round",
-      "content": "第四册冷点被牵动下沉时，反边灰痕迟了又迟，新暗点没有再顶。",
-      "integration": "仅作为低置信观察延续；不确认新暗点本体、来源、入口、陷阱、救命或真实口。"
+      "id": "blood_source_importance_reconfirmed",
+      "content": "红点外白圈与血痕冷白被明确为桌面冷白源头，只要不露桌面就断。",
+      "integration": "更新铜盘遮断功能与风险；仍为临时遮断，不确认稳定解法。"
     }
   ],
   "open_loops_from_prev": [
     {
-      "loop_id": "CH096_EVT_013",
-      "content": "空迟与空断只能让薄白在断暗前短暂停顿，且停顿越来越短；章末细直白钩越过上一处断暗，重新找到了边，沈观澜的下一句‘断开’还没出口。",
-      "status": "advanced",
-      "detail": "第97章沈观澜未说全‘断开’，改用‘短’、‘吞’和‘半字’制造不直不连的短边碎白，暂时让薄白偏离第二段空痕；但章末薄白开始在短碎边旁试出更淡的白，危机继续升级。"
+      "loop_id": "CH097_EVT_012",
+      "content": "短边、碎白与白屑只让薄白偏离或停一刹；章末更淡的白开始学习短边。",
+      "status": "paid_off_and_escalated",
+      "detail": "第98章开篇即确认薄白学会短边，沈观澜被迫改用先后错位；随后薄白又学会追先后并进一步学会在错位瞬间‘留’点，危机升级为死局。"
     }
   ],
   "deferred_nodes": [
     {
-      "node_id": "D097_001",
-      "label": "新暗点仍未定",
-      "source": "正文仅确认第203-207行第四册冷点下沉、反边灰痕迟了又迟、新暗点没有再顶。",
-      "confidence": 0.43,
-      "status": "deferred_low_confidence_not_committed",
+      "node_id": "D098_001",
+      "label": "新暗点本体仍未定",
+      "source": "正文仅确认第93-98行第四册冷点下沉、反边灰痕旁新暗点低顶一下、灰痕迟得更久。",
+      "confidence": 0.44,
+      "status": "pending_manual_low_confidence_not_committed",
       "recommendation": "不得确认新暗点本体、来源、入口、陷阱、救命、真实口、实体眼、第一本、施封者或最底层。"
     },
     {
-      "node_id": "D097_002",
-      "label": "短边战术不是稳定解法",
-      "source": "正文确认短边、碎白、白屑能让薄白偏移或短暂停顿，但章末更淡的白贴碎边生出，显示薄白开始学习短边。",
-      "confidence": 0.78,
-      "status": "accepted_with_warning_as_temporary_tactic",
-      "recommendation": "可记录为临时战术与可观察规则；不得写成稳定机制、入口、陷阱、救命本体或真实口。"
+      "node_id": "D098_002",
+      "label": "先后错位不是稳定解法",
+      "source": "正文确认先后差能让薄白短暂停顿一息，但薄白很快改追先后，最后学会在消失落点留下自己的点。",
+      "confidence": 0.87,
+      "status": "accepted_as_failed_temporary_tactic",
+      "recommendation": "可记录为临时战术与失败过程；不得写成稳定机制、入口、陷阱、救命本体或真实口。"
     },
     {
-      "node_id": "D097_003",
-      "label": "顾衡气线断散风险",
-      "source": "第213-219、267-273行顾衡迟疑并说再短气线断，沈观澜回应不断、断的是边。",
-      "confidence": 0.79,
-      "status": "accepted_with_warning_as_immediate_risk",
-      "recommendation": "仅记录顾衡残气与散冷点接近极限；不得确认顾衡已脱险或气线已稳定。"
+      "node_id": "D098_003",
+      "label": "血珠落在旧水线旁而非确认入裂口",
+      "source": "第259-261行只写血珠顺指节缝隙滑落，砸在旧水线旁。",
+      "confidence": 0.76,
+      "status": "accepted_with_warning_observable_only",
+      "recommendation": "只记录血珠落在旧水线旁并吸引薄白视线；不确认旧水线吃血、开启、闭合或解除风险。"
     }
   ],
-  "fulfillment_quality": "第97章完整承接第96章‘白钩重新找边’的即时危机：沈观澜把‘断开’改成‘短’，通过短边、吞气、半字和不直不连的碎白屑暂时偏斜薄白，使第二段空痕未被完整压住。但顾衡散冷点缺角、气线濒断，沈观澜左腕与指腹伤势加深；章末薄白开始学习短边，危机没有解除。",
+  "fulfillment_quality": "第98章完整承接第97章‘薄白学短边’的即时危机：沈观澜迅速判断短边不可再用，转以散冷、空处、后半冷点的先后错位短暂拖住薄白，并让顾衡残气悬出一息。但薄白先学会追先后，继而学会在消失落点留下自己的白点，钉碎散冷点并使顾衡气线崩开；血珠落到旧水线旁后成为新目标，章末顾衡提示右手而沈观澜拒绝，形成强危机钩。",
   "low_confidence_not_committed": [
     {
       "surface": "新暗点",
-      "confidence": 0.43,
-      "reason": "本章只有‘没有再顶’这一消极观察，不能补足其本体或作用。",
+      "confidence": 0.44,
+      "reason": "本章只有反边灰痕旁低顶一下及灰痕迟滞的可观察现象，不足以确认其本体或作用。",
       "forbidden_conclusions": ["本体", "来源", "入口", "陷阱", "救命", "真实口", "实体眼", "第一本", "施封者", "最底层"],
-      "handling": "deferred_only_not_pending"
+      "handling": "pending_manual_low_confidence_not_committed"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "surface": "新暗点",
+      "candidate_entity_id": "dark_spot",
+      "confidence": 0.44,
+      "reason": "低于0.5，仅能记录为待人工；不进入 state_deltas、entity_deltas 或 accepted_events。"
+    }
+  ]
 }

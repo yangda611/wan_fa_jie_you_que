@@ -85,9 +85,303 @@
   "hotPaths": [
     {
       "path": "",
-      "accessCount": 1,
-      "lastAccessed": 1777910439282,
+      "accessCount": 24,
+      "lastAccessed": 1777911807606,
       "type": "directory"
+    },
+    {
+      "path": "设定集\\世界观.md",
+      "accessCount": 9,
+      "lastAccessed": 1777911392263,
+      "type": "file"
+    },
+    {
+      "path": "大纲\\第1卷-详细大纲.md",
+      "accessCount": 9,
+      "lastAccessed": 1777911392540,
+      "type": "file"
+    },
+    {
+      "path": "大纲\\总纲.md",
+      "accessCount": 3,
+      "lastAccessed": 1777910816234,
+      "type": "file"
+    },
+    {
+      "path": "大纲\\第1卷-时间线.md",
+      "accessCount": 3,
+      "lastAccessed": 1777910816345,
+      "type": "file"
+    },
+    {
+      "path": "设定集\\主角卡.md",
+      "accessCount": 3,
+      "lastAccessed": 1777910816565,
+      "type": "file"
+    },
+    {
+      "path": "设定集\\力量体系.md",
+      "accessCount": 3,
+      "lastAccessed": 1777910816627,
+      "type": "file"
+    },
+    {
+      "path": "大纲\\第2卷-时间线.md",
+      "accessCount": 2,
+      "lastAccessed": 1777910815532,
+      "type": "file"
+    },
+    {
+      "path": "大纲\\第2卷-详细大纲.md",
+      "accessCount": 2,
+      "lastAccessed": 1777910816488,
+      "type": "file"
+    },
+    {
+      "path": "设定集\\反派设计.md",
+      "accessCount": 2,
+      "lastAccessed": 1777910816730,
+      "type": "file"
+    },
+    {
+      "path": "设定集\\女主卡.md",
+      "accessCount": 2,
+      "lastAccessed": 1777910816786,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0001章-玄钟九响.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911384441,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0021章-尝试修正.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911390637,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0020章-沉渊诀第五重.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911390762,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0040章-缺陷图谱.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911422157,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0036章-表面之下.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911427137,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0035章-代价的阴影.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911427982,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0034章-当众自证.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911428613,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0033章-夜访.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911430362,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0065章-封条之下.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911436480,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0012章-稳步修炼.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911467456,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0011章-小有名气.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911467616,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0019章-沈崇岳的注意.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911467792,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0016章-小比第二轮.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911467880,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0018章-小比决赛.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911468082,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0013章-小比报名.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911468182,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0014章-备战.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911468290,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0015章-小比第一轮.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911468554,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0017章-小比半决赛.md",
+      "accessCount": 2,
+      "lastAccessed": 1777911468750,
+      "type": "file"
+    },
+    {
+      "path": "大纲\\第1卷-节拍表.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910803125,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0004章-第一处缺.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910825287,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0007章-第三处缺.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910825344,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0002章-杂役房.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910825474,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0003章-残卷.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910825633,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0005章-暗中修炼.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910825697,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0009章-蓄势.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910855840,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0008章-第一次验证.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910856597,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0010章-首次打脸.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910856767,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0006章-欺凌与看穿.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910856927,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0066章-新邻居.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910871033,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0073章-问桌子.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910871333,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0069章-第二下.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910871397,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0070章-乙二.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910871477,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0072章-旧边浅痕.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910871553,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0067章-水痕.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910871599,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0068章-三更.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910871624,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0071章-隔墙救急.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910871653,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0037章-当面修正.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910890334,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0038章-支路解说.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910890933,
+      "type": "file"
+    },
+    {
+      "path": "正文\\第0039章-灰质倒计时.md",
+      "accessCount": 1,
+      "lastAccessed": 1777910891026,
+      "type": "file"
     }
   ],
   "userDirectives": []

@@ -14,7 +14,10 @@
       "Bash(command -v npm)",
       "Bash(npm install *)",
       "Bash(claude mcp *)",
-      "Bash(gh auth *)"
+      "Bash(gh auth *)",
+      "Bash(mkdir -p \"C:/Users/Administrator/Desktop/小说/万法皆有缺/审查\")",
+      "Bash(mkdir -p \"C:/Users/Administrator/Desktop/小说/万法皆有缺/.omc/handoffs\")",
+      "Skill(webnovel-writer:webnovel-review)"
     ]
   }
 }
