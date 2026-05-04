@@ -1,233 +1,226 @@
 {
-  "chapter": 82,
-  "chapter_title": "湿粉残点",
-  "plan_source": "承接第81章末：屋里最后干粉已用尽；潮气压在两处浅压点之间；顾衡只勉强撑住一息且未脱险；旧水线裂而未断并被第四册冷点贴住；反边痕仅为低置信线索，不得坐实第一本、淡青、潮气来源、实体眼、真实口、施封者或最底层。参考review_results.json：第82章通过审查，确认湿粉残点只能制造短暂干湿差偏移，湿粉随后散尽不可复用，反边痕与另一层反向遮痕只作为低置信观察，文本只暂时排掉第一本旧边那条牵法。",
-  "review_result_summary": "第82章修订后通过审查：章节延续无干粉、湿粉残点只能制造短暂干湿差的局面，未把湿粉写成可复用稳定解法，也未让顾衡脱险或让潮气入屋；反边痕与另一层遮痕均保持为低置信观察，文本只暂时排掉第一本旧边那条牵法，未揭露第一本/淡青/潮气来源，未坐实实体眼/真实口/活物/施封者/最底层。已将潮气意图感改为压力、水膜和位置偏移的现象描写。",
+  "chapter": 83,
+  "chapter_title": "反痕无粉",
+  "plan_source": "承接第82章末：两处湿粉残点已散尽且不能复用；潮气/锁孔水膜压在散开位置之间，边界未定；顾衡仍不能吸吐、未脱险；旧水线裂而未断但第四册冷点更贴裂口；反边痕与横压影仍为低置信观察，不得坐实第一本、淡青、潮气来源、实体眼、真实口、施封者或最底层。第83章需在无粉状态下处理下一息，并保持顾衡濒危与旧水线风险。",
+  "review_result_summary": "review_results.json仅提示文本层面的句式重复高优问题，未形成事实阻断。事实提取按正文保守处理：本章没有让潮气入屋，没有让顾衡恢复呼吸，没有开启照缺，也没有确认横压影来历、第一本、淡青、真实口或施封者。",
   "planned_nodes": [
     {
-      "id": "no_dry_powder_available",
-      "content": "屋里已经没有干粉，沈观澜不能再调用干粉作为资源。"
+      "id": "no_powder_after_wet_residue",
+      "content": "两处湿粉残点已散进水痕；本章不能把湿粉当作资源复用。"
     },
     {
-      "id": "wet_powder_sequence_difference",
-      "content": "两处湿粉残点存在短暂先后干湿差，沈观澜借此制造水膜正中的短暂偏移/失准。"
+      "id": "water_membrane_seeks_between_positions",
+      "content": "锁孔水膜不再找湿粉，而是在两处散粉位置之间重新找正，并压向顾衡墙后气线。"
     },
     {
-      "id": "wet_residue_not_reusable",
-      "content": "两处湿粉残点随后散尽，成为水痕的一部分，不可复用。"
+      "id": "gu_heng_must_hold_breath",
+      "content": "顾衡仍不能吸吐；沈观澜必须用短令压住他的喉底气线，不能回应成字。"
     },
     {
-      "id": "gu_heng_still_not_safe",
-      "content": "顾衡仍不能吸吐，未脱险，只在不吸不吐中继续撑住极细气线。"
+      "id": "copper_jade_sequence_not_block",
+      "content": "铜盘和白玉片不再能挡，只能制造压力先后与冷白迟露。"
     },
     {
-      "id": "old_waterline_crack_remains_not_broken",
-      "content": "旧水线裂口仍在但未断，裂口不能断，只能短暂吃下半分冷白来拖半息。"
+      "id": "reverse_blank_gap_can_be_borrowed_once",
+      "content": "横压影消失处没有粉、没有可命名痕迹；沈观澜借被反向遮过的空制造短暂停顿，但不能信任它。"
     },
     {
-      "id": "fourth_volume_cold_point_sticks_to_crack",
-      "content": "第四册冷点继续贴旧水线裂口，并在亮回时比方才更贴裂口。"
+      "id": "old_waterline_eats_cold_with_deepening_risk",
+      "content": "旧水线裂口继续吃冷但被压得更深；不能逼裂口继续吃冷。"
     },
     {
-      "id": "reverse_trace_low_confidence_only",
-      "content": "反边痕与另一层反向横压遮痕只作为低置信观察；仅暂时排掉第一本旧边那条牵法。"
+      "id": "fourth_volume_pressure_continues",
+      "content": "第四册冷点继续贴住旧水线裂口并使更深冷影浮起。"
+    },
+    {
+      "id": "ending_half_breath_delay_shortening",
+      "content": "章末粉与干湿差都尽了，半息错位悬在水膜中间并正在变短，危机未解。"
     },
     {
       "id": "forbidden_reveals_not_committed",
-      "content": "不得揭露第一本、淡青、潮气来源、实体眼、真实口、施封者、最底层；相关判断只能进入open_loops或low_confidence_not_committed。"
-    },
-    {
-      "id": "ending_no_more_powder_watch_reverse_press",
-      "content": "章末沈观澜不能再靠粉，只能盯住那层反向压痕，先不问它为什么来。"
+      "content": "不得揭露第一本、淡青、潮气来源、实体眼、真实口、施封者、最底层或横压影实体来源。"
     }
   ],
   "covered_nodes": [
     {
-      "id": "no_dry_powder_available",
+      "id": "no_powder_after_wet_residue",
       "status": "covered",
-      "detail": "正文第8行明确屋里已经没有干粉；第162-164行再次确认沈观澜已经没有粉，也没有干湿差；第246-249行章末确认下一息不能再靠粉。"
+      "detail": "正文开头写湿白灰斑被水意拖成薄层、失了颗粒；第150-154行明确不看粉，粉已经死了；第244-246行确认粉尽了，干湿差也尽了。"
     },
     {
-      "id": "wet_powder_sequence_difference",
+      "id": "water_membrane_seeks_between_positions",
       "status": "covered",
-      "detail": "正文第26-40行辨认湿粉不是干粉、挡不住水，但湿也有先后；第44-54行通过铜盘压力一松造成两点反应不同，使潮气在两个浅压点之间偏了一下；第94-106行再次拉大两边差，使水膜正中失准半息。"
+      "detail": "第16-18行写锁孔铜沿白点不再找湿粉，只在两处散开位置之间重新找正；第54-56行水膜细弧顺两处散粉位置之间的空压向顾衡气线。"
     },
     {
-      "id": "wet_residue_not_reusable",
+      "id": "gu_heng_must_hold_breath",
       "status": "covered",
-      "detail": "正文第120-128行显示桌边灰核散尽，两处湿粉残点都成了水痕的一部分，再不能用；第180-184行确认湿粉残点不能再挡，所有能用的东西都从‘挡’退成‘拖’。"
+      "detail": "第20-34行顾衡喉底将动，沈观澜以‘停’压住；第98-104行要求‘压住’且不回应半音；第140-143行‘别’后顾衡压回擦响；第172-178行‘闭住’后气还压着。"
     },
     {
-      "id": "gu_heng_still_not_safe",
+      "id": "copper_jade_sequence_not_block",
       "status": "covered",
-      "detail": "正文第56-66行沈观澜没有给顾衡吸，顾衡也不能吸，只把快没的气压住；第108-115行半息给顾衡但不给呼吸，墙后气线没有涨也没有塌；第214-224行顾衡发出极轻气音但不是话也不是吸，仍被要求闭住。"
+      "detail": "第36-43行明确铜盘不是挡、挡不住，只能让湿白灰斑旧处压力先到、白玉片针缝冷白迟一线露出；第84-88行再次以铜盘压低与白玉片微翘制造两股力错开。"
     },
     {
-      "id": "old_waterline_crack_remains_not_broken",
-      "status": "covered",
-      "detail": "正文第12-16行明确第四册冷点贴旧水线裂口，旧水线裂而未断；第116行裂口没有扩大；第166-174行沈观澜只利用裂口吃下半分冷白来拖半息，并未让裂口断开。"
+      "id": "reverse_blank_gap_can_be_borrowed_once",
+      "status": "covered_as_low_confidence_mechanism",
+      "detail": "第70-78行冷白把横压影消失位置抹短，形成反方向薄影抹掉的‘少’；第146-149行没有痕迹也被认作一种先后；第232-238行明确它只是遮过边后的空，可以借一次，不能信一次。"
     },
     {
-      "id": "fourth_volume_cold_point_sticks_to_crack",
+      "id": "old_waterline_eats_cold_with_deepening_risk",
       "status": "covered",
-      "detail": "正文第12行、68-70行、118-119行、190-192行均显示第四册冷点持续贴近旧水线裂口；第118-119行明确亮回时比方才更贴裂口。"
+      "detail": "第110-113行旧水线裂口吃冷后边缘更薄并被压进石桌一线；第184-190行浮出更暗更深冷影；第198-205行沈观澜判断不能逼旧水线继续吃冷，否则裂口会被第四册压得更深。"
     },
     {
-      "id": "reverse_trace_low_confidence_only",
-      "status": "covered_as_low_confidence",
-      "detail": "正文第70-92行、132-146行、190-206行多次观察反边痕与横压影，但沈观澜反复保留‘不像’、‘不能命名’，只暂时排掉第一本旧边那条牵法，不定案。"
+      "id": "fourth_volume_pressure_continues",
+      "status": "covered",
+      "detail": "第44-46行第四册冷点贴住旧水线裂口；第110-113行冷点补亮后使裂口边缘更薄；第240行章末第四册冷点仍贴裂口，裂口下方更深冷影缓慢浮起。"
+    },
+    {
+      "id": "ending_half_breath_delay_shortening",
+      "status": "covered",
+      "detail": "第160-168行水膜细弧出现半粒米、半息停顿，顾衡气线被拉回一点；第240-250行章末顾衡气线更细但未散，粉与干湿差都尽了，半息错位正在变短。"
     },
     {
       "id": "forbidden_reveals_not_committed",
       "status": "covered",
-      "detail": "正文明确针孔仍不露青，横压影不能说皮、不能说书、不能说谁压过；未揭露第一本、淡青、潮气来源、实体眼、真实口、施封者或最底层。"
-    },
-    {
-      "id": "ending_no_more_powder_watch_reverse_press",
-      "status": "covered",
-      "detail": "正文第246-250行章末沈观澜把视线从湿粉散开的两点移到桌边横压影消失的位置，下一息不能再靠粉，只能盯住那层反向压痕，先不问它为什么来。"
+      "detail": "正文只写遮空、反边痕短灰、针孔黑点仍被湿白压住且淡青没有露；未确认横压影实体来源、第一本、淡青来源、潮气来源、实体眼、真实口、施封者或最底层。"
     }
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "id": "crack_can_temporarily_eat_cold",
-      "content": "沈观澜确认裂口不能断，但裂口能吃冷；旧水线吃下半分冷白，让水膜正中再失准半息。",
-      "integration": "作为已裂未断边界下的临时拖延办法，不写成稳定解法，不写成裂口已被修复。"
+      "id": "right_hand_old_injury_awakened_but_unused",
+      "content": "沈观澜右手旧伤被牵醒，指骨发木、经脉似被细线绷紧，但他没有用右手，也没有开照缺。",
+      "integration": "作为身体代价与限制记录，不写成能力发动或新突破。"
     },
     {
-      "id": "positions_after_wet_powder_remain",
-      "content": "湿粉残点消散后，位置还在，潮气压在位置之间，边界一时未定。",
-      "integration": "承接第81章双浅压点，但将资源从‘湿粉本身’降为‘散后位置残留’；后续不可继续靠粉。"
+      "id": "reverse_edge_shows_gray_not_white",
+      "content": "旧水线更深冷影浮起时，桌边断齿下的反边痕短暂显现为灰色而非白色。",
+      "integration": "仅作为低置信物证推进，不提交来源和层级结论。"
     }
   ],
   "nodes": [
     {
-      "node_id": "FUL_082_001",
-      "label": "无干粉边界",
-      "source": "屋里已经没有干粉、沈观澜已经没有粉",
+      "node_id": "FUL_083_001",
+      "label": "无粉延续",
+      "source": "没有粉、粉已经死了、粉尽了、干湿差也尽了",
       "status": "covered",
-      "detail": "章节开头和中后段反复确认屋内无干粉，章末明确不能再靠粉。"
+      "detail": "湿粉已散入水痕，仅剩位置和先后，不能复用为粉资源。"
     },
     {
-      "node_id": "FUL_082_002",
-      "label": "湿粉先后干湿差",
-      "source": "锁孔方向湿粉先透、桌边方向仍有灰核",
+      "node_id": "FUL_083_002",
+      "label": "水膜重新找正",
+      "source": "两处散开的位置、水膜重新找正、压向顾衡气线",
       "status": "covered",
-      "detail": "湿粉不是干粉，不能挡水；但两处湿透先后不同，沈观澜借灰核迟散制造潮气短暂偏移。"
+      "detail": "锁孔水膜在散粉位置之间找正，直接压迫顾衡墙后气线。"
     },
     {
-      "node_id": "FUL_082_003",
-      "label": "湿粉散尽不可复用",
-      "source": "两处湿粉残点、灰核散了、水痕的一部分",
+      "node_id": "FUL_083_003",
+      "label": "顾衡闭气未脱险",
+      "source": "停、压住、别、闭住、气线没有散",
       "status": "covered",
-      "detail": "两处湿粉最终全部散入水痕，干湿差消失，明确再不能用。"
+      "detail": "顾衡多次险些动气或发声，被沈观澜压住；章末气线更细但仍未散。"
     },
     {
-      "node_id": "FUL_082_004",
-      "label": "顾衡继续撑住但未脱险",
-      "source": "墙后气线、别松、闭住",
+      "node_id": "FUL_083_004",
+      "label": "铜盘白玉只制造先后",
+      "source": "铜盘不是挡、白玉片针缝短成一点、冷白迟一线露出",
       "status": "covered",
-      "detail": "顾衡没有吸、没有吐、没有回应成话，只在压住与闭住中让极细气线不散。"
+      "detail": "铜盘、湿灰与白玉片只作为错位和先后媒介，不具备直接遮挡能力。"
     },
     {
-      "node_id": "FUL_082_005",
-      "label": "旧水线裂而未断",
-      "source": "旧水线裂口、裂口不能断、裂口能吃冷",
-      "status": "covered",
-      "detail": "旧水线裂口仍在但未断；沈观澜只把裂口作为吃冷拖半息的边界使用。"
-    },
-    {
-      "node_id": "FUL_082_006",
-      "label": "第四册冷点继续贴裂口",
-      "source": "第四册冷点、冷白、裂口",
-      "status": "covered",
-      "detail": "第四册冷点持续贴住旧水线裂口，亮回时更贴裂口，使危局继续加深。"
-    },
-    {
-      "node_id": "FUL_082_007",
-      "label": "反边/横压低置信观察",
-      "source": "桌边断齿下反边痕、横压影、反向遮痕",
+      "node_id": "FUL_083_005",
+      "label": "遮空可借不可定案",
+      "source": "没有痕迹也是一种先后、遮过边后的空、可以借一次不能信一次",
       "status": "covered_as_low_confidence",
-      "detail": "沈观澜观察到反边痕与横压影不顺第一本旧边、针孔或乙二锁孔，但只暂时排掉第一本旧边那条牵法，不命名、不定案。"
+      "detail": "沈观澜利用横压影消失后的无痕空处制造水膜停顿，但不命名、不确认来源。"
     },
     {
-      "node_id": "FUL_082_008",
-      "label": "章末盯住反向压痕",
-      "source": "下一息不能再靠粉、反向压痕",
+      "node_id": "FUL_083_006",
+      "label": "旧水线吃冷代价加深",
+      "source": "裂口边缘更薄、压进石桌、更深冷影、不能逼旧水线继续吃冷",
       "status": "covered",
-      "detail": "章末沈观澜只能盯住横压影消失位置和反向压痕，先不问其来源。"
+      "detail": "旧水线仍未断，但继续吃冷会被第四册压得更深，形成新风险。"
+    },
+    {
+      "node_id": "FUL_083_007",
+      "label": "半息错位变短",
+      "source": "半粒米、半息、比前一次更短、正在变短",
+      "status": "covered",
+      "detail": "借遮空得到的停顿越来越短，章末危机仍在收紧。"
     }
   ],
   "open_loops_from_prev": [
     {
-      "loop_id": "CH81_NO_DRY_POWDER_LEFT",
-      "content": "最后一粒干粉已被切成两半并湿掉，屋里最后的干用尽；下一息再没有干粉。",
+      "loop_id": "CH82_NO_POWDER_LEFT_AFTER_WET_RESIDUE",
+      "content": "两处湿粉残点已经散尽并成为水痕的一部分，干湿差没了，章末不能再靠粉。",
       "status": "maintained_and_advanced",
-      "detail": "第82章开头确认屋里无干粉；沈观澜没有获得新干粉，只用两处湿粉残点的先后湿透差拖半息。章末仍不能靠粉。"
+      "detail": "第83章继续承接无粉：湿粉不再被寻找且粉已死，章末粉和干湿差都尽了；只剩位置与遮空可临时借用。"
     },
     {
-      "loop_id": "CH81_MOISTURE_BETWEEN_TWO_SHALLOW_POINTS",
-      "content": "乙二锁孔外潮气压在靠锁孔与靠桌边的两个浅压点之间，边界未定。",
-      "status": "advanced",
-      "detail": "第82章两处湿粉残点的干湿先后差被用于制造水膜偏移；湿粉散尽后位置仍在，潮气仍压在位置之间，未进屋也未退。"
-    },
-    {
-      "loop_id": "CH81_OLD_WATERLINE_CRACKED_NOT_BROKEN",
-      "content": "旧水线裂开一线但未断，裂口已存在且被第四册冷点贴住。",
-      "status": "maintained_high_risk",
-      "detail": "第82章旧水线裂而未断边界被持续维持；裂口没有扩大，但第四册冷点更贴裂口。"
-    },
-    {
-      "loop_id": "CH81_GU_HENG_BARELY_HELD_ONE_BREATH",
-      "content": "顾衡只勉强撑住一息，没有恢复呼吸或脱险；下一息无干粉可用。",
+      "loop_id": "CH82_GU_HENG_STILL_NOT_SAFE_NO_POWDER",
+      "content": "顾衡仍未脱险，不能吸吐，只闭住极细气线；下一息无粉可靠。",
       "status": "maintained_extreme_risk",
-      "detail": "第82章顾衡仍不能吸吐，气线薄到快散，最终只是闭住继续撑住。"
+      "detail": "顾衡气线几次濒散，只被沈观澜短令压住；章末气线更细但没有散，仍未恢复呼吸。"
     },
     {
-      "loop_id": "CH81_REVERSE_EDGE_TRACE_LOW_CONFIDENCE",
-      "content": "桌边断齿下方显出更旧、方向相反的反边痕；来历、层级和对应物未知。",
-      "status": "advanced_low_confidence",
-      "detail": "第82章进一步看见反边痕边缘与更宽的横压影，但只暂时排掉第一本旧边牵法，不命名、不坐实。"
+      "loop_id": "CH82_OLD_WATERLINE_CRACK_EATS_COLD_RISK",
+      "content": "旧水线裂口裂而未断，能吃半分冷白拖半息，但裂口不能断，继续使用可能加深风险。",
+      "status": "advanced_high_risk",
+      "detail": "第83章证实继续吃冷会让裂口被第四册压得更深；沈观澜判断不能逼旧水线继续吃冷。"
     },
     {
-      "loop_id": "CH81_FOURTH_VOLUME_STILL_ON_CRACK",
-      "content": "第四册冷点仍贴旧水线裂口，继续形成压力。",
+      "loop_id": "CH82_FOURTH_VOLUME_TIGHTER_ON_CRACK",
+      "content": "第四册冷点亮回时比方才更贴旧水线裂口，继续形成压力。",
       "status": "maintained_high_risk",
-      "detail": "第82章第四册冷点多次贴裂口并在亮回时更贴裂口，仍是主要压力之一。"
+      "detail": "第四册冷点持续贴住旧水线裂口，补亮后让裂口边缘更薄，章末仍拖出更深冷影。"
     },
     {
-      "loop_id": "CH81_PINHOLE_PALE_GREEN_STILL_UNCONFIRMED",
-      "content": "针孔黑点仍被冷白压住，淡青没有出；针孔来源、淡青来源和真实口仍未确认。",
+      "loop_id": "CH82_WET_RESIDUE_POSITIONS_REMAIN",
+      "content": "湿粉残点散尽后，位置还在；潮气压在散开位置之间，边界一时未定。",
+      "status": "advanced",
+      "detail": "第83章水膜直接在两处散粉位置之间找正；沈观澜改借位置与遮空之间的错位拖延。"
+    },
+    {
+      "loop_id": "CH82_REVERSE_TRANSVERSE_COVER_TRACE_LOW_CONFIDENCE",
+      "content": "桌边内侧出现比反边痕更宽的极淡横压影/反向遮痕，只沿石桌边缘内侧半寸；不能命名。",
+      "status": "advanced_low_confidence",
+      "detail": "第83章横压影本身不再出现，只留下被冷白抹短的空处；该空处可以借一次，但不能信一次。"
+    },
+    {
+      "loop_id": "CH82_PINHOLE_PALE_GREEN_STILL_UNCONFIRMED",
+      "content": "针孔黑点仍被冷白压住，针孔不露青；淡青来源、针孔来源和真实口仍未确认。",
       "status": "maintained_unconfirmed",
-      "detail": "第82章针孔仍不露青，未出现淡青来源或真实口证据。"
+      "detail": "第83章针孔黑点仍被湿白压住，淡青没有露。"
     }
   ],
   "deferred_nodes": [
     {
-      "node_id": "D082_001",
-      "label": "反向压痕/横压影来历",
-      "source": "桌边内侧半寸横压影、反向遮痕",
-      "recommendation": "后续只可在新证据出现后推进；当前不得坐实第一本、皮、书、施封者、潮气来源或最底层。"
+      "node_id": "D083_001",
+      "label": "半息错位耗尽后的下一步",
+      "source": "半息错位悬在水膜中间，正在变短",
+      "recommendation": "下一章必须承接无粉、干湿差尽、遮空停顿变短；不能让危机自然解除。"
     },
     {
-      "node_id": "D082_002",
-      "label": "无粉状态下下一息如何拖住顾衡",
-      "source": "湿粉散尽、屋里无干粉、顾衡气线极细",
-      "recommendation": "下一章必须承接不能靠粉；若需拖延，只能来自旧水线裂口、白玉片针缝、铜盘压力或新明确资源。"
+      "node_id": "D083_002",
+      "label": "顾衡气线还能撑多久",
+      "source": "气线没有长，甚至更细，只是没有散",
+      "recommendation": "后续顾衡仍不能恢复正常呼吸，除非有明确新机制或代价。"
     },
     {
-      "node_id": "D082_003",
-      "label": "旧水线裂口是否会断",
-      "source": "旧水线裂而未断、第四册冷点更贴裂口",
-      "recommendation": "维持裂而未断状态直到文本直接写断；冷点更贴裂口意味着风险升高。"
+      "node_id": "D083_003",
+      "label": "旧水线裂口被第四册压深",
+      "source": "再吃，裂口会被第四册压得更深",
+      "recommendation": "继续使用旧水线吃冷需付出裂口加深风险；保持裂而未断直到直接断裂证据出现。"
     },
     {
-      "node_id": "D082_004",
-      "label": "散后湿粉位置残留",
-      "source": "两处湿粉残点散尽但位置还在",
-      "recommendation": "后续可承接位置边界未定，但不能把湿粉残点本身当作可复用资源。"
+      "node_id": "D083_004",
+      "label": "反向遮空来源",
+      "source": "遮过边后的空，可以借一次，不能信一次",
+      "recommendation": "只作为低置信线索推进，不得直接坐实皮、书、第一本、施封者或最底层。"
     }
   ],
-  "fulfillment_quality": "第82章完整覆盖事实边界：屋内无干粉；两处湿粉残点只因先后湿透差制造极短偏移/失准；湿粉随后散尽，不能复用；顾衡未吸吐、未脱险，只继续压住极细气线；旧水线裂口仍在但未断，第四册冷点更贴裂口；反边痕与横压影只作为低置信观察，文本只暂时排掉第一本旧边牵法，不揭露第一本、淡青、潮气来源、实体眼、真实口、施封者或最底层；章末沈观澜明确不能再靠粉，只能盯住反向压痕。"
+  "fulfillment_quality": "第83章完整承接无粉危局：水膜不再找湿粉而在散粉位置间找正，顾衡仍不能吸吐，沈观澜用铜盘湿灰、白玉片针缝和横压影消失后的遮空制造越来越短的半息停顿；旧水线继续吃冷但被第四册压得更深，不能再逼；章末粉与干湿差都尽，半息错位正在变短，未揭露任何禁止坐实的源头、实体或层级。"
 }

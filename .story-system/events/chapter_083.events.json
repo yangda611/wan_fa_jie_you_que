@@ -1,0 +1,142 @@
+[
+  {
+    "event_id": "EVT_083_001",
+    "chapter": 83,
+    "event_type": "character_state_changed",
+    "subject": "wet_powder_residue_points",
+    "payload": {
+      "field": "status",
+      "old": "第82章末两处湿粉残点散尽但位置仍在，潮气压在位置之间，边界未定。",
+      "new": "第83章确认湿粉已经散进水痕，粉已经死了，粉尽了，干湿差也尽了；只剩散开位置可作为水膜找正坐标。",
+      "content": "湿粉残点彻底失去资源属性。"
+    }
+  },
+  {
+    "event_id": "EVT_083_002",
+    "chapter": 83,
+    "event_type": "world_rule_revealed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "rule_content": "无粉状态下，铜盘湿灰不能再挡水，只能通过压力先后让湿白灰层旧处先到、白玉片冷白迟一线露出，从而迫使水膜吃极短先后差。",
+      "rule_category": "相持机制——无粉后的压力先后",
+      "scope": "仅适用于当前铜盘、湿灰、白玉片针缝与锁孔水膜的短时相持。",
+      "limitation": "不能形成稳定遮挡；停顿越来越短。"
+    }
+  },
+  {
+    "event_id": "EVT_083_003",
+    "chapter": 83,
+    "event_type": "character_state_changed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "field": "status",
+      "old": "湿粉散尽后压在散开位置之间，边界一时未定。",
+      "new": "水膜从两处散粉位置之间重新找正，细弧压向顾衡气线；受遮空和先后错位影响短暂停顿，章末半息错位正在变短。",
+      "content": "锁孔水膜由边界未定推进到重新找正并压迫顾衡。"
+    }
+  },
+  {
+    "event_id": "EVT_083_004",
+    "chapter": 83,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "state.breathline",
+      "old": "仍不能吸吐，气线极细但未散，未脱险。",
+      "new": "多次险些喉底动气或出半音，被沈观澜短令截住；章末气线没有长，甚至更细，只是没有散。",
+      "content": "顾衡仍未脱险，继续以极细气线闭住。"
+    }
+  },
+  {
+    "event_id": "EVT_083_005",
+    "chapter": 83,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "field": "status.crack",
+      "old": "裂口仍在但未断，能吃半分冷白拖半息，继续使用可能加深风险。",
+      "new": "裂口吃冷后边缘更薄，像被压进石桌；下方更深冷影浮起，继续逼它吃冷会被第四册压得更深。",
+      "content": "旧水线裂口未断但风险加深。"
+    }
+  },
+  {
+    "event_id": "EVT_083_006",
+    "chapter": 83,
+    "event_type": "character_state_changed",
+    "subject": "fourth_volume",
+    "payload": {
+      "field": "status.cold_point_pressure",
+      "old": "第四册冷点继续贴旧水线裂口并使裂口下冷影浮出。",
+      "new": "第四册冷点补亮并继续贴裂口，压得裂口边缘更薄、更深冷影缓慢浮起。",
+      "content": "第四册冷点对旧水线裂口的压力持续加深。"
+    }
+  },
+  {
+    "event_id": "EVT_083_007",
+    "chapter": 83,
+    "event_type": "open_loop_created",
+    "subject": "reverse_transverse_cover_trace",
+    "payload": {
+      "content": "横压影消失的位置没有粉也没有可命名痕迹，但冷白经过时会被反方向薄影抹短，形成可借一次的遮空。",
+      "loop_type": "低置信物证悬念——反向遮空",
+      "unanswered_question": "横压影消失后的空为何能让冷白少一截？它与此前反向遮痕/横压影是否同源？",
+      "urgency": "高——无粉状态下沈观澜只能借它拖半息，但不能信它。",
+      "planted_chapter": 83,
+      "expected_payoff": "后续须继续以低置信观察推进；不得直接坐实皮、书、第一本、施封者、最底层、实体眼或真实口。"
+    }
+  },
+  {
+    "event_id": "EVT_083_008",
+    "chapter": 83,
+    "event_type": "open_loop_created",
+    "subject": "half_breath_misalignment",
+    "payload": {
+      "content": "粉和干湿差都尽了，只剩半息错位悬在水膜中间，而且正在变短。",
+      "loop_type": "濒危延续悬念——半息错位耗尽",
+      "unanswered_question": "半息错位变短后，沈观澜还能用什么不让水膜压散顾衡气线？",
+      "urgency": "极高——章末危机仍在收紧。",
+      "planted_chapter": 83,
+      "expected_payoff": "下一章必须承接半息错位变短、无粉无干湿差、顾衡未脱险。"
+    }
+  },
+  {
+    "event_id": "EVT_083_009",
+    "chapter": 83,
+    "event_type": "open_loop_created",
+    "subject": "reverse_edge_trace",
+    "payload": {
+      "content": "更深冷影浮起时，桌边断齿下的反边痕短暂灰显，像被水洗过的旧骨边，但沈观澜没有得到答案。",
+      "loop_type": "低置信物证悬念——反边灰显",
+      "unanswered_question": "反边痕为何由白转灰，是否与旧水线更深冷影或横压影消失后的遮空有关？",
+      "urgency": "中——它提供新显影特征，但不能定案。",
+      "planted_chapter": 83,
+      "expected_payoff": "后续只能在新证据出现后推进；不得确认第一本、旧书页边、最底层或施封者。"
+    }
+  },
+  {
+    "event_id": "EVT_083_010",
+    "chapter": 83,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical_state.right_hand_old_injury",
+      "old": "右手旧伤持续存在但本轮相持未用作操作手。",
+      "new": "右手伤处被牵醒，指骨发木，经脉似被细线绷紧；沈观澜没有用右手，也没有开照缺。",
+      "content": "沈观澜右手旧伤加重感被触发，但能力未发动。"
+    }
+  },
+  {
+    "event_id": "EVT_083_011",
+    "chapter": 83,
+    "event_type": "open_loop_created",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线裂口不能继续被逼着吃冷；再吃会被第四册压得更深，但不吃水膜就会找正压散顾衡气线。",
+      "loop_type": "两难危机悬念——裂口吃冷代价",
+      "unanswered_question": "沈观澜能否在不逼裂口继续吃冷的情况下维持顾衡气线？",
+      "urgency": "极高——两条路都在收紧。",
+      "planted_chapter": 83,
+      "expected_payoff": "下一章必须承接旧水线不能再硬吃冷与顾衡气线撑不过下一息的两难。"
+    }
+  }
+]
