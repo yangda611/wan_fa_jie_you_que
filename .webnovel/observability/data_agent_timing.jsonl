@@ -663,3 +663,26 @@
 {"timestamp": "2026-05-04T10:35:04.097086", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 31, "error_code": "NOT_FOUND", "error_message": "未找到别名: 北四院"}
 {"timestamp": "2026-05-04T10:35:07.922585", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 14, "error_code": "NOT_FOUND", "error_message": "未找到别名: 第四册"}
 {"timestamp": "2026-05-04T10:35:11.572064", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 28, "error_code": "NOT_FOUND", "error_message": "未找到别名: 铜盘灰质"}
+{"timestamp": "2026-05-04T10:45:17.567112", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T10:45:20.945498", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 30}
+{"timestamp": "2026-05-04T10:45:25.619046", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 61}
+{"timestamp": "2026-05-04T10:45:28.932650", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 32}
+{"timestamp": "2026-05-04T10:45:35.631821", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 33, "error_code": "NOT_FOUND", "error_message": "未找到章节: 66"}
+{"timestamp": "2026-05-04T10:45:40.587833", "tool_name": "index_manager:stats", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T10:45:44.253756", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 27}
+{"timestamp": "2026-05-04T10:46:21.555299", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 26, "error_code": "NOT_FOUND", "error_message": "未找到别名: 第四册"}
+{"timestamp": "2026-05-04T10:46:25.581407", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 24, "error_code": "NOT_FOUND", "error_message": "未找到别名: 旧册"}
+{"timestamp": "2026-05-04T10:46:29.071560", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 38}
+{"timestamp": "2026-05-04T10:46:37.621392", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T10:50:18.669822", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T10:50:21.956812", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 29}
+{"timestamp": "2026-05-04T10:50:37.832706", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-04T10:50:42.819859", "tool_name": "index_manager:get-chapter", "success": false, "elapsed_ms": 30, "error_code": "NOT_FOUND", "error_message": "未找到章节: 66"}
+{"timestamp": "2026-05-04T10:52:12.777050", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T10:52:15.903360", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 25}
+{"timestamp": "2026-05-04T10:52:50.838614", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 24, "error_code": "NOT_FOUND", "error_message": "未找到别名: 白玉片"}
+{"timestamp": "2026-05-04T10:52:58.668578", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 22, "error_code": "NOT_FOUND", "error_message": "未找到别名: 第四册"}
+{"timestamp": "2026-05-04T10:53:20.356860", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 58, "error_code": "NOT_FOUND", "error_message": "未找到别名: 中层上册库"}
+{"timestamp": "2026-05-04T10:53:24.345885", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到别名: 北四院"}
+{"timestamp": "2026-05-04T10:53:41.215786", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 28, "error_code": "NOT_FOUND", "error_message": "未找到别名: 碎皮页"}
+{"timestamp": "2026-05-04T10:53:44.721607", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 32, "error_code": "NOT_FOUND", "error_message": "未找到别名: 铜盘"}

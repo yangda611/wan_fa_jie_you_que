@@ -1,73 +1,156 @@
 {
-  "chapter": 66,
-  "chapter_title": "新邻居",
+  "chapter": 67,
+  "chapter_title": "水痕",
   "entity_groups": [
     {
       "surface": "沈观澜",
       "resolved_id": "shen_guanlan",
       "entity_type": "角色",
-      "mentions": ["沈观澜", "他"],
-      "confidence": 0.98,
+      "mentions": [
+        "沈观澜",
+        "他"
+      ],
+      "confidence": 0.99,
       "decision": "accepted",
-      "evidence": "主角视角全章行动与已知主角别名匹配。"
+      "evidence": "全章为沈观澜在乙三屋内检查第四册水痕的单一视角，且与核心实体主角匹配。"
     },
     {
       "surface": "顾衡",
       "resolved_id": "gu_heng",
       "entity_type": "角色",
-      "mentions": ["顾衡", "顾师兄", "年轻人", "新邻居"],
-      "confidence": 0.94,
-      "decision": "accepted_new",
-      "evidence": "索引未找到别名顾衡；正文自报北四院乙二顾衡，身份明确。"
-    },
-    {
-      "surface": "北四院乙三",
-      "resolved_id": "beisi_yuan_yisan",
-      "entity_type": "地点",
-      "mentions": ["乙三", "屋里", "门内"],
-      "confidence": 0.86,
-      "decision": "accepted_new",
-      "evidence": "乙三今日换了人，沈观澜从末等院搬入的新居。"
-    },
-    {
-      "surface": "北四院乙二",
-      "resolved_id": "beisi_yuan_yier",
-      "entity_type": "地点",
-      "mentions": ["乙二", "北四院乙二"],
-      "confidence": 0.86,
-      "decision": "accepted_new",
-      "evidence": "顾衡自称北四院乙二，且章末乙二的门合上。"
+      "mentions": [
+        "顾衡",
+        "乙二门后",
+        "乙二那边"
+      ],
+      "confidence": 0.95,
+      "decision": "accepted",
+      "evidence": "正文明确说乙二传来很轻的咳声并标注顾衡；索引已有北四院乙二顾衡。"
     },
     {
       "surface": "第四册",
       "resolved_id": "fourth_volume_old_technique",
       "entity_type": "物品",
-      "mentions": ["第四册", "旧册", "借出来的那一本"],
-      "confidence": 0.84,
-      "decision": "accepted_new",
-      "warning": "书名和编号未在本章明示，暂以描述性ID记录，后续若揭名需合并。",
-      "evidence": "从中层上册库借出、被顾衡暗示有人等很久且不让人要。"
+      "mentions": [
+        "第四册",
+        "旧册",
+        "这本旧册",
+        "封皮"
+      ],
+      "confidence": 0.95,
+      "decision": "accepted",
+      "evidence": "承接上一章桌上第四册旧册，水痕位置和顾衡提醒线完全一致。"
     },
     {
       "surface": "白玉片",
       "resolved_id": "beisi_yuan_night_lamp_schedule_jade",
       "entity_type": "物品",
-      "mentions": ["白玉片", "认门礼"],
-      "confidence": 0.9,
-      "decision": "accepted_new",
-      "evidence": "顾衡递给沈观澜的北四院夜灯时辰玉片。"
+      "mentions": [
+        "白玉片",
+        "玉片",
+        "二更、三更、五更",
+        "三更刻痕"
+      ],
+      "confidence": 0.93,
+      "decision": "accepted",
+      "warning": "别名查询未命中，但第66章已作为顾衡赠予的夜灯时辰白玉片记录；本章功能与来源连续。",
+      "evidence": "玉片刻有二更、三更、五更，沈观澜复查无灵力暗扣，并用其对照旧册水痕。"
     },
     {
-      "surface": "铜盘灰质",
+      "surface": "铜盘",
       "resolved_id": "copper_plate_ashes",
       "entity_type": "物品",
-      "mentions": ["铜盘", "灰质"],
+      "mentions": [
+        "铜盘",
+        "灰质沉底"
+      ],
       "confidence": 0.82,
       "decision": "accepted",
-      "warning": "别名铜盘灰质未命中，但核心实体 copper_plate_ashes 的 holder 与正文物件一致。",
-      "evidence": "铜盘灰质仍在沈观澜桌上沉底不动。"
+      "warning": "别名铜盘未命中；依据核心实体铜盘灰质持有者与桌面物件连续性采用。",
+      "evidence": "铜盘仍在桌右，被沈观澜摆入观察水痕的小局，灰质沉底。"
+    },
+    {
+      "surface": "碎皮页",
+      "resolved_id": "beast_skin_scroll_51",
+      "entity_type": "物品",
+      "mentions": [
+        "碎皮页",
+        "碎皮页旧边",
+        "旧边"
+      ],
+      "confidence": 0.62,
+      "decision": "accepted_with_warning",
+      "warning": "别名碎皮页未命中；依据桌上旧边、兽皮残页连续出现，暂关联既有 beast_skin_scroll_51，后续若确认为独立碎皮页需拆分。",
+      "evidence": "碎皮页在第四册左侧，被取最外面旧边做潮气对照测试。"
+    },
+    {
+      "surface": "北四院乙三",
+      "resolved_id": "beisi_yuan_yisan",
+      "entity_type": "地点",
+      "mentions": [
+        "乙三",
+        "屋里",
+        "房间",
+        "门缝",
+        "窗边"
+      ],
+      "confidence": 0.9,
+      "decision": "accepted",
+      "evidence": "上一章沈观澜已入住乙三，本章场景为乙三屋内与门缝/窗边。"
+    },
+    {
+      "surface": "北四院乙二",
+      "resolved_id": "beisi_yuan_yier",
+      "entity_type": "地点",
+      "mentions": [
+        "乙二",
+        "乙二门后",
+        "乙二那边"
+      ],
+      "confidence": 0.88,
+      "decision": "accepted",
+      "evidence": "顾衡住处，门已合上，后续传来咳声和低语。"
+    },
+    {
+      "surface": "中层上册库第三排北墙",
+      "resolved_id": "qinglan_technique_repository_upper_middle_north_wall",
+      "entity_type": "地点",
+      "mentions": [
+        "中层上册库第三排北墙",
+        "水属性旧阵基"
+      ],
+      "confidence": 0.76,
+      "decision": "accepted_with_warning",
+      "warning": "索引未命中；正文仅作为沈观澜联想的旧册来源线索出现，采用描述性地点ID并低频记录。",
+      "evidence": "水痕冷潮让沈观澜联想到中层上册库第三排北墙、水属性旧阵基与顾衡袖口潮。"
+    },
+    {
+      "surface": "未知走廊行人",
+      "resolved_id": null,
+      "entity_type": "角色",
+      "mentions": [
+        "一人",
+        "这个人",
+        "脚步声"
+      ],
+      "confidence": 0.42,
+      "decision": "low_confidence_not_committed",
+      "warning": "置信度低于0.5，未自动写入实体；仅保留为 open_loop_created 的环境悬念，不进入 pending 以免阻断投影。",
+      "evidence": "脚步比顾衡更稳，鞋底贴石，第二次经过乙三更慢但门锁未响。"
     }
   ],
   "pending": [],
-  "rejected": []
+  "rejected": [
+    {
+      "surface": "未知走廊行人",
+      "entity_type": "角色",
+      "mentions": [
+        "一人",
+        "这个人",
+        "脚步声"
+      ],
+      "confidence": 0.42,
+      "reason": "身份无法确定且置信度低于0.5，未自动消歧为实体，未写入 entities_appeared/entity_deltas。"
+    }
+  ]
 }

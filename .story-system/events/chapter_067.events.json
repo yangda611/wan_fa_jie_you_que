@@ -1,0 +1,124 @@
+[
+  {
+    "event_id": "ch0067_state_shen_guanlan_mental",
+    "chapter": 67,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "mental_state",
+      "old": "高度戒备且克制——未开照缺，以细节判断顾衡至少知道自己去过中层上册库；章末因第四册异常水痕确认暗处风险逼近",
+      "new": "高度戒备且更趋冷静克制——不碰水痕、不急下结论，反复排除风、水、暗扣后确认旧册异常会暴露借书人",
+      "description": "沈观澜通过风向、灯热、纸边、玉片刻痕等低成本测试推进判断，并刻意压住借出标记、追索、账等早期结论。"
+    }
+  },
+  {
+    "event_id": "ch0067_state_shen_guanlan_zhaoque_cost",
+    "chapter": 67,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.zhaoque.current_cost_baseline",
+      "old": "右手食指凉意四点五，顾衡上门全过程未开照缺且凉意稳定",
+      "new": "右手食指表层凉意四点五，骨面残留四点八；水痕二次动时表层一度顶到四点六但未开启照缺",
+      "description": "第四册水痕朝三更刻痕偏移时，沈观澜身体先于理智想开启照缺，但他硬生生压住。"
+    }
+  },
+  {
+    "event_id": "ch0067_state_fourth_volume_water_mark",
+    "chapter": 67,
+    "event_type": "character_state_changed",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "field": "anomaly.water_mark",
+      "old": "封皮右下角米粒宽未干水痕，非门缝风向自然吹入",
+      "new": "米粒大小，边界清晰，不扩散；冷潮像从封皮内侧细线牵来，朝门外/三更刻痕保持方位感，能认时辰并可能对外暴露借书人",
+      "description": "水痕受灯热不退、旁纸不潮，二更反冷光，三更前朝白玉片三更刻痕偏移。"
+    }
+  },
+  {
+    "event_id": "ch0067_rel_shen_guanlan_fourth_volume",
+    "chapter": 67,
+    "event_type": "relationship_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "持有/被动暴露风险",
+      "description": "沈观澜持有旧册并试图隐蔽，但本章确认旧册自身的水痕机制可能主动暴露借书人。"
+    }
+  },
+  {
+    "event_id": "ch0067_rel_jade_fourth_volume",
+    "chapter": 67,
+    "event_type": "relationship_changed",
+    "subject": "beisi_yuan_night_lamp_schedule_jade",
+    "payload": {
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "时辰参照/异常触发线索",
+      "description": "白玉片二更、三更刻痕与旧册水痕冷光和偏移相互呼应，说明第四册水痕在认时辰。"
+    }
+  },
+  {
+    "event_id": "ch0067_rel_gu_heng_fourth_volume_hint",
+    "chapter": 67,
+    "event_type": "relationship_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "to_entity": "fourth_volume_old_technique",
+      "relationship_type": "疑似知情/间接提示",
+      "description": "顾衡给的玉片不是陷阱而是时辰线索；他提醒旧册别放桌上，真正含义可能是旧册会被看见或自曝。"
+    }
+  },
+  {
+    "event_id": "ch0067_rule_old_volume_water_tracking",
+    "chapter": 67,
+    "event_type": "world_rule_revealed",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "rule_category": "旧册借阅异常机制",
+      "scope": "中层上册库借出旧册/北四院夜间",
+      "rule_content": "部分旧册借出后可能带有非普通潮气的水痕标记；水痕不受屋内风与表面热影响，会依据二更、三更等时辰显现冷光或偏移，进而暴露借书人。"
+    }
+  },
+  {
+    "event_id": "ch0067_loop_fourth_volume_three_watch_tracking",
+    "chapter": 67,
+    "event_type": "open_loop_created",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "content": "第四册右下角水痕会认三更时辰，并可能自行把借书人暴露出去；水痕另一头可能连着中层上册库水属性旧阵基或某个追索者。",
+      "loop_type": "追踪危机",
+      "unanswered_question": "水痕另一头是谁或什么？三更到来时旧册会把沈观澜暴露给谁？",
+      "urgency": 10,
+      "planted_chapter": 67,
+      "expected_payoff": "第68章三更时水痕追索机制或监视者进一步显形"
+    }
+  },
+  {
+    "event_id": "ch0067_loop_gu_heng_jade_intent",
+    "chapter": 67,
+    "event_type": "open_loop_created",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡给的白玉片不是陷阱而是时辰提示；他在乙二门后轻咳并低语，似乎知道旧册三更会有反应。",
+      "loop_type": "人物意图悬疑",
+      "unanswered_question": "顾衡是在救沈观澜、试探沈观澜，还是与旧册追索机制同属一局？",
+      "urgency": 8,
+      "planted_chapter": 67,
+      "expected_payoff": "后续揭示顾衡旧账与第四册水痕之间的关系"
+    }
+  },
+  {
+    "event_id": "ch0067_loop_corridor_unknown_watcher",
+    "chapter": 67,
+    "event_type": "open_loop_created",
+    "subject": "beisi_yuan_yisan",
+    "payload": {
+      "content": "夜里有未知行人在走廊两次经过乙三，第二次明显放慢，却未触动门锁；北四院的夜并非无人，只是无人出声。",
+      "loop_type": "环境监视",
+      "unanswered_question": "经过乙三的未知行人是谁，是否在确认第四册水痕或沈观澜的位置？",
+      "urgency": 6,
+      "planted_chapter": 67,
+      "expected_payoff": "北四院夜间规矩与暗处监视者后续揭露"
+    }
+  }
+]

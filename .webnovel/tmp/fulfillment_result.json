@@ -1,57 +1,62 @@
 {
-  "chapter": 66,
-  "chapter_title": "新邻居",
-  "plan_source": "第65章章末敲门钩子与中层借阅旧册线",
+  "chapter": 67,
+  "chapter_title": "水痕",
+  "plan_source": "第66章章末第四册右下角异常水痕与顾衡旧册提醒线",
   "review_score": 100,
+  "review_result_summary": "0个问题：0个阻断，0个高优",
   "planned_nodes": [
     {
-      "id": "resolve_knock_at_door",
-      "content": "承接第65章章末敲门，揭示来者身份与来意"
+      "id": "investigate_watermark_source",
+      "content": "承接第66章水痕钩子，沈观澜不直接触碰，先验证水痕是否来自外潮、表面水或屋内风向。"
     },
     {
-      "id": "protect_fourth_volume",
-      "content": "沈观澜在开门前遮蔽第四册，避免暴露书名与编号"
+      "id": "test_jade_time_connection",
+      "content": "复查顾衡所赠白玉片，将二更、三更刻痕与水痕反应对照，确认玉片是否为陷阱或线索。"
     },
     {
-      "id": "new_neighbor_rules_and_warning",
-      "content": "新邻居以规矩提醒切入，透露北四院与借旧册的风险"
+      "id": "maintain_zhaoque_restraint",
+      "content": "沈观澜在风险逼近时仍压住照缺，以低成本观察与布置小局取证。"
     },
     {
-      "id": "plant_new_hook_water_mark",
-      "content": "章末以第四册封皮水痕制造新的信息危机钩"
+      "id": "escalate_tracking_risk",
+      "content": "揭示水痕与旧册借出标记、追索或暴露借书人有关，形成下一章危机承接。"
     }
   ],
   "covered_nodes": [
     {
-      "id": "resolve_knock_at_door",
+      "id": "investigate_watermark_source",
       "status": "covered",
-      "evidence": "门外人为北四院乙二顾衡，主动认门并提及沈观澜今日升中等后的名声。"
+      "evidence": "沈观澜先看门缝风向、灯火与纸边，确认门开时风从屋内往外走；灯热未使水痕退去，废纸反而卷起，排除普通表面水。"
     },
     {
-      "id": "protect_fourth_volume",
+      "id": "test_jade_time_connection",
       "status": "covered",
-      "evidence": "沈观澜不急收书，而是调暗灵石灯、用椅背挡住第四册下半边，并以身体挡住顾衡视线。"
+      "evidence": "白玉片本身无灵力暗扣；二更时水痕与刻痕反冷光，三更刻痕朝旧册时水痕冷光一收，后来更朝三更刻痕偏移。"
     },
     {
-      "id": "new_neighbor_rules_and_warning",
+      "id": "maintain_zhaoque_restraint",
       "status": "covered",
-      "evidence": "顾衡说明夜灯、聚灵纹、灵石丹药领取和北四院信息买卖规矩，并暗示旧册不是人人能借得回。"
+      "evidence": "右手食指表层凉意从四点五一度顶到四点六，骨面四点八仍在，沈观澜明确压住并未开启照缺。"
     },
     {
-      "id": "plant_new_hook_water_mark",
+      "id": "escalate_tracking_risk",
       "status": "covered",
-      "evidence": "顾衡离开后，第四册右下角出现米粒宽水痕；门开时风向往外，水痕未干。"
+      "evidence": "水痕不随风、不扩散，反向缩动并认三更时辰；沈观澜判断旧册会自己把借书的人暴露出去。"
     }
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "id": "gu_heng_hidden_history",
-      "content": "顾衡承认自己翻过许多不该翻的东西，埋下其过往与旧册体系的隐藏联系。"
+      "id": "corridor_unknown_watcher",
+      "content": "走廊有一人两次经过乙三，第二次明显放慢，却未触动门锁，暗示北四院夜里仍有无声监视。"
     },
     {
-      "id": "beisi_yuan_information_economy",
-      "content": "北四院存在卖消息、卖规矩、卖路的隐性账目，新晋弟子易被收账。"
+      "id": "gu_heng_next_room_signal",
+      "content": "顾衡在乙二门后先轻咳一声，章末又隔墙低语一句，表明他可能仍在关注旧册与沈观澜反应。"
+    },
+    {
+      "id": "middle_upper_repository_water_clue",
+      "content": "沈观澜把水痕与中层上册库第三排北墙、水属性旧阵基、顾衡袖口内侧潮痕联想在一起。"
     }
   ],
   "deferred_to_volume_2": []
