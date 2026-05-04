@@ -847,3 +847,17 @@
 {"timestamp": "2026-05-04T19:24:37.324029", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
 {"timestamp": "2026-05-04T19:28:28.833305", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 14}
 {"timestamp": "2026-05-04T19:28:29.513181", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T19:43:17.259283", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 19, "error_code": "NOT_FOUND", "error_message": "未找到实体: lin_jing"}
+{"timestamp": "2026-05-04T19:44:55.492176", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T19:44:55.962142", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T19:45:42.860560", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T19:45:43.354451", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T19:48:54.437820", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T19:49:00.652779", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 53}
+{"timestamp": "2026-05-04T20:01:12.076402", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T20:01:26.500694", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T20:01:26.982222", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:01:27.475877", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:01:27.970120", "tool_name": "index_manager:get-entity", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T20:07:42.723711", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T20:07:43.201680", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 13}

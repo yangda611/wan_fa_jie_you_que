@@ -1,137 +1,137 @@
 {
-  "chapter": 87,
-  "chapter_title": "直贴气线",
-  "plan_source": "承接第86章末：薄白绕过散粉旧位直贴顾衡气线；掌根暗缝只是临时停顿；新暗点仍是低置信未定线索。",
-  "review_result_summary": "复用当前review_results.json：0个问题：0个阻断，0个高优。新暗点只进low_confidence_not_committed/deferred，pending为空。",
+  "chapter": 89,
+  "chapter_title": "新边",
+  "plan_source": "承接第88章末：旧办法碎裂后，水膜下一息未必还认铜盘；新暗点仍只作低置信观察和计时参照。",
+  "review_result_summary": "复用当前review_results.json：0个问题：0个阻断，0个高优。严格执行：新暗点只能记录为低置信观察/计时参照，不能确认本体、来源、入口、陷阱、救命或真实口。",
   "planned_nodes": [
     {
-      "id": "water_membrane_directly_presses_breathline",
-      "content": "水膜绕过散粉旧位，从锁孔铜沿内侧合回后直贴顾衡气线。"
+      "id": "water_membrane_shifts_from_plate_to_blood_edge",
+      "content": "薄白没有贴回铜盘，而是停在掌根血痕外侧，沿血痕和碎亮之间的空处压来。"
     },
     {
-      "id": "dark_seam_temporary_pause",
-      "content": "沈观澜以铜盘湿灰、掌根、小指、腕骨和白玉片冷白压出暗缝，使薄白短暂停顿。"
+      "id": "shen_prevents_blood_trace_complete_edge",
+      "content": "沈观澜持续悬住掌根、拧斜铜盘、擦断血痕和盘影之间的连续边，避免血痕成为整边。"
     },
     {
-      "id": "gu_heng_not_safe",
-      "content": "顾衡气线多次被压、短暂消失后挤回一点，只是没断，未恢复呼吸或脱险。"
+      "id": "gu_heng_controls_breathline_under_commands",
+      "content": "顾衡在沈观澜的喝止下不吸、不补，把气线下压、缩短、抽回，虽更窄但未断。"
     },
     {
-      "id": "left_hand_cost_worsens",
-      "content": "沈观澜左手小指破口、掌根被咬，左手不听指令，暗缝时有时无。"
-    },
-    {
-      "id": "old_waterline_boundary",
-      "content": "白玉片冷白只能擦旧水线裂口外侧，不能让裂口吃进去。"
+      "id": "white_jade_old_waterline_boundary_maintained",
+      "content": "白玉片只露针尖冷白，擦在旧水线裂口外侧更远处并及时压死；旧水线未被打开、修复或吃冷。"
     },
     {
       "id": "new_dark_point_observation_only",
-      "content": "新暗点只记录先顶、灰痕后浮、低处暗点和计时参照，不确认本体或来源等禁项。"
+      "content": "新暗点只出现为先顶/先暗、灰痕后浮的先后参照，沈观澜借此计时，不确认其本体或功能。"
     },
     {
-      "id": "ending_crisis",
-      "content": "章末暗缝和左手都不能再稳住水膜，下一息若还借暗缝，先碎的也许不是湿灰。"
+      "id": "red_point_and_gap_keep_new_edge_broken",
+      "content": "小指破口留下新红点，沈观澜不擦开，只隔一粒湿灰暗处，使血痕、红点、碎亮和盘影三处缺口不合。"
+    },
+    {
+      "id": "ending_water_membrane_reaches_gap_edge",
+      "content": "章末顾衡仍活但更窄，薄白压在缺口边缘并贴到缺口的边，形成下一息危机钩。"
     }
   ],
   "covered_nodes": [
     {
-      "id": "water_membrane_directly_presses_breathline",
-      "status": "covered",
-      "detail": "第3-15行薄白直贴顾衡气线，散粉旧位被绕过；第51-52行水膜不退回散粉旧位，直接沿暗缝边压向气线。"
+      "id": "water_membrane_shifts_from_plate_to_blood_edge",
+      "status": "covered_as_observable_behavior_only",
+      "detail": "第3-8行薄白没有贴回铜盘，停在掌根血痕外侧；第27-33行薄白贴住血痕外侧，水膜顺白线往里滑。"
     },
     {
-      "id": "dark_seam_temporary_pause",
+      "id": "shen_prevents_blood_trace_complete_edge",
       "status": "covered",
-      "detail": "第33-45行掌根贴盘边挤出暗缝，薄白撞上暗缝短暂停顿；第129-141行第二道极浅暗缝再次让气线挤回一点。"
+      "detail": "第35-43行沈观澜判断不能让血痕连成边，松小指、用腕骨压住铜盘；第59-65行拧开三处断亮并擦断掌根血痕。"
     },
     {
-      "id": "gu_heng_not_safe",
+      "id": "gu_heng_controls_breathline_under_commands",
       "status": "covered",
-      "detail": "第45-47行气线缩过且没断；第53-65行喉底更急抽动；第127-145行气线消失一下后重新挤出一点，只是没断。"
+      "detail": "第17-25行沈观澜命令‘别吸’，顾衡回抢气停住；第45-50行‘停’后气线扣深；第97-103行‘少半寸’后气线下少半寸；第125-133行‘不要补’后顾衡抽回气线且未断。"
     },
     {
-      "id": "left_hand_cost_worsens",
+      "id": "white_jade_old_waterline_boundary_maintained",
       "status": "covered",
-      "detail": "第17-23行左手没有感觉；第81-87行掌根被盘边咬住且不能抖；第111-119行左手不听指令，右袖旧伤麻但不换手。"
-    },
-    {
-      "id": "old_waterline_boundary",
-      "status": "covered",
-      "detail": "第35-41行冷白擦旧水线裂口外侧且撤回；第119-125行冷白差点碰进裂口后被压死。"
+      "detail": "第51-54行白玉片只放针尖一点，擦在旧水线裂口外侧更远处；第107-108行收回冷意，只留一点冷在裂口外更远处；未写成旧水线打开、修复或吃冷。"
     },
     {
       "id": "new_dark_point_observation_only",
       "status": "covered_as_low_confidence_observation_only",
-      "detail": "第25-31、89-97、133-137、153行只写新暗点先顶、灰痕未浮/后浮、仍是一粒低处的暗。"
+      "detail": "第55-58行新暗点先顶、灰痕后浮；第107-108行新暗点又低低顶一下；第155行新暗点先暗一下、灰痕后浮。只作为操作先后和计时参照。"
     },
     {
-      "id": "ending_crisis",
+      "id": "red_point_and_gap_keep_new_edge_broken",
       "status": "covered",
-      "detail": "第153-169行水膜沿第二道暗缝下沿往回贴，暗缝与左手都不能再稳住它。"
+      "detail": "第141-146行小指被拖开，破口在湿灰旁留下更暗红点并晃断将合的新边；第151-157行沈观澜不擦红点，保留红点与血痕之间的一粒湿灰暗处，三处缺口没有合。"
+    },
+    {
+      "id": "ending_water_membrane_reaches_gap_edge",
+      "status": "covered",
+      "detail": "第159-163行水膜压在缺口边缘，顾衡还活着；第173-179行沈观澜没有补缺，下一息薄白贴到缺口的边。"
     }
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "id": "membrane_remembers_pause",
-      "content": "水膜像记住暗缝停顿位置，下一合沿暗缝边压向气线。",
-      "integration": "作为水膜适应性观察，不写成来源或本体确认。"
+      "id": "right_sleeve_old_wound_still_suppressed",
+      "content": "沈观澜右袖旧伤被左臂散力牵动，右手指骨蜷起，但他用肘骨压住右臂，坚持不换手。",
+      "integration": "作为身体代价和克制状态记录，不写成照缺开启或右手介入。"
     },
     {
-      "id": "second_shallow_dark_seam",
-      "content": "第二道极浅暗缝被压出，铜盘薄亮碎开一半。",
-      "integration": "作为临时代价升级，不写成稳定入口或解法。"
+      "id": "blood_red_point_not_wiped",
+      "content": "新红点若被擦开会成为另一条边，沈观澜选择不擦，只维持红点和血痕之间的暗处间隔。",
+      "integration": "作为新边机制的可观察风险记录，不外推为陷阱、入口、救命或真实口。"
     }
   ],
   "open_loops_from_prev": [
     {
-      "loop_id": "CH86_WATER_MEMBRANE_DIRECTLY_ON_BREATHLINE",
-      "content": "薄白直贴顾衡气线。",
-      "status": "advanced_but_unresolved",
-      "detail": "本章顾衡气线借暗缝短暂停顿两次避过，仍未脱险。"
+      "loop_id": "CH088_WATER_MEMBRANE_NEXT_EDGE",
+      "content": "水膜下一息可能改沿非铜盘边。",
+      "status": "advanced_as_observable_behavior_only",
+      "detail": "本章薄白确实不贴回铜盘，而贴向血痕外侧、新红点和缺口边；仅记录路径行为，不确认智慧、来源或真实目标。"
     },
     {
-      "loop_id": "CH86_PALM_ROOT_DARK_SEAM_UNSTABLE",
-      "content": "掌根暗缝或许还能借一次。",
-      "status": "advanced_to_failure_risk",
-      "detail": "第二道暗缝极浅且章末已不能稳住水膜。"
-    },
-    {
-      "loop_id": "CH86_NEW_DARK_POINT_SEQUENCE_LOW_CONFIDENCE",
-      "content": "新暗点先于灰痕显影，仅作计时参照。",
+      "loop_id": "CH088_NEW_DARK_POINT_LOW_CONFIDENCE",
+      "content": "新暗点仍只确认先暗后灰和计时参照，不确认本体或来源。",
       "status": "maintained_low_confidence_observation_only",
-      "detail": "本章只增加低处暗点更清楚、先顶、灰痕未浮/后浮等观察。"
+      "detail": "本章继续只记录新暗点先顶/先暗与灰痕后浮的先后关系，沈观澜借此计时；不确认本体、来源、入口、陷阱、救命或真实口。"
+    },
+    {
+      "loop_id": "CH088_GU_HENG_BREATHLINE_NARROWER",
+      "content": "顾衡气线未断但更窄，下一息仍受压。",
+      "status": "advanced",
+      "detail": "本章顾衡多次听令压气、缩短、抽回，气线仍未断但比方才更窄，章末仍处在缺口边压迫下。"
     }
   ],
   "deferred_nodes": [
     {
-      "node_id": "D087_001",
+      "node_id": "D089_001",
       "label": "新暗点性质与本体仍未定",
-      "source": "新暗点先顶；仍只是一粒低处的暗",
+      "source": "新暗点先顶/低低顶/先暗一下，灰痕后浮",
       "confidence": 0.43,
       "status": "deferred_low_confidence_not_committed",
-      "recommendation": "只保留可观察事实；不得确认本体、来源、救命/陷阱、入口、真实口、实体眼、第一本、施封者或最底层。"
+      "recommendation": "只保留可观察的先后顺序和计时参照；不得确认本体、来源、入口、陷阱、救命、真实口、实体眼、第一本、施封者或最底层。"
     },
     {
-      "node_id": "D087_002",
-      "label": "暗缝下一息是否先碎",
-      "source": "下一息若还借暗缝，先碎的也许不是湿灰",
-      "confidence": 0.76,
-      "status": "deferred_observed_risk",
-      "recommendation": "下一章承接为危机钩，不提前确认碎裂对象。"
+      "node_id": "D089_002",
+      "label": "血痕、红点与缺口边的本质解释未定",
+      "source": "薄白贴血痕外侧、新红点外侧和缺口边缘",
+      "confidence": 0.46,
+      "status": "deferred_interpretation_not_committed",
+      "recommendation": "只写成新边风险与路径行为；不得确认入口、陷阱、救命、真实口或水膜智慧/来源。"
     }
   ],
-  "fulfillment_quality": "第87章完整承接直贴气线危机：水膜压向顾衡气线，沈观澜以暗缝争半息，左手代价恶化，顾衡未断但未脱险。新暗点严格低置信处理。",
+  "fulfillment_quality": "第89章完整承接第88章新边危机：薄白从铜盘转向血痕、红点与缺口边的可观察路径，沈观澜以腕骨、铜盘、白玉片和不补缺维持断路，顾衡气线未断但进一步变窄；新暗点继续低置信处理。",
   "low_confidence_not_committed": [
     {
-      "surface": "新暗点/低处一粒暗",
+      "surface": "新暗点",
       "confidence": 0.43,
-      "reason": "正文只确认先顶、灰痕后浮和低处暗点；不确认本体、来源、救命/陷阱、入口、真实口、实体眼、第一本、施封者或最底层。"
+      "reason": "正文仅确认先顶/低低顶/先暗一下、灰痕后浮和被沈观澜用于操作计时；不确认本体、来源、入口、陷阱、救命或真实口。"
     },
     {
-      "surface": "新暗点已证明救命/陷阱/入口等功能",
-      "confidence": 0.18,
-      "reason": "水膜停顿由暗缝与操作先后造成，新暗点仅作计时参照。"
+      "surface": "薄白贴血痕/红点/缺口边的本质解释",
+      "confidence": 0.46,
+      "reason": "正文只可确认贴随与压迫路径；不得外推为水膜智慧、来源、入口、陷阱、救命或真实口。"
     }
   ],
   "pending": []

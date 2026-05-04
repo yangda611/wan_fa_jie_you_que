@@ -1,6 +1,6 @@
 {
-  "chapter": 87,
-  "chapter_title": "直贴气线",
+  "chapter": 89,
+  "chapter_title": "新边",
   "pending": [],
   "disambiguation_log": [
     {
@@ -12,7 +12,7 @@
         "沈观澜",
         "他"
       ],
-      "note": "主角。仍在乙三屋内桌前，以左手和白玉片控制铜盘湿灰暗缝；右袖旧伤发麻但不换手，照缺未开启。"
+      "note": "主角。仍在北四院乙三屋内桌前，以左腕、小指破口、掌根血痕、铜盘湿灰和白玉片维持断边；右袖旧伤被牵动但仍用肘骨压住右臂，不换手，照缺未开启。"
     },
     {
       "entity_id": "gu_heng",
@@ -25,7 +25,7 @@
         "气线",
         "喉底"
       ],
-      "note": "顾衡仍在墙后压住气线。气线短暂消失后挤回一点，只是不曾断，未脱险。"
+      "note": "顾衡在北四院乙二墙后压住气线，按沈观澜命令不吸、不补、少半寸；气线从断处和缺口旁多次缩过，未断、还活着，但比方才更窄。"
     },
     {
       "entity_id": "door_moisture_pressure",
@@ -34,9 +34,10 @@
       "auto_accepted": true,
       "mentions": [
         "薄白",
-        "水膜"
+        "水膜",
+        "冷白"
       ],
-      "note": "薄白水膜绕过散粉旧位直贴气线，碰暗缝短暂停顿后会沿暗缝边继续压向气线。"
+      "note": "薄白水膜没有贴回铜盘，表现为停在血痕外侧、贴向新红点外侧、压在缺口边缘并贴到缺口的边。仅记录可观察路径行为，不确认智慧、来源、入口、陷阱、救命或真实口。"
     },
     {
       "entity_id": "copper_plate_ashes",
@@ -45,10 +46,12 @@
       "auto_accepted": true,
       "mentions": [
         "铜盘",
-        "湿灰薄亮",
-        "暗缝"
+        "盘沿",
+        "盘影",
+        "湿灰",
+        "三处断亮"
       ],
-      "note": "铜盘湿灰继续作为制造暗缝的媒介；第二道极浅暗缝时有时无，章末不再稳定。"
+      "note": "铜盘湿灰继续作为断路和遮断工具：三处断亮被沈观澜错开，血痕、碎亮与盘影不连；盘身由腕骨硬撑且多次滑动。"
     },
     {
       "entity_id": "white_jade_piece",
@@ -60,19 +63,18 @@
         "针缝",
         "冷白"
       ],
-      "note": "针缝冷白只擦旧水线裂口外侧，差点碰进裂口后被压死。"
+      "note": "白玉片只放出针尖冷白，擦在旧水线裂口外侧更远处，随后被压死或收回；不写成旧水线吃冷、打开或修复。"
     },
     {
       "entity_id": "old_waterline",
       "entity_type": "线索/机制边界",
-      "confidence": 0.95,
+      "confidence": 0.94,
       "auto_accepted": true,
       "mentions": [
-        "旧水线",
         "旧水线裂口",
         "裂口"
       ],
-      "note": "旧水线仍不能吃冷，未修复、未打开。"
+      "note": "旧水线裂口仍是危险边界，冷白仅在外侧更远处擦过；正文未确认裂口被打开、修复或吃冷。"
     },
     {
       "entity_id": "fourth_volume",
@@ -80,11 +82,10 @@
       "confidence": 0.95,
       "auto_accepted": true,
       "mentions": [
-        "第四册",
         "第四册冷点",
         "冷点"
       ],
-      "note": "第四册冷点压住裂口下方和更深冷影；与新暗点、灰痕显影先后有关，但不定性。"
+      "note": "第四册冷点继续压下更深冷影，并与新暗点先顶/先暗、灰痕后浮构成可观察先后关系；不延伸解释新暗点本体或来源。"
     },
     {
       "entity_id": "reverse_edge_trace",
@@ -96,7 +97,20 @@
         "反边灰痕"
       ],
       "warning": "中置信沿用为灰痕观察，不扩展为本体解释。",
-      "note": "灰痕作为先后参照：暗点先顶，灰痕未浮或随后浮起。"
+      "note": "反边灰痕仍作为先后参照：新暗点先顶或先暗，灰痕后浮。"
+    },
+    {
+      "entity_id": "wet_powder_residue_points",
+      "entity_type": "临时机制/残余现象",
+      "confidence": 0.93,
+      "auto_accepted": true,
+      "mentions": [
+        "湿灰三点",
+        "三处断亮",
+        "缺口",
+        "湿灰暗处"
+      ],
+      "note": "湿灰断续三点和一粒湿灰暗处构成沈观澜维持断路的关键；三处缺口没有合。"
     },
     {
       "entity_id": "dark_spot",
@@ -104,12 +118,10 @@
       "confidence": 0.43,
       "auto_accepted": false,
       "mentions": [
-        "新暗点",
-        "那粒暗",
-        "一粒低处的暗"
+        "新暗点"
       ],
       "status": "low_confidence_not_committed",
-      "note": "低于确认阈值，不进入pending，不写入entity_deltas/state_deltas；仅保留先暗后灰、低处暗点和计时参照。"
+      "note": "低于确认阈值，不进入entity_deltas/state_deltas；仅保留先顶、低低顶、先暗一下与灰痕后浮的可观察事实和计时参照。不得确认本体、来源、入口、陷阱、救命或真实口。"
     }
   ],
   "low_confidence_not_committed": [
@@ -117,32 +129,59 @@
       "surface": "新暗点",
       "candidate_entity_id": "dark_spot",
       "confidence": 0.43,
-      "reason": "没有确认本体、来源、救命/陷阱、入口、真实口、实体眼、第一本、施封者或最底层。",
+      "reason": "正文只出现先顶/低低顶/先暗一下与灰痕后浮的先后关系，沈观澜借此计时；不能确认本体、来源、入口、陷阱、救命或真实口。",
       "handling": "deferred_only_not_pending"
+    },
+    {
+      "surface": "薄白贴血痕、红点与缺口边的本质解释",
+      "candidate_entity_id": "door_moisture_pressure",
+      "confidence": 0.46,
+      "reason": "正文可确认薄白停在血痕外侧、贴红点外侧、压缺口边并在章末贴到缺口边；不得确认水膜智慧、来源、真实目标、入口、陷阱、救命或真实口。",
+      "handling": "observable_behavior_only_not_pending"
     }
   ],
   "deferred": [
     {
-      "surface": "新暗点先顶、灰痕后浮",
+      "surface": "新暗点先顶/先暗与灰痕后浮",
       "confidence": 0.43,
       "status": "deferred_low_confidence_not_committed",
       "observable_facts": [
-        "第四册冷点压更深冷影时新暗点先顶",
-        "灰痕在其后浮起或暂未浮",
-        "新暗点位于反边灰痕旁更低处且章末更清楚",
-        "沈观澜只用它作撤回冷白的计时参照"
+        "反边灰痕旁新暗点先顶，灰痕后浮",
+        "第四册冷点压更深冷影时新暗点低低顶一下",
+        "新暗点先暗一下，灰痕后浮",
+        "沈观澜借这些先后关系完成白玉片压死、铜盘拧斜和缺口保持"
       ],
       "forbidden_conclusions": [
         "本体",
         "来源",
-        "救命",
-        "陷阱",
         "入口",
+        "陷阱",
+        "救命",
         "真实口",
         "实体眼",
         "第一本",
         "施封者",
         "最底层"
+      ]
+    },
+    {
+      "surface": "血痕、新红点和缺口边成为薄白贴随路径",
+      "confidence": 0.46,
+      "status": "deferred_interpretation_not_committed",
+      "observable_facts": [
+        "薄白停在掌根血痕外侧",
+        "薄白贴向掌根血痕剩下的半圈冷白",
+        "薄白贴到破口新红点外侧",
+        "水膜压在缺口边缘，章末薄白贴到缺口的边"
+      ],
+      "forbidden_conclusions": [
+        "水膜具有智慧",
+        "水膜来源",
+        "水膜真实目标",
+        "血痕或缺口是入口",
+        "血痕或缺口是陷阱",
+        "血痕或缺口能救命",
+        "血痕或缺口是真实口"
       ]
     }
   ],
@@ -171,7 +210,8 @@
       "type": "现象",
       "mentions": [
         "薄白",
-        "水膜"
+        "水膜",
+        "冷白"
       ],
       "confidence": 0.95
     },
@@ -180,8 +220,9 @@
       "type": "物品/媒介",
       "mentions": [
         "铜盘",
-        "湿灰",
-        "暗缝"
+        "盘沿",
+        "盘影",
+        "湿灰"
       ],
       "confidence": 0.97
     },
@@ -190,6 +231,7 @@
       "type": "物品/媒介",
       "mentions": [
         "白玉片",
+        "针缝",
         "冷白"
       ],
       "confidence": 0.96
@@ -201,7 +243,7 @@
         "旧水线裂口",
         "裂口"
       ],
-      "confidence": 0.95
+      "confidence": 0.94
     },
     {
       "id": "fourth_volume",
@@ -220,6 +262,16 @@
         "反边灰痕"
       ],
       "confidence": 0.72
+    },
+    {
+      "id": "wet_powder_residue_points",
+      "type": "临时机制/残余现象",
+      "mentions": [
+        "湿灰三点",
+        "三处断亮",
+        "缺口"
+      ],
+      "confidence": 0.93
     }
   ],
   "entities_new": []

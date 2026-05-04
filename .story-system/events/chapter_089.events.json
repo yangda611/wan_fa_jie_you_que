@@ -1,0 +1,89 @@
+[
+  {
+    "event_id": "CH089_EVT_001",
+    "chapter": 89,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.left_hand_condition",
+      "old": "左手小指破口被盘沿拖过，掌根血痕贴近盘边；左手开始抖并彻底麻，小指扣不住铜盘，只能靠腕骨承重",
+      "new": "小指彻底失去知觉并垂在盘边外，腕骨长时间硬顶铜盘发白，小臂力散；小指破口又被铜边刮出更暗红点，掌根血痕外侧与新红点均被薄白贴住",
+      "source": "第15-16、71-77、135-146、173-175行"
+    }
+  },
+  {
+    "event_id": "CH089_EVT_002",
+    "chapter": 89,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "breathline.status",
+      "old": "气线被压短、逼向墙缝正中后又从断亮和错缝中挤回极细一线；还活着、未断，但比前一息更窄",
+      "new": "气线按沈观澜命令不吸、不补并少半寸，多次从断口、空处和缺口另一侧缩回；未断、还活着，但比方才更窄且被压得发直",
+      "source": "第17-25、45-50、83-103、119-133、159-165行"
+    }
+  },
+  {
+    "event_id": "CH089_EVT_003",
+    "chapter": 89,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "本章可观察到薄白不再贴回完整铜盘，而会沿掌根血痕外侧、半圈冷白、新红点外侧及保留缺口的边缘压近；这只是路径行为观察，不确认水膜本体、来源、智慧、入口、陷阱、救命或真实口。",
+      "rule_category": "水膜路径行为观察",
+      "scope": "铜盘湿灰、掌根血痕、新红点、缺口与顾衡气线之间的这一息",
+      "source": "第3-8、27-33、81-92、145-159、173-179行"
+    }
+  },
+  {
+    "event_id": "CH089_EVT_004",
+    "chapter": 89,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "field": "state",
+      "old": "湿灰薄亮被拆成靠散粉旧位、掌根血痕和桌边遮空残边的三处断续碎亮；三点不连，铜盘轻滑半线后由腕骨顶住",
+      "new": "铜盘由腕骨硬顶成斜势，多次虚提和外拧；三处断亮持续错开，血痕、碎亮、盘影和新红点之间保留缺口，三处缺口没有合",
+      "source": "第31-43、59-65、107-117、139-157行"
+    }
+  },
+  {
+    "event_id": "CH089_EVT_005",
+    "chapter": 89,
+    "event_type": "world_rule_revealed",
+    "subject": "old_waterline",
+    "payload": {
+      "rule_content": "白玉片冷白仍只能擦在旧水线裂口外侧更远处并被及时压死或收回；本章未确认旧水线吃冷、修复、打开、入口或真实口。",
+      "rule_category": "旧水线边界",
+      "scope": "白玉片冷白与旧水线裂口外侧",
+      "source": "第51-54、107-108、155行"
+    }
+  },
+  {
+    "event_id": "CH089_EVT_006",
+    "chapter": 89,
+    "event_type": "character_state_changed",
+    "subject": "white_jade_piece",
+    "payload": {
+      "field": "state",
+      "old": "针缝冷白擦旧水线裂口外侧及更远处，随后被压死",
+      "new": "只放出针尖一点冷白擦旧水线裂口外侧更远处，并在关键时刻压死或收回指腹；不露白以避免形成可沿之边",
+      "source": "第51-54、107-108、155行"
+    }
+  },
+  {
+    "event_id": "CH089_EVT_007",
+    "chapter": 89,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "沈观澜没有补那粒湿灰暗处，顾衡还活着却更窄；下一息，薄白已经贴到缺口的边。",
+      "loop_type": "危机钩",
+      "unanswered_question": "当薄白贴到沈观澜故意留下的缺口边时，他还能否继续阻止血痕、红点、碎亮和盘影合成新边？",
+      "urgency": "immediate",
+      "planted_chapter": 89,
+      "expected_payoff": "第90章承接缺口边被薄白压住后的生死一息",
+      "source": "第167-179行"
+    }
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "event_id": "CH088_EVT_001",
+    "chapter": 88,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "physical.left_hand_condition",
+      "old": "左手小指破口、掌根被咬且几乎不听指令；第二道极浅暗缝已不稳",
+      "new": "左手开始抖并彻底麻，小指扣不住铜盘；掌根因血痕在盘边外侧而不敢贴回，只能以腕骨顶住",
+      "source": "第88-103、160-166行"
+    }
+  },
+  {
+    "event_id": "CH088_EVT_002",
+    "chapter": 88,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "breathline.status",
+      "old": "气线借暗缝短暂停顿两次缩过，未断但未脱险、未恢复吸气",
+      "new": "气线被薄白多次压短、逼向墙缝正中后又从错缝挤回极细一线；仍未断、还活着但更窄",
+      "source": "第21-35、70-86、152-178行"
+    }
+  },
+  {
+    "event_id": "CH088_EVT_003",
+    "chapter": 88,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "本章可观察到薄白在完整暗缝消失后，会沿碎白、断亮处、掌根血痕外侧与新边形成的可见边路贴随或停留；这只是路径行为观察，不确认智慧、来源或真实目标。",
+      "rule_category": "水膜路径行为观察",
+      "scope": "铜盘湿灰、掌根血痕与顾衡气线之间的这一息",
+      "source": "第40-55、90-105、128-141、166-172行"
+    }
+  },
+  {
+    "event_id": "CH088_EVT_004",
+    "chapter": 88,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "field": "state",
+      "old": "第二道极浅暗缝被压出，铜盘薄亮碎开一半；暗缝时有时无且章末不能再稳住水膜",
+      "new": "完整暗缝被沈观澜反向松压拆成三处断续碎亮；铜盘滑动半线后只能靠腕骨顶住，旧办法已碎",
+      "source": "第36-55、142-152、160-184行"
+    }
+  },
+  {
+    "event_id": "CH088_EVT_005",
+    "chapter": 88,
+    "event_type": "world_rule_revealed",
+    "subject": "old_waterline",
+    "payload": {
+      "rule_content": "白玉片冷白仍只在旧水线裂口外侧或更远处擦过，并被沈观澜及时压死；本章未确认旧水线吃冷、修复或打开。",
+      "rule_category": "旧水线边界",
+      "scope": "白玉片冷白与旧水线裂口",
+      "source": "第56-64、118-127、146-150行"
+    }
+  },
+  {
+    "event_id": "CH088_EVT_006",
+    "chapter": 88,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "旧办法碎了，新边也露了；下一息，水膜要沿的未必还是铜盘。",
+      "loop_type": "危机钩",
+      "unanswered_question": "当水膜不再只沿铜盘时，沈观澜还能怎样护住顾衡气线与自己的血痕边？",
+      "urgency": "immediate",
+      "planted_chapter": 88,
+      "expected_payoff": "第89章承接水膜可能改沿新边的危机",
+      "source": "第180-186行"
+    }
+  }
+]
