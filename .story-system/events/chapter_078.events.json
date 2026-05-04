@@ -1,0 +1,127 @@
+[
+  {
+    "event_id": "EVT_078_001",
+    "chapter": 78,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "content": "沈观澜从单纯依赖第四册冷点亮暗，转为观察乙二潮气与石桌边外旧压之间的先后错位、失准和回牵，并只把判断压低为同节奏和不把针孔当唯一口。",
+      "constraints": [
+        "不使用最后一粒干粉",
+        "不坐实旧口",
+        "不说同源",
+        "不确认来源",
+        "不确认第一本",
+        "不确认实体眼"
+      ]
+    }
+  },
+  {
+    "event_id": "EVT_078_002",
+    "chapter": 78,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡仍不能再吸也不能吐，只能压住本能追气；在沈观澜制造的潮气半息失准中，他只吸入比尘还细的一丝气。",
+      "status": "章末靠这一丝气撑住，不能再来一次，仍未安全。"
+    }
+  },
+  {
+    "event_id": "EVT_078_003",
+    "chapter": 78,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "最后一粒干粉在本章始终未被使用。",
+      "status": "干粉仍贴在白玉片针缝旁，保留为旧水线断裂风险下的最后应急资源。"
+    }
+  },
+  {
+    "event_id": "EVT_078_004",
+    "chapter": 78,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线在错位操作后裂出一点小缺口。",
+      "status": "缺口不是断口，章末没有继续裂开，但边缘已经无法合上。"
+    }
+  },
+  {
+    "event_id": "EVT_078_005",
+    "chapter": 78,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "乙二锁孔潮气与第四册冷点亮暗之间不再完全同步：冷点暗前潮气可早半息先压，冷点偏开后潮气又可慢半息才松。",
+      "rule_category": "相持现象——先后错位",
+      "limitation": "只确认本章观察到的先后错位和失准现象；不确认潮气来源、本体、意识、同源关系或完整机制。"
+    }
+  },
+  {
+    "event_id": "EVT_078_006",
+    "chapter": 78,
+    "event_type": "world_rule_revealed",
+    "subject": "right_rear_blank_space",
+    "payload": {
+      "rule_content": "青灰这一次先在边外旧压靠近桌内的一端浮起，而不是先在针孔出现；潮气随后像一时不知道该认针孔还是认边外旧压。",
+      "rule_category": "低置信现象——针孔非唯一参照",
+      "limitation": "三次先后不够定案，只能支持不把针孔当唯一口；不得确认旧口实体、淡青来源、同源关系或第一本真相。"
+    }
+  },
+  {
+    "event_id": "EVT_078_007",
+    "chapter": 78,
+    "event_type": "open_loop_created",
+    "subject": "right_rear_blank_space",
+    "payload": {
+      "content": "石桌边外旧压与乙二锁孔潮气之间出现先后错位、失准和章末回牵，像可能同受旧压牵引。",
+      "loop_type": "低置信空间机制悬念——边外旧压牵潮",
+      "unanswered_question": "边外旧压为何能使乙二锁孔潮气失准和回牵，它与针孔、旧水线、青灰之间究竟是什么关系？",
+      "urgency": "高——该悬念直接影响顾衡呼吸危局和石桌物证读取路径。",
+      "planted_chapter": 78,
+      "expected_payoff": "后续用直接证据验证边外旧压是否牵引潮气，以及牵引范围和代价。"
+    }
+  },
+  {
+    "event_id": "EVT_078_008",
+    "chapter": 78,
+    "event_type": "open_loop_created",
+    "subject": "old_pinhole_under_waterline",
+    "payload": {
+      "content": "青灰不先在针孔出现，沈观澜因此不再把针孔当唯一的口，但针孔来源、淡青/青灰来源和完整功能仍未知。",
+      "loop_type": "物证机制悬念——针孔非唯一口",
+      "unanswered_question": "如果针孔不是唯一的口，边外旧压附近浮现的青灰与针孔黑点、旧水线缺口之间如何相连？",
+      "urgency": "高——针孔是否唯一决定后续解读冷点、旧水线和潮气的方向。",
+      "planted_chapter": 78,
+      "expected_payoff": "后续通过更多先后次序或实证确认针孔与边外旧压的关系。"
+    }
+  },
+  {
+    "event_id": "EVT_078_009",
+    "chapter": 78,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "乙二锁孔外潮气不再完全听冷点亮暗，并在章末向右后侧空白方向偏出一线白，像被边外旧压回牵。",
+      "loop_type": "现象悬念——潮气失准与回牵",
+      "unanswered_question": "潮气为什么会从只随冷点亮暗压锁，变成向石桌边外旧压方向偏移和等待？",
+      "urgency": "中高——潮气仍贴锁孔，顾衡仍未脱险。",
+      "planted_chapter": 78,
+      "expected_payoff": "后续确认潮气是否可被持续错位、误认或引离锁孔。"
+    }
+  },
+  {
+    "event_id": "EVT_078_010",
+    "chapter": 78,
+    "event_type": "open_loop_created",
+    "subject": "sealed_eye_hook",
+    "payload": {
+      "content": "‘旧口’在本章被提出又立刻压低为旧痕/旧压；它像曾被压回去后不许留痕，但真实对象、施压者和性质未知。",
+      "loop_type": "封痕类比悬念——旧口不可落实",
+      "unanswered_question": "石桌边外看不见的旧压究竟曾压住什么，为什么会与潮气错位和青灰浮现相连？",
+      "urgency": "中高——该悬念关系到封痕/封眼钩子的后续解释。",
+      "planted_chapter": 78,
+      "expected_payoff": "后续以直接证据确认旧痕/旧压背后的对象，而非提前坐实为实体口或实体眼。"
+    }
+  }
+]
