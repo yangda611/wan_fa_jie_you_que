@@ -1,62 +1,71 @@
 {
-  "chapter": 69,
-  "chapter_title": "第二下",
-  "plan_source": "第68章章末错位只骗过一息，门外潮气与第二下追索仍未解除的追踪危机钩",
+  "chapter": 70,
+  "chapter_title": "乙二",
+  "plan_source": "第69章章末第四册水痕第二道细线转向乙二，顾衡与旧册/夜规关联待揭示的转移危机钩",
   "review_score": 100,
-  "review_result_summary": "0个问题：0个阻断，0个高优；上一轮第90-139行动作后解释模板重复问题已复核，未检出复发。",
+  "review_result_summary": "0个问题：0个阻断，0个高优",
   "planned_nodes": [
     {
-      "id": "second_strike_recognizes_route",
-      "content": "承接第四册水痕第二下追索，展示其不再找同一个落空位置，而开始借门缝潮气、夜灯阵旧脉和声音确认路径。"
+      "id": "waterline_reaches_yier_wallroot",
+      "content": "承接第69章冷线转向乙二，展示它并非直扑乙二门，而是贴向乙三与乙二之间墙根旧痕。"
     },
     {
-      "id": "shen_maintains_no_zhaoque",
-      "content": "沈观澜继续不开门、不开照缺，不挪动第四册，用铜盘、灰影、灯影和白玉片空白边干扰冷线。"
+      "id": "old_pulse_account_revealed",
+      "content": "揭示墙根旧脉与北四院旧账有关，水痕这一息不是先认人，而是认账。"
     },
     {
-      "id": "gu_heng_more_knowledge",
-      "content": "顾衡隔墙给出更精确的半句提示，显示他知道灯光、第二声与门外东西的规则，但仍不明说全部。"
+      "id": "gu_heng_forced_to_answer_half",
+      "content": "顾衡继续只说半句，但被沈观澜逼出关键字‘账’，并承认说全了会被听见。"
     },
     {
-      "id": "second_strike_redirects_to_yier",
-      "content": "第二下没有落到沈观澜身上，却也未落空；水痕分出第二道细线转向乙二，危机转移到顾衡。"
+      "id": "fourth_volume_yier_account_link",
+      "content": "建立第四册与乙二墙内旧账的双端牵连，说明这笔账不从沈观澜借书开始。"
+    },
+    {
+      "id": "crisis_locks_onto_yier",
+      "content": "门外无脚步潮气离开两门之间并贴到乙二门前，危机从沈观澜侧进一步压向顾衡。"
     }
   ],
   "covered_nodes": [
     {
-      "id": "second_strike_recognizes_route",
+      "id": "waterline_reaches_yier_wallroot",
       "status": "covered",
-      "evidence": "水痕不再朝白玉片或门，而先嗅门缝残潮、借外面的潮找屋里；远处一滴水声落下时，冷线被声音牵住并拉直。"
+      "evidence": "冷线没有贴乙二门去，而是贴乙三和乙二之间墙脚；墙脚石缝旧灵纹压痕被水意逼出灰白旧色。"
     },
     {
-      "id": "shen_maintains_no_zhaoque",
+      "id": "old_pulse_account_revealed",
       "status": "covered",
-      "evidence": "沈观澜明确判断不能开门、不能开照缺、不能挪第四册，只用铜盘半分移位、盘底灰影、暗灯斜影和翻起白玉片空白边制造偏差。"
+      "evidence": "沈观澜问旧脉记谁，顾衡答‘不是谁’、‘账’，冷线随即从细白变冷白并钉在旧脉折角上。"
     },
     {
-      "id": "gu_heng_more_knowledge",
+      "id": "gu_heng_forced_to_answer_half",
       "status": "covered",
-      "evidence": "顾衡先说‘灯别回正’，后又提醒‘别让它听第二声’；沈观澜据此判断顾衡早知道声音也是路，且不是普通新邻居。"
+      "evidence": "顾衡先让沈观澜别碰书，又说‘说全了，它听得见’，但仍只用‘账’和‘不是你借的第一本’给出半句。"
     },
     {
-      "id": "second_strike_redirects_to_yier",
+      "id": "fourth_volume_yier_account_link",
       "status": "covered",
-      "evidence": "冷线退回第四册到一半后分出第二道更细的线，沿桌脚和地面滑向墙根，方向不是门而是乙二；顾衡呼吸同时停住。"
+      "evidence": "冷线从旧脉折角分出针尾朝桌脚回探；沈观澜判断一端在第四册，一端在乙二墙内，顾衡补出‘不是你借的第一本’。"
+    },
+    {
+      "id": "crisis_locks_onto_yier",
+      "status": "covered",
+      "evidence": "门外潮气从两间门之间移开贴到乙二门前，乙二门缝青线断成两截，锁孔铜沿和旧脉折角同时冷白。"
     }
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "id": "no_second_sound_micro_rule",
-      "content": "白玉片边角一声轻叩几乎引来锁孔潮气，沈观澜停止动作，三息内没有第二声后门外寒意才退开。"
+      "id": "not_person_but_account_rule",
+      "content": "沈观澜据冷线反应判断它至少这一息不先认人，而是认北四院旧阵留下的账。"
     },
     {
-      "id": "blank_jade_edge_misdirection",
-      "content": "翻起白玉片露出的空白玉色可让水痕若认时辰则失望、若认白玉则偏，最终冷线落到空白边缘而非沈观澜。"
+      "id": "speech_itself_remains_path",
+      "content": "顾衡的衣料轻响会让冷线停住；‘账’字使冷线骤亮，说明声音既能引路，也能触发旧账反应。"
     },
     {
-      "id": "gu_heng_identity_suspicion_escalates",
-      "content": "沈观澜确认顾衡知道灯不能回正、第二声会被听见、门外东西不是巡夜弟子，因而怀疑他不该只是新邻居。"
+      "id": "unknown_first_borrower_loop",
+      "content": "顾衡说‘不是你借的第一本’，把第四册旧账前推到沈观澜借书之前，埋下未知第一借书人的悬念。"
     }
   ],
   "deferred_to_volume_2": []

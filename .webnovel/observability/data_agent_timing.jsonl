@@ -741,3 +741,14 @@
 {"timestamp": "2026-05-04T11:46:01.604145", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 15}
 {"timestamp": "2026-05-04T11:46:02.227993", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 19}
 {"timestamp": "2026-05-04T11:46:02.827923", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 白玉片"}
+{"timestamp": "2026-05-04T11:58:13.791118", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 27}
+{"timestamp": "2026-05-04T11:58:29.925123", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 23}
+{"timestamp": "2026-05-04T11:58:42.947445", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 21, "error_code": "NOT_FOUND", "error_message": "未找到实体: 旧册"}
+{"timestamp": "2026-05-04T11:58:43.500675", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 18, "error_code": "NOT_FOUND", "error_message": "未找到实体: 第四册"}
+{"timestamp": "2026-05-04T11:58:44.059347", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T12:00:39.519441", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 31}
+{"timestamp": "2026-05-04T12:00:43.397006", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-04T12:01:49.735589", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 27, "error_code": "NOT_FOUND", "error_message": "未找到别名: 白玉片"}
+{"timestamp": "2026-05-04T12:01:54.788463", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T12:01:58.053108", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}
+{"timestamp": "2026-05-04T12:02:01.265001", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 14}

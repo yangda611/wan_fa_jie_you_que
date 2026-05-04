@@ -1,0 +1,148 @@
+[
+  {
+    "event_id": "ch0070_state_shen_guanlan_mental_old_account",
+    "chapter": 70,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "mental_state",
+      "old": "高度戒备且判断更冷——明确第二下开始认路与声音，确认顾衡掌握不应属于新邻居的夜规知识；第二下未落自身却转向乙二后保持沉默观察",
+      "new": "高度克制且主动逼问——在不发出第二声、不补顾衡漏洞的前提下，判断冷线这一息不是先认人而是认账，并推定顾衡或乙二墙后背着北四院旧阵旧账",
+      "description": "沈观澜从冷线、顾衡半句和旧脉反应中推断出认账逻辑，并保持桌面错位与沉默控制。"
+    }
+  },
+  {
+    "event_id": "ch0070_state_shen_guanlan_zhaoque_cost",
+    "chapter": 70,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "field": "ability.zhaoque.current_cost_baseline",
+      "old": "右手食指表层在第二下追索中维持四点六并一度失去指腹触觉，骨面四点八贴骨发冷；仍未开启照缺",
+      "new": "右手食指表层四点六不退，骨面四点八贴骨发冷；章末表层四点六回落一线又被骨面冷意顶住，全程仍未开启照缺",
+      "description": "沈观澜右手麻意扩大并被骨面冷意顶住，但仍只用左手控铜盘，没有开启照缺。"
+    }
+  },
+  {
+    "event_id": "ch0070_state_gu_heng_knowledge_old_account",
+    "chapter": 70,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "knowledge",
+      "old": "知道灯不能回正、第二声会被水痕或门外潮气听见，并知道门外的东西不是巡夜弟子；其夜规知识超出普通北四院新邻居",
+      "new": "知道墙根旧脉与旧账有关，知道第四册不能碰、话不能说全否则外物能听见，并暗示这笔账不是从沈观澜借第四册开始",
+      "description": "顾衡被逼出‘账’、‘说全了，它听得见’和‘不是你借的第一本’，暴露更深旧账知识。"
+    }
+  },
+  {
+    "event_id": "ch0070_state_gu_heng_hidden_old_account",
+    "chapter": 70,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "field": "hidden_history",
+      "old": "不只是普通新邻居的嫌疑加深；可能与第四册水痕、北四院夜规或门外无脚步者有旧关联",
+      "new": "顾衡身上或其乙二墙后疑似背有一笔北四院旧阵留下的账；第四册水痕认账时直接压向其所在乙二，但他仍隐瞒账的主体和第一借书人",
+      "description": "沈观澜判断顾衡住在乙二并非偶然，乙二墙后或顾衡身上承载旧阵账。"
+    }
+  },
+  {
+    "event_id": "ch0070_state_fourth_volume_account_target",
+    "chapter": 70,
+    "event_type": "character_state_changed",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "field": "risk",
+      "old": "旧册水痕第二下未落沈观澜却未落空；退回旧册中途分出第二道细线沿桌脚和地面转向乙二，表明追索可改向邻近知情者或另一条路径",
+      "new": "旧册水痕第二下转向乙二后钉住乙三与乙二墙根旧脉折角；它暂不先认人，而是认北四院旧阵留下的账，并把第四册与乙二墙内旧账两端牵住",
+      "description": "第四册冷线从乙三桌脚连到乙二墙根旧脉，并因‘账’字确认账痕反应。"
+    }
+  },
+  {
+    "event_id": "ch0070_rel_fourth_volume_gu_heng_old_account",
+    "chapter": 70,
+    "event_type": "relationship_changed",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "to_entity": "gu_heng",
+      "relationship_type": "旧账牵连/追索压迫",
+      "description": "第四册水痕钉住乙二侧旧脉折角并因‘账’字冷白，顾衡承认这不是沈观澜借的第一本，显示他与更早旧账有关。"
+    }
+  },
+  {
+    "event_id": "ch0070_rel_gu_heng_shen_half_truth",
+    "chapter": 70,
+    "event_type": "relationship_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "to_entity": "shen_guanlan",
+      "relationship_type": "半句合作/互相试探",
+      "description": "顾衡提醒沈观澜别碰书并解释不能说全，沈观澜则通过换问法逼出‘账’而不替顾衡补漏洞。"
+    }
+  },
+  {
+    "event_id": "ch0070_rule_beisi_yuan_old_account_trace",
+    "chapter": 70,
+    "event_type": "world_rule_revealed",
+    "subject": "beisi_yuan",
+    "payload": {
+      "rule_category": "北四院旧阵账痕",
+      "scope": "北四院乙二乙三墙根旧灵纹/第四册水痕/门外无脚步潮气",
+      "rule_content": "北四院乙二与乙三之间墙根旧灵纹压痕不只导路，还可能记录旧阵留下的账；第四册水痕会沿旧脉显出灰白折角，并对‘账’字、声音和呼吸产生响应。"
+    }
+  },
+  {
+    "event_id": "ch0070_rule_fourth_volume_recognizes_account",
+    "chapter": 70,
+    "event_type": "world_rule_revealed",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "rule_category": "第四册水痕认账机制",
+      "scope": "第四册旧册/乙二墙内旧脉/旧借书记录",
+      "rule_content": "第四册水痕这一息不是先认人，而是认账；其账线一端牵第四册，一端牵乙二墙内旧脉，并且该账不是从沈观澜借第四册开始。"
+    }
+  },
+  {
+    "event_id": "ch0070_loop_gu_heng_old_account",
+    "chapter": 70,
+    "event_type": "open_loop_created",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡或其所在乙二墙后疑似背着一笔北四院旧阵留下的账；他知道‘说全了，它听得见’，却只透露‘不是你借的第一本’。",
+      "loop_type": "旧账身份悬疑",
+      "unanswered_question": "顾衡与北四院旧阵账到底是什么关系？这笔账的主体是谁？",
+      "urgency": 9,
+      "planted_chapter": 70,
+      "expected_payoff": "后续揭示顾衡旧账来源、他为何住在乙二，以及门外潮气为何转向他"
+    }
+  },
+  {
+    "event_id": "ch0070_loop_unknown_first_borrower",
+    "chapter": 70,
+    "event_type": "open_loop_created",
+    "subject": "fourth_volume_old_technique",
+    "payload": {
+      "content": "顾衡说第四册关联的账‘不是你借的第一本’，说明水痕追索的旧账早于沈观澜借书，另有未知第一借书人或第一笔账。",
+      "loop_type": "旧册来源悬疑",
+      "unanswered_question": "第四册之前的第一本是谁借的？那笔旧账为何会牵到乙二？",
+      "urgency": 8,
+      "planted_chapter": 70,
+      "expected_payoff": "后续揭示第四册旧账的起点、前任借书人和北四院旧阵记录"
+    }
+  },
+  {
+    "event_id": "ch0070_loop_yier_door_crisis",
+    "chapter": 70,
+    "event_type": "open_loop_created",
+    "subject": "beisi_yuan_yier",
+    "payload": {
+      "content": "门外无脚步潮气最终贴到乙二门前，乙二门缝青线被压断成两截，锁孔铜沿与墙根旧脉折角同时冷白。",
+      "loop_type": "即时危机",
+      "unanswered_question": "门外潮气下一步会如何进入或压迫乙二，顾衡会不会被迫开口或暴露应对手段？",
+      "urgency": 10,
+      "planted_chapter": 70,
+      "expected_payoff": "下一章承接乙二门前潮气压迫，处理顾衡当前危机"
+    }
+  }
+]
