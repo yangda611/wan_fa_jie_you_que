@@ -1,0 +1,837 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 76,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_076.json",
+    "review": "chapter_076.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "id": "pinhole_not_break_or_inlet",
+        "content": "沈观澜根据淡青露出时潮气贴锁孔、湿白灰斑靠近时针孔不亮等反应，排除针孔只是破口或进水口，但不确认真实功能。"
+      },
+      {
+        "id": "seal_mark_connection",
+        "content": "针孔淡青与右后侧缺角同显同淡，沈观澜只确认二者同受封痕影响，不把它说成眼或实体。"
+      },
+      {
+        "id": "rhythm_used_for_gu_heng",
+        "content": "沈观澜发现冷点亮暗、针孔收露青和乙二潮气压锁/失准共享节奏，并短暂利用半息窗口让顾衡吸气。"
+      },
+      {
+        "id": "resource_depletion",
+        "content": "铜盘最后干灰被进一步消耗成细粉，白玉片针缝不能随意放长，后续防线更弱。"
+      },
+      {
+        "id": "right_rear_pressure_line",
+        "content": "右后侧空白缺角内侧出现细压线/闭合旧痕，但来源、曾压物和是否第一本都保持未知。"
+      },
+      {
+        "id": "avoid_forbidden_uncertainty",
+        "content": "未知‘第一本/门外潮气/针孔来源/封眼实体/右后侧空白位置/谁让它闭上’只作为open_loop或low_confidence_not_committed，不放入pending阻断项。"
+      }
+    ],
+    "covered_nodes": [
+      {
+        "id": "pinhole_not_break_or_inlet",
+        "status": "covered",
+        "detail": "正文第30-36行明确排除破口和进水口：若是破口潮气应顺孔压进桌面，若是进水口湿白灰斑靠近时该亮；两者均不符。"
+      },
+      {
+        "id": "seal_mark_connection",
+        "status": "covered",
+        "detail": "正文第102-115行显示湿白灰斑压住旧水线外侧时针孔像被盖住、右后侧缺角也淡下；沈观澜心中只留‘封痕’，并判断二者同受一层封痕影响。"
+      },
+      {
+        "id": "rhythm_used_for_gu_heng",
+        "status": "covered",
+        "detail": "正文第122-158行沈观澜确认旧水线、针孔、锁孔潮气不是一条线但吃同一节奏，并在冷点回亮的半息让顾衡吸气后立刻叫停。"
+      },
+      {
+        "id": "resource_depletion",
+        "status": "covered",
+        "detail": "正文第20、78-80、70-74行显示白玉片针缝短到几乎只剩一粒白、不能随意放长，最后一点干灰被针缝带成两粒细粉，下一次未必挡住冷点。"
+      },
+      {
+        "id": "right_rear_pressure_line",
+        "status": "covered",
+        "detail": "正文第50-55、82-88、160-188行显示右后侧缺角与针孔斜缺相对，缺角内侧浮出细压线，章末闭合旧痕被重新压住半线；曾压何物仍未定。"
+      },
+      {
+        "id": "avoid_forbidden_uncertainty",
+        "status": "covered",
+        "detail": "disambiguation_result.pending为空；第一本、门外潮气、针孔来源、封眼实体、右后侧空白位置、谁让它闭上均仅作为open_loop或low_confidence_not_committed处理。"
+      }
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "id": "gu_heng_micro_movement_risk",
+        "content": "顾衡牙齿极轻碰响也会让冷线亮起、潮气猛贴锁孔；说明其生理失控仍是压门风险。",
+        "integration": "记录为顾衡状态变化和门外潮气反应，不提交为独立行动事件。"
+      },
+      {
+        "id": "do_not_say_eye_constraint",
+        "content": "沈观澜明确不把‘眼’说出口，因为说了门外潮气也许就知道该看哪里。",
+        "integration": "记录为封痕/封眼悬念的语言风险限制，不确认门外潮气具备意识。"
+      }
+    ]
+  },
+  "review_result": {
+    "issues": [],
+    "summary": "审查完成：第76章已针对上一轮章末‘眼皮动’问题完成降调。当前结尾改为‘细压线向内收窄了一点’以及‘像灯影和冷点错开时，桌面下面那道闭合旧痕被重新压住了半线’，动作来源被压回灯影、冷点错位和旧痕受压的痕迹层面，没有把旧孔、封痕或‘眼皮’写成具备主动活动的活物。全章继续维持沈观澜谨慎试探的判断方式，明确保留‘封痕’、‘不是眼’、‘判断仍不够稳’等低确认度表达；顾衡状态、乙二锁孔潮气、第四册冷点、铜盘灰粉与白玉片针缝的消耗关系承接第75章，时间线和因果链连续。未发现设定冲突、角色行为失衡、叙事断裂或明显AI味。"
+  },
+  "fulfillment_result": {
+    "chapter": 76,
+    "chapter_title": "封眼",
+    "plan_source": "承接第75章末尾：旧水线下针孔渗出淡青，被第四册冷点舔住后牵动冷点暗下和乙二锁孔潮气贴回；右后侧空白缺角与针孔斜缺相对；顾衡仍在墙后靠极窄气息支撑；沈观澜需要继续在不碰孔、不盯孔太久、不确认未知来源的限制下读取封痕。复用review_results.json审查通过结论。",
+    "review_score": 100,
+    "review_result_summary": "审查完成：第76章已针对上一轮章末‘眼皮动’问题完成降调。当前结尾改为‘细压线向内收窄了一点’以及‘像灯影和冷点错开时，桌面下面那道闭合旧痕被重新压住了半线’，动作来源被压回灯影、冷点错位和旧痕受压的痕迹层面，没有把旧孔、封痕或‘眼皮’写成具备主动活动的活物。全章继续维持沈观澜谨慎试探的判断方式，明确保留‘封痕’、‘不是眼’、‘判断仍不够稳’等低确认度表达；顾衡状态、乙二锁孔潮气、第四册冷点、铜盘灰粉与白玉片针缝的消耗关系承接第75章，时间线和因果链连续。未发现设定冲突、角色行为失衡、叙事断裂或明显AI味。",
+    "planned_nodes": [
+      {
+        "id": "pinhole_not_break_or_inlet",
+        "content": "沈观澜根据淡青露出时潮气贴锁孔、湿白灰斑靠近时针孔不亮等反应，排除针孔只是破口或进水口，但不确认真实功能。"
+      },
+      {
+        "id": "seal_mark_connection",
+        "content": "针孔淡青与右后侧缺角同显同淡，沈观澜只确认二者同受封痕影响，不把它说成眼或实体。"
+      },
+      {
+        "id": "rhythm_used_for_gu_heng",
+        "content": "沈观澜发现冷点亮暗、针孔收露青和乙二潮气压锁/失准共享节奏，并短暂利用半息窗口让顾衡吸气。"
+      },
+      {
+        "id": "resource_depletion",
+        "content": "铜盘最后干灰被进一步消耗成细粉，白玉片针缝不能随意放长，后续防线更弱。"
+      },
+      {
+        "id": "right_rear_pressure_line",
+        "content": "右后侧空白缺角内侧出现细压线/闭合旧痕，但来源、曾压物和是否第一本都保持未知。"
+      },
+      {
+        "id": "avoid_forbidden_uncertainty",
+        "content": "未知‘第一本/门外潮气/针孔来源/封眼实体/右后侧空白位置/谁让它闭上’只作为open_loop或low_confidence_not_committed，不放入pending阻断项。"
+      }
+    ],
+    "covered_nodes": [
+      {
+        "id": "pinhole_not_break_or_inlet",
+        "status": "covered",
+        "detail": "正文第30-36行明确排除破口和进水口：若是破口潮气应顺孔压进桌面，若是进水口湿白灰斑靠近时该亮；两者均不符。"
+      },
+      {
+        "id": "seal_mark_connection",
+        "status": "covered",
+        "detail": "正文第102-115行显示湿白灰斑压住旧水线外侧时针孔像被盖住、右后侧缺角也淡下；沈观澜心中只留‘封痕’，并判断二者同受一层封痕影响。"
+      },
+      {
+        "id": "rhythm_used_for_gu_heng",
+        "status": "covered",
+        "detail": "正文第122-158行沈观澜确认旧水线、针孔、锁孔潮气不是一条线但吃同一节奏，并在冷点回亮的半息让顾衡吸气后立刻叫停。"
+      },
+      {
+        "id": "resource_depletion",
+        "status": "covered",
+        "detail": "正文第20、78-80、70-74行显示白玉片针缝短到几乎只剩一粒白、不能随意放长，最后一点干灰被针缝带成两粒细粉，下一次未必挡住冷点。"
+      },
+      {
+        "id": "right_rear_pressure_line",
+        "status": "covered",
+        "detail": "正文第50-55、82-88、160-188行显示右后侧缺角与针孔斜缺相对，缺角内侧浮出细压线，章末闭合旧痕被重新压住半线；曾压何物仍未定。"
+      },
+      {
+        "id": "avoid_forbidden_uncertainty",
+        "status": "covered",
+        "detail": "disambiguation_result.pending为空；第一本、门外潮气、针孔来源、封眼实体、右后侧空白位置、谁让它闭上均仅作为open_loop或low_confidence_not_committed处理。"
+      }
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "id": "gu_heng_micro_movement_risk",
+        "content": "顾衡牙齿极轻碰响也会让冷线亮起、潮气猛贴锁孔；说明其生理失控仍是压门风险。",
+        "integration": "记录为顾衡状态变化和门外潮气反应，不提交为独立行动事件。"
+      },
+      {
+        "id": "do_not_say_eye_constraint",
+        "content": "沈观澜明确不把‘眼’说出口，因为说了门外潮气也许就知道该看哪里。",
+        "integration": "记录为封痕/封眼悬念的语言风险限制，不确认门外潮气具备意识。"
+      }
+    ],
+    "nodes": [
+      {
+        "node_id": "FUL_076_001",
+        "label": "针孔非破口/非进水口",
+        "source": "淡青、潮气、湿白灰斑反应",
+        "status": "covered",
+        "detail": "针孔表现不符合普通破口或进水口；这只是排除法推进，不确认针孔完整功能。"
+      },
+      {
+        "node_id": "FUL_076_002",
+        "label": "封痕同动确认",
+        "source": "针孔淡青与右后侧缺角显淡",
+        "status": "covered",
+        "detail": "针孔和右后侧空白不是水路直接相连，而是同受一层封痕影响；沈观澜只确认封痕，不说眼。"
+      },
+      {
+        "node_id": "FUL_076_003",
+        "label": "半息节奏救顾衡",
+        "source": "冷点亮暗与潮气失准",
+        "status": "covered",
+        "detail": "沈观澜发现冷点暗/亮与针孔收露青、潮气压锁/失准同节奏，并借回亮半息让顾衡吸入极薄一丝气。"
+      },
+      {
+        "node_id": "FUL_076_004",
+        "label": "右后侧闭合旧痕",
+        "source": "缺角内侧细压线",
+        "status": "covered",
+        "detail": "右后侧缺角内侧出现像闭合折痕的细压线，章末被重新压住半线；不确认为活物动作或实体眼。"
+      },
+      {
+        "node_id": "FUL_076_005",
+        "label": "余灰资源更少",
+        "source": "最后干灰散粉",
+        "status": "covered",
+        "detail": "最后一点干灰散成两粒细粉，后续未必还能挡住冷点；白玉片针缝也不能随意放长。"
+      },
+      {
+        "node_id": "FUL_076_006",
+        "label": "未知项不阻断",
+        "source": "用户指令",
+        "status": "covered",
+        "detail": "第一本、门外潮气、针孔来源、封眼实体、右后侧空白位置、谁让它闭上均未进入pending阻断。"
+      }
+    ],
+    "open_loops_from_prev": [
+      {
+        "loop_id": "CH75_UNKNOWN_FIRST_BOOK",
+        "content": "第一本本体、位置和持有者仍未知；右后侧空白可能与第一本相关但不可确认。",
+        "status": "maintained",
+        "detail": "本章右后侧空白缺角和细压线推进明显，但未出现第一本直接信息。"
+      },
+      {
+        "loop_id": "CH75_RIGHT_REAR_BLANK_SPACE",
+        "content": "右后侧空白显出长期压物干白边缘和缺角，缺角正对针孔斜缺；曾压何物未知。",
+        "status": "advanced",
+        "detail": "本章确认缺角与针孔淡青同显同淡，并在缺角内侧出现细压线/闭合旧痕；曾压何物仍未知。"
+      },
+      {
+        "loop_id": "CH75_OLD_PINHOLE_UNDER_WATERLINE",
+        "content": "针孔来源、完整功能、淡青来源与封过之物未知。",
+        "status": "advanced",
+        "detail": "本章排除普通破口和进水口，并确认针孔与右后侧空白同受封痕影响；来源和完整功能仍未知。"
+      },
+      {
+        "loop_id": "CH75_DOOR_MOISTURE_PRESSURE",
+        "content": "乙二门外潮气来源、本体及与旧水线/针孔/右后侧关系未知。",
+        "status": "advanced",
+        "detail": "本章潮气被证明与冷点亮暗节奏同步压锁/失准，但不是与针孔一条线；来源仍未知。"
+      },
+      {
+        "loop_id": "CH75_SEALED_EYE_HOOK",
+        "content": "针孔更像曾被封过的一只眼，但眼是否实体、封它者和目的未知。",
+        "status": "advanced_but_not_confirmed",
+        "detail": "本章将该钩子压低为封痕与闭合旧痕层面；沈观澜明确不是眼、先是封痕，仍不确认实体。"
+      }
+    ],
+    "deferred_nodes": [
+      {
+        "node_id": "D076_001",
+        "label": "第一本真实身份/持有者/当前位置",
+        "source": "右后侧空白缺角与闭合旧痕继续推进",
+        "recommendation": "继续保持悬念，不把右后侧空白或闭合旧痕直接确认为第一本位置。"
+      },
+      {
+        "node_id": "D076_002",
+        "label": "门外潮气来源",
+        "source": "潮气与冷点亮暗共享节奏",
+        "recommendation": "只记录压锁/失准节奏和顾衡失控反应；不确认同源或本体。"
+      },
+      {
+        "node_id": "D076_003",
+        "label": "针孔来源与淡青来源",
+        "source": "针孔被排除为破口/进水口并与封痕同动",
+        "recommendation": "作为高优先级悬念保留；当前只提交排除法现象与open_loop。"
+      },
+      {
+        "node_id": "D076_004",
+        "label": "封眼实体/封痕对象",
+        "source": "封痕、不是眼、细压线和闭合旧痕",
+        "recommendation": "不要实体化为真实眼睛、活物或规则全貌；待后续直接揭示封印对象再提交。"
+      },
+      {
+        "node_id": "D076_005",
+        "label": "右后侧空白曾压何物/空白位置含义",
+        "source": "缺角、干白边和细压线",
+        "recommendation": "只记录长期压物痕迹、缺角方向和封痕同动，不确认具体物件。"
+      },
+      {
+        "node_id": "D076_006",
+        "label": "谁让它闭上",
+        "source": "章末闭合旧痕被重新压住半线",
+        "recommendation": "只作为open_loop问题保留；不把旧痕变化写成主动动作或外部施令已确认。"
+      }
+    ],
+    "fulfillment_quality": "第76章完整覆盖封痕线索推进：沈观澜排除针孔普通破口/进水口的解释，发现针孔淡青、右后侧缺角和门外潮气共享冷点亮暗节奏；他利用半息失准让顾衡吸到一丝气，同时消耗最后干灰。‘封眼’被严格压低为封痕、细压线和闭合旧痕层面的悬念，没有实体化或写成活物动作。所有不确定项均未进入pending，accepted_events只使用允许的event_type，chapter-commit应可接受。"
+  },
+  "disambiguation_result": {
+    "chapter": 76,
+    "chapter_title": "封眼",
+    "pending": [],
+    "disambiguation_log": [
+      {
+        "entity_id": "shen_guanlan",
+        "confidence": 0.99,
+        "auto_accepted": true,
+        "mentions": [
+          "沈观澜"
+        ],
+        "note": "主角。本章继续以左手、铜盘、湿白灰斑、干灰和白玉片针缝控制第四册冷点、旧水线、乙二旧脉和顾衡气息；他明确排除针孔只是破口/进水口的答案，但仍把封痕与眼的判断压低为谨慎观察。"
+      },
+      {
+        "entity_id": "gu_heng",
+        "confidence": 0.98,
+        "auto_accepted": true,
+        "mentions": [
+          "顾衡",
+          "墙后",
+          "胸口的气"
+        ],
+        "note": "顾衡仍在乙二墙后濒危，气息极窄；牙齿轻碰、胸口气晃都会牵动冷线和门外潮气。沈观澜利用冷点亮暗节奏让他只在半息失准中吸气，并要求立即停住。"
+      },
+      {
+        "entity_id": "yi_er_room",
+        "confidence": 0.94,
+        "auto_accepted": true,
+        "mentions": [
+          "乙二",
+          "乙二锁孔",
+          "门缝",
+          "锁孔",
+          "乙二旧脉",
+          "墙根冷线"
+        ],
+        "note": "相邻房间/旧账节点。锁孔外潮气与乙二旧脉继续参与本章半线相持：冷点暗/亮、针孔淡青、顾衡气息都会改变压门准头。"
+      },
+      {
+        "entity_id": "stone_table",
+        "confidence": 0.93,
+        "auto_accepted": true,
+        "mentions": [
+          "石桌",
+          "桌面",
+          "右后侧空白",
+          "干白边",
+          "旧痕"
+        ],
+        "note": "核心物证面。本章针孔、旧水线、右后侧缺角、细压线和桌面下面闭合旧痕共同构成封痕线索，但不能实体化为活物。"
+      },
+      {
+        "entity_id": "fourth_volume",
+        "confidence": 0.97,
+        "auto_accepted": true,
+        "mentions": [
+          "第四册",
+          "第四册右下角",
+          "冷点",
+          "水痕"
+        ],
+        "note": "第四册冷点舔住针孔淡青时会暗下去；右下角水痕补亮后冷点压回针孔边。其亮暗节奏可被沈观澜短暂用于让乙二潮气失准。"
+      },
+      {
+        "entity_id": "old_waterline",
+        "confidence": 0.91,
+        "auto_accepted": true,
+        "mentions": [
+          "旧水线",
+          "旧水痕",
+          "水线"
+        ],
+        "note": "旧水线继续被冷点咬薄，薄到能看见底下黑点；沈观澜必须避免它断开。旧水线仍是封痕/针孔/冷点相持中的边界介质，来源未知。"
+      },
+      {
+        "entity_id": "old_pinhole_under_waterline",
+        "confidence": 0.76,
+        "auto_accepted": false,
+        "mentions": [
+          "针孔",
+          "黑点",
+          "斜缺",
+          "淡青"
+        ],
+        "note": "低置信悬念推进：本章排除其只是普通破口或进水口；淡青只在冷点暗下的半息露出，且与右后侧缺角同步显/淡。来源、功能、谁留下仍未知，只提交open_loop或低置信状态。"
+      },
+      {
+        "entity_id": "right_rear_blank_space",
+        "confidence": 0.72,
+        "auto_accepted": false,
+        "mentions": [
+          "右后侧空白",
+          "缺角",
+          "干白",
+          "压线",
+          "闭合旧痕"
+        ],
+        "note": "低置信空间悬念推进：右后侧缺角边缘在针孔淡青露出时冷一下、浮出缺口影，冷点回亮时出现类似闭合折痕的细压线；仍不确认曾压何物、是否第一本或完整路径。"
+      },
+      {
+        "entity_id": "sealed_eye_hook",
+        "confidence": 0.6,
+        "auto_accepted": false,
+        "mentions": [
+          "封痕",
+          "不是眼",
+          "眼皮",
+          "闭合旧痕",
+          "封眼"
+        ],
+        "note": "本章标题与压线类比推进‘封眼’钩子，但正文明确沈观澜先只留‘封痕’，并否定直接说成眼；不可提交为实体或已揭示规则，只能作为悬念open_loop。"
+      },
+      {
+        "entity_id": "white_jade_piece",
+        "confidence": 0.95,
+        "auto_accepted": true,
+        "mentions": [
+          "白玉片",
+          "针缝",
+          "白玉边"
+        ],
+        "note": "白玉片针缝继续作为短促调节媒介。沈观澜不能随意放长，只能一放一收，短暂打断冷点吃冷节奏，避免给门外潮气干净边。"
+      },
+      {
+        "entity_id": "copper_plate_ashes",
+        "confidence": 0.95,
+        "auto_accepted": true,
+        "mentions": [
+          "铜盘",
+          "湿白灰斑",
+          "干灰",
+          "灰粉",
+          "余灰"
+        ],
+        "note": "铜盘余灰进一步消耗：湿白灰斑用于压旧水线外侧、迫使冷点偏移；最后干灰被针缝带成两粒细粉，后续防线资源更少。"
+      },
+      {
+        "entity_id": "door_moisture_pressure",
+        "confidence": 0.86,
+        "auto_accepted": true,
+        "mentions": [
+          "门外潮气",
+          "潮气",
+          "锁孔",
+          "铜沿",
+          "水膜",
+          "水珠"
+        ],
+        "note": "潮气仍只作为现象记录：冷点暗时贴紧锁孔、冷点回亮时失准，顾衡牙齿轻碰时水膜鼓出，最终仍被压在锁孔外未入屋。来源、同源关系未知。"
+      },
+      {
+        "entity_id": "old_account_line",
+        "confidence": 0.9,
+        "auto_accepted": true,
+        "mentions": [
+          "冷线",
+          "乙二旧脉",
+          "旧脉"
+        ],
+        "note": "乙二旧脉/墙根冷线继续和顾衡气息联动。沈观澜用针缝阻止冷点回牵旧脉，借冷点亮暗节奏给顾衡争取半息。"
+      },
+      {
+        "entity_id": "unknown_first_book",
+        "confidence": 0.35,
+        "auto_accepted": false,
+        "mentions": [
+          "第一本"
+        ],
+        "note": "本章无第一本直接事实。右后侧空白、缺角、压线、闭合旧痕均不可确认为第一本，只保留为未知悬念。"
+      }
+    ],
+    "low_confidence_not_committed": [
+      {
+        "surface": "第一本",
+        "reason": "本章没有出现第一本本体、位置或持有者；右后侧空白与缺角不能被确认为第一本。"
+      },
+      {
+        "surface": "门外潮气",
+        "reason": "潮气与冷点亮暗、针孔淡青和顾衡气息存在反应关联，但来源、本体、同源关系均未确认。"
+      },
+      {
+        "surface": "针孔来源",
+        "reason": "针孔被排除为普通破口/进水口，且与封痕同动，但谁留下、为何留下、通向何处仍未知。"
+      },
+      {
+        "surface": "封眼实体",
+        "reason": "正文明确‘不是眼’、沈观澜不把‘眼’说出口；只能提交封痕/闭合旧痕悬念，不确认为实体或活物。"
+      },
+      {
+        "surface": "右后侧空白位置",
+        "reason": "右后侧空白显示缺角、压线与针孔相对，但曾压何物、缺角用途和完整方向未确认。"
+      },
+      {
+        "surface": "谁让它闭上",
+        "reason": "章末只显示细压线/闭合旧痕被重新压住半线，没有揭示施加封痕者或命令来源。"
+      }
+    ],
+    "entity_groups": [
+      {
+        "surface": "沈观澜",
+        "resolved_id": "shen_guanlan",
+        "entity_type": "角色",
+        "mentions": [
+          "沈观澜"
+        ],
+        "confidence": 0.99,
+        "decision": "accepted",
+        "evidence": "本章观察淡青、缺角、封痕，并操作铜盘/白玉片/灰斑让顾衡在半息里吸气。"
+      },
+      {
+        "surface": "顾衡/墙后气息",
+        "resolved_id": "gu_heng",
+        "entity_type": "角色",
+        "mentions": [
+          "顾衡",
+          "墙后",
+          "胸口的气"
+        ],
+        "confidence": 0.98,
+        "decision": "accepted",
+        "evidence": "顾衡气息极窄，牙齿轻碰牵动冷线；最终靠沈观澜借失准半息吸入一丝气。"
+      },
+      {
+        "surface": "针孔/淡青/黑点",
+        "resolved_id": "old_pinhole_under_waterline",
+        "entity_type": "悬念/线索",
+        "mentions": [
+          "针孔",
+          "黑点",
+          "淡青",
+          "斜缺"
+        ],
+        "confidence": 0.76,
+        "decision": "open_loop_only",
+        "evidence": "针孔不是普通破口或进水口，淡青与冷点暗/亮、右后侧缺角同步，但来源和功能仍未知。"
+      },
+      {
+        "surface": "右后侧空白/缺角/压线",
+        "resolved_id": "right_rear_blank_space",
+        "entity_type": "悬念/空间线索",
+        "mentions": [
+          "右后侧空白",
+          "缺角",
+          "干白",
+          "压线"
+        ],
+        "confidence": 0.72,
+        "decision": "open_loop_only",
+        "evidence": "缺角正对针孔斜缺，细压线像闭合折痕；只说明同受封痕影响，不确认具体压物或第一本。"
+      },
+      {
+        "surface": "封痕/封眼",
+        "resolved_id": "sealed_eye_hook",
+        "entity_type": "悬念/类比",
+        "mentions": [
+          "封痕",
+          "不是眼",
+          "眼皮",
+          "闭合旧痕"
+        ],
+        "confidence": 0.6,
+        "decision": "open_loop_only",
+        "evidence": "沈观澜只在心中留‘封痕’，并拒绝说出‘眼’；章末闭合旧痕仅为痕迹层面推进。"
+      }
+    ],
+    "disambiguation_summary": "第76章可接受实体包括沈观澜、顾衡、乙二/乙二旧脉、石桌、第四册、旧水线、白玉片、铜盘余灰、门外潮气现象，以及作为悬念推进的针孔、右后侧空白和封痕/封眼钩子。pending为空；第一本、门外潮气、针孔来源、封眼实体、右后侧空白位置、谁让它闭上均只作open_loop或low_confidence_not_committed，不阻断chapter-commit。"
+  },
+  "accepted_events": [
+    {
+      "event_id": "EVT_076_001",
+      "chapter": 76,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.96,
+      "payload": {
+        "content": "沈观澜从直接辨认针孔转为读取封痕节奏：排除破口/进水口后，用冷点亮暗、针孔淡青、右后侧缺角和乙二潮气之间的同步关系操作半息窗口。",
+        "constraints": [
+          "不碰针孔",
+          "不久看针孔",
+          "不让旧水线断开",
+          "不随意放长白玉片针缝",
+          "不说出‘眼’",
+          "不启用右手/照缺"
+        ]
+      }
+    },
+    {
+      "event_id": "EVT_076_002",
+      "chapter": 76,
+      "event_type": "character_state_changed",
+      "subject": "gu_heng",
+      "confidence": 0.94,
+      "payload": {
+        "content": "顾衡墙后气息仍极窄，牙齿极轻磨响都会牵动乙二冷线和锁孔潮气；沈观澜借冷点回亮、潮气失准的半息让他吸入一丝气。",
+        "status": "暂时未倒下，但只能停住，仍未安全。"
+      }
+    },
+    {
+      "event_id": "EVT_076_003",
+      "chapter": 76,
+      "event_type": "world_rule_revealed",
+      "subject": "old_pinhole_under_waterline",
+      "confidence": 0.82,
+      "payload": {
+        "rule_content": "针孔在本章表现上不像普通破口或进水口：淡青露出后门外潮气贴回的是乙二锁孔而非顺孔压进桌面，湿白灰斑靠近时针孔不亮，旧水线反而暗得更快。",
+        "rule_category": "针孔现象——排除普通破口/进水口",
+        "limitation": "只排除两个不符答案，不确认针孔来源、完整功能、淡青来源或通向何处。"
+      }
+    },
+    {
+      "event_id": "EVT_076_004",
+      "chapter": 76,
+      "event_type": "world_rule_revealed",
+      "subject": "sealed_eye_hook",
+      "confidence": 0.78,
+      "payload": {
+        "rule_content": "淡青露出时右后侧缺角显，淡青被压住时缺角淡；针孔和右后侧空白之间不是直接水路相连，而是同受一层封痕影响。",
+        "rule_category": "封痕现象——同动而非直连",
+        "limitation": "沈观澜明确只留‘封痕’，并否定直接说成眼；不提交封眼实体、闭合主体或完整规则。"
+      }
+    },
+    {
+      "event_id": "EVT_076_005",
+      "chapter": 76,
+      "event_type": "world_rule_revealed",
+      "subject": "door_moisture_pressure",
+      "confidence": 0.84,
+      "payload": {
+        "rule_content": "旧水线、针孔和锁孔潮气不是一条线，但它们吃同一个亮暗节奏：冷点暗时针孔露青、潮气压锁；冷点回亮时针孔收青、潮气失准。",
+        "rule_category": "相持节奏——冷点亮暗窗口",
+        "limitation": "节奏能短暂利用但不能久用；潮气来源和与针孔/封痕的同源关系仍未知。"
+      }
+    },
+    {
+      "event_id": "EVT_076_006",
+      "chapter": 76,
+      "event_type": "character_state_changed",
+      "subject": "copper_plate_ashes",
+      "confidence": 0.86,
+      "payload": {
+        "content": "铜盘余灰继续消耗：湿白灰斑用于压住旧水线外侧并迫使冷点偏移，最后一点干灰被白玉片针缝带成两粒细粉。",
+        "status": "粉太少，下一次未必还能挡住冷点。"
+      }
+    },
+    {
+      "event_id": "EVT_076_007",
+      "chapter": 76,
+      "event_type": "open_loop_created",
+      "subject": "old_pinhole_under_waterline",
+      "confidence": 0.78,
+      "payload": {
+        "content": "针孔被进一步排除为普通破口或进水口，但淡青来源、针孔来源和进出方向仍未确定。",
+        "loop_type": "物证机制悬念——针孔来源/淡青来源",
+        "unanswered_question": "针孔是谁留下的、淡青来自哪里、它与封痕和右后侧缺角到底如何关联？",
+        "urgency": "高——针孔继续牵动旧水线、第四册冷点、乙二潮气和顾衡气息。",
+        "planted_chapter": 76,
+        "expected_payoff": "后续揭示针孔的来源、封痕关系与淡青本体"
+      }
+    },
+    {
+      "event_id": "EVT_076_008",
+      "chapter": 76,
+      "event_type": "open_loop_created",
+      "subject": "right_rear_blank_space",
+      "confidence": 0.76,
+      "payload": {
+        "content": "右后侧空白缺角与针孔斜缺相对，且浮出类似闭合折痕的细压线；但曾压何物、缺角用途和是否涉及第一本仍未知。",
+        "loop_type": "空间线索悬念——右后侧空白缺角/压线",
+        "unanswered_question": "右后侧空白曾压着什么，为什么缺角正对针孔，细压线为何像闭合旧痕？",
+        "urgency": "高——该线索与封痕和针孔淡青同步推进。",
+        "planted_chapter": 76,
+        "expected_payoff": "后续验证右后侧空白的压物、缺角用途和与第一本/封痕的关系"
+      }
+    },
+    {
+      "event_id": "EVT_076_009",
+      "chapter": 76,
+      "event_type": "open_loop_created",
+      "subject": "sealed_eye_hook",
+      "confidence": 0.74,
+      "payload": {
+        "content": "沈观澜只确认‘封痕’，不敢说‘眼’；章末桌面下面的闭合旧痕被重新压住半线，留下‘封眼’悬念。",
+        "loop_type": "封痕悬念——封眼但不实体化",
+        "unanswered_question": "封痕封住的到底是什么，为什么不能说出‘眼’，是谁或什么让闭合旧痕重新被压住？",
+        "urgency": "高——该悬念可能决定针孔、右后侧空白和门外潮气的共同节奏。",
+        "planted_chapter": 76,
+        "expected_payoff": "后续通过封痕对象、闭合机制或青色来源揭示封眼含义"
+      }
+    },
+    {
+      "event_id": "EVT_076_010",
+      "chapter": 76,
+      "event_type": "open_loop_created",
+      "subject": "door_moisture_pressure",
+      "confidence": 0.7,
+      "payload": {
+        "content": "门外潮气和针孔/右后侧封痕共享冷点亮暗节奏，但不是一条线；潮气来源仍未知。",
+        "loop_type": "低置信现象悬念——门外潮气与封痕节奏",
+        "unanswered_question": "门外潮气为何吃同一个节奏，它与针孔、封痕、乙二旧脉是同源还是被同一机制牵制？",
+        "urgency": "中高——潮气仍在锁孔外，顾衡稍有失控就会压门。",
+        "planted_chapter": 76,
+        "expected_payoff": "后续通过潮气来源或危机解除确认其与封痕节奏的关系"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "tactics.ch76_rhythm_control_and_seal_reading",
+      "old": "ch75——沈观澜在针孔显露后进一步收窄控制：不碰孔、不久盯孔，改用铜盘灰斑截在冷点与旧孔之间，并通过收短/放长白玉片针缝让冷点退回旧水线或失去乙二方向干净边。他只把旧孔像泄冷口的判断压在舌底，明确未定死。",
+      "new": "ch76——沈观澜排除针孔只是破口/进水口的答案后，改为读取冷点亮暗、针孔淡青、右后侧缺角和乙二潮气的共同节奏。他以铜盘湿白灰斑、最后干灰和白玉片针缝做一放一收，短暂打断冷点吃冷节奏，让潮气失准半息，为顾衡争气；同时只在心中保留‘封痕’，拒绝把它说成‘眼’。"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "physical.right_hand",
+      "old": "ch75——右手仍未启用，照缺未开；关键操作继续由左手、掌根、铜盘余灰和白玉片针缝完成。",
+      "new": "ch76——右手仍未启用，照缺未开；全章关键操作继续由左手、掌根、铜盘、灰斑/干灰和白玉片针缝完成。"
+    },
+    {
+      "entity_id": "gu_heng",
+      "field": "state.ch76_breath_status",
+      "old": "ch75——顾衡墙后气息仍扣在胸口，沈观澜只能从墙根冷线松紧判断其存活；他胸口气颤时被沈观澜喝止‘别吐’，后又因失力用指节碰墙牵动冷线与潮气。沈观澜用最后一粒干灰让冷点偏开，顾衡吸到比上一章更短但足以不倒的一丝气，并被立即要求停住。",
+      "new": "ch76——顾衡墙后气息仍极窄，先按沈观澜命令扣住，后因牙齿极轻磨响牵动冷线与锁孔潮气。沈观澜利用冷点回亮、潮气失准的半息让顾衡吸入极薄一丝气，并命令其立即停住；章末顾衡靠这一丝气撑着，仍未倒下也未恢复正常。"
+    },
+    {
+      "entity_id": "old_waterline",
+      "field": "status.ch76_thinned_boundary",
+      "old": "ch75——旧水线继续被第四册冷点咬薄，显出针眼旧孔更多黑边；当灰斑逼近时旧孔不亮，反而使旧水线暗得更快，表现为这一息像把冷顺旧水线往右后侧带走。旧水线来源仍未确认。",
+      "new": "ch76——旧水线被冷点继续咬薄，已薄到能看见底下黑点；沈观澜判断不能让它断开，也不能让冷点多咬一口显露针孔。旧水线仍与针孔、右后侧封痕和乙二潮气共享亮暗节奏，但来源未确认。"
+    },
+    {
+      "entity_id": "old_pinhole_under_waterline",
+      "field": "loop.ch76_not_break_not_inlet",
+      "old": "ch75——旧孔形态进一步明确：边缘无裂纹和新凿毛口，不是圆孔，内侧有一道朝右后侧的更细斜缺，像曾有针从右后侧斜钉入石后被拔走；它这一息不像进水口，更像把冷往右后侧泄，但沈观澜明确没有定死。章末旧孔渗出极淡青色，被冷点舔住后冷点暗、潮气贴回锁孔。",
+      "new": "ch76——沈观澜进一步排除针孔只是破口或进水口：淡青露出后潮气贴回锁孔而非顺孔压进桌面，湿白灰斑靠近时针孔不亮。针孔淡青只在冷点暗下的半息显露，之后被第四册冷点压回；来源、方向和淡青本体仍未知。"
+    },
+    {
+      "entity_id": "right_rear_blank_space",
+      "field": "loop.ch76_notch_and_pressure_line",
+      "old": "ch75——右后侧空白仍无书角、纸边或灰粉压痕，但灯影斜照时边缘显出极淡干白，说明不像没有东西，而像曾有东西压得太久、痕迹被压平，只剩边缘干白；其轮廓缺了一角，缺角正对旧孔斜缺。曾压何物仍未知。",
+      "new": "ch76——右后侧空白缺角与针孔斜缺继续相对：淡青露出时缺角边缘冷一下并浮出缺口影，淡青被压住时缺角淡；冷点回亮时缺角内侧浮出细压线，像眼皮闭合后的折痕。沈观澜只确认针孔和右后侧空白同受封痕影响，不确认曾压何物、是否第一本或完整方向。"
+    },
+    {
+      "entity_id": "sealed_eye_hook",
+      "field": "loop.ch76_seal_mark_not_entity",
+      "old": "ch75——针孔在渗出极淡青色并被冷点舔住后，被沈观澜类比为‘曾被封过的一只眼’；这是悬疑钩子而非确定实体，封过什么、眼指代何物、青色来源均待后续揭示。",
+      "new": "ch76——封眼钩子被降为痕迹层面推进：沈观澜心中只留‘封痕’二字，随后明确‘不是眼，先是封痕’，并不敢把眼说出口。章末只显示桌面下面的闭合旧痕被重新压住半线，不提交封眼实体或谁让它闭上的结论。"
+    },
+    {
+      "entity_id": "fourth_volume",
+      "field": "trace.ch76_bright_dark_rhythm",
+      "old": "ch75——第四册冷点贴旧孔旁旧水线继续咬薄水痕；灰斑一度挡住冷点，第四册右下角水痕随即补亮推动。章末旧孔渗出淡青后，冷点舔住青色并暗了一下。",
+      "new": "ch76——第四册冷点舔住淡青时暗下，右下角水痕补亮时又压回针孔边；冷点亮暗与针孔收露青、潮气压锁/失准同步。沈观澜发现这个节奏能用但不能久用。"
+    },
+    {
+      "entity_id": "door_moisture_pressure",
+      "field": "status.ch76_rhythm_and_lockhole",
+      "old": "ch75——门外潮气开章仍在锁孔外退半线；顾衡气颤或失力碰墙时，水膜鼓粒、锁孔铜沿发白，潮气猛地贴回锁孔；旧孔与右后侧方向牵动时潮气短暂失准，淡青被冷点舔住后又贴回锁孔。来源与同源关系仍未知。",
+      "new": "ch76——乙二门外潮气仍贴锁孔外一线：冷点暗、针孔露青时潮气压锁；冷点回亮、针孔收青时潮气失准。顾衡牙齿轻碰时水膜鼓出，沈观澜借亮暗半息让水膜缩回薄膜。章末潮气仍被压在孔外，未入屋，来源未知。"
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "field": "function.ch76_remaining_ash",
+      "old": "ch75——盘底余灰只剩两处可用：一处湿白、一处还干。沈观澜把未湿灰珠压成灰斑，截在冷点和旧孔之间；后又挤出最后一粒干灰落在白玉片针缝旁，用来让冷点偏离乙二压门准头，为顾衡争出一丝气。",
+      "new": "ch76——沈观澜以湿白灰斑压旧水线外侧，迫使冷点偏移或暗半分；最后一点干灰被白玉片针缝带起散成两粒细粉。粉太少，下一次未必还能挡住冷点。"
+    },
+    {
+      "entity_id": "white_jade_piece",
+      "field": "function.ch76_needle_slit_rhythm",
+      "old": "ch75——白玉片空白边被压成针缝，横在乙二旧脉回牵方向；沈观澜先收短针缝使冷点失去乙二方向干净边，后在顾衡失力碰墙时放长半线，让冷点从旧孔边退回旧水线外侧，松开乙二旧脉半分。",
+      "new": "ch76——白玉片针缝短到几乎只剩一粒白，不能随意放长。沈观澜只做一放一收：放长半线又在碰到乙二旧脉前压回，打断冷点吃冷节奏，使乙二潮气失去半息准头。"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "action": "update",
+      "entity_type": "角色",
+      "tier": "主要",
+      "is_protagonist": true,
+      "payload": {
+        "state_update": {
+          "ch76_method": "沈观澜将判断从针孔功能转向封痕节奏：排除普通破口/进水口后，通过冷点亮暗、针孔淡青、右后侧缺角和潮气压锁之间的同步关系操作半息窗口。",
+          "risk_control": "他不让旧水线断开，不让针缝给潮气干净边，不说出‘眼’，只把‘封痕’作为低确认度工作假设。"
+        }
+      }
+    },
+    {
+      "entity_id": "gu_heng",
+      "action": "update",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "state_update": {
+          "ch76_status": "顾衡墙后仍濒危，牙齿极轻磨响都会引发冷线和锁孔潮气反应；在沈观澜借冷点回亮制造的半息失准中吸到极薄一丝气。",
+          "constraint": "仍必须扣住/停住，不能多吸、不能出声，尚未安全。"
+        }
+      }
+    },
+    {
+      "entity_id": "old_pinhole_under_waterline",
+      "action": "update",
+      "entity_type": "悬念/线索",
+      "tier": "重要",
+      "payload": {
+        "description": "针孔不符合普通破口或进水口表现；淡青只在冷点暗下半息显露，被冷点压回后收青。针孔与右后侧缺角同受封痕影响，但来源、方向和淡青本体未知。",
+        "status_ch76_end": "针孔黑点被冷白压住，局面回到不安全但没破的状态。"
+      }
+    },
+    {
+      "entity_id": "right_rear_blank_space",
+      "action": "update",
+      "entity_type": "悬念/空间线索",
+      "tier": "重要",
+      "payload": {
+        "description": "右后侧空白缺角与针孔斜缺相对；缺角在淡青显露时冷一下，淡青被压住时变淡，冷点回亮时出现类似闭合折痕的细压线。",
+        "implication": "针孔与右后侧空白不是直接水路相连，而是同受一层封痕影响；曾压何物、是否第一本、缺角用途仍未知。"
+      }
+    },
+    {
+      "entity_id": "sealed_eye_hook",
+      "action": "update",
+      "entity_type": "悬念/类比",
+      "tier": "重要",
+      "payload": {
+        "description": "‘封眼’被推进为封痕/闭合旧痕层面的线索，而非实体揭示。沈观澜明确先判断为封痕，不说‘眼’。",
+        "implication": "后续需要揭示封痕对象、闭合原因、青色来源与右后侧空白关系；当前不可提交‘谁让它闭上’。"
+      }
+    },
+    {
+      "entity_id": "door_moisture_pressure",
+      "action": "update",
+      "entity_type": "现象",
+      "tier": "重要",
+      "payload": {
+        "description": "乙二门外潮气与冷点亮暗节奏同步：冷点暗时压锁，冷点回亮时失准；顾衡轻微失控会使水膜鼓出。",
+        "status_ch76_end": "潮气贴在锁孔外一线，没进屋也没离开，来源未明。"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0076\ntime: \"三更后续——针孔淡青与封痕显影\"\nlocation: \"青岚宗外门乙三石桌/乙二墙侧\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 从针孔功能判断转为封痕节奏读取——排除破口/进水口，借冷点亮暗与潮气失准操作半息\", \"顾衡: 墙后气息仍极窄——牙齿轻碰即牵动冷线，最终只在半息窗口吸入一丝气\", \"针孔: 淡青只在冷点暗下半息露出——被排除为普通破口/进水口，来源与淡青本体仍未知\", \"右后侧空白: 缺角与针孔斜缺同步显淡——出现细压线/闭合旧痕，但曾压何物未知\", \"封痕: 从封过的眼类比推进为同动封痕——不是眼、不敢说眼，只保留封痕悬念\", \"门外潮气: 与冷点亮暗同节奏压锁/失准——仍在锁孔外，未入屋\", \"铜盘余灰: 最后干灰散成两粒细粉——下一次未必能再挡住冷点\"]\nhook_type: \"封痕节奏钩+右后侧压线钩+针孔淡青来源钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n第四册冷点舔住针孔边淡青时，屋内像被冷点自身暗了一下，乙二锁孔外潮气反而贴得更紧。沈观澜不久看针孔，先排除两个答案：针孔不像普通破口，因为淡青出现后潮气贴回锁孔而非压进桌面；也不像进水口，因为湿白灰斑靠近时针孔不亮，旧水线反而暗得更快。他用铜盘湿白灰斑和白玉片针缝压住半线平衡，让冷点短暂偏离针孔，看到淡青再次露出，同时右后侧空白缺角边缘也冷了一下，浮出与针孔斜缺相对的缺口影。顾衡仍在墙后，气息极窄；沈观澜命令他扣住，并用一放一收的白玉片针缝打断冷点吃冷节奏，使乙二潮气失去半息准头，替顾衡争得一息，但代价是最后一点干灰散成两粒更细的粉。沈观澜确认右后侧空白若曾压着东西，那东西并非平整压下，而是缺了一角，让针孔这边一线冷能进出，方向未定。顾衡随后牙齿轻碰，冷线亮起，水膜鼓向锁孔；沈观澜以湿白灰斑压住旧水线外侧，使冷点暗半分，针孔像被盖住，右后侧缺角也随之淡下。沈观澜心中只留‘封痕’二字，并明确不是眼、先是封痕：淡青出现时缺角显，淡青被压住时缺角淡，针孔和右后侧空白不是水路直连，而是同受一层封痕影响。随后他发现旧水线、针孔、锁孔潮气虽然不是一条线，却吃同一个节奏：冷点暗时针孔露青、潮气压锁，冷点回亮时针孔收青、潮气失准。沈观澜借冷点回亮的半息让顾衡吸入极薄一丝气并立刻停住，水膜没有鼓入屋内。章末右后侧缺角内侧浮出细压线，像眼皮闭合后留下的折痕；沈观澜不说‘眼’，只将局面压回不安全但没破的状态。最后冷点亮回针尖大小时，桌面下面那道闭合旧痕像被重新压住半线。\n## 伏笔\n- [推进] 针孔/淡青：针孔被排除为普通破口和进水口；淡青只在冷点暗下半息露出，来源未知。\n- [推进] 封痕/封眼：针孔与右后侧缺角同显同淡，沈观澜只确认‘封痕’，明确不说‘眼’；封眼实体和谁让它闭上仍未知。\n- [推进] 右后侧空白：缺角正对针孔斜缺，冷点回亮时浮出细压线/闭合旧痕；曾压何物、是否第一本未确认。\n- [推进] 门外潮气：潮气与冷点亮暗同节奏压锁/失准，但不是与针孔一条线；来源和同源关系未知。\n- [延续] 顾衡：仍靠极薄一丝气撑着，不能多吸、不能出声。\n- [延续] 资源消耗：铜盘最后干灰散成两粒细粉，下一次未必挡得住冷点；右手照缺仍未开启。\n## 承接点\n局面回到不安全但没破：门外潮气仍贴锁孔外一线，顾衡靠半息吸入的一丝气撑住，第四册冷点贴旧水线慢慢亮回针尖大小。下一章应承接针孔淡青来源、封痕同动机制、右后侧闭合旧痕与剩余灰粉不足的危机。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}
