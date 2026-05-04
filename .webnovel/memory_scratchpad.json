@@ -1,194 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-d7176ca65a240e36",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.对沈崇礼签字的判断",
-      "value": "已确认。沈崇礼签字的完整真相：1)被沈崇岳以'功法缺陷洞察威胁沈家弟子'的说辞压住——签时真心相信在守规矩；2)签字后沈崇岳展示第三票授权文件——意识到'他的规矩不是族规'；3)自己成为连环锁第一环——签字被用来套取第二第三票。签名技术上不能撤回——但签字的理由已经死了。沈崇礼表态'规矩没说签了字的人不能做别的'——在规则框架内保留了行动空间。沈观澜判断：'沈崇礼的联署签字是死的——签字的理由已经死了，沈崇岳拿不到沈崇礼的第三票推荐。'",
-      "payload": {
-        "old_value": "从沈崇礼的侧身掩护+摸袖子的动作（与昨日签联署前一模一样）推断：1)沈崇礼签联署可能不是完全自愿——'被沈崇岳用别的理由逼的'；2)沈崇礼的立场没有沈崇岳以为的那么稳。决定今晚去确认"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.对沈崇礼签字的判断:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-979ee23babc47391",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.对沈崇岳审查策略的认知",
-      "value": "已完全掌握沈崇岳的连环锁策略全貌：第一步→说服沈崇礼签联署（以'保护沈家弟子安全'为说辞）；第二步→给沈崇礼看第三票授权文件（'任何必要措施'包括禁闭/强制体检/搜魂验证）；第三步→以'沈崇礼都签了'为杠杆说服第三票；第四步→已谈得差不多的第三票在二房。策略链条中沈崇礼不是第一颗棋子而是连环锁的第一环——沈崇岳用他打开第二环再用两环套第三环。现在关键脆弱点：第三票在二房但沈清源可能不知道——沈崇岳在沈清源房属里秘密运作",
-      "payload": {
-        "old_value": "已知沈崇岳设了双层陷阱（审查联署+灵药坊市公开暴露陷阱），坊市陷阱捕到了'跟预期不一样的东西'"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.对沈崇岳审查策略的认知:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-9cbf709e67d06890",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "knowledge.第三票情报",
-      "value": "第三票在二房——不在保守派（第133行）。被拉拢的不是沈清源——是二房另一个人。沈崇岳对沈崇礼只说房属不说名字——暴露操作方向但保护操作细节。沈观澜的下一个关键判断：沈清源知不知道沈崇岳在他的房属里暗中拉拢别人？如果知道——坊市上为什么没露出任何暗示？如果不知道——沈崇岳在二房的布局比所有人想的都深。",
-      "payload": {
-        "old_value": "未知沈崇岳找的第三票是谁——仅从沈崇岳在第二章茶铺分析中得知'第三票他已经谈得差不多了'"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:knowledge.第三票情报:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-de8141487ea8652a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "situation_analysis.next_action",
-      "value": "需要见沈清源——确认沈清源是否知道沈崇岳在他的房属里暗中拉拢别的人。但今晚不用（第159行）。下一步行动方向已明确：把沈崇岳在二房秘密拉拢第三票的信息传递给沈清源——如果沈清源还不知道——以激活二房长老的内部防御。",
-      "payload": {
-        "old_value": "决定今晚去找沈崇礼——确认联署签字的理由今天还在不在"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:situation_analysis.next_action:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-d9145aa057a5a94f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "relationship.shen_chongli",
-      "value": "已完成面对面摊牌——沈崇礼签字理由已死，沈观澜确认沈崇礼不再站在沈崇岳那边。两人达成沉默的理解：不是明确同盟——沈崇礼没有承诺任何具体行动——但他在'沈崇岳在耍规矩'这一点上与沈观澜立场一致。沈崇礼保留行动空间：'规矩没说签了字的人不能做别的。'沈观澜确认沈崇礼的下一步——会查破障丹——查完之后做什么沈崇岳管不到。关系从'潜在同盟'升级为'已确认的沉默理解者'——在审查阵营中撬开了第一道真实的裂缝。",
-      "payload": {
-        "old_value": "沈观澜第31章走向沈崇礼——第一次直接互动。沈观澜作为告密者，沈崇礼作为信息接收者——单向信息传递。沈观澜不知沈崇礼的真实立场。第32章坊市三人私下对话——立场从'审查者-被审查者'向'彼此试探的潜在同盟'转变"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_guanlan:relationship.shen_chongli:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-23478762603a429d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "stance.signing_reason_revealed",
-      "value": "签字理由已完整揭示——分两阶段：1)签字时的认知——被沈崇岳以族规语言说服（'这件事不审清楚后果是什么'），相信自己在'守规矩'（'我签字的时候以为自己在守规矩'→第93行）；2)签字后的认知反转——沈崇岳展示第三票授权文件后意识到'他不是在守规矩。他是在用规矩做他的棋。'（第93行）。签字理由的关键矛盾：沈崇礼签的是'规矩怎么来怎么去'的承诺，沈崇岳给的是'我的规矩'。这个矛盾被沈崇礼在簽字后才看清楚——现在看清楚了但签字不能撤回。",
-      "payload": {
-        "old_value": "签字理由未知——沈观澜仅从摸袖子的动作推断沈崇礼签字时可能已有犹豫。沈崇岳认为沈崇礼是被'功法缺陷洞察威胁沈家弟子'说服的"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_chongli:stance.signing_reason_revealed:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-230b78b32a68e2a9",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "stance.current_position",
-      "value": "签字的理由已死（沈观澜的判断）——沈崇礼不会用自己的长老身份替沈崇岳拉第三票。与此同时沈崇礼在规则边缘开辟了独立的行动空间：'规矩没说签了字的人不能做别的。'（第127行）。具体已知行动：会查那颗破障丹（第123行）。未知行动：查完之后会做什么——沈崇岳管不到（第147行）。沈崇礼从'沈崇岳的被动工具'转变为'在规则框架内保留独立行动权的中立规则派'——不再是同盟也不是敌人，是规则空间内的不确定因子。",
-      "payload": {
-        "old_value": "对审查对象的警告选择私下追问→侧身掩护→用'那我回头再看看'压下事件。摸袖子的动作与昨日签联署前一模一样。立场加速偏离沈崇岳的预期"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_chongli:stance.current_position:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-8fd1b25a1480e22e",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "knowledge.shared_with_guanlan",
-      "value": "确认沈观澜的能力——'你确实有这个能力。功法缺陷，丹药缺陷，都看得见。'（第89行）。同时给出了对沈崇岳恐惧的正确解读：'他怕的就是这个——你想在评判大会上证明玄钟是错的。如果评判大会的根基被动摇，沈家的规矩就走到头了。'（第89行）。沈崇礼不是修炼者——但对沈观澜能力辐射范围的预测（威胁评判大会根基）与沈崇岳的分析一致。这意味着沈崇礼已经理解了沈观澜能力的体量——不是个人层面的'杂役有天赋'而是系统层面的'评判标准可能被推翻'。",
-      "payload": {
-        "old_value": "仅从坊市沈观澜的'我看了'推断沈观澜有看缺陷的能力——但不知手段和范围"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_chongli:knowledge.shared_with_guanlan:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-fa74ccd3c6ee59a1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "strategy.3rd_vote_status",
-      "value": "第三票在二房——不在保守派（由沈崇礼透露，第133行）。沈崇岳说漏了方向但没说名字。沈崇岳的操作手法被沈崇礼完整复盘——以'沈崇礼都签了'为杠杆说服第三票。沈崇岳的策略脆弱点暴露：1)他需要三票联署但第二票（沈崇礼）的态度已经反转——沈崇礼不会再替他拉第三票；2)第三票在二房——如果沈清源知道沈崇岳在拉拢自己的人，二房内部可能产生反制。",
-      "payload": {
-        "old_value": "第三票已谈得差不多——具体是谁未知。沈崇岳在坊市分析后下令调查沈崇礼昨晚行踪"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_chongyue:strategy.3rd_vote_status:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-25d180bc47721925",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_an",
-      "field": "current_task",
-      "value": "今晚在执行第二条任务——调查沈崇礼昨晚行踪（第5-6行沈观澜的判断）。沈安被调查任务占用——未出现在杂役房。沈观澜利用沈安被调开的窗口完成夜访。沈安的调查与沈观澜的夜访在时间上重叠——两人从不同方向同时逼近沈崇礼。调查结果未知——悬念延至下一章。",
-      "payload": {
-        "old_value": "双线并行——1)持续监控沈观澜警觉度；2)调查沈崇礼昨晚离开东院偏厅后见过谁"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "state_change:shen_an:current_task:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
-      "id": "mem-character_state-55782440daa0d216",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "elder_vote_authorization",
-      "field": "first_seen",
-      "value": "长老会投票授权文件",
-      "payload": {
-        "tier": "道具",
-        "type": "物品"
-      },
-      "status": "active",
-      "source_chapter": 33,
-      "evidence": [
-        "entity_new:elder_vote_authorization:33"
-      ],
-      "updated_at": "2026-05-03T03:14:30"
-    },
-    {
       "id": "mem-character_state-51fa5359154269f3",
       "layer": "semantic",
       "category": "character_state",
@@ -321,75 +133,6 @@
       "source_chapter": 34,
       "evidence": [
         "state_change:shen_guanlan:zhaoque.capability_confirmed:34"
-      ],
-      "updated_at": "2026-05-03T03:52:55"
-    },
-    {
-      "id": "mem-character_state-2fd3a8b5c7c35a46",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "liu_alchemist",
-      "field": "credibility",
-      "value": "权威被当众推翻——弟子试服原版后第十一息反噬，炼丹师探脉后'脸从红转白'，将所有丹药推到一边与其他分开。扶弟子离场时'步子没有进来时稳'",
-      "payload": {
-        "old_value": "柳家权威炼丹师——第32章被沈崇礼问及验丹流程时以程序化回答应对，将破障丹从正中挪到边角降低被再提及概率"
-      },
-      "status": "active",
-      "source_chapter": 34,
-      "evidence": [
-        "state_change:liu_alchemist:credibility:34"
-      ],
-      "updated_at": "2026-05-03T03:52:55"
-    },
-    {
-      "id": "mem-character_state-ff0f0a4ece7485e8",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongli",
-      "field": "stance.public_position",
-      "value": "在公开场合对沈观澜做出第一个'别的'行为——柳家弟子反噬后无声站起，以长老身份结束会议。沈观澜判断：'沈崇礼刚才站起来——在沉默里给柳家炼丹师下了最后一个台阶。这个台阶不需要他的签字。'——这是第33章'规矩没说签了字的人不能做别的'的第一次公开兑现",
-      "payload": {
-        "old_value": "第33章达成沉默的理解——在规则框架内保留独立行动空间。签字理由已死但签字技术上不能撤回"
-      },
-      "status": "active",
-      "source_chapter": 34,
-      "evidence": [
-        "state_change:shen_chongli:stance.public_position:34"
-      ],
-      "updated_at": "2026-05-03T03:52:55"
-    },
-    {
-      "id": "mem-character_state-9105952c12f9d39c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_chongyue",
-      "field": "observation_target",
-      "value": "关注点从照缺（看穿缺陷）转向修正（修复缺陷）——全程观察沈观澜取丹、修正、吞丹、突破全过程，将画面'存档'。眼睛'在暗处发亮——计数的亮'——在评估修正能力的战略价值而非单纯收集威胁证据",
-      "payload": {
-        "old_value": "关注沈观澜的照缺能力（看穿缺陷）——已确认沈观澜藏拙且具有策略性信息管理能力"
-      },
-      "status": "active",
-      "source_chapter": 34,
-      "evidence": [
-        "state_change:shen_chongyue:observation_target:34"
-      ],
-      "updated_at": "2026-05-03T03:52:55"
-    },
-    {
-      "id": "mem-character_state-f82511baa13c0d57",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "liu_alchemist",
-      "field": "first_seen",
-      "value": "柳家炼丹师",
-      "payload": {
-        "tier": "次要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 34,
-      "evidence": [
-        "entity_new:liu_alchemist:34"
       ],
       "updated_at": "2026-05-03T03:52:55"
     },
@@ -5443,23 +5186,6 @@
       "updated_at": "2026-05-04T14:02:33"
     },
     {
-      "id": "mem-character_state-d58793059e8f840a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.right_index_finger",
-      "value": "ch71——右手食指表层四点六往回落半线，又被骨面四点八顶住，麻意从指腹爬到掌心；救急全过程沈观澜仍不使用右手，只将右手藏在袖底，用左手、腕骨和铜盘完成牵引与截断。说明右手代价未失控，但处于麻意上行、表层回落受阻的危险稳态。",
-      "payload": {
-        "old_value": "ch70——右手食指表层约四点六，骨面四点八，麻意存在，沈观澜在乙三桌边尽量不用右手。"
-      },
-      "status": "active",
-      "source_chapter": 71,
-      "evidence": [
-        "state_change:shen_guanlan:physical.right_index_finger:71"
-      ],
-      "updated_at": "2026-05-04T14:02:33"
-    },
-    {
       "id": "mem-character_state-44d60b876d76799b",
       "layer": "semantic",
       "category": "character_state",
@@ -5528,42 +5254,6 @@
       "updated_at": "2026-05-04T14:02:33"
     },
     {
-      "id": "mem-character_state-f71a995b7a0fa97f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "shen_guanlan",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 71,
-      "evidence": [
-        "entity_new:shen_guanlan:71"
-      ],
-      "updated_at": "2026-05-04T14:02:33"
-    },
-    {
-      "id": "mem-character_state-b600d71b4abcfcd5",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gu_heng",
-      "field": "first_seen",
-      "value": "gu_heng",
-      "payload": {
-        "tier": "重要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 71,
-      "evidence": [
-        "entity_new:gu_heng:71"
-      ],
-      "updated_at": "2026-05-04T14:02:33"
-    },
-    {
       "id": "mem-character_state-1405c5f23efbfe17",
       "layer": "semantic",
       "category": "character_state",
@@ -5582,7 +5272,250 @@
       "updated_at": "2026-05-04T14:02:33"
     },
     {
-      "id": "mem-character_state-56368f2687a8a68e",
+      "id": "mem-character_state-cc0c08f795520e87",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "tactics.ch72_table_inquiry",
+      "value": "ch72——沈观澜继续不问完整问题，不碰碎皮页，不把碎皮页推回浅痕，也不让灰粉、水痕、碎皮页、旧痕连成清楚路径。他只用‘左边？’‘旧边下？’等短句试探，并在顾衡要说‘别——’时立刻打断。最终判断下一步不能问顾衡，而要通过石桌压痕追查旧册/第一本和原始压账位置。",
+      "payload": {
+        "old_value": "ch71——沈观澜确认旧账冷线会把完整声音、字词和呼吸当成路，因此只能用短句与顾衡停气配合；门外潮气仍贴乙二锁孔。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:shen_guanlan:tactics.ch72_table_inquiry:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-f4a47a51e3a2d7cf",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.right_index_finger",
+      "value": "ch72——右手食指表层四点六仍降不下去，骨面四点八像钉在骨头里，麻意爬到掌心后停住、手背发木。沈观澜继续将右手压在袖底，全程只用左手、腕骨、铜盘和白玉片维持局面。",
+      "payload": {
+        "old_value": "ch71——右手食指表层四点六往回落半线，又被骨面四点八顶住，麻意从指腹爬到掌心；救急全过程沈观澜仍不使用右手。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:shen_guanlan:physical.right_index_finger:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-c02dd79fe38ccc5b",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "state.ch72_breath_status",
+      "value": "ch72——顾衡在沈观澜用断续灰珠和白玉片针缝稳住局面后，只吸入一口薄得不像呼吸的气；冷线一紧便停住，将半口气扣在齿间。之后以停气配合‘左边？’‘旧边下？’的短句试探，并在险些说出‘别——’时被沈观澜截停。章末仍靠这半口气撑着，未解除被压状态。",
+      "payload": {
+        "old_value": "ch71——顾衡在乙二墙后被旧脉冷线与门外潮气压住，呼吸空间极少；出声会使冷线骤亮。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:gu_heng:state.ch72_breath_status:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-d8d4b713426e103e",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "fourth_volume",
+      "field": "trace.ch72_cold_dot_direction",
+      "value": "ch72——第四册右下角冷白没有回书，反而从水痕里吐出更细冷点，落在铜盘旧粉痕上并偏向石桌左侧旧边浅痕。冷点停在旧边浅痕与书角压痕之间，显示它找的不是碎皮页本身，而是碎皮页旧边曾压住或遮住的东西。",
+      "payload": {
+        "old_value": "ch71——第四册右下角水痕缩成冷白，吐出的冷点偏向石桌左侧碎皮页旧边浅痕，未回书内。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:fourth_volume:trace.ch72_cold_dot_direction:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-e0f336721585cbb9",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "function.ch72_discontinuous_barrier",
+      "value": "ch72——沈观澜不再把灰粉推成线，而用铜盘边缘刮成一粒一粒断续灰珠，落在冷点和浅痕之间；每粒之间保留石桌本色，形成不够连通的断口。灰粉受潮后会被冷点‘吃掉’一部分，因此灰粉只能短暂阻隔，不能维持长线。",
+      "payload": {
+        "old_value": "ch71——铜盘盘底灰粉能拖偏第四册水痕冷意，但若连线会回牵乙二/乙三旧账线；白玉片空白边可截断。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:copper_plate_ashes:function.ch72_discontinuous_barrier:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-b86f5519d7d6f464",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "white_jade_piece",
+      "field": "function.ch72_edge_narrowing",
+      "value": "ch72——沈观澜让铜盘盘沿重新压住白玉片空白边，使半线白玉收成针缝；白线收细后冷点失去干净边而偏开，恰好露出旧边浅痕后方更短、更直、更硬的书角压痕。白玉片空白边仍是有限导偏/截断边界，而非破解旧账的法器。",
+      "payload": {
+        "old_value": "ch71——白玉片空白边露半线时可临时截断灰粉与旧冷之间的连通。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:white_jade_piece:function.ch72_edge_narrowing:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-3f15ef4bd07178f0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_account_line",
+      "field": "rule.ch72_breath_and_speech_trigger",
+      "value": "ch72——冷线继续对呼吸和半声敏感：顾衡吸入半寸气时墙根冷线一紧，门外潮气贴回锁孔；顾衡吐出‘别——’半个气音时冷线骤紧，门缝青线断口鼓起冷水珠。停气和短句仍相对安全，但任何完整判断都可能让冷点知道他们正在看哪一处。",
+      "payload": {
+        "old_value": "ch71——旧账冷线会把声音、字、呼吸当成路径；短句+停气确认可降低触发强度。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:old_account_line:rule.ch72_breath_and_speech_trigger:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-e2674e4272779eba",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "stone_table",
+      "field": "evidence.left_side_imprints",
+      "value": "ch72——石桌左侧出现两类关键压痕：一是碎皮页旧边曾压过的浅痕，极淡；二是被冷点偏开后露出的更短、更直、更硬的书角压痕。沈观澜由此判断今晚桌面摆法不能解释旧痕，石桌曾有另一种摆法，第一本或至少一本更硬更整旧册曾压在这里。",
+      "payload": {
+        "old_value": "此前石桌主要作为第四册、碎皮页、铜盘、白玉片等物件摆放的平台，桌面旧痕尚未被明确读取。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:stone_table:evidence.left_side_imprints:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-4fc4c38044353240",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "status.ch72_locked_outside",
+      "value": "ch72——门外潮气继续贴住乙二锁孔，铜沿泛白；顾衡吸气或半声时潮气重新贴实，门缝青线断口鼓起水珠。沈观澜用断续灰珠和白玉片针缝使潮气未能穿入，但压力仍在，归属仍未明。",
+      "payload": {
+        "old_value": "ch71——门外潮气仍贴乙二锁孔，未穿进来；归属未知。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "state_change:door_moisture_pressure:status.ch72_locked_outside:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-db57b0ac1acae959",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "shen_guanlan",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "entity_new:shen_guanlan:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-d80926f66fdfef15",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "first_seen",
+      "value": "gu_heng",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "entity_new:gu_heng:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-f0e610393e85ffb3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "stone_table",
+      "field": "first_seen",
+      "value": "stone_table",
+      "payload": {
+        "tier": "重要",
+        "type": "物件/地点"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "entity_new:stone_table:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-5c1ee76a83a91d85",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "old_edge_shallow_trace",
+      "field": "first_seen",
+      "value": "old_edge_shallow_trace",
+      "payload": {
+        "tier": "重要",
+        "type": "线索"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "entity_new:old_edge_shallow_trace:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-785fb4093297e8df",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "hard_book_corner_imprint",
+      "field": "first_seen",
+      "value": "hard_book_corner_imprint",
+      "payload": {
+        "tier": "重要",
+        "type": "线索"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "entity_new:hard_book_corner_imprint:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-character_state-63eec956acdee8f5",
       "layer": "semantic",
       "category": "character_state",
       "subject": "door_moisture_pressure",
@@ -5593,33 +5526,15 @@
         "type": "现象"
       },
       "status": "active",
-      "source_chapter": 71,
+      "source_chapter": 72,
       "evidence": [
-        "entity_new:door_moisture_pressure:71"
+        "entity_new:door_moisture_pressure:72"
       ],
-      "updated_at": "2026-05-04T14:02:33"
+      "updated_at": "2026-05-04T14:19:34"
     }
   ],
   "story_facts": [],
   "world_rules": [
-    {
-      "id": "mem-world_rule-a01a9919ad824211",
-      "layer": "semantic",
-      "category": "world_rule",
-      "subject": "丹药修正",
-      "field": "world_rule_revealed",
-      "value": "照缺不仅能看穿万法缺陷，还能修正缺陷——以灵力为桥梁重连断裂的线路（气路/经脉路线），使原本破损的结构恢复功能。修正后的效果可以远超原版——修正破障丹提供的灵力比原版大了一截。修正过程需要三步：1)照缺定位缺陷精确位置；2)以灵力沿本来路径在断裂处'画桥'（细到只够灵力贴地过去）；3)桥接通后结构内部线路重新找到对岸，光从里层透出。此能力已被沈崇岳目击并存档。",
-      "payload": {
-        "scope": "可修正丹心内部气路断裂，修正后效果提升。修正原理可推断适用于功法经脉路线的修正（已通过沉渊诀第五重修正证实）",
-        "rule_text": "照缺不仅能看穿万法缺陷，还能修正缺陷——以灵力为桥梁重连断裂的线路（气路/经脉路线），使原本破损的结构恢复功能。修正后的效果可以远超原版——修正破障丹提供的灵力比原版大了一截。修正过程需要三步：1)照缺定位缺陷精确位置；2)以灵力沿本来路径在断裂处'画桥'（细到只够灵力贴地过去）；3)桥接通后结构内部线路重新找到对岸，光从里层透出。此能力已被沈崇岳目击并存档。"
-      },
-      "status": "active",
-      "source_chapter": 34,
-      "evidence": [
-        "memory_facts:world_rule:34"
-      ],
-      "updated_at": "2026-05-03T03:52:55"
-    },
     {
       "id": "mem-world_rule-11d03b632c1b3c74",
       "layer": "semantic",
@@ -6753,30 +6668,64 @@
         "memory_facts:world_rule:71"
       ],
       "updated_at": "2026-05-04T14:02:33"
+    },
+    {
+      "id": "mem-world_rule-b22c38c8f72667d5",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "乙二墙根旧脉、门外潮气、第四册冷点、石桌旧痕",
+      "field": "world_rule_revealed",
+      "value": "旧账冷线不仅会捕捉完整话语，也会对极薄呼吸和半个气音反应；顾衡吸半寸气会使墙根冷线一紧，吐出‘别——’半声会让冷线骤紧并引动门缝水珠。短句与停气仍是低风险通道，但涉及‘第一本/旧边下/正在看哪一处’的完整确认会增强被定位风险。",
+      "payload": {
+        "scope": "本章在乙二/石桌局中验证；其它旧账节点待确认。",
+        "rule_text": "旧账冷线不仅会捕捉完整话语，也会对极薄呼吸和半个气音反应；顾衡吸半寸气会使墙根冷线一紧，吐出‘别——’半声会让冷线骤紧并引动门缝水珠。短句与停气仍是低风险通道，但涉及‘第一本/旧边下/正在看哪一处’的完整确认会增强被定位风险。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "memory_facts:world_rule:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-world_rule-49774b9529dff775",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "桌面媒介——断线阻隔",
+      "field": "world_rule_revealed",
+      "value": "铜盘灰粉可被刮成断续灰珠，灰珠之间保留石桌本色即可阻止冷点与浅痕形成连续路径；若灰珠受潮被吃掉，断口会减少，冷点可能继续靠近。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "铜盘灰粉可被刮成断续灰珠，灰珠之间保留石桌本色即可阻止冷点与浅痕形成连续路径；若灰珠受潮被吃掉，断口会减少，冷点可能继续靠近。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "memory_facts:world_rule:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-world_rule-e326c2320f1ee6f8",
+      "layer": "semantic",
+      "category": "world_rule",
+      "subject": "桌面媒介——边界导偏",
+      "field": "world_rule_revealed",
+      "value": "白玉片空白边被铜盘压细到针缝时，会改变冷点附近的干净边界，使冷点偏开，间接露出被旧边浅痕遮住的书角压痕。",
+      "payload": {
+        "scope": "global",
+        "rule_text": "白玉片空白边被铜盘压细到针缝时，会改变冷点附近的干净边界，使冷点偏开，间接露出被旧边浅痕遮住的书角压痕。"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "memory_facts:world_rule:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
     }
   ],
   "timeline": [],
   "open_loops": [
-    {
-      "id": "mem-open_loop-9da4281ca8282f16",
-      "layer": "semantic",
-      "category": "open_loop",
-      "subject": "沈崇岳全程观察了沈观澜修正丹药并突破立窍境的全过程。他将画面'存档'，眼睛'计数的亮'——在评估修正能力的战略价值。沈观澜意识到：'沈崇岳要看的是修正。是那颗丹在沈观澜手里从有问题变成比原版强的过程中，到底发生了什么。'这意味着沈崇岳的关注已从照缺（看穿缺陷）转向修正（修复缺陷）——修正能力比看穿能力更具实用价值和稀有性。沈崇岳可能从'消除威胁'策略转向'利用工具'策略。沈观澜将优先判断沈崇岳要拿修正能力做什么——这个判断的优先级被提到见沈清源之前。",
-      "field": "status",
-      "value": "沈崇岳全程观察了沈观澜修正丹药并突破立窍境的全过程。他将画面'存档'，眼睛'计数的亮'——在评估修正能力的战略价值。沈观澜意识到：'沈崇岳要看的是修正。是那颗丹在沈观澜手里从有问题变成比原版强的过程中，到底发生了什么。'这意味着沈崇岳的关注已从照缺（看穿缺陷）转向修正（修复缺陷）——修正能力比看穿能力更具实用价值和稀有性。沈崇岳可能从'消除威胁'策略转向'利用工具'策略。沈观澜将优先判断沈崇岳要拿修正能力做什么——这个判断的优先级被提到见沈清源之前。",
-      "payload": {
-        "urgency": "high",
-        "planted_chapter": 34,
-        "expected_payoff": "沈崇岳对修正能力的利用方向预计在1-2章内（第35-36章）落实",
-        "status": "active"
-      },
-      "status": "active",
-      "source_chapter": 34,
-      "evidence": [
-        "memory_facts:open_loop:34"
-      ],
-      "updated_at": "2026-05-03T03:52:55"
-    },
     {
       "id": "mem-open_loop-81b41946e3ebcf75",
       "layer": "semantic",
@@ -8496,6 +8445,66 @@
         "memory_facts:open_loop:71"
       ],
       "updated_at": "2026-05-04T14:02:33"
+    },
+    {
+      "id": "mem-open_loop-b7ef1b1b8b262084",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "石桌左侧出现更直更硬的书角压痕，沈观澜推断第一本曾经压在这里，或至少有一本更硬、更整的旧册曾压在此处；碎皮页旧边可能只是后来遮在旁边。",
+      "field": "status",
+      "value": "石桌左侧出现更直更硬的书角压痕，沈观澜推断第一本曾经压在这里，或至少有一本更硬、更整的旧册曾压在此处；碎皮页旧边可能只是后来遮在旁边。",
+      "payload": {
+        "urgency": "高——冷点停在旧边浅痕和书角压痕之间，顾衡仍被压住，但不能直接说出完整结论。",
+        "planted_chapter": 72,
+        "expected_payoff": "后续继续通过石桌旧痕和桌面摆法追查第一本",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "memory_facts:open_loop:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-open_loop-8196d7afb92d02dd",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "今晚第四册在中央、碎皮页在左、铜盘在右、白玉片在桌角的摆法无法解释旧边浅痕和书角压痕；石桌曾有另一种摆法，原始压账位置可能不在乙二后补墙处。沈观澜决定下一步‘问桌子’。",
+      "field": "status",
+      "value": "今晚第四册在中央、碎皮页在左、铜盘在右、白玉片在桌角的摆法无法解释旧边浅痕和书角压痕；石桌曾有另一种摆法，原始压账位置可能不在乙二后补墙处。沈观澜决定下一步‘问桌子’。",
+      "payload": {
+        "urgency": "高——这是破解乙二后补压账墙的下一步，但不能向顾衡直接追问。",
+        "planted_chapter": 72,
+        "expected_payoff": "第73章起读取石桌压痕与旧脉走向",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "memory_facts:open_loop:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
+    },
+    {
+      "id": "mem-open_loop-2063a2ebeae8a2b2",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "乙二门外潮气仍贴锁孔与门缝，能随顾衡呼吸和气音压近，门缝青线断口还会鼓出冷水珠；潮气归属仍未明。",
+      "field": "status",
+      "value": "乙二门外潮气仍贴锁孔与门缝，能随顾衡呼吸和气音压近，门缝青线断口还会鼓出冷水珠；潮气归属仍未明。",
+      "payload": {
+        "urgency": "中高——潮气未穿进来但压力持续。",
+        "planted_chapter": 72,
+        "expected_payoff": "后续门外压力来源揭示或解除时再确认",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 72,
+      "evidence": [
+        "memory_facts:open_loop:72"
+      ],
+      "updated_at": "2026-05-04T14:19:34"
     }
   ],
   "reader_promises": [
@@ -8936,7 +8945,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-04T14:02:33",
+    "last_updated": "2026-05-04T14:19:34",
     "total_items": 500
   }
 }

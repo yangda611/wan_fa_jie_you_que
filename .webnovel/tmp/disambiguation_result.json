@@ -1,31 +1,253 @@
 {
-  "chapter": 71,
-  "chapter_title": "隔墙救急",
+  "chapter": 72,
+  "chapter_title": "旧边浅痕",
   "pending": [],
   "disambiguation_log": [
-    {"entity_id": "shen_guanlan", "confidence": 0.99, "auto_accepted": true, "mentions": ["沈观澜"], "note": "主角，全文行动视角明确，无歧义。"},
-    {"entity_id": "gu_heng", "confidence": 0.98, "auto_accepted": true, "mentions": ["顾衡", "墙后"], "note": "乙二墙后被冷线压住者，延续ch70顾衡与乙二旧账线关系，无歧义。"},
-    {"entity_id": "yi_er_room", "confidence": 0.94, "auto_accepted": true, "mentions": ["乙二", "乙二门外", "乙二墙后", "乙二门缝"], "note": "顾衡所在相邻房间，门前青线断裂并被潮气压住；本章确认乙二墙是后补压账墙。"},
-    {"entity_id": "yi_san_room", "confidence": 0.90, "auto_accepted": true, "mentions": ["乙三", "乙三桌脚"], "note": "沈观澜所在房间/桌脚方向，冷线有向乙三桌脚绷直的风险，与乙二明确相邻区分。"},
-    {"entity_id": "fourth_volume", "confidence": 0.95, "auto_accepted": true, "mentions": ["第四册", "旧皮页", "右下角水痕"], "note": "承接ch70第四册水痕危机；本章水痕缩成冷白并被铜盘灰粉拖偏，实体明确。"},
-    {"entity_id": "copper_plate_ashes", "confidence": 0.96, "auto_accepted": true, "mentions": ["铜盘", "盘底灰粉", "灰影", "粉痕"], "note": "铜盘与盘底灰粉共同发挥拖引冷意的媒介作用；不拆分为法器或阵法，按既有铜盘/灰粉实体记录。"},
-    {"entity_id": "white_jade_piece", "confidence": 0.96, "auto_accepted": true, "mentions": ["白玉片", "空白边", "三更刻痕", "半线白玉"], "note": "白玉片空白边在本章显示截断功能，三更刻痕仍朝下；与铜盘盘沿压住关系清晰。"},
-    {"entity_id": "old_account_line", "confidence": 0.88, "auto_accepted": true, "mentions": ["冷线", "账线", "旧脉", "乙二旧脉折角"], "note": "冷线/账线/旧脉在文本中表现为同一旧账压迫机制的不同部位或效果：墙根钉住乙二旧脉折角，受声音触发并可被灰粉拖引。作为机制实体记录，不列入pending。"},
-    {"entity_id": "door_moisture_pressure", "confidence": 0.82, "auto_accepted": true, "mentions": ["潮气", "门缝下水意", "锁孔铜沿泛白", "门外"], "note": "门外无脚步潮气是明确现象，但归属与本体未明。按现象/open_loop记录，不创建高确定人物或敌对实体；不放入pending以免阻断chapter-commit。"},
-    {"entity_id": "unknown_first_book", "confidence": 0.55, "auto_accepted": false, "mentions": ["第一本"], "note": "低置信悬念：本章只确认第一本不在顾衡手里，未确认持有者、实体性质、账名主体。仅作为open_loop/low_confidence_not_committed记录，不作为待人工消歧pending。"},
-    {"entity_id": "unknown_account_name", "confidence": 0.50, "auto_accepted": false, "mentions": ["账记谁名", "账不全写你的名"], "note": "低置信账名主体悬念：仅确认账不全写顾衡名，未确认剩余账名写谁。归入旧账open_loop，不创建实体，不阻断。"}
+    {
+      "entity_id": "shen_guanlan",
+      "confidence": 0.99,
+      "auto_accepted": true,
+      "mentions": [
+        "沈观澜"
+      ],
+      "note": "主角，全文行动与观察主体明确，无歧义。"
+    },
+    {
+      "entity_id": "gu_heng",
+      "confidence": 0.98,
+      "auto_accepted": true,
+      "mentions": [
+        "顾衡",
+        "墙后"
+      ],
+      "note": "乙二墙后被压住呼吸者；本章仅以吞气、停气、半个气音回应，延续ch71状态，无歧义。"
+    },
+    {
+      "entity_id": "yi_er_room",
+      "confidence": 0.94,
+      "auto_accepted": true,
+      "mentions": [
+        "乙二",
+        "乙二锁孔",
+        "门缝",
+        "墙根旧脉"
+      ],
+      "note": "顾衡所在相邻房间/后补压账墙节点；门外潮气贴锁孔与旧脉冷线仍在。"
+    },
+    {
+      "entity_id": "stone_table",
+      "confidence": 0.89,
+      "auto_accepted": true,
+      "mentions": [
+        "石桌",
+        "石桌左侧",
+        "桌面",
+        "桌子"
+      ],
+      "note": "沈观澜通过石桌左侧压痕追查旧册/第一本痕迹；作为场景物件与物证节点记录。"
+    },
+    {
+      "entity_id": "fourth_volume",
+      "confidence": 0.96,
+      "auto_accepted": true,
+      "mentions": [
+        "第四册",
+        "第四册右下角",
+        "水痕",
+        "冷点"
+      ],
+      "note": "第四册右下角冷白/水痕吐出冷点，偏向旧边浅痕，延续前章旧账线索。"
+    },
+    {
+      "entity_id": "torn_skin_page",
+      "confidence": 0.86,
+      "auto_accepted": true,
+      "mentions": [
+        "碎皮页",
+        "旧边",
+        "毛边"
+      ],
+      "note": "碎皮页实体存在并在桌面左侧；本章关键在其旧边曾压过的浅痕，不把它等同于第一本。"
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "confidence": 0.96,
+      "auto_accepted": true,
+      "mentions": [
+        "铜盘",
+        "盘底灰粉",
+        "灰珠",
+        "旧粉痕"
+      ],
+      "note": "铜盘与灰粉继续作为拖偏、断线媒介；本章沈观澜将灰粉断成灰珠阻止冷点连向浅痕。"
+    },
+    {
+      "entity_id": "white_jade_piece",
+      "confidence": 0.96,
+      "auto_accepted": true,
+      "mentions": [
+        "白玉片",
+        "空白边",
+        "半线白玉",
+        "针缝"
+      ],
+      "note": "白玉片空白边继续提供有限边界；本章被压细后改变冷点路径，露出书角压痕。"
+    },
+    {
+      "entity_id": "old_account_line",
+      "confidence": 0.89,
+      "auto_accepted": true,
+      "mentions": [
+        "冷线",
+        "旧脉",
+        "乙二旧脉折角",
+        "账线"
+      ],
+      "note": "旧账压迫机制延续：对呼吸/气音反应，顾衡半声会使冷线骤紧；仍按机制记录。"
+    },
+    {
+      "entity_id": "door_moisture_pressure",
+      "confidence": 0.82,
+      "auto_accepted": true,
+      "mentions": [
+        "潮气",
+        "门外潮气",
+        "锁孔铜沿泛白",
+        "门缝下水膜",
+        "水珠"
+      ],
+      "note": "门外潮气表现明确但来源未知。按现象/open_loop记录，不推断为人物、敌人或法器；不放入pending。"
+    },
+    {
+      "entity_id": "old_edge_shallow_trace",
+      "confidence": 0.78,
+      "auto_accepted": true,
+      "mentions": [
+        "旧边浅痕",
+        "浅痕",
+        "碎皮页旧边曾压过的位置"
+      ],
+      "note": "石桌左侧可见物证痕迹，冷点被吸引至此；可作为线索/物证记录，但不独立推断为法阵。"
+    },
+    {
+      "entity_id": "hard_book_corner_imprint",
+      "confidence": 0.76,
+      "auto_accepted": true,
+      "mentions": [
+        "书角压痕",
+        "更短的压痕",
+        "太直",
+        "太硬"
+      ],
+      "note": "新露出的压痕显示曾有更硬更整的旧册压在石桌左侧；作为物证线索记录，不等同确认第一本实体。"
+    },
+    {
+      "entity_id": "unknown_first_book",
+      "confidence": 0.57,
+      "auto_accepted": false,
+      "mentions": [
+        "第一本"
+      ],
+      "note": "低置信悬念：本章只推断第一本或至少一本更硬更整旧册曾压在此处，未确认第一本当前所在、持有者、名称或账名主体。仅作为open_loop/low_confidence_not_committed，不作为pending阻断。"
+    },
+    {
+      "entity_id": "unknown_original_account_position",
+      "confidence": 0.54,
+      "auto_accepted": false,
+      "mentions": [
+        "原本压账位置",
+        "另一种摆法",
+        "问桌子"
+      ],
+      "note": "低置信空间悬念：本章从压痕推进原始压账位置线索，但尚未确认具体位置和机制；仅作为open_loop或low_confidence_not_committed。"
+    }
   ],
   "low_confidence_not_committed": [
-    {"surface": "第一本", "reason": "只获得排除项‘不在顾衡手里’，无持有者或性质确认；已转为open_loop。"},
-    {"surface": "门外无脚步潮气", "reason": "归属未知，当前按现象记录，不推断为人物/敌人/法器。"},
-    {"surface": "账记谁名/第一本是谁", "reason": "正文明确这些问题不能出口，信息不足；不列pending阻断。"}
+    {
+      "surface": "第一本",
+      "reason": "文本只出现沈观澜的谨慎推断：第一本或至少一本更硬更整旧册曾压在石桌左侧；不确认持有者、账名主体或当前所在。"
+    },
+    {
+      "surface": "门外潮气",
+      "reason": "潮气压锁孔、门缝水珠等现象明确，但归属未知；当前按现象悬念处理，不实体化为敌人或法器。"
+    },
+    {
+      "surface": "原始压账位置",
+      "reason": "本章只确认今晚摆法无法解释旧痕，并发现疑似旧册书角压痕；原始压账位置仍需后续物证推断。"
+    }
   ],
   "entity_groups": [
-    {"surface": "沈观澜", "resolved_id": "shen_guanlan", "entity_type": "角色", "mentions": ["沈观澜"], "confidence": 0.99, "decision": "accepted", "evidence": "全章主视角与行动主体。"},
-    {"surface": "顾衡", "resolved_id": "gu_heng", "entity_type": "角色", "mentions": ["顾衡", "墙后"], "confidence": 0.98, "decision": "accepted", "evidence": "乙二墙后被救者，能停气确认并说出‘别连’、‘墙是后补的’。"},
-    {"surface": "乙二/乙二墙", "resolved_id": "yi_er_room", "entity_type": "地点", "mentions": ["乙二", "乙二门外", "乙二墙后", "乙二门缝"], "confidence": 0.94, "decision": "accepted", "evidence": "后补压账墙所在地。"},
-    {"surface": "白玉片空白边", "resolved_id": "white_jade_piece", "entity_type": "物品", "mentions": ["白玉片", "空白边", "半线白玉"], "confidence": 0.96, "decision": "accepted", "evidence": "露出半线时截住冷线与门缝水意。"},
-    {"surface": "第一本", "resolved_id": "unknown_first_book", "entity_type": "悬念", "mentions": ["第一本"], "confidence": 0.55, "decision": "open_loop_only", "evidence": "只确认不在顾衡手里；未知持有者不提交pending。"}
+    {
+      "surface": "沈观澜",
+      "resolved_id": "shen_guanlan",
+      "entity_type": "角色",
+      "mentions": [
+        "沈观澜"
+      ],
+      "confidence": 0.99,
+      "decision": "accepted",
+      "evidence": "全章主视角与操作主体。"
+    },
+    {
+      "surface": "顾衡",
+      "resolved_id": "gu_heng",
+      "entity_type": "角色",
+      "mentions": [
+        "顾衡",
+        "墙后"
+      ],
+      "confidence": 0.98,
+      "decision": "accepted",
+      "evidence": "乙二墙后保留半口气并试图说‘别——’者。"
+    },
+    {
+      "surface": "第四册水痕冷点",
+      "resolved_id": "fourth_volume",
+      "entity_type": "物品",
+      "mentions": [
+        "第四册",
+        "水痕",
+        "冷点"
+      ],
+      "confidence": 0.96,
+      "decision": "accepted",
+      "evidence": "第四册右下角吐出冷点并指向旧边浅痕。"
+    },
+    {
+      "surface": "石桌左侧旧痕",
+      "resolved_id": "old_edge_shallow_trace",
+      "entity_type": "线索",
+      "mentions": [
+        "旧边浅痕",
+        "书角压痕"
+      ],
+      "confidence": 0.78,
+      "decision": "accepted_as_clue",
+      "evidence": "浅痕与书角压痕是物证线索，提示旧册曾以另一摆法压在石桌左侧。"
+    },
+    {
+      "surface": "第一本",
+      "resolved_id": "unknown_first_book",
+      "entity_type": "悬念",
+      "mentions": [
+        "第一本"
+      ],
+      "confidence": 0.57,
+      "decision": "open_loop_only",
+      "evidence": "仅有‘曾经压在这里’的谨慎推断，未确认实体详情。"
+    },
+    {
+      "surface": "原始压账位置",
+      "resolved_id": "unknown_original_account_position",
+      "entity_type": "悬念",
+      "mentions": [
+        "原本压账位置",
+        "另一种摆法"
+      ],
+      "confidence": 0.54,
+      "decision": "open_loop_only",
+      "evidence": "沈观澜判断要问桌子而不能问顾衡，说明仍未确认。"
+    }
   ],
-  "disambiguation_summary": "本章主要实体均可自动接受：沈观澜、顾衡、乙二/乙三、第四册、铜盘灰粉、白玉片空白边、旧账冷线。‘门外无脚步潮气’按现象和open_loop记录，归属未明但不进入pending。‘第一本’与‘账记谁名’只得到排除项，作为low_confidence_not_committed与open_loop保留，不创建阻断项。pending为空，chapter-commit可接受。"
+  "disambiguation_summary": "第72章主要实体均可自动接受：沈观澜、顾衡、乙二、第四册、碎皮页、铜盘灰粉、白玉片、旧账冷线、石桌及桌面旧痕。‘第一本’、‘门外潮气’和‘原始压账位置’均按悬念或低置信未提交项处理，不创建阻断pending。pending为空，accepted_events可使用允许事件类型，chapter-commit可接受。"
 }
