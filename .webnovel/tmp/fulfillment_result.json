@@ -1,138 +1,127 @@
 {
-  "chapter": 92,
-  "chapter_title": "最后错位",
-  "plan_source": "承接第91章末：旧法和退法耗尽，湿灰三点只剩红点旁最后一点；薄白已压住最后湿灰边，顾衡气线仍在墙后受追压。第92章需在不补、不吸、不让白玉片补边、不让血痕冷白合拢的限制下，寻找最后错位。",
+  "chapter": 93,
+  "chapter_title": "断续两点",
+  "plan_source": "承接第92章末：桌面最后湿灰彻底暗下，原线与第一道偏线相继被薄白压住或贴住，第二点余冷即将被追上；沈观澜仍不能让白玉片露白、血痕冷白合拢或顾衡补线吸回。",
   "review_result_summary": "复用Step 3 review_results.json：0个问题：0个阻断，0个高优。",
   "planned_nodes": [
     {
-      "id": "last_wet_gray_compressed_until_no_light",
-      "content": "薄白继续压住红点旁最后一点湿灰，短亮与空灰不再足够，最后一点湿灰彻底暗下，桌面再无可借亮意。"
+      "id": "second_cold_point_must_not_connect_back",
+      "content": "薄白压向第二点余冷时，顾衡本能想把它与第一道偏线合住；沈观澜必须阻止连接。"
     },
     {
-      "id": "gu_heng_original_line_must_not_fill_or_absorb",
-      "content": "沈观澜连续阻止顾衡补线、吸回或回气，命其压死原线、停住原线，以免薄白沿原线压实。"
+      "id": "second_point_and_scattered_cold_kept_discontinuous",
+      "content": "顾衡按令断开第二点余冷，留下散开的冷影；两点之间必须隔着半丝空，既不能连，也不能散太远。"
     },
     {
-      "id": "gu_heng_offsets_breathline_without_becoming_new_edge",
-      "content": "顾衡从原线旁挤出半丝偏线；沈观澜明确不接偏线，因为接了就是新边，只令顾衡停偏的。"
+      "id": "plate_jade_and_red_point_used_only_for_delay",
+      "content": "沈观澜继续用铜盘、白玉片和红点外白圈的遮压制造迟滞，但不让桌面冷白连成路。"
     },
     {
-      "id": "plate_tilt_and_blood_trace_break_create_final_misalignment",
-      "content": "沈观澜轻斜铜盘制造半息错位，又在盘影歪斜导致红点外冷白靠向血痕时提起掌根，断开血痕冷白。"
+      "id": "new_dark_point_observed_low_confidence_only",
+      "content": "第四册冷点下沉时，新暗点低顶、灰痕迟浮；只作低置信时序观察，不确认本体、来源、入口、陷阱、救命或真实口。"
     },
     {
-      "id": "second_cold_shadow_slips_deeper_but_not_safe",
-      "content": "顾衡在第一道偏线将被贴住时又逼出第二点更淡冷影；它不成线，只在更深处颤住。"
+      "id": "second_point_split_again_and_drops",
+      "content": "沈观澜命顾衡再断，第二点余冷被断成前半与后半；后半与散冷点仍隔半丝空并同时下沉。"
     },
     {
-      "id": "ending_second_shadow_about_to_be_caught",
-      "content": "原线和第一道偏线均被薄白压住或贴住，第二点余冷下一息也将被追上，沈观澜未问出口顾衡能否再偏第二次。"
+      "id": "ending_two_points_begin_to_scatter",
+      "content": "薄白压近两点之间的空处，顾衡后半冷点和散冷点都开始散，危机未解除。"
     }
   ],
   "covered_nodes": [
     {
-      "id": "last_wet_gray_compressed_until_no_light",
+      "id": "second_cold_point_must_not_connect_back",
       "status": "covered",
-      "detail": "第2-64行最后一点灰被薄白压得只剩针尖亮意；第150-208行最后一点湿灰灭了大半并最终彻底暗下，桌面再没有可借的亮。"
+      "detail": "第10-28行第二点余冷发颤并险些回靠第一道偏线；沈观澜先后说‘别连’、‘停那儿’，截断顾衡合气本能。"
     },
     {
-      "id": "gu_heng_original_line_must_not_fill_or_absorb",
+      "id": "second_point_and_scattered_cold_kept_discontinuous",
       "status": "covered",
-      "detail": "第24-29行沈观澜先令顾衡别补；第66-76行命其压死、停住；第144-148行截住顾衡别吸；第176-178行顾衡把要回吸的抖动硬按住。"
+      "detail": "第32-42行沈观澜令顾衡‘断开’，第二点余冷硬从中间断掉，后端缩深，只留散开的第三处冷影，连不回气线。第52-63行又要求两点少半丝而不相连。"
     },
     {
-      "id": "gu_heng_offsets_breathline_without_becoming_new_edge",
+      "id": "plate_jade_and_red_point_used_only_for_delay",
       "status": "covered",
-      "detail": "第96-130行沈观澜两次令顾衡偏，顾衡从原线旁挤出半丝偏线；第120-126行沈观澜不接偏线，明确接了就是新边，只让顾衡停偏的。"
+      "detail": "第44-66行沈观澜以左腕压住铜盘和红点外白圈半边，白玉片仍不露冷；第156-165行铜盘偏动后他再提掌根，阻止红点与血痕之间冷白合拢。"
     },
     {
-      "id": "plate_tilt_and_blood_trace_break_create_final_misalignment",
+      "id": "new_dark_point_observed_low_confidence_only",
       "status": "covered",
-      "detail": "第136-142行铜盘轻斜，薄白迟半个呼吸才泛向旁边；第188-200行盘影歪斜后红点外冷白靠近血痕，沈观澜提掌根断开血痕冷白，代价落在左腕。"
+      "detail": "第68-75行第四册冷点下沉，反边灰痕旁新暗点低低顶一下、灰痕迟浮；第144-146行新暗点只暗一线、灰痕浮得更迟。均只作为迟出一刹的观察。"
     },
     {
-      "id": "second_cold_shadow_slips_deeper_but_not_safe",
+      "id": "second_point_split_again_and_drops",
       "status": "covered",
-      "detail": "第170-186行沈观澜让顾衡再偏半丝，顾衡在第一道偏线被追上前又挤出一点更淡冷影；正文明确不成线，只是一点偏开的冷。"
+      "detail": "第110-130行顾衡在薄白少一截可借边时把第二点余冷断成两半，前半被贴，后半坠入更深处，散冷点没有接住；第136-152行后半冷点与散冷点隔半丝空同时下沉。"
     },
     {
-      "id": "ending_second_shadow_about_to_be_caught",
+      "id": "ending_two_points_begin_to_scatter",
       "status": "covered",
-      "detail": "第204-228行原线被压住、第一道偏线也被贴住，第二点冷影停在更深处；薄白下一息就会贴到第二点冷影旁，顾衡能否再偏第二次成为章末危机。"
+      "detail": "第168-190行薄白趁沈观澜疼意断神压向两点之间；沈观澜令顾衡停住散冷，但章末后半冷点和散冷点已经开始散。"
     }
   ],
   "missed_nodes": [],
   "extra_nodes": [
     {
-      "id": "right_sleeve_old_wound_suppressed_again",
-      "content": "第86-88行右袖旧伤往外跳，右手指骨顶着袖布，沈观澜仍用肘骨压住桌侧，右手没有出袖。",
-      "integration": "作为沈观澜身体代价与克制状态记录；不写成照缺开启、右手介入或救命手段。"
+      "id": "shen_guanlan_left_wrist_cost_deepens",
+      "content": "第156-166行沈观澜左腕开始不受控地抖，铜盘重量全压在腕骨最窄处，骨下空冷塌落，疼意截断视线半瞬。",
+      "integration": "作为身体代价和维持桌面断开的状态记录；不写成照缺开启、右手介入或救命手段。"
     },
     {
-      "id": "new_dark_point_observation_reappears_low_confidence_only",
-      "content": "第52-58、162-164行仅出现新暗点先暗/低顶与灰痕迟浮的先后参照。",
-      "integration": "严格放入deferred与low_confidence_not_committed；不进入pending，不确认本体、来源、入口、陷阱、救命或真实口。"
+      "id": "right_sleeve_old_wound_still_suppressed",
+      "content": "第100-108行右袖旧伤一跳，右手指骨抵住袖布，沈观澜用肘骨压回桌侧，右手仍没出袖。",
+      "integration": "延续右手未出袖、照缺未开的限制。"
     }
   ],
   "open_loops_from_prev": [
     {
-      "loop_id": "CH091_LAST_WET_GRAY_POINT_PRESSED",
-      "content": "最后一点湿灰被薄白压住，顾衡气线仍未脱险。",
+      "loop_id": "CH092_EVT_011",
+      "content": "顾衡第二点更淡冷影下一息将被薄白追上。",
       "status": "advanced",
-      "detail": "本章确认最后一点湿灰最终彻底暗下，短亮空灰失效；危机从‘守最后一点湿灰’推进为‘顾衡偏线与第二点冷影能否继续躲过薄白’。"
-    },
-    {
-      "loop_id": "CH091_GU_HENG_BREATHLINE_UNDER_PRESSURE",
-      "content": "顾衡气线尾端被削短，仍活着但受薄白追压。",
-      "status": "advanced",
-      "detail": "顾衡原线被压住后被迫挤出第一道偏线和第二点冷影；仍未补、未吸、未断，但下一息第二点冷影也将被追上。"
+      "detail": "本章薄白确实压近第二点；沈观澜没有让顾衡回连，而是反复命其断开、停空、下沉，第二点进一步分成前半、后半与散冷点，但章末两点仍开始散。"
     }
   ],
   "deferred_nodes": [
     {
-      "node_id": "D092_001",
-      "label": "新暗点性质与本体仍未定",
-      "source": "正文仅呈现新暗点先暗、低低顶一下，以及灰痕迟浮的先后关系。",
+      "node_id": "D093_001",
+      "label": "新暗点性质与作用仍未定",
+      "source": "正文只出现新暗点低低顶一下、只暗一线，以及灰痕迟浮的时序参照。",
       "confidence": 0.43,
       "status": "deferred_low_confidence_not_committed",
-      "recommendation": "只保留可观察先后顺序和计时参照；不得确认本体、来源、入口、陷阱、救命、真实口、实体眼、第一本、施封者或最底层。"
+      "recommendation": "只保留可观察时序；不得确认新暗点本体、来源、入口、陷阱、救命、真实口、实体眼、第一本、施封者或最底层。"
     },
     {
-      "node_id": "D092_002",
-      "label": "顾衡连续偏线是否可复用仍未定",
-      "source": "正文确认第一道偏线和第二点冷影出现，但章末直接悬置‘还能再偏第二次吗’。",
-      "confidence": 0.48,
+      "node_id": "D093_002",
+      "label": "断续两点/偏冷的可复用性未定",
+      "source": "正文确认顾衡将第二点余冷断成后半冷点与散冷点并保持半丝空，但章末两点开始散。",
+      "confidence": 0.46,
       "status": "deferred_interpretation_not_committed",
-      "recommendation": "只记录本章偏线与冷影的可观察结果，不确认稳定机制、救命方法或真实通路。"
+      "recommendation": "仅记录为顾衡当前临时气线状态；不得外推为新机制、入口、陷阱、救命本体、稳定救法或真实口。"
     },
     {
-      "node_id": "D092_003",
-      "label": "断开血痕冷白的机制解释未定",
-      "source": "正文确认沈观澜提掌根使血痕冷白断开，顾衡第二点冷影从其下方擦过。",
-      "confidence": 0.49,
+      "node_id": "D093_003",
+      "label": "偏冷下沉避压的解释未定",
+      "source": "正文确认后半冷点和散冷点同时下沉，使薄白擦过原来的半丝空。",
+      "confidence": 0.47,
       "status": "deferred_interpretation_not_committed",
-      "recommendation": "只写成本章临时错位动作，不确认血痕是入口、陷阱、救命或真实口。"
+      "recommendation": "只写作本章即时调位结果；不得确认为新机制、救命通路、入口或真实口。"
     }
   ],
-  "fulfillment_quality": "第92章完整承接第91章末最后一点湿灰被压住的即时危机：短亮与空灰耗尽后，沈观澜转为命顾衡偏离原线，并用斜盘、提掌断血痕冷白维持最后错位；顾衡未补未吸，原线和第一偏线被压住，第二点冷影仍未脱险。低置信新暗点严格不进入pending。",
+  "fulfillment_quality": "第93章完整承接第92章末第二点余冷即将被贴住的危机：沈观澜阻止顾衡将冷点连回气线，连续命其断开、停空、下沉，并用铜盘、白玉片和红点外白圈维持桌面断续。新暗点仍只作低置信时序观察；断续两点只写作顾衡临时气线状态，章末两点开始散，危机继续升级。",
   "low_confidence_not_committed": [
     {
       "surface": "新暗点",
       "confidence": 0.43,
-      "reason": "正文仅确认新暗点先暗、低低顶一下与灰痕迟浮的先后参照；不确认本体、来源、入口、陷阱、救命或真实口。",
+      "reason": "正文仅确认新暗点低低顶一下、只暗一线与灰痕迟浮的先后参照；不确认本体、来源、入口、陷阱、救命或真实口。",
       "forbidden_conclusions": ["本体", "来源", "入口", "陷阱", "救命", "真实口", "实体眼", "第一本", "施封者", "最底层"],
       "handling": "deferred_only_not_pending"
     },
     {
-      "surface": "偏线连续可复用机制",
-      "confidence": 0.48,
-      "reason": "正文只确认顾衡本章挤出第一道偏线和第二点冷影，章末仍悬置能否再偏；不确认稳定救法。",
-      "handling": "deferred_interpretation_not_pending"
-    },
-    {
-      "surface": "血痕冷白断开机制",
-      "confidence": 0.49,
-      "reason": "正文只确认沈观澜提掌根断开血痕冷白以阻止合拢；不确认入口、陷阱、救命或真实口。",
+      "surface": "断续两点/偏冷",
+      "confidence": 0.46,
+      "reason": "正文只确认后半冷点与散冷点保持半丝空并短暂下沉，章末仍开始散；不能确认可复用机制或救命本体。",
+      "forbidden_conclusions": ["新机制", "入口", "陷阱", "救命本体", "稳定救法", "真实口"],
       "handling": "deferred_interpretation_not_pending"
     }
   ],

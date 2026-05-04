@@ -916,3 +916,24 @@
 {"timestamp": "2026-05-04T21:09:31.582841", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 15}
 {"timestamp": "2026-05-04T21:10:39.560566", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 13, "error_code": "NOT_FOUND", "error_message": "未找到别名: 血痕"}
 {"timestamp": "2026-05-04T21:10:40.170774", "tool_name": "index_manager:get-by-alias", "success": false, "elapsed_ms": 15, "error_code": "NOT_FOUND", "error_message": "未找到别名: 红点"}
+{"timestamp": "2026-05-04T21:19:51.718952", "tool_name": "index_manager:get-reader-signals", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T21:24:09.539527", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 17}
+{"timestamp": "2026-05-04T21:24:15.313758", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T21:27:42.619788", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-04T21:27:43.103919", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-04T21:27:43.588037", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T21:32:07.496322", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 18}
+{"timestamp": "2026-05-04T21:32:12.462613", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T21:32:28.974744", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T21:32:33.508746", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 19}
+{"timestamp": "2026-05-04T21:35:16.586943", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 21}
+{"timestamp": "2026-05-04T21:35:21.574906", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 20, "error_code": "NOT_FOUND", "error_message": "未找到实体: 铜盘"}
+{"timestamp": "2026-05-04T21:35:55.918833", "tool_name": "state_manager:get-entity", "success": false, "elapsed_ms": 22, "error_code": "NOT_FOUND", "error_message": "未找到实体: 第四册"}
+{"timestamp": "2026-05-04T21:50:54.199354", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T21:51:00.005597", "tool_name": "index_manager:get-protagonist", "success": true, "elapsed_ms": 16}
+{"timestamp": "2026-05-04T21:51:05.553570", "tool_name": "index_manager:get-by-alias", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T21:51:13.342149", "tool_name": "state_manager:get-entity", "success": true, "elapsed_ms": 20}
+{"timestamp": "2026-05-04T21:51:25.481969", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T21:51:31.520435", "tool_name": "index_manager:get-state-changes", "success": true, "elapsed_ms": 13}
+{"timestamp": "2026-05-04T21:55:29.234731", "tool_name": "index_manager:get-core-entities", "success": true, "elapsed_ms": 15}
+{"timestamp": "2026-05-04T21:55:33.664228", "tool_name": "index_manager:recent-appearances", "success": true, "elapsed_ms": 15}

@@ -1,40 +1,6 @@
 {
   "character_state": [
     {
-      "id": "mem-character_state-0e6c0053f902dd6f",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "mental.acceptance",
-      "value": "完成了从焦虑到接受的转变——「不是恢复——是接受。是代价定形了。」——手指的固定和暗斑的固定被重新理解为「定形」而非「恶化」——把代价纳入自己的常态——然后继续向前走。这种接受本身即是力量——不是克服了代价——是带着定形的代价继续走下去——「他的路才刚开始」",
-      "payload": {
-        "old_value": "Day 7——带着代价前行——临界已定但尚未突破——焦虑与接受的混合状态"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "state_change:shen_guanlan:mental.acceptance:50"
-      ],
-      "updated_at": "2026-05-03T12:36:44"
-    },
-    {
-      "id": "mem-character_state-03a10eff4d937d22",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "understanding.flaw_hierarchy",
-      "value": "散修完整揭示五层缺的层级体系——功法有缺→材料有缺→制度有缺→法则有缺→法则之上还有一层——「万法皆有缺」——「万法」涵盖了从最低功法到最高法则的全部——而「皆」意味着没有任何一层能逃脱。散修将缺从离散的问题点升维为从具体到抽象、从局部到全局的层级结构",
-      "payload": {
-        "old_value": "匠师告知：功法级、材料级、制度级缺→外部世界另一个层级的缺——层级数量和性质未明确"
-      },
-      "status": "active",
-      "source_chapter": 50,
-      "evidence": [
-        "state_change:shen_guanlan:understanding.flaw_hierarchy:50"
-      ],
-      "updated_at": "2026-05-03T12:36:44"
-    },
-    {
       "id": "mem-character_state-692648e9e33a6ea0",
       "layer": "semantic",
       "category": "character_state",
@@ -5040,142 +5006,6 @@
       "updated_at": "2026-05-04T19:13:45"
     },
     {
-      "id": "mem-character_state-537c587306787faa",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "location.current",
-      "value": "北四院乙三屋内——最后湿灰亮意耗尽后仍守在桌前，压住铜盘和白玉片，借顾衡偏线、斜盘和断开血痕冷白维持最后错位；右手未出袖，照缺未开",
-      "payload": {
-        "old_value": "北四院乙三屋内——铜盘后撤耗尽后仍守在桌前，借腕骨下压、短亮撤空和压死白玉片制造新迟滞；右手未出袖，照缺未开"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:shen_guanlan:location.current:92"
-      ],
-      "updated_at": "2026-05-04T21:15:56"
-    },
-    {
-      "id": "mem-character_state-b62abbbe95929bb9",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "current_activity",
-      "value": "连续命顾衡别补、压死、停住、偏、别吸；不接偏线，只借铜盘轻斜与提掌断血痕冷白制造最后错位",
-      "payload": {
-        "old_value": "不再守完整缺口，命顾衡停、往下、别补并压死回补；用腕骨下压、铜盘短亮撤空和灭亮，令薄白迟在空处或灭亮上"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:shen_guanlan:current_activity:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-218062330e2d5b00",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "physical.left_hand_condition",
-      "value": "左腕被铜沿碾着骨面，不能退也不能落；铜盘歪斜后全部重量压回腕骨，小臂像被抽空，仍靠指节扣住白玉片",
-      "payload": {
-        "old_value": "左腕没有退路，腕骨承铜盘反复下压和回弹，骨面被铜沿碾出细响；左手四处不连、四处快断，掌根仍悬在血痕上方"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:shen_guanlan:physical.left_hand_condition:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-ba56f4541fcb8a2c",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "ability.zhaoque.current_status",
-      "value": "仍未发动照缺；右袖旧伤往外一跳，右手指骨顶着袖布，沈观澜用肘骨狠压桌侧，右手没有出袖",
-      "payload": {
-        "old_value": "仍未发动照缺；右袖旧伤被抬掌根牵得猛跳，右手指骨顶住袖布，沈观澜用肘骨压住桌侧，右手没有动出来"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:shen_guanlan:ability.zhaoque.current_status:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-70956b17f6c31cd1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gu_heng",
-      "field": "breathline.status",
-      "value": "原线被薄白压住后未补未吸；从原线旁挤出第一道半丝偏线，又在第一道偏线被贴住前挤出第二点更淡冷影；第二点不成线，只在更深处颤住",
-      "payload": {
-        "old_value": "气线被逼上浮后按令下沉、别补并压死回补；从冷白下沿、两截血痕冷白之间和灭亮下方缩过，尾端被削短半寸，仍活着但短得近乎只剩贴骨冷点"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:gu_heng:breathline.status:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-6c36e0d94697e1da",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "door_moisture_pressure",
-      "field": "behavior",
-      "value": "压没最后一点湿灰后，沿顾衡原线、第一道偏线外侧继续泛白追贴；章末下一息即将贴到第二点冷影旁",
-      "payload": {
-        "old_value": "贴住新缺边、旧缺、红点外冷白、空灰和灭亮，逐步压掉旧迟滞；迟了一息后重新贴上，章末压住最后一点湿灰边"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:door_moisture_pressure:behavior:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-2dbfd62bcacb02f1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "copper_plate_ashes",
-      "field": "state",
-      "value": "铜盘仍压在最后一点灰上并被轻轻一斜，遮去针尖亮意半边，制造半个呼吸错位；随后最后一点湿灰彻底暗下，桌面再无可借亮意",
-      "payload": {
-        "old_value": "铜盘后撤已经用完；盘底改为下压、虚压、短亮后撤空，先后扫暗散粉旧位和第二处湿灰，章末盘影只剩薄薄一截"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:copper_plate_ashes:state:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-16ecbab833bfad98",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "white_jade_piece",
-      "field": "state",
-      "value": "继续被食指压死在指腹下，针缝冷意没有露出来；第四册冷点下沉时，沈观澜仍把白玉片冷意压死，不让旧水线裂口吃冷或补边",
-      "payload": {
-        "old_value": "针缝冷白只露半针，擦在旧水线裂口外更远处；沈观澜在灰痕未浮前压死白玉片，后续第四册冷点再压时仍不露白"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:white_jade_piece:state:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
       "id": "mem-character_state-4e5c050b09544ac6",
       "layer": "semantic",
       "category": "character_state",
@@ -5189,113 +5019,6 @@
       "source_chapter": 92,
       "evidence": [
         "state_change:old_waterline:boundary:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-10a33d760fb8120d",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "wet_powder_residue_points",
-      "field": "state",
-      "value": "最后一点湿灰从针尖亮意逐步被压没，先灭了大半，后彻底暗下；桌面上再没有可借的亮",
-      "payload": {
-        "old_value": "散粉旧位全暗，桌边遮空残边也在短亮之后暗下；只剩红点旁最后一点将暗未暗，章末被薄白压住边"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "state_change:wet_powder_residue_points:state:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-f7ff0f72b8e9b6ff",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "shen_guanlan",
-      "field": "first_seen",
-      "value": "沈观澜",
-      "payload": {
-        "tier": "主要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "entity_new:shen_guanlan:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-0ecb239404a1e626",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "gu_heng",
-      "field": "first_seen",
-      "value": "顾衡",
-      "payload": {
-        "tier": "重要",
-        "type": "角色"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "entity_new:gu_heng:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-1b5a2b696ab5bbd1",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "door_moisture_pressure",
-      "field": "first_seen",
-      "value": "薄白水膜/门缝潮气压力",
-      "payload": {
-        "tier": "重要",
-        "type": "现象"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "entity_new:door_moisture_pressure:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-f43135019257d52a",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "copper_plate_ashes",
-      "field": "first_seen",
-      "value": "铜盘湿灰",
-      "payload": {
-        "tier": "重要",
-        "type": "物品/媒介"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "entity_new:copper_plate_ashes:92"
-      ],
-      "updated_at": "2026-05-04T21:15:57"
-    },
-    {
-      "id": "mem-character_state-dfa0cc620b17454b",
-      "layer": "semantic",
-      "category": "character_state",
-      "subject": "white_jade_piece",
-      "field": "first_seen",
-      "value": "白玉片",
-      "payload": {
-        "tier": "重要",
-        "type": "物品/媒介"
-      },
-      "status": "active",
-      "source_chapter": 92,
-      "evidence": [
-        "entity_new:white_jade_piece:92"
       ],
       "updated_at": "2026-05-04T21:15:57"
     },
@@ -5318,7 +5041,267 @@
       "updated_at": "2026-05-04T21:15:57"
     },
     {
-      "id": "mem-character_state-f8a9a41de8b2e341",
+      "id": "mem-character_state-ec1448b30d88f4e4",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "location.current",
+      "value": "北四院乙三屋内——第二点余冷被追上后仍守在桌前，左腕压铜盘、食指压死白玉片，指挥顾衡维持后半冷点与散冷点断续不连；右手未出袖，照缺未开",
+      "payload": {
+        "old_value": "北四院乙三屋内——最后湿灰亮意耗尽后仍守在桌前，压住铜盘和白玉片，借顾衡偏线、斜盘和断开血痕冷白维持最后错位；右手未出袖，照缺未开"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:shen_guanlan:location.current:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-4f6ec6ebe3ec8133",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "current_activity",
+      "value": "连续命顾衡别连、断开、少半丝、再断、停空和下沉；用铜盘遮压红点外白圈与暗边，压死白玉片，阻止桌面冷白和顾衡冷点连成路",
+      "payload": {
+        "old_value": "连续命顾衡别补、压死、停住、偏、别吸；不接偏线，只借铜盘轻斜与提掌断血痕冷白制造最后错位"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:shen_guanlan:current_activity:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-06d1e50c1e14b834",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "physical.left_hand_condition",
+      "value": "左腕持续被铜沿咬住并承受铜盘全重；腕骨开始不受控发抖，骨下空冷塌落，仍提掌根断开血痕外侧冷白",
+      "payload": {
+        "old_value": "左腕被铜沿碾着骨面，不能退也不能落；铜盘歪斜后全部重量压回腕骨，小臂像被抽空，仍靠指节扣住白玉片"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:shen_guanlan:physical.left_hand_condition:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-bb35002b7a1d7fa5",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "ability.zhaoque.current_status",
+      "value": "仍未发动照缺；右袖旧伤一跳，右手指骨抵住袖布，沈观澜用肘骨压回桌侧，右手仍没出袖",
+      "payload": {
+        "old_value": "仍未发动照缺；右袖旧伤往外一跳，右手指骨顶着袖布，沈观澜用肘骨狠压桌侧，右手没有出袖"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:shen_guanlan:ability.zhaoque.current_status:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-fe64400a50cb6cd3",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "breathline.status",
+      "value": "原线与第一道偏线已受压；第二点余冷被迫断开并再断成前半、后半与散冷点，前半被薄白贴住，后半冷点和散冷点隔半丝空下沉，章末两点开始散，仍未脱险",
+      "payload": {
+        "old_value": "原线被薄白压住后未补未吸；从原线旁挤出第一道半丝偏线，又在第一道偏线被贴住前挤出第二点更淡冷影；第二点不成线，只在更深处颤住"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:gu_heng:breathline.status:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-5c34f13fa67a2740",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "breathline.temporary_state",
+      "value": "后半冷点与散冷点是本章临时气线状态：两点隔半丝空断续悬着，未连回气线，未形成稳定机制或救命本体",
+      "payload": {
+        "old_value": "第二点不成线，只在更深处颤住"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:gu_heng:breathline.temporary_state:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-b2148a47d5c255a7",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "behavior",
+      "value": "沿第一道偏线外侧、第二点外侧和两点之间空处持续追压；前半冷点被贴住后，又压向后半冷点与散冷点之间的半丝空，章末更薄更近",
+      "payload": {
+        "old_value": "压没最后一点湿灰后，沿顾衡原线、第一道偏线外侧继续泛白追贴；章末下一息即将贴到第二点冷影旁"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:door_moisture_pressure:behavior:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-2e17cb17862e94e6",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "state",
+      "value": "铜盘盘影薄得像将断灰影，仍被沈观澜以左腕压住；用于遮红点外白圈半边和钉住红点、血痕之间暗边，盘影滑开时险些让桌面冷白相连",
+      "payload": {
+        "old_value": "铜盘仍压在最后一点灰上并被轻轻一斜，遮去针尖亮意半边，制造半个呼吸错位；随后最后一点湿灰彻底暗下，桌面再无可借亮意"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:copper_plate_ashes:state:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-e5137014df32f470",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "white_jade_piece",
+      "field": "state",
+      "value": "继续被食指压死，针缝冷意不露白；第四册冷点下沉和新暗点变化时仍只把冷意压入指腹，不让白玉片吐白或补边",
+      "payload": {
+        "old_value": "继续被食指压死在指腹下，针缝冷意没有露出来；第四册冷点下沉时，沈观澜仍把白玉片冷意压死"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:white_jade_piece:state:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-5f9e594d0a4095e0",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "wet_powder_residue_points",
+      "field": "state",
+      "value": "最后一点湿灰已经暗透，红点旁只剩一圈被水膜压出的白边；本章不再提供亮意",
+      "payload": {
+        "old_value": "最后一点湿灰从针尖亮意逐步被压没，先灭了大半，后彻底暗下；桌面上再没有可借的亮"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "state_change:wet_powder_residue_points:state:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-adadbd8a1425e796",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "shen_guanlan",
+      "field": "first_seen",
+      "value": "沈观澜",
+      "payload": {
+        "tier": "主要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "entity_new:shen_guanlan:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-dd16c348427d75ef",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "gu_heng",
+      "field": "first_seen",
+      "value": "顾衡",
+      "payload": {
+        "tier": "重要",
+        "type": "角色"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "entity_new:gu_heng:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-55379ab9c36c2011",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "door_moisture_pressure",
+      "field": "first_seen",
+      "value": "薄白水膜/门缝潮气压力",
+      "payload": {
+        "tier": "重要",
+        "type": "现象"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "entity_new:door_moisture_pressure:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-3ced0bf76e032f63",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "copper_plate_ashes",
+      "field": "first_seen",
+      "value": "铜盘湿灰",
+      "payload": {
+        "tier": "重要",
+        "type": "物品/媒介"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "entity_new:copper_plate_ashes:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-decececdca275f4f",
+      "layer": "semantic",
+      "category": "character_state",
+      "subject": "white_jade_piece",
+      "field": "first_seen",
+      "value": "白玉片",
+      "payload": {
+        "tier": "重要",
+        "type": "物品/媒介"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "entity_new:white_jade_piece:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
+    },
+    {
+      "id": "mem-character_state-3d4fa9ed9c4b8a40",
       "layer": "semantic",
       "category": "character_state",
       "subject": "wet_powder_residue_points",
@@ -5329,14 +5312,14 @@
         "type": "临时机制/残余现象"
       },
       "status": "active",
-      "source_chapter": 92,
+      "source_chapter": 93,
       "evidence": [
-        "entity_new:wet_powder_residue_points:92"
+        "entity_new:wet_powder_residue_points:93"
       ],
-      "updated_at": "2026-05-04T21:15:57"
+      "updated_at": "2026-05-04T22:00:58"
     },
     {
-      "id": "mem-character_state-d10d05e6b9ce2429",
+      "id": "mem-character_state-af75c531e245d7e1",
       "layer": "semantic",
       "category": "character_state",
       "subject": "reverse_edge_trace",
@@ -5347,11 +5330,11 @@
         "type": "悬念/低置信线索"
       },
       "status": "active",
-      "source_chapter": 92,
+      "source_chapter": 93,
       "evidence": [
-        "entity_new:reverse_edge_trace:92"
+        "entity_new:reverse_edge_trace:93"
       ],
-      "updated_at": "2026-05-04T21:15:57"
+      "updated_at": "2026-05-04T22:00:58"
     }
   ],
   "story_facts": [],
@@ -8716,6 +8699,26 @@
         "memory_facts:open_loop:92"
       ],
       "updated_at": "2026-05-04T21:15:57"
+    },
+    {
+      "id": "mem-open_loop-43bbc8a6226124a0",
+      "layer": "semantic",
+      "category": "open_loop",
+      "subject": "顾衡后半冷点与散冷点虽被沈观澜强行维持半丝空，但章末薄白已压到两点之间，两个冷点已经开始散。",
+      "field": "status",
+      "value": "顾衡后半冷点与散冷点虽被沈观澜强行维持半丝空，但章末薄白已压到两点之间，两个冷点已经开始散。",
+      "payload": {
+        "urgency": "immediate",
+        "planted_chapter": 93,
+        "expected_payoff": "第94章承接后半冷点和散冷点开始散的即时危机",
+        "status": "active"
+      },
+      "status": "active",
+      "source_chapter": 93,
+      "evidence": [
+        "memory_facts:open_loop:93"
+      ],
+      "updated_at": "2026-05-04T22:00:58"
     }
   ],
   "reader_promises": [
@@ -8958,7 +8961,7 @@
   ],
   "meta": {
     "version": 1,
-    "last_updated": "2026-05-04T21:15:57",
+    "last_updated": "2026-05-04T22:00:58",
     "total_items": 500
   }
 }
