@@ -1,175 +1,176 @@
 {
-  "chapter": 81,
-  "chapter_title": "两半干粉",
+  "chapter": 82,
+  "chapter_title": "湿粉残点",
   "pending": [],
   "disambiguation_log": [
     {
       "entity_id": "shen_guanlan",
       "confidence": 0.99,
       "auto_accepted": true,
-      "mentions": ["沈观澜"],
-      "note": "主角。本章确认断续假边不能再用后，他把最后一粒干粉切成两半，在锁孔正中和桌边旧边方向制造短暂双断；他持续压低反边痕判断，只把它作为半截疑念保留。"
+      "mentions": ["沈观澜", "他"],
+      "note": "主角。本章在屋里无干粉的边界下，辨认两处湿粉残点的先后湿透差，用铜盘压力、白玉片针缝和旧水线裂口拖出数个半息；章末不能再靠粉，只能盯住反向压痕。"
     },
     {
       "entity_id": "gu_heng",
       "confidence": 0.98,
       "auto_accepted": true,
-      "mentions": ["顾衡", "墙后", "胸口", "半口气", "一丝", "墙根冷线"],
-      "note": "顾衡仍在墙后濒危。本章没有回应能力，没有恢复呼吸或脱险；双断只让他那半口将散未散的气停住一停，章末勉强撑住这一息。"
+      "mentions": ["顾衡", "墙后", "胸口", "气线", "喉底"],
+      "note": "顾衡仍在墙后濒危，没有脱险，没有恢复呼吸；本章只在不吸不吐中压住极细气线，章末发出的气音不是话也不是吸。"
     },
     {
       "entity_id": "yi_er_room",
       "confidence": 0.94,
       "auto_accepted": true,
-      "mentions": ["乙二", "乙二锁孔", "锁孔", "锁孔正中", "铜沿", "墙后"],
-      "note": "相邻房间/旧账节点。乙二锁孔水膜仍是压迫来源之一，锁孔正中与桌边旧边方向形成双重危点；本章锁孔潮气没有进屋，也没有开门。"
-    },
-    {
-      "entity_id": "stone_table",
-      "confidence": 0.95,
-      "auto_accepted": true,
-      "mentions": ["石面", "石皮", "桌边", "桌边断齿", "桌内", "桌边方向"],
-      "note": "核心物证面。本章重点转为桌边断齿下方露出一小段更旧且方向相反的反边痕；它只作为石皮底下的低置信痕迹，不提交完整来源。"
-    },
-    {
-      "entity_id": "desk_old_edge_mark",
-      "confidence": 0.86,
-      "auto_accepted": true,
-      "mentions": ["旧边", "旧边偏痕", "桌边断齿", "断齿", "钝暗", "浅影"],
-      "note": "桌边痕迹线索。本章仍牵动水膜，并与锁孔正中同时成为危点；断齿下露出反边痕，但旧边本身仍不得坐实为第一本、碎皮页或潮气来源。"
-    },
-    {
-      "entity_id": "reverse_edge_trace",
-      "confidence": 0.55,
-      "auto_accepted": false,
-      "mentions": ["反边", "反边痕", "反向冷影", "更旧的冷影", "更旧的边", "方向相反"],
-      "note": "第81章新增低置信线索：桌边断齿下方一小段更旧且方向相反的痕迹。只确认它显现过、方向相反、像更旧；不确认其属于第一本、淡青、潮气来源、实体眼、真实口、活物或施封者。"
-    },
-    {
-      "entity_id": "false_edge_discontinuous",
-      "confidence": 0.88,
-      "auto_accepted": true,
-      "mentions": ["断续假边", "假边", "两段灰白", "浅线", "真边"],
-      "note": "第80章机制在本章被验证为不可复用。开头试用时两段灰白之间的空差点被旧边偏痕牵成浅线，沈观澜判断假边已经快成真边。"
-    },
-    {
-      "entity_id": "double_break_split_powder",
-      "confidence": 0.92,
-      "auto_accepted": true,
-      "mentions": ["两半", "双断", "一处断锁", "一处断边", "半息", "浅压点"],
-      "note": "第81章临时战术结果。最后干粉分成两半后形成一处断锁、一处断边的短暂双断，只撑半息到一息，并未稳定解决潮气压迫。"
-    },
-    {
-      "entity_id": "fourth_volume",
-      "confidence": 0.97,
-      "auto_accepted": true,
-      "mentions": ["第四册", "冷点", "冷白", "半粒米"],
-      "note": "第四册冷点继续贴旧水线裂口并先咬裂口，促使反边痕短暂显现；只记录冷点压迫和显影触发，不提交意识、本体或来源。"
-    },
-    {
-      "entity_id": "old_waterline",
-      "confidence": 0.94,
-      "auto_accepted": true,
-      "mentions": ["旧水线", "旧水线裂口", "裂口", "缺口", "裂开一线"],
-      "note": "旧水线在第81章只裂开一线，不是断。章末裂口仍在但没有继续开，必须维持已裂未断边界。"
-    },
-    {
-      "entity_id": "old_pinhole_under_waterline",
-      "confidence": 0.60,
-      "auto_accepted": false,
-      "mentions": ["针孔", "针孔黑点", "针缝", "针孔斜缺", "淡青"],
-      "note": "针孔黑点仍被冷白压住，淡青没有出。不得确认针孔来源、淡青来源、唯一口或真实口。"
-    },
-    {
-      "entity_id": "white_jade_piece",
-      "confidence": 0.96,
-      "auto_accepted": true,
-      "mentions": ["白玉片", "针缝", "白玉片边", "白边"],
-      "note": "白玉片作为切分最后干粉和控制针缝白边的媒介。它参与短暂双断，但不提供新的来源解释。"
-    },
-    {
-      "entity_id": "copper_plate_ashes",
-      "confidence": 0.97,
-      "auto_accepted": true,
-      "mentions": ["铜盘", "盘沿", "湿白灰斑", "干粉", "最后一粒干粉", "两半干粉", "湿白点", "灰白点"],
-      "note": "铜盘与余灰媒介。本章最后一粒干粉被切成两半并迅速湿掉，屋里最后的干粉用尽；章末只剩两处被水认过又丢开的湿白点。"
+      "mentions": ["乙二", "乙二锁孔", "锁孔", "锁孔铜沿", "墙后"],
+      "note": "相邻房间/旧账节点。乙二锁孔外水膜持续压迫锁孔方向与桌边方向；本章没有写潮气入屋或开门。"
     },
     {
       "entity_id": "door_moisture_pressure",
       "confidence": 0.88,
       "auto_accepted": true,
-      "mentions": ["潮气", "水膜", "锁孔水膜", "斜白", "偏心", "正中", "两个浅压点"],
-      "note": "潮气作为现象记录：锁孔正中和桌边方向同时压迫，被两半干粉短暂双断后没有进也没有退；章末压在两个浅压点之间。不得表述为有智慧、记忆或实体本体。"
+      "mentions": ["潮气", "水膜", "锁孔水膜", "水膜正中", "湿白", "圆面", "边界"],
+      "note": "作为现象记录：水膜受两处湿粉残点先后湿透差影响，短暂偏移/失准；湿粉散尽后压在散开位置之间，边界一时未定。不得表述为有智慧、记忆、实体本体或来源。"
+    },
+    {
+      "entity_id": "wet_powder_residue_points",
+      "confidence": 0.93,
+      "auto_accepted": true,
+      "mentions": ["两处湿粉残点", "湿粉", "半粒湿粉", "灰核", "薄白", "两点", "散开的湿点"],
+      "note": "第82章核心临时资源/残余现象：来自第81章两半干粉湿掉后的残点。只因湿透先后不同产生短暂干湿差，随后完全散入水痕，不可复用，不是干粉。"
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "confidence": 0.97,
+      "auto_accepted": true,
+      "mentions": ["铜盘", "掌根", "湿白灰斑", "灰斑", "粉", "干粉"],
+      "note": "铜盘仍作为压力媒介使用，但屋里无干粉；湿白灰斑已不干，只能让冷点偏半分，不能再挡水或成为稳定资源。"
+    },
+    {
+      "entity_id": "white_jade_piece",
+      "confidence": 0.96,
+      "auto_accepted": true,
+      "mentions": ["白玉片", "针缝", "针缝尾端"],
+      "note": "白玉片针缝被压到最短，用于短暂扰乱冷点/水膜边界；不提供新的来源解释。"
+    },
+    {
+      "entity_id": "old_waterline",
+      "confidence": 0.94,
+      "auto_accepted": true,
+      "mentions": ["旧水线", "旧水线裂口", "裂口", "冷影"],
+      "note": "旧水线裂口仍在但未断；本章明确裂而未断、裂口没有扩大，且‘裂口不能断，但裂口能吃冷’。"
+    },
+    {
+      "entity_id": "fourth_volume",
+      "confidence": 0.97,
+      "auto_accepted": true,
+      "mentions": ["第四册", "冷点", "冷白"],
+      "note": "第四册冷点继续贴旧水线裂口，多次暗/亮变化并在亮回时比方才更贴裂口；只记录冷点压力和显影触发，不提交意识、本体或来源。"
+    },
+    {
+      "entity_id": "stone_table",
+      "confidence": 0.95,
+      "auto_accepted": true,
+      "mentions": ["石桌", "桌边", "桌边内侧", "桌边缘", "桌边断齿", "断齿"],
+      "note": "核心物证面。桌边断齿下方的反边痕与横压影短暂浮现，是章末沈观澜转移注意的对象；石桌整体未被潮气连成可确认结构。"
+    },
+    {
+      "entity_id": "desk_old_edge_mark",
+      "confidence": 0.84,
+      "auto_accepted": true,
+      "mentions": ["旧边", "旧边痕", "第一本旧边", "左侧旧痕"],
+      "note": "旧边痕作为已知牵法/错路参照出现。本章结论只到‘暂时排掉第一本旧边那条牵法’，不等于确认第一本不存在或确认真实来源。"
+    },
+    {
+      "entity_id": "reverse_edge_trace",
+      "confidence": 0.60,
+      "auto_accepted": false,
+      "mentions": ["反边痕", "反边", "反向压回", "钝白"],
+      "note": "低置信线索：反边痕贴桌边内侧，方向不通向第一本旧边所在的左侧旧痕，也不通向针孔斜缺；只提示另一层反向遮痕可能存在，不提交为accepted_events事实揭露。"
+    },
+    {
+      "entity_id": "reverse_transverse_cover_trace",
+      "confidence": 0.48,
+      "auto_accepted": false,
+      "mentions": ["横压影", "反向遮痕", "另一层遮痕", "反向压痕", "薄物"],
+      "note": "第82章新增低置信观察：比反边痕更宽、沿石桌边缘内侧半寸的横压影/反向遮痕。正文明确不能命名，不能说皮、书或谁压过；只进入open_loops/low_confidence。"
+    },
+    {
+      "entity_id": "old_pinhole_under_waterline",
+      "confidence": 0.58,
+      "auto_accepted": false,
+      "mentions": ["针孔", "针孔黑点", "针孔斜缺", "淡青"],
+      "note": "针孔黑点仍被冷白压住，针孔仍不露青；不得确认针孔来源、淡青来源、唯一口或真实口。"
     },
     {
       "entity_id": "old_account_line",
       "confidence": 0.84,
       "auto_accepted": true,
-      "mentions": ["墙根冷线", "冷线"],
-      "note": "墙根冷线随顾衡勉强撑住一息而暗后又亮回极细一丝，显示顾衡仍处于乙二压迫下。"
+      "mentions": ["乙二冷线", "冷线", "墙根"],
+      "note": "墙根/乙二冷线没有骤亮，是顾衡暂时压住气线的外部状态指标；未代表顾衡脱险。"
     },
     {
       "entity_id": "unknown_first_book",
       "confidence": 0.10,
       "auto_accepted": false,
-      "mentions": ["第一本", "更旧的边", "反边痕"],
-      "note": "本章没有第一本直接事实。反边痕的‘更旧’不能坐实为第一本、旧书页边、第一层或最早层。"
+      "mentions": ["第一本", "第一本旧边"],
+      "note": "本章只暂时排掉第一本旧边那条牵法；没有第一本直接事实，也没有确认第一本来源、位置、性质或是否为最底层。"
     },
     {
-      "entity_id": "fragment_skin_page",
-      "confidence": 0.10,
+      "entity_id": "forbidden_unconfirmed_cluster",
+      "confidence": 0.05,
       "auto_accepted": false,
-      "mentions": ["皮", "石皮", "薄物", "反边痕"],
-      "note": "本章没有碎皮页直接事实。石皮底下冷影不能提交为碎皮页或皮页来源。"
-    },
-    {
-      "entity_id": "sealed_eye_hook",
-      "confidence": 0.10,
-      "auto_accepted": false,
-      "mentions": ["眼", "口", "真实口", "施封者", "反边痕"],
-      "note": "封痕/眼口/施封者类钩子不得提交。本章没有实体眼、真实口、活物、被封之物或施封者的直接证据。"
+      "mentions": ["淡青", "潮气来源", "实体眼", "真实口", "施封者", "最底层", "皮", "书", "谁压过"],
+      "note": "任务明确禁止坐实的内容。本章没有相关直接证据；‘不能说皮/书/谁压过’反而是禁止提交的文本证据。"
     }
   ],
   "low_confidence_not_committed": [
     {
-      "surface": "反边痕属于第一本或旧书页边",
-      "reason": "正文只显示桌边断齿下方一小段方向相反、更旧的冷影；沈观澜明确把它压成半截疑念，需等下一次现形。"
+      "surface": "反边痕属于第一本、第一本旧边或旧书页边",
+      "reason": "正文只暂时排掉第一本旧边那条牵法；反边痕方向不通向第一本旧边所在左侧旧痕，但这不是第一本真相揭露。"
     },
     {
-      "surface": "反边痕证明最早层/第一层/最底层",
-      "reason": "正文只说反边像更旧、旧边未必在最底、针孔未必最早；这些都是疑念，不是坐实事实。"
+      "surface": "横压影/反向遮痕是皮、书或某人压过的实体痕迹",
+      "reason": "正文明确‘不能说皮，不能说书，不能说谁压过’，只称另一层遮痕还不能命名。"
+    },
+    {
+      "surface": "反向遮痕证明最底层、第一层或最早层",
+      "reason": "章节只观察到另一层反向压痕/遮痕，未给层级判定，更未坐实最底层。"
     },
     {
       "surface": "淡青来源或针孔真实口",
-      "reason": "针孔黑点仍被冷白压住，淡青没出；本章没有淡青来源或真实口证据。"
+      "reason": "针孔仍不露青，淡青没有露；本章没有淡青来源或真实口证据。"
     },
     {
       "surface": "潮气来源、本体、活物或施封者",
-      "reason": "本章只写锁孔水膜、潮气偏心、压点和失准，没有来源、本体、活物或施封者信息。"
+      "reason": "本章只写水膜压力、偏移、失准和边界未定；没有来源、本体、活物或施封者信息。"
     },
     {
       "surface": "实体眼/真实口",
-      "reason": "章节没有实体眼或真实入口描写，反边痕不得外推为眼口结构。"
+      "reason": "章节没有实体眼或真实入口描写，反边痕和横压影不得外推为眼口结构。"
     },
     {
-      "surface": "潮气有智慧或记忆",
-      "reason": "‘认’类词仅作为水膜受痕迹牵引的现象描述；应降格为偏心、牵动、失准和压点。"
+      "surface": "潮气有智慧、记忆或主动判断",
+      "reason": "所有变化均可降格为水膜受干湿差、冷点、裂口和位置边界影响后的压力/偏移现象。"
     },
     {
       "surface": "旧水线已经彻底断开",
-      "reason": "正文明确‘不是断，只裂开一线’，章末裂口没有继续开。"
+      "reason": "正文明确旧水线裂而未断，裂口没有扩大；裂口只是吃下半分冷白拖半息。"
     },
     {
       "surface": "顾衡已经脱险或恢复呼吸",
-      "reason": "顾衡没有回应，半口气只停一停；沈观澜只当他勉强撑住这一息，下一息仍无干粉。"
+      "reason": "顾衡不能吸也不能吐，只是气线没有散，章末气音不是话也不是吸。"
     },
     {
-      "surface": "两半干粉形成稳定解法",
-      "reason": "双断只有半息，两半干粉都迅速湿掉，最后干粉用尽。"
+      "surface": "湿粉残点可以复用或是稳定解法",
+      "reason": "湿粉不是干粉，挡不住水；两处残点最终散尽并成为水痕的一部分，明确再不能用。"
+    },
+    {
+      "surface": "屋里仍有干粉可用",
+      "reason": "正文开头明示屋里已经没有干粉，章末再次确认不能再靠粉。"
     },
     {
       "surface": "乙二锁孔潮气已经进屋或开门",
-      "reason": "正文写潮气没有进也没有退，章末仍在锁孔外压两个浅压点之间。"
+      "reason": "水膜没有落，潮气压在散开位置之间且边界未定；没有入屋或开门事实。"
     }
   ],
   "entity_groups": [
@@ -180,61 +181,34 @@
       "mentions": ["沈观澜"],
       "confidence": 0.99,
       "decision": "accepted",
-      "evidence": "他将最后一粒干粉切成两半制造双断，并把反边痕判断压为低置信疑念。"
+      "evidence": "他辨认湿粉先后湿透差并用铜盘、白玉片和旧水线裂口拖半息，章末转而盯住反向压痕。"
     },
     {
-      "surface": "顾衡/墙后气息",
+      "surface": "顾衡/墙后气线",
       "resolved_id": "gu_heng",
       "entity_type": "角色",
-      "mentions": ["顾衡", "墙后", "胸口", "半口气", "墙根冷线"],
+      "mentions": ["顾衡", "墙后", "气线", "喉底"],
       "confidence": 0.98,
       "decision": "accepted",
-      "evidence": "顾衡没有回应或恢复，只借双断空隙勉强撑住一息。"
+      "evidence": "顾衡没有吸吐或脱险，只把气线压到不散。"
     },
     {
-      "surface": "两半干粉/双断/浅压点",
-      "resolved_id": "double_break_split_powder",
-      "entity_type": "临时机制/战术结果",
-      "mentions": ["两半", "双断", "一处断锁", "一处断边", "浅压点"],
-      "confidence": 0.92,
-      "decision": "accepted_as_limited_tactic",
-      "evidence": "最后干粉被切成两半，形成半息双断；章末只留下两个浅压点。"
-    },
-    {
-      "surface": "最后一粒干粉/两半湿粉/铜盘",
-      "resolved_id": "copper_plate_ashes",
-      "entity_type": "物品/媒介",
-      "mentions": ["铜盘", "湿白灰斑", "最后一粒干粉", "两半干粉", "湿白点", "灰白点"],
-      "confidence": 0.97,
-      "decision": "accepted",
-      "evidence": "最后一粒干粉被用掉并湿掉，屋里最后的干粉耗尽。"
+      "surface": "两处湿粉残点/灰核/薄白",
+      "resolved_id": "wet_powder_residue_points",
+      "entity_type": "临时机制/残余现象",
+      "mentions": ["湿粉残点", "半粒湿粉", "灰核", "薄白"],
+      "confidence": 0.93,
+      "decision": "accepted_as_limited_residue",
+      "evidence": "两处湿粉因湿透先后不同造成半息偏移，随后散尽成为水痕，不能复用。"
     },
     {
       "surface": "旧水线裂口",
       "resolved_id": "old_waterline",
       "entity_type": "线索/机制边界",
-      "mentions": ["旧水线", "裂口", "裂开一线"],
+      "mentions": ["旧水线", "裂口", "裂而未断"],
       "confidence": 0.94,
       "decision": "accepted",
-      "evidence": "旧水线只裂一线，裂口没有继续开，不是断。"
-    },
-    {
-      "surface": "反边痕/反向冷影/更旧的边",
-      "resolved_id": "reverse_edge_trace",
-      "entity_type": "低置信线索",
-      "mentions": ["反边", "反边痕", "反向冷影", "更旧的冷影"],
-      "confidence": 0.55,
-      "decision": "low_confidence_not_committed",
-      "evidence": "反边痕只显现一次且沈观澜称为半截疑念；不得坐实其来源、身份或层级。"
-    },
-    {
-      "surface": "乙二锁孔潮气/水膜/两个浅压点",
-      "resolved_id": "door_moisture_pressure",
-      "entity_type": "现象",
-      "mentions": ["潮气", "水膜", "偏心", "正中", "两个浅压点"],
-      "confidence": 0.88,
-      "decision": "accepted_as_phenomenon_only",
-      "evidence": "潮气没有进也没有退，章末压在两个浅压点之间；不提交智慧、本体或来源。"
+      "evidence": "旧水线裂而未断，裂口没有扩大；裂口只能吃冷拖半息。"
     },
     {
       "surface": "第四册冷点",
@@ -243,17 +217,44 @@
       "mentions": ["第四册", "冷点", "冷白"],
       "confidence": 0.97,
       "decision": "accepted",
-      "evidence": "第四册冷点继续咬旧水线裂口并参与反边痕短暂显现。"
+      "evidence": "第四册冷点继续贴旧水线裂口，亮回时更贴裂口。"
     },
     {
-      "surface": "第一本/淡青/潮气来源/实体眼/真实口/施封者",
+      "surface": "反边痕",
+      "resolved_id": "reverse_edge_trace",
+      "entity_type": "低置信线索",
+      "mentions": ["反边痕", "反边", "钝白"],
+      "confidence": 0.60,
+      "decision": "low_confidence_not_committed",
+      "evidence": "方向不通向第一本旧边所在左侧旧痕，但文本只让沈观澜保留‘不像’，不命名不定案。"
+    },
+    {
+      "surface": "横压影/反向遮痕/反向压痕",
+      "resolved_id": "reverse_transverse_cover_trace",
+      "entity_type": "低置信线索",
+      "mentions": ["横压影", "反向遮痕", "反向压痕"],
+      "confidence": 0.48,
+      "decision": "low_confidence_not_committed",
+      "evidence": "只沿石桌边缘内侧压出半寸，不能命名，不能说皮、书或谁压过。"
+    },
+    {
+      "surface": "乙二锁孔潮气/水膜",
+      "resolved_id": "door_moisture_pressure",
+      "entity_type": "现象",
+      "mentions": ["潮气", "水膜", "锁孔水膜", "边界"],
+      "confidence": 0.88,
+      "decision": "accepted_as_phenomenon_only",
+      "evidence": "水膜受干湿差和冷点影响短暂偏移/失准，湿粉散后压在位置之间；不提交智慧、本体或来源。"
+    },
+    {
+      "surface": "第一本/淡青/潮气来源/实体眼/真实口/施封者/最底层",
       "resolved_id": "forbidden_unconfirmed_cluster",
       "entity_type": "低置信/禁坐实悬念集合",
-      "mentions": ["第一本", "淡青", "潮气来源", "实体眼", "真实口", "施封者"],
+      "mentions": ["第一本", "淡青", "潮气来源", "实体眼", "真实口", "施封者", "最底层"],
       "confidence": 0.05,
       "decision": "low_confidence_not_committed",
-      "evidence": "本章没有直接证据，且任务明确要求不得坐实这些内容。"
+      "evidence": "本章没有直接证据，且文本主动压低为不能命名、暂不定案。"
     }
   ],
-  "disambiguation_summary": "第81章可接受实体包括沈观澜、顾衡、乙二/乙二锁孔、石桌/桌边断齿、桌边旧边痕、断续假边不可复用、两半干粉/双断、第四册冷点、旧水线裂口、白玉片、铜盘余灰、墙根冷线和锁孔潮气现象。新增反边痕只能作为低置信线索：更旧、方向相反、只显现一小段，不能提交为第一本、淡青、潮气来源、实体眼、真实口、活物或施封者。pending为空。"
+  "disambiguation_summary": "第82章可接受实体/现象包括沈观澜、顾衡、乙二锁孔、锁孔水膜、两处湿粉残点、铜盘、白玉片、旧水线裂口、第四册冷点、石桌/桌边断齿、墙根乙二冷线。湿粉残点是短效残余而非干粉资源，只因湿透先后不同造成短暂偏移，随后散尽不可复用。反边痕与新增横压影/反向遮痕均为低置信线索，只能记录为观察与开放悬念；本章只暂时排掉第一本旧边那条牵法，不提交第一本、淡青、潮气来源、实体眼、真实口、活物、施封者或最底层。pending为空。"
 }

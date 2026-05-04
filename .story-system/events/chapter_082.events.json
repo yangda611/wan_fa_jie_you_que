@@ -1,0 +1,145 @@
+[
+  {
+    "event_id": "EVT_082_001",
+    "chapter": 82,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "屋里已经没有干粉可用。",
+      "status": "沈观澜只能使用两处湿粉残点、湿白灰斑、铜盘压力和旧水线裂口拖延；章末明确不能再靠粉。"
+    }
+  },
+  {
+    "event_id": "EVT_082_002",
+    "chapter": 82,
+    "event_type": "world_rule_revealed",
+    "subject": "wet_powder_residue_points",
+    "payload": {
+      "rule_content": "湿粉不是干粉，挡不住水；但两处湿粉残点若存在湿透先后差，可在极短时间内造成水膜正中的偏移或失准。",
+      "rule_category": "相持机制——湿粉残点干湿差",
+      "limitation": "只撑半息级别；湿粉一旦彻底散开并成为水痕的一部分，干湿差消失，不能复用，也不是稳定解法。"
+    }
+  },
+  {
+    "event_id": "EVT_082_003",
+    "chapter": 82,
+    "event_type": "character_state_changed",
+    "subject": "wet_powder_residue_points",
+    "payload": {
+      "content": "两处湿粉残点最终散尽。",
+      "status": "锁孔方向半点与桌边方向灰核都散开，最后一点干湿差没了，两处残点都成水痕的一部分，再不能用。"
+    }
+  },
+  {
+    "event_id": "EVT_082_004",
+    "chapter": 82,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡仍未脱险，只在不吸不吐中继续撑住。",
+      "status": "沈观澜没有给顾衡吸，顾衡也不能吸；墙后气线没有涨也没有塌，章末极轻气音不是话也不是吸。"
+    }
+  },
+  {
+    "event_id": "EVT_082_005",
+    "chapter": 82,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线裂口仍在但未断。",
+      "status": "旧水线裂而未断，裂口没有扩大；裂口能吃下半分冷白来拖半息，但裂口不能断。"
+    }
+  },
+  {
+    "event_id": "EVT_082_006",
+    "chapter": 82,
+    "event_type": "character_state_changed",
+    "subject": "fourth_volume",
+    "payload": {
+      "content": "第四册冷点继续贴旧水线裂口。",
+      "status": "第四册冷点开局贴裂口，亮回时比方才更贴裂口，章末仍使裂口下冷影重新浮出。"
+    }
+  },
+  {
+    "event_id": "EVT_082_007",
+    "chapter": 82,
+    "event_type": "open_loop_closed",
+    "subject": "desk_old_edge_mark",
+    "payload": {
+      "content": "沈观澜暂时排掉第一本旧边那条牵法。",
+      "closed_loop_id": "CH81_UNKNOWN_FIRST_BOOK_STILL_UNCONFIRMED",
+      "closure_type": "one_candidate_path_temporarily_excluded_not_truth_revealed",
+      "result": "只排掉‘第一本旧边牵法’这一条错路；第一本本身、旧边来源、层级和真实遮压物仍未确认。"
+    }
+  },
+  {
+    "event_id": "EVT_082_008",
+    "chapter": 82,
+    "event_type": "open_loop_created",
+    "subject": "reverse_edge_trace",
+    "payload": {
+      "content": "反边痕不通向第一本旧边所在左侧旧痕，也不通向针孔斜缺，更像指向另一层反向遮痕。",
+      "loop_type": "低置信物证悬念——反边痕方向",
+      "unanswered_question": "反边痕与桌边横压影之间是否存在可验证的遮压关系？若存在，它对应的仍只是痕迹，还是后续能被直接证实的物？",
+      "urgency": "中——章末沈观澜只能盯住那层反向压痕，但不能命名。",
+      "planted_chapter": 82,
+      "expected_payoff": "后续须有新显影或新物证后才能推进；不得提前坐实第一本、淡青、潮气来源、实体眼、真实口、活物、施封者或最底层。"
+    }
+  },
+  {
+    "event_id": "EVT_082_009",
+    "chapter": 82,
+    "event_type": "open_loop_created",
+    "subject": "reverse_transverse_cover_trace",
+    "payload": {
+      "content": "桌边内侧短暂浮出一层更宽的极淡横压影/反向遮痕。",
+      "loop_type": "低置信物证悬念——横压影来历",
+      "unanswered_question": "横压影为何与反边方向相交，且不顺旧边、不顺针孔、不顺乙二锁孔？",
+      "urgency": "中——湿粉已不能复用，沈观澜下一息只能盯住反向压痕。",
+      "planted_chapter": 82,
+      "expected_payoff": "后续只能继续作为低置信观察推进；当前不能说皮、书、谁压过、最底层或施封者。"
+    }
+  },
+  {
+    "event_id": "EVT_082_010",
+    "chapter": 82,
+    "event_type": "open_loop_created",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡的气线已经薄到无法再藏，且湿粉残点与干湿差都已耗尽。",
+      "loop_type": "濒危延续悬念——无粉后的顾衡",
+      "unanswered_question": "下一息没有粉可靠时，顾衡还能否继续闭住而不散气？",
+      "urgency": "极高——他仍未脱险，且章末不能再靠粉。",
+      "planted_chapter": 82,
+      "expected_payoff": "下一章必须承接顾衡未脱险和无粉状态，不得写成恢复呼吸。"
+    }
+  },
+  {
+    "event_id": "EVT_082_011",
+    "chapter": 82,
+    "event_type": "open_loop_created",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线裂口仍能吃冷拖半息，但第四册冷点亮回时更贴裂口。",
+      "loop_type": "裂而未断悬念——裂口吃冷的代价",
+      "unanswered_question": "继续让裂口吃冷是否会使旧水线断开，或让第四册冷点压得更深？",
+      "urgency": "高——裂口不能断，但当前已成为无粉状态下少数可拖延边界。",
+      "planted_chapter": 82,
+      "expected_payoff": "后续须维持裂而未断，直到直接断开证据出现。"
+    }
+  },
+  {
+    "event_id": "EVT_082_012",
+    "chapter": 82,
+    "event_type": "open_loop_created",
+    "subject": "wet_powder_residue_points",
+    "payload": {
+      "content": "湿粉残点已经散尽，但两处散开位置仍在，潮气压在位置之间，边界一时未定。",
+      "loop_type": "位置残留悬念——湿粉散后边界",
+      "unanswered_question": "湿粉不再可用后，散开位置之间的边界未定会让水膜下一息偏向哪里？",
+      "urgency": "高——位置还在，但粉不能再靠。",
+      "planted_chapter": 82,
+      "expected_payoff": "后续可承接位置边界，不得把湿粉残点复用为资源。"
+    }
+  }
+]
