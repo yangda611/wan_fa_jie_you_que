@@ -1,0 +1,92 @@
+[
+  {
+    "event_id": "EVT_071_001",
+    "chapter": 71,
+    "event_type": "character_state_changed",
+    "subject": "shen_guanlan",
+    "payload": {
+      "action": "隔墙救急",
+      "content": "沈观澜阻止顾衡出声，以短句和停气协议绕开冷线对声音的捕捉；同时利用铜盘灰粉拖偏第四册水痕冷意、白玉片空白边截断灰粉与旧冷之间的连通，使门外潮气退半寸，暂时稳定乙二局面。",
+      "constraints": [
+        "不开乙二门",
+        "不用照缺",
+        "不说完整名目",
+        "不让顾衡完整回答"
+      ]
+    }
+  },
+  {
+    "event_id": "EVT_071_002",
+    "chapter": 71,
+    "event_type": "world_rule_revealed",
+    "subject": "old_account_line",
+    "payload": {
+      "rule_content": "旧账冷线可把声音、字和呼吸当作路径。完整话语会让门外潮气定位并压进来，半个声也会使冷线亮起；短句提示和停气确认可以降低触发强度。冷线同时受物理媒介影响：铜盘灰粉可拖引冷意，白玉片空白边可暂时截断冷线越界。",
+      "rule_category": "旧账机制——声音成路与媒介牵引",
+      "domain": "乙二/乙三相邻房间、第四册水痕、铜盘灰粉、白玉片空白边",
+      "scope": "当前仅在乙二旧脉折角与门外潮气压门局中验证；是否适用于其他账线或旧脉待后续确认。"
+    }
+  },
+  {
+    "event_id": "EVT_071_003",
+    "chapter": 71,
+    "event_type": "world_rule_revealed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡通过停气确认：第一本不在他手里，账不全写他的名，乙二只是压账的墙。随后以极低气音透露‘墙是后补的’，说明乙二墙并非原本压账位置。",
+      "implication": "旧账真正源头、第一本归属、账名主体仍未明确；乙二当前更像被后补用来压住账线的结构节点。"
+    }
+  },
+  {
+    "event_id": "EVT_071_004",
+    "chapter": 71,
+    "event_type": "world_rule_revealed",
+    "subject": "white_jade_piece",
+    "payload": {
+      "content": "白玉片空白边露出半线时能截在灰粉和桌脚旧冷之间，使冷线和门缝水意停住；重新被铜盘盘沿压住后，桌面错位仍在，但冷线未能穿入。",
+      "limitation": "白玉片并未破解旧账，只提供临时截断边界；三更刻痕仍朝下，空白边的具体原理未明。"
+    }
+  },
+  {
+    "event_id": "EVT_071_005",
+    "chapter": 71,
+    "event_type": "open_loop_created",
+    "subject": "unknown_first_book",
+    "payload": {
+      "content": "第一本不在顾衡手里，但第一本是谁、账记谁名仍不能说出口。沈观澜只确认排除项，未确认真正持有者或账名主体。",
+      "loop_type": "旧账悬念——第一本归属与账名主体",
+      "unanswered_question": "第一本到底在谁手里？账不全写顾衡的名，剩余账名写谁？说出完整名是否会立刻让门外潮气找到路？",
+      "urgency": "高——门外潮气仍贴乙二锁孔，顾衡被困，信息确认必须继续但不能用常规问答。",
+      "planted_chapter": 71,
+      "expected_payoff": "第72章起继续处理乙二压账墙与第一本旧账"
+    }
+  },
+  {
+    "event_id": "EVT_071_006",
+    "chapter": 71,
+    "event_type": "open_loop_created",
+    "subject": "yi_er_room",
+    "payload": {
+      "content": "顾衡透露乙二墙是后补的。沈观澜没有追问谁补、何时补、为什么补，因为这些词可能引路。",
+      "loop_type": "空间结构悬念——后补压账墙来源",
+      "unanswered_question": "乙二墙由谁后补？何时后补？为什么将压账位置挪到乙二？原本压账位置在哪里？",
+      "urgency": "高——后补墙是乙二局面的结构关键，但追问方式会触发冷线。",
+      "planted_chapter": 71,
+      "expected_payoff": "第72-75章旧账空间结构追查"
+    }
+  },
+  {
+    "event_id": "EVT_071_007",
+    "chapter": 71,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "乙二门外无脚步的潮气仍贴着锁孔与门缝，水意虽被压回薄潮但未解除。它对声音、冷线和桌面媒介有反应，却未被明确命名或归属。",
+      "loop_type": "低置信现象悬念——门外无脚步潮气",
+      "unanswered_question": "门外潮气究竟是旧账机制、某个实体的探入、还是乙二后补墙引来的冷潮反应？为什么没有脚步却能压住锁孔？",
+      "urgency": "中高——现象仍在门外，但当前证据不足以建立具体实体或归因。",
+      "planted_chapter": 71,
+      "expected_payoff": "后续乙二门外压力解除或来源揭示时再确认"
+    }
+  }
+]

@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(claude plugins *)",
-      "Bash(claude plugin *)"
+      "Bash(claude plugin *)",
+      "Bash(python *)"
     ]
   }
 }

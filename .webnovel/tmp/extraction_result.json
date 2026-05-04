@@ -1,475 +1,52 @@
 {
-  "chapter": 70,
-  "chapter_title": "乙二",
+  "chapter": 71,
+  "chapter_title": "隔墙救急",
   "entities_appeared": [
-    {
-      "id": "shen_guanlan",
-      "type": "角色",
-      "mentions": ["沈观澜", "他"],
-      "confidence": 0.99
-    },
-    {
-      "id": "gu_heng",
-      "type": "角色",
-      "mentions": ["顾衡", "乙二", "乙二墙后"],
-      "confidence": 0.98
-    },
-    {
-      "id": "fourth_volume_old_technique",
-      "type": "物品",
-      "mentions": ["第四册", "旧册", "水痕", "冷线", "针尾"],
-      "confidence": 0.98
-    },
-    {
-      "id": "copper_plate_ashes",
-      "type": "物品",
-      "mentions": ["铜盘", "铜盘边缘", "盘底灰质", "歪粉痕"],
-      "confidence": 0.91
-    },
-    {
-      "id": "beisi_yuan_night_lamp_schedule_jade",
-      "type": "物品",
-      "mentions": ["白玉片", "白玉片空白边", "三更刻痕"],
-      "confidence": 0.86
-    },
-    {
-      "id": "beisi_yuan_yisan",
-      "type": "地点",
-      "mentions": ["乙三", "沈观澜房内", "桌上", "桌脚", "门缝"],
-      "confidence": 0.94
-    },
-    {
-      "id": "beisi_yuan_yier",
-      "type": "地点",
-      "mentions": ["乙二", "乙二门前", "乙二墙后", "乙二门缝", "锁孔"],
-      "confidence": 0.95
-    },
-    {
-      "id": "beisi_yuan",
-      "type": "地点",
-      "mentions": ["旧灵纹压痕", "墙内旧脉", "北四院旧阵", "账"],
-      "confidence": 0.87
-    }
+    {"id": "shen_guanlan", "type": "角色", "mentions": ["沈观澜"], "confidence": 0.99},
+    {"id": "gu_heng", "type": "角色", "mentions": ["顾衡"], "confidence": 0.98},
+    {"id": "yi_er_room", "type": "地点", "mentions": ["乙二", "乙二门外", "乙二墙后"], "confidence": 0.94},
+    {"id": "yi_san_room", "type": "地点", "mentions": ["乙三", "乙三桌脚"], "confidence": 0.90},
+    {"id": "fourth_volume", "type": "物品", "mentions": ["第四册"], "confidence": 0.95},
+    {"id": "copper_plate_ashes", "type": "物品", "mentions": ["铜盘", "灰粉", "灰影"], "confidence": 0.96},
+    {"id": "white_jade_piece", "type": "物品", "mentions": ["白玉片", "三更刻痕", "空白边", "半线白玉"], "confidence": 0.96},
+    {"id": "old_account_line", "type": "机制", "mentions": ["账线", "旧脉", "冷线", "乙二旧脉折角"], "confidence": 0.88},
+    {"id": "door_moisture_pressure", "type": "现象", "mentions": ["潮气", "门缝下水意", "锁孔铜沿泛白"], "confidence": 0.82},
+    {"id": "unknown_first_book", "type": "悬念", "mentions": ["第一本"], "confidence": 0.55}
   ],
   "entities_new": [],
   "state_deltas": [
-    {
-      "entity_id": "shen_guanlan",
-      "field": "location.current",
-      "old": "北四院乙三屋内——第二下追索中仍守在桌前，不开门不开照缺，用铜盘灰影、暗灯斜影和白玉片空白边偏转冷线；章末冷线转向乙二",
-      "new": "北四院乙三屋内——继续守在桌前压住铜盘和白玉片，不让旧册、白玉片、三更、冷线重新成路；观察冷线钉住乙二侧旧脉折角",
-      "reason": "本章沈观澜没有移动旧册或开照缺，而是维持桌面错位，逼问顾衡并观察冷线对乙二墙根旧脉的反应。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "shen_guanlan",
-      "field": "mental_state",
-      "old": "高度戒备且判断更冷——明确第二下开始认路与声音，确认顾衡掌握不应属于新邻居的夜规知识；第二下未落自身却转向乙二后保持沉默观察",
-      "new": "高度克制且主动逼问——在不发出第二声、不补顾衡漏洞的前提下，判断冷线这一息不是先认人而是认账，并推定顾衡或乙二墙后背着北四院旧阵旧账",
-      "reason": "沈观澜从顾衡呼吸断续、冷线钉旧脉、‘账’字触发冷白反应中归纳出认账规则，并故意换问法避免替顾衡补漏洞。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "shen_guanlan",
-      "field": "ability.zhaoque.current_cost_baseline",
-      "old": "右手食指表层在第二下追索中维持四点六并一度失去指腹触觉，骨面四点八贴骨发冷；仍未开启照缺",
-      "new": "右手食指表层四点六不退，骨面四点八贴骨发冷；章末表层四点六回落一线又被骨面冷意顶住，全程仍未开启照缺",
-      "reason": "沈观澜继续把右手收在袖底，只用左手压铜盘，右手麻意向掌心扩散但未开照缺。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "fourth_volume_old_technique",
-      "field": "risk",
-      "old": "旧册水痕第二下未落沈观澜却未落空；退回旧册中途分出第二道细线沿桌脚和地面转向乙二，表明追索可改向邻近知情者或另一条路径",
-      "new": "旧册水痕第二下转向乙二后钉住乙三与乙二墙根旧脉折角；它暂不先认人，而是认北四院旧阵留下的账，并把第四册与乙二墙内旧账两端牵住",
-      "reason": "顾衡说出‘账’后冷线骤亮并钉住旧脉折角，随后又从折角分出针尾朝桌脚回探。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "fourth_volume_old_technique",
-      "field": "anomaly.water_mark",
-      "old": "水痕第二下不再找同一空处，而会借门缝残潮、墙内旧脉与水滴声认路；声音也是路，无第二声会使锁孔潮气退开；冷线可被灰影、斜灯影和白玉空白边暂时偏转",
-      "new": "水痕冷线会沿墙根旧灵纹压痕显出灰白折角；关键字、呼吸和衣料轻响都会影响停顿与亮度，但‘账’字可使其冷白钉住旧脉，显示追索会读取旧阵账痕",
-      "reason": "顾衡衣料轻响使冷线停住，‘账’字使冷线从细白变冷白，冷线随后钉在墙内旧脉折角。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "gu_heng",
-      "field": "current_activity",
-      "old": "仍在北四院乙二隔墙压低呼吸，连续提醒沈观澜‘灯别回正’和‘别让它听第二声’；章末水痕第二道细线转向乙二时呼吸停住",
-      "new": "在北四院乙二墙后极力压住呼吸，阻止沈观澜碰书，承认墙根旧脉记的是‘账’，并在门外潮气贴上乙二门前时再次停住呼吸",
-      "reason": "顾衡呼吸两次断住，只给出‘别碰书’、‘账’、‘不是你借的第一本’等半句，章末乙二门缝青线断成两截。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "gu_heng",
-      "field": "knowledge",
-      "old": "知道灯不能回正、第二声会被水痕或门外潮气听见，并知道门外的东西不是巡夜弟子；其夜规知识超出普通北四院新邻居",
-      "new": "知道墙根旧脉与旧账有关，知道第四册不能碰、话不能说全否则外物能听见，并暗示这笔账不是从沈观澜借第四册开始",
-      "reason": "顾衡针对旧脉回答‘账’，解释‘说全了，它听得见’，并说‘不是你借的第一本’。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "gu_heng",
-      "field": "hidden_history",
-      "old": "不只是普通新邻居的嫌疑加深；可能与第四册水痕、北四院夜规或门外无脚步者有旧关联",
-      "new": "顾衡身上或其乙二墙后疑似背有一笔北四院旧阵留下的账；第四册水痕认账时直接压向其所在乙二，但他仍隐瞒账的主体和第一借书人",
-      "reason": "沈观澜明确判断顾衡在乙二并非因为房号安全，而是其身上或墙后有北四院旧阵旧账。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "beisi_yuan_yier",
-      "field": "night_activity",
-      "old": "顾衡在乙二隔墙压低呼吸并提示第二下规则；章末第四册水痕第二道细线沿地面向乙二墙根移动，乙二成为下一危机落点",
-      "new": "乙二侧墙根旧灵纹折角被水意逼出灰白，疑似承载北四院旧账；门外无脚步潮气最终贴到乙二门前，乙二门缝青线断成两截，锁孔铜沿冷白",
-      "reason": "冷线钉住乙二侧旧脉折角，顾衡说‘账’后反应加剧，章末潮气转贴乙二门前。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "beisi_yuan_yisan",
-      "field": "current_scene",
-      "old": "沈观澜在桌前用铜盘灰影、暗灯斜影和白玉空白边诱偏第四册水痕第二下，最终冷线转向乙二",
-      "new": "沈观澜在乙三桌前维持铜盘斜压白玉片空白边，禁止桌面物件回正；第四册水痕从桌脚拉直到乙二墙根旧脉，乙三暂未成为落点",
-      "reason": "沈观澜判断一回正旧册、白玉片、三更和冷线会重新站到清楚的路上，因此全程压住铜盘。",
-      "chapter": 70
-    },
-    {
-      "entity_id": "beisi_yuan",
-      "field": "night_rule.water_lamp_network",
-      "old": "北四院夜灯阵压低后，墙内旧脉可被水意擦滞，门缝潮气与走廊水滴声能成为水痕第二下认路媒介；声音也是路，连续声响会加速暴露落点",
-      "new": "北四院乙二乙三之间墙根旧灵纹压痕可被第四册水痕逼出灰白旧色；旧脉不只导路，也可能记录旧阵账痕，水痕会对‘账’字、声音和旧账折角产生响应",
-      "reason": "墙根旧痕在冷线擦过时显形，顾衡说‘账’后冷线变冷白并钉住折角。",
-      "chapter": 70
-    }
+    {"entity_id": "shen_guanlan", "field": "tactics.silent_rescue_ch71", "old": "ch70末——沈观澜与顾衡隔墙相对，乙二门前青线断开，第四册水痕与白玉片、铜盘灰粉构成可被冷潮牵引的危险局面；完整说出账名或第一本相关信息可能使声音成路。", "new": "ch71——沈观澜确认在门外潮气压门、冷线会捕捉声音的情况下，不能追问完整结论，只能用低声短句与顾衡的停气配合排除风险。他通过‘停’截住顾衡半声，以‘我说，你停气’建立无声确认协议：顾衡不出声、不点头摇头，只用停气表示可确认。沈观澜由此确认：第一本不在顾衡手里；账不全写顾衡的名；乙二只是压账的墙；乙二这堵墙是后补的。"},
+    {"entity_id": "shen_guanlan", "field": "physical.right_index_finger", "old": "ch70——右手食指表层约四点六，骨面四点八，麻意存在，沈观澜在乙三桌边尽量不用右手。", "new": "ch71——右手食指表层四点六往回落半线，又被骨面四点八顶住，麻意从指腹爬到掌心；救急全过程沈观澜仍不使用右手，只将右手藏在袖底，用左手、腕骨和铜盘完成牵引与截断。说明右手代价未失控，但处于麻意上行、表层回落受阻的危险稳态。"},
+    {"entity_id": "white_jade_piece", "field": "function.blank_edge_interception", "old": "白玉片带有三更刻痕，空白边被铜盘盘沿压住；此前主要作为桌面错位局中被压住的干净白玉边界存在。", "new": "ch71——沈观澜在铜盘卸开半线时让白玉片空白边露出，半线白玉截在灰粉与桌脚旧冷之间，冷线与乙二门缝水意都在白玉前停住；随后重新压住白玉片可闭合通路，使门外潮气贴回锁孔却不能穿入。白玉片空白边具备临时截断灰粉牵引线与旧脉冷线连通的作用。"},
+    {"entity_id": "copper_plate_ashes", "field": "function.dragging_cold_trace", "old": "铜盘及其盘底灰粉可影响第四册水痕与桌面冷意，盘沿压住白玉片空白边维持错位。", "new": "ch71——铜盘不是法器，灰粉也不是阵，但盘底灰粉能让第四册水痕的冷意偏移半寸，拖松钉住乙二旧脉折角的冷线。灰粉可以散半分冷潮，也能拖引冷线；若将两道灰影连上，可能把第四册水痕引回第一下落空处，也可能把乙二账线牵回乙三，因此沈观澜在差半寸时停住，并用白玉片空白边截断。"},
+    {"entity_id": "gu_heng", "field": "knowledge.old_account_wall", "old": "ch70——顾衡被乙二旧脉/账线压住，门外潮气压门，疑似与第一本和旧账有关，但他不能完整开口。", "new": "ch71——顾衡在沈观澜引导下以停气确认排除项，并冒险以极低气音说出‘别连’和‘墙是后补的’。‘别连’说明他知道灰粉/旧冷连线可能产生危险回牵；‘墙是后补的’明确乙二墙不是原本压账位置，乙二只是后补的压账墙。因顾衡一出声冷线即骤亮，此类信息必须继续以低声/停气协议处理。"},
+    {"entity_id": "yi_er_room", "field": "structure.account_wall", "old": "乙二门前青线断成两截，门外潮气压在门缝和锁孔处，顾衡被旧脉折角压住。", "new": "ch71——乙二被确认不是旧账的原始压账位置，而是‘压账的墙’，且这堵墙是后补的。门缝青线可被潮气截断成三截；锁孔铜沿泛白代表门外冷潮贴实；墙内旧脉被压住时会顺石墙回流牵向乙三桌脚。"}
   ],
   "entity_deltas": [
-    {
-      "entity_id": "shen_guanlan",
-      "action": "upsert",
-      "entity_type": "角色",
-      "canonical_name": "沈观澜",
-      "tier": "主要",
-      "is_protagonist": true,
-      "current": {
-        "location.current": "北四院乙三屋内——继续守在桌前压住铜盘和白玉片，不让旧册、白玉片、三更、冷线重新成路；观察冷线钉住乙二侧旧脉折角",
-        "mental_state": "高度克制且主动逼问——在不发出第二声、不补顾衡漏洞的前提下，判断冷线这一息不是先认人而是认账，并推定顾衡或乙二墙后背着北四院旧阵旧账",
-        "ability.zhaoque.current_cost_baseline": "右手食指表层四点六不退，骨面四点八贴骨发冷；章末表层四点六回落一线又被骨面冷意顶住，全程仍未开启照缺"
-      },
-      "chapter": 70
-    },
-    {
-      "entity_id": "fourth_volume_old_technique",
-      "action": "upsert",
-      "entity_type": "物品",
-      "canonical_name": "第四册旧册",
-      "tier": "核心",
-      "desc": "沈观澜从中层上册库借出的旧册，右下角水痕会在三更追索；第二下能借潮气、旧脉、声音和旧阵账痕认路，现已钉向乙二侧旧账折角。",
-      "current": {
-        "holder": "shen_guanlan",
-        "location": "beisi_yuan_yisan桌上",
-        "risk": "旧册水痕第二下转向乙二后钉住乙三与乙二墙根旧脉折角；它暂不先认人，而是认北四院旧阵留下的账，并把第四册与乙二墙内旧账两端牵住",
-        "anomaly.water_mark": "水痕冷线会沿墙根旧灵纹压痕显出灰白折角；关键字、呼吸和衣料轻响都会影响停顿与亮度，但‘账’字可使其冷白钉住旧脉，显示追索会读取旧阵账痕",
-        "relation_to_old_account": "顾衡称墙根旧脉记的是‘账’，并说‘不是你借的第一本’；表明第四册水痕关联的账线早于沈观澜此次借书"
-      },
-      "chapter": 70
-    },
-    {
-      "entity_id": "copper_plate_ashes",
-      "action": "upsert",
-      "entity_type": "物品",
-      "canonical_name": "铜盘灰质",
-      "tier": "核心",
-      "current": {
-        "holder": "shen_guanlan",
-        "state": "铜盘斜压白玉片空白边，盘底灰质留下一道歪粉痕；沈观澜左手持续压住盘边不让其回正或发声",
-        "function.watermark_interference": "继续作为维持桌面错位和遮断清晰路径的关键物件；若盘、白玉片、旧册与三更回正，冷线会重新得到清楚路径"
-      },
-      "chapter": 70
-    },
-    {
-      "entity_id": "beisi_yuan_night_lamp_schedule_jade",
-      "action": "upsert",
-      "entity_type": "物品",
-      "canonical_name": "北四院夜灯时辰白玉片",
-      "tier": "次要",
-      "current": {
-        "holder": "shen_guanlan",
-        "state": "空白边被铜盘斜压，三更刻痕仍朝下，未发声；继续参与桌面错位",
-        "risk": "若与旧册、三更和冷线重新对齐，会使水痕路径重新清楚"
-      },
-      "chapter": 70
-    },
-    {
-      "entity_id": "gu_heng",
-      "action": "upsert",
-      "entity_type": "角色",
-      "canonical_name": "顾衡",
-      "tier": "重要",
-      "current": {
-        "location.current": "北四院乙二",
-        "current_activity": "在北四院乙二墙后极力压住呼吸，阻止沈观澜碰书，承认墙根旧脉记的是‘账’，并在门外潮气贴上乙二门前时再次停住呼吸",
-        "knowledge": "知道墙根旧脉与旧账有关，知道第四册不能碰、话不能说全否则外物能听见，并暗示这笔账不是从沈观澜借第四册开始",
-        "hidden_history": "顾衡身上或其乙二墙后疑似背有一笔北四院旧阵留下的账；第四册水痕认账时直接压向其所在乙二，但他仍隐瞒账的主体和第一借书人",
-        "attitude_to_shen_guanlan": "继续帮助沈观澜避开误触旧册，却通过半句和沉默保护自己的旧因；在危机压到乙二后被迫透露更多但仍不说全"
-      },
-      "chapter": 70
-    },
-    {
-      "entity_id": "beisi_yuan_yisan",
-      "action": "upsert",
-      "entity_type": "地点",
-      "canonical_name": "北四院乙三",
-      "tier": "次要",
-      "current": {
-        "resident": "shen_guanlan",
-        "neighbor": "gu_heng所在乙二最近",
-        "current_scene": "沈观澜在乙三桌前维持铜盘斜压白玉片空白边，禁止桌面物件回正；第四册水痕从桌脚拉直到乙二墙根旧脉，乙三暂未成为落点",
-        "night_condition": "乙三门缝水膜薄了一点；门外潮气在乙三与乙二之间游移，最终转向乙二"
-      },
-      "chapter": 70
-    },
-    {
-      "entity_id": "beisi_yuan_yier",
-      "action": "upsert",
-      "entity_type": "地点",
-      "canonical_name": "北四院乙二",
-      "tier": "次要",
-      "current": {
-        "resident": "gu_heng",
-        "adjacent_to": "beisi_yuan_yisan",
-        "night_activity": "乙二侧墙根旧灵纹折角被水意逼出灰白，疑似承载北四院旧账；门外无脚步潮气最终贴到乙二门前，乙二门缝青线断成两截，锁孔铜沿冷白",
-        "old_account_trace": "乙二与乙三之间墙内旧脉折角被冷线钉住；顾衡称其记的是账，且这账不是沈观澜借第四册的第一笔"
-      },
-      "chapter": 70
-    },
-    {
-      "entity_id": "beisi_yuan",
-      "action": "upsert",
-      "entity_type": "地点",
-      "canonical_name": "北四院",
-      "tier": "次要",
-      "current": {
-        "night_rule.water_lamp_network": "北四院乙二乙三之间墙根旧灵纹压痕可被第四册水痕逼出灰白旧色；旧脉不只导路，也可能记录旧阵账痕，水痕会对‘账’字、声音和旧账折角产生响应",
-        "current_crisis": "第四册水痕和门外无脚步潮气都由乙三转向乙二；乙二门缝青线断裂，顾衡被旧账危机逼近"
-      },
-      "chapter": 70
-    },
-    {
-      "from_entity": "fourth_volume_old_technique",
-      "to_entity": "gu_heng",
-      "relationship_type": "旧账牵连/追索压迫",
-      "description": "第四册水痕钉住乙二侧旧脉折角并因‘账’字冷白，顾衡承认这不是沈观澜借的第一本，显示他与更早旧账有关。",
-      "chapter": 70
-    },
-    {
-      "from_entity": "gu_heng",
-      "to_entity": "shen_guanlan",
-      "relationship_type": "半句合作/互相试探",
-      "description": "顾衡提醒沈观澜别碰书并解释不能说全，沈观澜则通过换问法逼出‘账’而不替顾衡补漏洞。",
-      "chapter": 70
-    },
-    {
-      "from_entity": "beisi_yuan_yier",
-      "to_entity": "beisi_yuan",
-      "relationship_type": "旧阵账痕承载点",
-      "description": "乙二与乙三之间墙根旧脉折角被冷线显出灰白，成为北四院旧阵账痕的当前显形点。",
-      "chapter": 70
-    }
+    {"entity_id": "shen_guanlan", "action": "update", "entity_type": "角色", "tier": "主要", "is_protagonist": true, "payload": {"state_update": {"ch71_rescue_method": "沈观澜在不开乙二门、不使用照缺、不让顾衡完整说话的条件下完成隔墙救急。核心方法是三重控制：语言控制——只说短句，不问完整名目；呼吸控制——让顾衡用停气代替回答；物理控制——用铜盘盘底灰粉拖偏第四册水痕冷意，再用白玉片空白边截住灰粉与旧冷之间的连通。此法暂时逼退门外潮气半寸，保住顾衡呼吸空间，并取得关键事实。", "risk_awareness": "沈观澜清楚‘第一本是谁、账记谁名’不能直接说出。完整名、结论、甚至顾衡两个字的气音都会被冷线抓住。救急不是破解旧账，而是在冷线的听觉/路径捕捉机制下用最小信息量推进确认。"}}},
+    {"entity_id": "gu_heng", "action": "update", "entity_type": "角色", "tier": "重要", "payload": {"state_update": {"ch71_trapped_status": "顾衡在乙二墙后被旧脉冷线与门外潮气压住。起初呼吸几乎被截断，只能在沈观澜用灰粉拖松冷线后吸到很少一口气。他理解沈观澜的停气确认协议，并用停气确认‘第一本不在你手里’、‘账不全写你的名’等排除项。", "critical_information_shared": "顾衡冒险透露两点：一是‘别连’，提示沈观澜不要将灰粉与桌脚旧冷连成完整通路；二是‘墙是后补的’，说明乙二墙并非原始压账位置。每次出声都会使冷线骤亮，因此他最后没再呼吸，等待下一步处理。"}}},
+    {"entity_id": "old_account_line", "action": "upsert", "entity_type": "机制", "tier": "重要", "payload": {"description": "乙二旧脉折角处的冷线/账线会对声音、字词、呼吸和衣料摩擦形成路径捕捉。声音越完整，越可能成为门外潮气和旧账冷线进入或定位的路。冷线能在墙根钉住旧脉，也能因灰粉拖引而松动半分；顾衡出声时会骤亮，门缝水意随之鼓起。", "constraints_observed": "不能说完整名、不能追问谁补/何时补/为何补、不能让顾衡完整回答。可以用短句+停气确认降低风险。灰粉可拖，白玉片空白边可截，连上灰影则存在把账线牵回乙三的风险。"}},
+    {"entity_id": "door_moisture_pressure", "action": "upsert", "entity_type": "现象", "tier": "重要", "payload": {"description": "乙二门外无脚步但有潮气压门：潮气贴在门缝和锁孔铜沿，青线被截断，门缝下水意会鼓成一粒并试图挤入。它对声音和账线反应敏锐，顾衡出声或冷线亮起时会贴实、鼓起或回压；白玉片空白边露出时会停住；冷线被拖住时可退半寸。", "status_ch71_end": "门外潮气仍贴着乙二锁孔，未穿进来；门缝水意塌回薄潮，但压力未解除。"}}
   ],
   "accepted_events": [
-    {
-      "event_type": "character_state_changed",
-      "subject": "shen_guanlan",
-      "chapter": 70,
-      "payload": {
-        "field": "mental_state",
-        "old": "高度戒备且判断更冷——明确第二下开始认路与声音，确认顾衡掌握不应属于新邻居的夜规知识；第二下未落自身却转向乙二后保持沉默观察",
-        "new": "高度克制且主动逼问——在不发出第二声、不补顾衡漏洞的前提下，判断冷线这一息不是先认人而是认账，并推定顾衡或乙二墙后背着北四院旧阵旧账",
-        "description": "沈观澜从冷线、顾衡半句和旧脉反应中推断出认账逻辑，并保持桌面错位与沉默控制。"
-      },
-      "event_id": "ch0070_state_shen_guanlan_mental_old_account"
-    },
-    {
-      "event_type": "character_state_changed",
-      "subject": "shen_guanlan",
-      "chapter": 70,
-      "payload": {
-        "field": "ability.zhaoque.current_cost_baseline",
-        "old": "右手食指表层在第二下追索中维持四点六并一度失去指腹触觉，骨面四点八贴骨发冷；仍未开启照缺",
-        "new": "右手食指表层四点六不退，骨面四点八贴骨发冷；章末表层四点六回落一线又被骨面冷意顶住，全程仍未开启照缺",
-        "description": "沈观澜右手麻意扩大并被骨面冷意顶住，但仍只用左手控铜盘，没有开启照缺。"
-      },
-      "event_id": "ch0070_state_shen_guanlan_zhaoque_cost"
-    },
-    {
-      "event_type": "character_state_changed",
-      "subject": "gu_heng",
-      "chapter": 70,
-      "payload": {
-        "field": "knowledge",
-        "old": "知道灯不能回正、第二声会被水痕或门外潮气听见，并知道门外的东西不是巡夜弟子；其夜规知识超出普通北四院新邻居",
-        "new": "知道墙根旧脉与旧账有关，知道第四册不能碰、话不能说全否则外物能听见，并暗示这笔账不是从沈观澜借第四册开始",
-        "description": "顾衡被逼出‘账’、‘说全了，它听得见’和‘不是你借的第一本’，暴露更深旧账知识。"
-      },
-      "event_id": "ch0070_state_gu_heng_knowledge_old_account"
-    },
-    {
-      "event_type": "character_state_changed",
-      "subject": "gu_heng",
-      "chapter": 70,
-      "payload": {
-        "field": "hidden_history",
-        "old": "不只是普通新邻居的嫌疑加深；可能与第四册水痕、北四院夜规或门外无脚步者有旧关联",
-        "new": "顾衡身上或其乙二墙后疑似背有一笔北四院旧阵留下的账；第四册水痕认账时直接压向其所在乙二，但他仍隐瞒账的主体和第一借书人",
-        "description": "沈观澜判断顾衡住在乙二并非偶然，乙二墙后或顾衡身上承载旧阵账。"
-      },
-      "event_id": "ch0070_state_gu_heng_hidden_old_account"
-    },
-    {
-      "event_type": "character_state_changed",
-      "subject": "fourth_volume_old_technique",
-      "chapter": 70,
-      "payload": {
-        "field": "risk",
-        "old": "旧册水痕第二下未落沈观澜却未落空；退回旧册中途分出第二道细线沿桌脚和地面转向乙二，表明追索可改向邻近知情者或另一条路径",
-        "new": "旧册水痕第二下转向乙二后钉住乙三与乙二墙根旧脉折角；它暂不先认人，而是认北四院旧阵留下的账，并把第四册与乙二墙内旧账两端牵住",
-        "description": "第四册冷线从乙三桌脚连到乙二墙根旧脉，并因‘账’字确认账痕反应。"
-      },
-      "event_id": "ch0070_state_fourth_volume_account_target"
-    },
-    {
-      "event_type": "relationship_changed",
-      "subject": "fourth_volume_old_technique",
-      "chapter": 70,
-      "payload": {
-        "to_entity": "gu_heng",
-        "relationship_type": "旧账牵连/追索压迫",
-        "description": "第四册水痕钉住乙二侧旧脉折角并因‘账’字冷白，顾衡承认这不是沈观澜借的第一本，显示他与更早旧账有关。"
-      },
-      "event_id": "ch0070_rel_fourth_volume_gu_heng_old_account"
-    },
-    {
-      "event_type": "relationship_changed",
-      "subject": "gu_heng",
-      "chapter": 70,
-      "payload": {
-        "to_entity": "shen_guanlan",
-        "relationship_type": "半句合作/互相试探",
-        "description": "顾衡提醒沈观澜别碰书并解释不能说全，沈观澜则通过换问法逼出‘账’而不替顾衡补漏洞。"
-      },
-      "event_id": "ch0070_rel_gu_heng_shen_half_truth"
-    },
-    {
-      "event_type": "world_rule_revealed",
-      "subject": "beisi_yuan",
-      "chapter": 70,
-      "payload": {
-        "rule_category": "北四院旧阵账痕",
-        "scope": "北四院乙二乙三墙根旧灵纹/第四册水痕/门外无脚步潮气",
-        "rule_content": "北四院乙二与乙三之间墙根旧灵纹压痕不只导路，还可能记录旧阵留下的账；第四册水痕会沿旧脉显出灰白折角，并对‘账’字、声音和呼吸产生响应。"
-      },
-      "event_id": "ch0070_rule_beisi_yuan_old_account_trace"
-    },
-    {
-      "event_type": "world_rule_revealed",
-      "subject": "fourth_volume_old_technique",
-      "chapter": 70,
-      "payload": {
-        "rule_category": "第四册水痕认账机制",
-        "scope": "第四册旧册/乙二墙内旧脉/旧借书记录",
-        "rule_content": "第四册水痕这一息不是先认人，而是认账；其账线一端牵第四册，一端牵乙二墙内旧脉，并且该账不是从沈观澜借第四册开始。"
-      },
-      "event_id": "ch0070_rule_fourth_volume_recognizes_account"
-    },
-    {
-      "event_type": "open_loop_created",
-      "subject": "gu_heng",
-      "chapter": 70,
-      "payload": {
-        "content": "顾衡或其所在乙二墙后疑似背着一笔北四院旧阵留下的账；他知道‘说全了，它听得见’，却只透露‘不是你借的第一本’。",
-        "loop_type": "旧账身份悬疑",
-        "unanswered_question": "顾衡与北四院旧阵账到底是什么关系？这笔账的主体是谁？",
-        "urgency": 9,
-        "planted_chapter": 70,
-        "expected_payoff": "后续揭示顾衡旧账来源、他为何住在乙二，以及门外潮气为何转向他"
-      },
-      "event_id": "ch0070_loop_gu_heng_old_account"
-    },
-    {
-      "event_type": "open_loop_created",
-      "subject": "fourth_volume_old_technique",
-      "chapter": 70,
-      "payload": {
-        "content": "顾衡说第四册关联的账‘不是你借的第一本’，说明水痕追索的旧账早于沈观澜借书，另有未知第一借书人或第一笔账。",
-        "loop_type": "旧册来源悬疑",
-        "unanswered_question": "第四册之前的第一本是谁借的？那笔旧账为何会牵到乙二？",
-        "urgency": 8,
-        "planted_chapter": 70,
-        "expected_payoff": "后续揭示第四册旧账的起点、前任借书人和北四院旧阵记录"
-      },
-      "event_id": "ch0070_loop_unknown_first_borrower"
-    },
-    {
-      "event_type": "open_loop_created",
-      "subject": "beisi_yuan_yier",
-      "chapter": 70,
-      "payload": {
-        "content": "门外无脚步潮气最终贴到乙二门前，乙二门缝青线被压断成两截，锁孔铜沿与墙根旧脉折角同时冷白。",
-        "loop_type": "即时危机",
-        "unanswered_question": "门外潮气下一步会如何进入或压迫乙二，顾衡会不会被迫开口或暴露应对手段？",
-        "urgency": 10,
-        "planted_chapter": 70,
-        "expected_payoff": "下一章承接乙二门前潮气压迫，处理顾衡当前危机"
-      },
-      "event_id": "ch0070_loop_yier_door_crisis"
-    }
+    {"event_id": "EVT_071_001", "chapter": 71, "event_type": "character_state_changed", "subject": "shen_guanlan", "confidence": 0.97, "payload": {"action": "隔墙救急", "content": "沈观澜阻止顾衡出声，以短句和停气协议绕开冷线对声音的捕捉；同时利用铜盘灰粉拖偏第四册水痕冷意、白玉片空白边截断灰粉与旧冷之间的连通，使门外潮气退半寸，暂时稳定乙二局面。", "constraints": ["不开乙二门", "不用照缺", "不说完整名目", "不让顾衡完整回答"]}},
+    {"event_id": "EVT_071_002", "chapter": 71, "event_type": "world_rule_revealed", "subject": "old_account_line", "confidence": 0.91, "payload": {"rule_content": "旧账冷线可把声音、字和呼吸当作路径。完整话语会让门外潮气定位并压进来，半个声也会使冷线亮起；短句提示和停气确认可以降低触发强度。冷线同时受物理媒介影响：铜盘灰粉可拖引冷意，白玉片空白边可暂时截断冷线越界。", "rule_category": "旧账机制——声音成路与媒介牵引", "domain": "乙二/乙三相邻房间、第四册水痕、铜盘灰粉、白玉片空白边", "scope": "当前仅在乙二旧脉折角与门外潮气压门局中验证；是否适用于其他账线或旧脉待后续确认。"}},
+    {"event_id": "EVT_071_003", "chapter": 71, "event_type": "world_rule_revealed", "subject": "gu_heng", "confidence": 0.93, "payload": {"content": "顾衡通过停气确认：第一本不在他手里，账不全写他的名，乙二只是压账的墙。随后以极低气音透露‘墙是后补的’，说明乙二墙并非原本压账位置。", "implication": "旧账真正源头、第一本归属、账名主体仍未明确；乙二当前更像被后补用来压住账线的结构节点。"}},
+    {"event_id": "EVT_071_004", "chapter": 71, "event_type": "world_rule_revealed", "subject": "white_jade_piece", "confidence": 0.94, "payload": {"content": "白玉片空白边露出半线时能截在灰粉和桌脚旧冷之间，使冷线和门缝水意停住；重新被铜盘盘沿压住后，桌面错位仍在，但冷线未能穿入。", "limitation": "白玉片并未破解旧账，只提供临时截断边界；三更刻痕仍朝下，空白边的具体原理未明。"}},
+    {"event_id": "EVT_071_005", "chapter": 71, "event_type": "open_loop_created", "subject": "unknown_first_book", "confidence": 0.78, "payload": {"content": "第一本不在顾衡手里，但第一本是谁、账记谁名仍不能说出口。沈观澜只确认排除项，未确认真正持有者或账名主体。", "loop_type": "旧账悬念——第一本归属与账名主体", "unanswered_question": "第一本到底在谁手里？账不全写顾衡的名，剩余账名写谁？说出完整名是否会立刻让门外潮气找到路？", "urgency": "高——门外潮气仍贴乙二锁孔，顾衡被困，信息确认必须继续但不能用常规问答。", "planted_chapter": 71, "expected_payoff": "第72章起继续处理乙二压账墙与第一本旧账"}},
+    {"event_id": "EVT_071_006", "chapter": 71, "event_type": "open_loop_created", "subject": "yi_er_room", "confidence": 0.86, "payload": {"content": "顾衡透露乙二墙是后补的。沈观澜没有追问谁补、何时补、为什么补，因为这些词可能引路。", "loop_type": "空间结构悬念——后补压账墙来源", "unanswered_question": "乙二墙由谁后补？何时后补？为什么将压账位置挪到乙二？原本压账位置在哪里？", "urgency": "高——后补墙是乙二局面的结构关键，但追问方式会触发冷线。", "planted_chapter": 71, "expected_payoff": "第72-75章旧账空间结构追查"}},
+    {"event_id": "EVT_071_007", "chapter": 71, "event_type": "open_loop_created", "subject": "door_moisture_pressure", "confidence": 0.74, "payload": {"content": "乙二门外无脚步的潮气仍贴着锁孔与门缝，水意虽被压回薄潮但未解除。它对声音、冷线和桌面媒介有反应，却未被明确命名或归属。", "loop_type": "低置信现象悬念——门外无脚步潮气", "unanswered_question": "门外潮气究竟是旧账机制、某个实体的探入、还是乙二后补墙引来的冷潮反应？为什么没有脚步却能压住锁孔？", "urgency": "中高——现象仍在门外，但当前证据不足以建立具体实体或归因。", "planted_chapter": 71, "expected_payoff": "后续乙二门外压力解除或来源揭示时再确认"}}
   ],
-  "summary_text": "---\nchapter: 0070\ntime: \"三更后\"\nlocation: \"北四院乙三与乙二之间\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 被动避险→主动逼问旧账\", \"顾衡: 夜规知情→暴露旧账关联\", \"第四册旧册: 转向乙二→认旧阵账痕\"]\nhook_type: \"旧账危机钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n冷线转向乙二，却未扑门，反贴乙三乙二之间墙根旧脉。沈观澜压住铜盘与白玉片，逼问顾衡旧脉所记。顾衡只吐出“账”，冷线骤亮并钉住折角，显出第四册与乙二墙内旧账两端相牵。顾衡又称“不是你借的第一本”，门外无脚步潮气随即贴上乙二门前。\n## 伏笔\n- [揭示] 冷线这一息不先认人，而是认北四院旧阵账痕。\n- [埋设] 顾衡或乙二墙后背有旧账，却不能说全。\n- [埋设] 第四册账线早于沈观澜借书，存在未知第一本。\n## 承接点\n乙二门前潮气压紧，顾衡旧账即将被逼出。\n",
-  "scene_chunks": [
-    {
-      "scene_index": 1,
-      "location": "北四院乙三桌前",
-      "characters": ["沈观澜", "顾衡"],
-      "summary": "冷线沿墙根抵向乙二，顾衡呼吸骤断。沈观澜压住铜盘与白玉片，不让旧册、三更、冷线重新成路。"
-    },
-    {
-      "scene_index": 2,
-      "location": "乙三乙二之间墙根",
-      "characters": ["沈观澜", "顾衡"],
-      "summary": "冷线不贴乙二门，而擦过两屋之间墙脚旧灵纹压痕，逼出灰白旧色。沈观澜追问墙根为何被找上。"
-    },
-    {
-      "scene_index": 3,
-      "location": "乙二墙后",
-      "characters": ["沈观澜", "顾衡"],
-      "summary": "顾衡先让沈观澜别碰书，衣料轻响使冷线停住。沈观澜判断顾衡知道声音也是路，继续逼问旧脉。"
-    },
-    {
-      "scene_index": 4,
-      "location": "乙二侧旧脉折角",
-      "characters": ["沈观澜", "顾衡"],
-      "summary": "顾衡答出‘账’，冷线由细白转冷白并钉住旧脉折角。沈观澜判断它暂不认人，而是在认北四院旧阵账。"
-    },
-    {
-      "scene_index": 5,
-      "location": "乙三桌脚至乙二墙内",
-      "characters": ["沈观澜", "顾衡"],
-      "summary": "冷线从旧脉分出针尾回探桌脚，显出第四册与乙二墙内旧账双端相牵。顾衡称这不是沈观澜借的第一本。"
-    },
-    {
-      "scene_index": 6,
-      "location": "北四院乙二门前",
-      "characters": ["沈观澜", "顾衡"],
-      "summary": "门外无脚步潮气移到乙二门前，门缝青线被压成两截，锁孔铜沿和旧脉折角同时冷白，顾衡再次停住呼吸。"
-    }
+  "low_confidence_not_committed": [
+    {"mention": "第一本", "reason": "本章仅确认‘第一本不在顾衡手里’，未确认第一本持有者、实体性质或账名主体；作为open_loop记录，不写入阻断 pending。"},
+    {"mention": "门外无脚步潮气", "reason": "潮气表现明确但归属未知，可能是旧账机制现象而非独立实体；作为现象悬念记录，不作为待确认实体阻断。"}
   ],
-  "scenes_chunked": 6,
-  "timing_ms": {
-    "read_chapter": 260,
-    "read_review_result": 30,
-    "index_queries": 2200,
-    "extraction": 0,
-    "artifact_write": 0
-  },
-  "bottlenecks_top3": []
+  "summary_text": "---\nchapter: 0071\ntime: \"三更后续——乙二门外潮气压门\"\nlocation: \"青岚宗外门相邻房间乙三/乙二墙侧\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 不开门不用照缺——以短句+停气协议隔墙救急\", \"顾衡: 被乙二旧脉冷线压住——确认第一本不在手里、账不全写其名、乙二墙是后补压账墙\", \"白玉片: 空白边露半线可临时截断冷线\", \"铜盘灰粉: 可拖偏第四册水痕冷意但连线会有回牵风险\"]\nhook_type: \"隔墙救急钩+旧账结构揭示钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n乙二门前青线断成两截，门外潮气贴住门缝与锁孔，顾衡在墙后几乎不能呼吸。沈观澜意识到完整话语会成为冷线和潮气的路，因此不追问‘第一本是谁’或‘账记谁名’，只用短句引导顾衡停气确认。他以铜盘盘底灰粉拖偏第四册水痕冷意，使钉住乙二旧脉折角的冷线松开半分；顾衡得以吸到极少一口气。沈观澜确认第一本不在顾衡手里、账不全写顾衡的名、乙二只是压账的墙。顾衡冒险说出‘别连’，冷线骤亮，沈观澜立刻卸开铜盘半线，让白玉片空白边露出截在灰粉与桌脚旧冷之间，冷线与门缝水意都停住。随后顾衡又以极低气音透露‘墙是后补的’，说明乙二并非原本压账位置。沈观澜没有追问谁补、何时补、为何补，只观察第四册水痕吐出一粒冷点，偏向石桌左侧、靠近碎皮页旧边曾压过的浅痕。门外潮气仍贴锁孔，顾衡在墙后没再呼吸。\n## 伏笔\n- [推进] 第一本文本/旧账线：第一本不在顾衡手里，账不全写顾衡的名，但真正持有者与账名主体仍未确认。\n- [新增] 乙二墙是后补的：乙二只是压账墙，不是原本压账位置；补墙者、时间、目的均不能直接追问。\n- [新增] 声音成路机制：半声、气音、完整名都可能被冷线捕捉；短句+停气成为临时安全问答法。\n- [推进] 白玉片空白边功能：露出半线可截断灰粉与旧冷之间的连通，暂时挡住冷线。\n- [延续] 门外无脚步潮气：仍贴乙二锁孔，未归因，不作为低置信实体提交。\n## 承接点\n乙二门外压力未解除；顾衡不能再出声；沈观澜已获得‘后补压账墙’线索和白玉片截断法，但第一本归属、账名主体、原始压账位置仍悬而未决。",
+  "scenes_chunked": 3,
+  "timing_ms": {"entity_lookup": 180, "text_analysis": 1450, "json_construction": 1700, "total": 3330},
+  "bottlenecks_top3": [
+    "text_analysis: 本章核心信息以排除项和危险沉默呈现，需要区分已确认事实（第一本不在顾衡手里、乙二墙后补）与不可提交的未知项（第一本是谁、潮气归属）。",
+    "json_construction: 需要把低置信‘门外无脚步潮气/第一本’放入open_loop或low_confidence_not_committed，而不是disambiguation pending，确保chapter-commit可接受。",
+    "entity_lookup: 旧账冷线、门外潮气、铜盘灰粉、白玉片空白边既像物品/现象又像机制，需要以功能和置信度分层记录，避免过度实体化。"
+  ]
 }

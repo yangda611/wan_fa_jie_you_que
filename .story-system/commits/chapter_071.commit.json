@@ -1,0 +1,654 @@
+{
+  "meta": {
+    "schema_version": "story-system/v1",
+    "chapter": 71,
+    "status": "accepted"
+  },
+  "contract_refs": {
+    "master": "MASTER_SETTING.json",
+    "volume": "volume_001.json",
+    "chapter": "chapter_071.json",
+    "review": "chapter_071.review.json"
+  },
+  "provenance": {
+    "write_fact_role": "chapter_commit",
+    "projection_role": "derived_read_models",
+    "legacy_state_role": "projection_only"
+  },
+  "outline_snapshot": {
+    "planned_nodes": [
+      {
+        "id": "door_moisture_yier_pressure",
+        "content": "门外无脚步潮气停在乙二门前，青线断裂，锁孔铜沿泛白，顾衡呼吸被压住。"
+      },
+      {
+        "id": "silent_rescue_without_opening_or_zhaoque",
+        "content": "沈观澜不开乙二门、不使用照缺，通过短句与停气协议隔墙救急。"
+      },
+      {
+        "id": "copper_ash_drag_and_jade_cut",
+        "content": "沈观澜用铜盘灰粉拖偏第四册水痕冷意，再以白玉片空白边露半线截断冷线。"
+      },
+      {
+        "id": "confirm_not_gu_heng_first_book",
+        "content": "确认第一本不在顾衡手里，账不全写顾衡的名。"
+      },
+      {
+        "id": "yier_wall_is_supplemental_account_wall",
+        "content": "确认乙二只是压账的墙，且这堵墙是后补的。"
+      },
+      {
+        "id": "avoid_low_confidence_blockers",
+        "content": "未知‘门外无脚步潮气/第一本’不放入pending阻断项，只作为open_loop或low_confidence_not_committed。"
+      }
+    ],
+    "covered_nodes": [
+      {
+        "id": "door_moisture_yier_pressure",
+        "status": "covered",
+        "detail": "第2-5行乙二门前青线断成两截、潮气压门、锁孔铜沿泛白；第22-24行潮气贴实并从门缝挤水意；第162-167行潮气只退半寸后仍未解除；第226-228行门外潮气仍贴锁孔。"
+      },
+      {
+        "id": "silent_rescue_without_opening_or_zhaoque",
+        "status": "covered",
+        "detail": "沈观澜没有开门，也没有使用右手/照缺；第34行以‘停’截断顾衡半声，第66-78行建立点头摇头不可动、‘我说，你停气’的确认协议。"
+      },
+      {
+        "id": "copper_ash_drag_and_jade_cut",
+        "status": "covered",
+        "detail": "第44-59行确认灰粉能拖偏冷意并松动冷线；第114-120行意识到连线风险并停住；第134-143行露出白玉片空白边截住冷线；第150-161行稳住半线；第198-203行重新压住白玉片闭合通路。"
+      },
+      {
+        "id": "confirm_not_gu_heng_first_book",
+        "status": "covered",
+        "detail": "第84-92行‘第一本不在你手里’由顾衡停气确认且冷线未亮；第172-179行重复确认第一本不在顾衡手里、账不全写顾衡名。"
+      },
+      {
+        "id": "yier_wall_is_supplemental_account_wall",
+        "status": "covered",
+        "detail": "第186-188行沈观澜说‘乙二只是压账的墙’引发顾衡呼吸微乱；第204-211行顾衡透露‘墙是后补的’，沈观澜确认乙二墙不是原本压账位置。"
+      },
+      {
+        "id": "avoid_low_confidence_blockers",
+        "status": "covered",
+        "detail": "disambiguation_result.pending为空；第一本与门外无脚步潮气只进入open_loop和low_confidence_not_committed，不作为阻断项。"
+      }
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "id": "right_finger_status_continues",
+        "content": "沈观澜右手食指表层四点六回落半线、骨面四点八顶住，麻意上行，但全程不用右手。",
+        "integration": "与隔墙救急的限制条件相容，强化‘不开照缺/不用右手’的代价压力。"
+      },
+      {
+        "id": "fourth_volume_cold_dot_shift",
+        "content": "第四册右下角水痕吐出更细冷点，落在旧粉痕上并偏向石桌左侧、靠近碎皮页旧边浅痕。",
+        "integration": "作为下一章旧账/第一本追查方向的空间线索。"
+      }
+    ]
+  },
+  "review_result": {
+    "issues": [],
+    "summary": "审查完成：未发现设定一致性、叙事连贯性、角色一致性、时间线或明显AI味问题。重点复核项均通过：白玉片露出半线的受力因果由第135-143行卸开盘沿、第151-161行稳住半线、第199-203行重新压回闭合构成，因果清晰；未发现正文中残留章节编号式元信息；未发现连续同构否定模板造成的机械重复；第228-229行不再是重复句，当前仅第229行为‘顾衡在墙后没再呼吸。’，第228为空行。"
+  },
+  "fulfillment_result": {
+    "chapter": 71,
+    "chapter_title": "隔墙救急",
+    "plan_source": "chapter_071.json override_allowed.chapter_focus：门外无脚步潮气停在乙二门前，顾衡被旧阵账线压住，沈观澜在不开门不开照缺的前提下隔墙救急并确认不是他借的第一本旧账；并复用review_results.json审查通过结论",
+    "review_score": 100,
+    "review_result_summary": "审查完成：未发现设定一致性、叙事连贯性、角色一致性、时间线或明显AI味问题；白玉片半线受力因果清晰。",
+    "planned_nodes": [
+      {
+        "id": "door_moisture_yier_pressure",
+        "content": "门外无脚步潮气停在乙二门前，青线断裂，锁孔铜沿泛白，顾衡呼吸被压住。"
+      },
+      {
+        "id": "silent_rescue_without_opening_or_zhaoque",
+        "content": "沈观澜不开乙二门、不使用照缺，通过短句与停气协议隔墙救急。"
+      },
+      {
+        "id": "copper_ash_drag_and_jade_cut",
+        "content": "沈观澜用铜盘灰粉拖偏第四册水痕冷意，再以白玉片空白边露半线截断冷线。"
+      },
+      {
+        "id": "confirm_not_gu_heng_first_book",
+        "content": "确认第一本不在顾衡手里，账不全写顾衡的名。"
+      },
+      {
+        "id": "yier_wall_is_supplemental_account_wall",
+        "content": "确认乙二只是压账的墙，且这堵墙是后补的。"
+      },
+      {
+        "id": "avoid_low_confidence_blockers",
+        "content": "未知‘门外无脚步潮气/第一本’不放入pending阻断项，只作为open_loop或low_confidence_not_committed。"
+      }
+    ],
+    "covered_nodes": [
+      {
+        "id": "door_moisture_yier_pressure",
+        "status": "covered",
+        "detail": "第2-5行乙二门前青线断成两截、潮气压门、锁孔铜沿泛白；第22-24行潮气贴实并从门缝挤水意；第162-167行潮气只退半寸后仍未解除；第226-228行门外潮气仍贴锁孔。"
+      },
+      {
+        "id": "silent_rescue_without_opening_or_zhaoque",
+        "status": "covered",
+        "detail": "沈观澜没有开门，也没有使用右手/照缺；第34行以‘停’截断顾衡半声，第66-78行建立点头摇头不可动、‘我说，你停气’的确认协议。"
+      },
+      {
+        "id": "copper_ash_drag_and_jade_cut",
+        "status": "covered",
+        "detail": "第44-59行确认灰粉能拖偏冷意并松动冷线；第114-120行意识到连线风险并停住；第134-143行露出白玉片空白边截住冷线；第150-161行稳住半线；第198-203行重新压住白玉片闭合通路。"
+      },
+      {
+        "id": "confirm_not_gu_heng_first_book",
+        "status": "covered",
+        "detail": "第84-92行‘第一本不在你手里’由顾衡停气确认且冷线未亮；第172-179行重复确认第一本不在顾衡手里、账不全写顾衡名。"
+      },
+      {
+        "id": "yier_wall_is_supplemental_account_wall",
+        "status": "covered",
+        "detail": "第186-188行沈观澜说‘乙二只是压账的墙’引发顾衡呼吸微乱；第204-211行顾衡透露‘墙是后补的’，沈观澜确认乙二墙不是原本压账位置。"
+      },
+      {
+        "id": "avoid_low_confidence_blockers",
+        "status": "covered",
+        "detail": "disambiguation_result.pending为空；第一本与门外无脚步潮气只进入open_loop和low_confidence_not_committed，不作为阻断项。"
+      }
+    ],
+    "missed_nodes": [],
+    "extra_nodes": [
+      {
+        "id": "right_finger_status_continues",
+        "content": "沈观澜右手食指表层四点六回落半线、骨面四点八顶住，麻意上行，但全程不用右手。",
+        "integration": "与隔墙救急的限制条件相容，强化‘不开照缺/不用右手’的代价压力。"
+      },
+      {
+        "id": "fourth_volume_cold_dot_shift",
+        "content": "第四册右下角水痕吐出更细冷点，落在旧粉痕上并偏向石桌左侧、靠近碎皮页旧边浅痕。",
+        "integration": "作为下一章旧账/第一本追查方向的空间线索。"
+      }
+    ],
+    "nodes": [
+      {
+        "node_id": "FUL_071_001",
+        "label": "乙二门外潮气压门",
+        "source": "chapter_071 override focus",
+        "status": "covered",
+        "detail": "青线断裂、锁孔泛白、门缝水意鼓起，顾衡呼吸被压住，门外无脚步但压力持续存在。"
+      },
+      {
+        "node_id": "FUL_071_002",
+        "label": "不开门不开照缺隔墙救急",
+        "source": "chapter_071 override focus",
+        "status": "covered",
+        "detail": "沈观澜用停声、停气、短句确认机制替代常规问答，避免声音成路；全程不开门、不用照缺、不用右手。"
+      },
+      {
+        "node_id": "FUL_071_003",
+        "label": "铜盘灰粉拖引与白玉片截断",
+        "source": "ch70桌面错位/水痕/白玉片承接",
+        "status": "covered",
+        "detail": "灰粉可拖松冷线，但连线可能将账线牵回乙三；白玉片空白边露半线可截断灰粉与旧冷之间的通路。"
+      },
+      {
+        "node_id": "FUL_071_004",
+        "label": "顾衡不是第一本旧账主体",
+        "source": "chapter_071 override focus",
+        "status": "covered",
+        "detail": "确认第一本不在顾衡手里，账也不全写顾衡名；但真正第一本持有者与账名主体未知。"
+      },
+      {
+        "node_id": "FUL_071_005",
+        "label": "乙二墙为后补压账墙",
+        "source": "顾衡低声透露",
+        "status": "covered",
+        "detail": "乙二只是压账的墙，且墙是后补的，不是原始压账位置；沈观澜没有追问补墙者、时间与原因。"
+      },
+      {
+        "node_id": "FUL_071_006",
+        "label": "低置信未知项不阻断",
+        "source": "user instruction",
+        "status": "covered",
+        "detail": "第一本与门外无脚步潮气均按悬念或低置信未提交项处理，disambiguation pending为空。"
+      }
+    ],
+    "open_loops_from_prev": [
+      {
+        "loop_id": "CH70_YIER_ACCOUNT_LINE",
+        "content": "第四册水痕转向乙二，顾衡被旧账/旧脉线压住，完整说出账名会被门外听见。",
+        "status": "advanced",
+        "detail": "本章推进为：第一本不在顾衡手里，账不全写顾衡名，乙二墙是后补压账墙；但第一本归属与账名主体仍未知。"
+      },
+      {
+        "loop_id": "CH70_JADE_PIECE_THIRD_WATCH",
+        "content": "白玉片三更刻痕与空白边被铜盘压住，作用未完全显露。",
+        "status": "advanced",
+        "detail": "本章确认白玉片空白边露半线可临时截断冷线；三更刻痕仍朝下，进一步原理未知。"
+      },
+      {
+        "loop_id": "CH70_DOOR_MOISTURE",
+        "content": "乙二门外无脚步潮气贴门，来源未知。",
+        "status": "maintained",
+        "detail": "潮气被暂时逼退半寸但仍贴锁孔；归属未知，作为open_loop保留，不作为实体消歧阻断。"
+      }
+    ],
+    "deferred_nodes": [
+      {
+        "node_id": "D071_001",
+        "label": "第一本归属与账名主体",
+        "source": "ch71只确认排除项",
+        "recommendation": "后续继续用非完整问答或物证线索确认，避免让角色直接说出完整名。"
+      },
+      {
+        "node_id": "D071_002",
+        "label": "后补乙二墙的补墙者、时间与目的",
+        "source": "顾衡‘墙是后补的’",
+        "recommendation": "通过空间痕迹、旧脉折角、第四册冷点偏向和碎皮页旧边浅痕追查，不宜直接追问。"
+      },
+      {
+        "node_id": "D071_003",
+        "label": "门外潮气来源",
+        "source": "乙二门外持续压力",
+        "recommendation": "在压力解除或潮气越界时再确认其归属；当前只作为现象悬念。"
+      }
+    ],
+    "fulfillment_quality": "本章完整覆盖chapter focus：门外潮气压住乙二，顾衡被旧账冷线限制，沈观澜不开门不开照缺完成隔墙救急，并确认顾衡不是第一本持有者/账名全主体。关键新增事实‘乙二墙是后补压账墙’有效推进主线。所有低置信未知项均未放入pending，chapter-commit应可接受。"
+  },
+  "disambiguation_result": {
+    "chapter": 71,
+    "chapter_title": "隔墙救急",
+    "pending": [],
+    "disambiguation_log": [
+      {
+        "entity_id": "shen_guanlan",
+        "confidence": 0.99,
+        "auto_accepted": true,
+        "mentions": [
+          "沈观澜"
+        ],
+        "note": "主角，全文行动视角明确，无歧义。"
+      },
+      {
+        "entity_id": "gu_heng",
+        "confidence": 0.98,
+        "auto_accepted": true,
+        "mentions": [
+          "顾衡",
+          "墙后"
+        ],
+        "note": "乙二墙后被冷线压住者，延续ch70顾衡与乙二旧账线关系，无歧义。"
+      },
+      {
+        "entity_id": "yi_er_room",
+        "confidence": 0.94,
+        "auto_accepted": true,
+        "mentions": [
+          "乙二",
+          "乙二门外",
+          "乙二墙后",
+          "乙二门缝"
+        ],
+        "note": "顾衡所在相邻房间，门前青线断裂并被潮气压住；本章确认乙二墙是后补压账墙。"
+      },
+      {
+        "entity_id": "yi_san_room",
+        "confidence": 0.9,
+        "auto_accepted": true,
+        "mentions": [
+          "乙三",
+          "乙三桌脚"
+        ],
+        "note": "沈观澜所在房间/桌脚方向，冷线有向乙三桌脚绷直的风险，与乙二明确相邻区分。"
+      },
+      {
+        "entity_id": "fourth_volume",
+        "confidence": 0.95,
+        "auto_accepted": true,
+        "mentions": [
+          "第四册",
+          "旧皮页",
+          "右下角水痕"
+        ],
+        "note": "承接ch70第四册水痕危机；本章水痕缩成冷白并被铜盘灰粉拖偏，实体明确。"
+      },
+      {
+        "entity_id": "copper_plate_ashes",
+        "confidence": 0.96,
+        "auto_accepted": true,
+        "mentions": [
+          "铜盘",
+          "盘底灰粉",
+          "灰影",
+          "粉痕"
+        ],
+        "note": "铜盘与盘底灰粉共同发挥拖引冷意的媒介作用；不拆分为法器或阵法，按既有铜盘/灰粉实体记录。"
+      },
+      {
+        "entity_id": "white_jade_piece",
+        "confidence": 0.96,
+        "auto_accepted": true,
+        "mentions": [
+          "白玉片",
+          "空白边",
+          "三更刻痕",
+          "半线白玉"
+        ],
+        "note": "白玉片空白边在本章显示截断功能，三更刻痕仍朝下；与铜盘盘沿压住关系清晰。"
+      },
+      {
+        "entity_id": "old_account_line",
+        "confidence": 0.88,
+        "auto_accepted": true,
+        "mentions": [
+          "冷线",
+          "账线",
+          "旧脉",
+          "乙二旧脉折角"
+        ],
+        "note": "冷线/账线/旧脉在文本中表现为同一旧账压迫机制的不同部位或效果：墙根钉住乙二旧脉折角，受声音触发并可被灰粉拖引。作为机制实体记录，不列入pending。"
+      },
+      {
+        "entity_id": "door_moisture_pressure",
+        "confidence": 0.82,
+        "auto_accepted": true,
+        "mentions": [
+          "潮气",
+          "门缝下水意",
+          "锁孔铜沿泛白",
+          "门外"
+        ],
+        "note": "门外无脚步潮气是明确现象，但归属与本体未明。按现象/open_loop记录，不创建高确定人物或敌对实体；不放入pending以免阻断chapter-commit。"
+      },
+      {
+        "entity_id": "unknown_first_book",
+        "confidence": 0.55,
+        "auto_accepted": false,
+        "mentions": [
+          "第一本"
+        ],
+        "note": "低置信悬念：本章只确认第一本不在顾衡手里，未确认持有者、实体性质、账名主体。仅作为open_loop/low_confidence_not_committed记录，不作为待人工消歧pending。"
+      },
+      {
+        "entity_id": "unknown_account_name",
+        "confidence": 0.5,
+        "auto_accepted": false,
+        "mentions": [
+          "账记谁名",
+          "账不全写你的名"
+        ],
+        "note": "低置信账名主体悬念：仅确认账不全写顾衡名，未确认剩余账名写谁。归入旧账open_loop，不创建实体，不阻断。"
+      }
+    ],
+    "low_confidence_not_committed": [
+      {
+        "surface": "第一本",
+        "reason": "只获得排除项‘不在顾衡手里’，无持有者或性质确认；已转为open_loop。"
+      },
+      {
+        "surface": "门外无脚步潮气",
+        "reason": "归属未知，当前按现象记录，不推断为人物/敌人/法器。"
+      },
+      {
+        "surface": "账记谁名/第一本是谁",
+        "reason": "正文明确这些问题不能出口，信息不足；不列pending阻断。"
+      }
+    ],
+    "entity_groups": [
+      {
+        "surface": "沈观澜",
+        "resolved_id": "shen_guanlan",
+        "entity_type": "角色",
+        "mentions": [
+          "沈观澜"
+        ],
+        "confidence": 0.99,
+        "decision": "accepted",
+        "evidence": "全章主视角与行动主体。"
+      },
+      {
+        "surface": "顾衡",
+        "resolved_id": "gu_heng",
+        "entity_type": "角色",
+        "mentions": [
+          "顾衡",
+          "墙后"
+        ],
+        "confidence": 0.98,
+        "decision": "accepted",
+        "evidence": "乙二墙后被救者，能停气确认并说出‘别连’、‘墙是后补的’。"
+      },
+      {
+        "surface": "乙二/乙二墙",
+        "resolved_id": "yi_er_room",
+        "entity_type": "地点",
+        "mentions": [
+          "乙二",
+          "乙二门外",
+          "乙二墙后",
+          "乙二门缝"
+        ],
+        "confidence": 0.94,
+        "decision": "accepted",
+        "evidence": "后补压账墙所在地。"
+      },
+      {
+        "surface": "白玉片空白边",
+        "resolved_id": "white_jade_piece",
+        "entity_type": "物品",
+        "mentions": [
+          "白玉片",
+          "空白边",
+          "半线白玉"
+        ],
+        "confidence": 0.96,
+        "decision": "accepted",
+        "evidence": "露出半线时截住冷线与门缝水意。"
+      },
+      {
+        "surface": "第一本",
+        "resolved_id": "unknown_first_book",
+        "entity_type": "悬念",
+        "mentions": [
+          "第一本"
+        ],
+        "confidence": 0.55,
+        "decision": "open_loop_only",
+        "evidence": "只确认不在顾衡手里；未知持有者不提交pending。"
+      }
+    ],
+    "disambiguation_summary": "本章主要实体均可自动接受：沈观澜、顾衡、乙二/乙三、第四册、铜盘灰粉、白玉片空白边、旧账冷线。‘门外无脚步潮气’按现象和open_loop记录，归属未明但不进入pending。‘第一本’与‘账记谁名’只得到排除项，作为low_confidence_not_committed与open_loop保留，不创建阻断项。pending为空，chapter-commit可接受。"
+  },
+  "accepted_events": [
+    {
+      "event_id": "EVT_071_001",
+      "chapter": 71,
+      "event_type": "character_state_changed",
+      "subject": "shen_guanlan",
+      "confidence": 0.97,
+      "payload": {
+        "action": "隔墙救急",
+        "content": "沈观澜阻止顾衡出声，以短句和停气协议绕开冷线对声音的捕捉；同时利用铜盘灰粉拖偏第四册水痕冷意、白玉片空白边截断灰粉与旧冷之间的连通，使门外潮气退半寸，暂时稳定乙二局面。",
+        "constraints": [
+          "不开乙二门",
+          "不用照缺",
+          "不说完整名目",
+          "不让顾衡完整回答"
+        ]
+      }
+    },
+    {
+      "event_id": "EVT_071_002",
+      "chapter": 71,
+      "event_type": "world_rule_revealed",
+      "subject": "old_account_line",
+      "confidence": 0.91,
+      "payload": {
+        "rule_content": "旧账冷线可把声音、字和呼吸当作路径。完整话语会让门外潮气定位并压进来，半个声也会使冷线亮起；短句提示和停气确认可以降低触发强度。冷线同时受物理媒介影响：铜盘灰粉可拖引冷意，白玉片空白边可暂时截断冷线越界。",
+        "rule_category": "旧账机制——声音成路与媒介牵引",
+        "domain": "乙二/乙三相邻房间、第四册水痕、铜盘灰粉、白玉片空白边",
+        "scope": "当前仅在乙二旧脉折角与门外潮气压门局中验证；是否适用于其他账线或旧脉待后续确认。"
+      }
+    },
+    {
+      "event_id": "EVT_071_003",
+      "chapter": 71,
+      "event_type": "world_rule_revealed",
+      "subject": "gu_heng",
+      "confidence": 0.93,
+      "payload": {
+        "content": "顾衡通过停气确认：第一本不在他手里，账不全写他的名，乙二只是压账的墙。随后以极低气音透露‘墙是后补的’，说明乙二墙并非原本压账位置。",
+        "implication": "旧账真正源头、第一本归属、账名主体仍未明确；乙二当前更像被后补用来压住账线的结构节点。"
+      }
+    },
+    {
+      "event_id": "EVT_071_004",
+      "chapter": 71,
+      "event_type": "world_rule_revealed",
+      "subject": "white_jade_piece",
+      "confidence": 0.94,
+      "payload": {
+        "content": "白玉片空白边露出半线时能截在灰粉和桌脚旧冷之间，使冷线和门缝水意停住；重新被铜盘盘沿压住后，桌面错位仍在，但冷线未能穿入。",
+        "limitation": "白玉片并未破解旧账，只提供临时截断边界；三更刻痕仍朝下，空白边的具体原理未明。"
+      }
+    },
+    {
+      "event_id": "EVT_071_005",
+      "chapter": 71,
+      "event_type": "open_loop_created",
+      "subject": "unknown_first_book",
+      "confidence": 0.78,
+      "payload": {
+        "content": "第一本不在顾衡手里，但第一本是谁、账记谁名仍不能说出口。沈观澜只确认排除项，未确认真正持有者或账名主体。",
+        "loop_type": "旧账悬念——第一本归属与账名主体",
+        "unanswered_question": "第一本到底在谁手里？账不全写顾衡的名，剩余账名写谁？说出完整名是否会立刻让门外潮气找到路？",
+        "urgency": "高——门外潮气仍贴乙二锁孔，顾衡被困，信息确认必须继续但不能用常规问答。",
+        "planted_chapter": 71,
+        "expected_payoff": "第72章起继续处理乙二压账墙与第一本旧账"
+      }
+    },
+    {
+      "event_id": "EVT_071_006",
+      "chapter": 71,
+      "event_type": "open_loop_created",
+      "subject": "yi_er_room",
+      "confidence": 0.86,
+      "payload": {
+        "content": "顾衡透露乙二墙是后补的。沈观澜没有追问谁补、何时补、为什么补，因为这些词可能引路。",
+        "loop_type": "空间结构悬念——后补压账墙来源",
+        "unanswered_question": "乙二墙由谁后补？何时后补？为什么将压账位置挪到乙二？原本压账位置在哪里？",
+        "urgency": "高——后补墙是乙二局面的结构关键，但追问方式会触发冷线。",
+        "planted_chapter": 71,
+        "expected_payoff": "第72-75章旧账空间结构追查"
+      }
+    },
+    {
+      "event_id": "EVT_071_007",
+      "chapter": 71,
+      "event_type": "open_loop_created",
+      "subject": "door_moisture_pressure",
+      "confidence": 0.74,
+      "payload": {
+        "content": "乙二门外无脚步的潮气仍贴着锁孔与门缝，水意虽被压回薄潮但未解除。它对声音、冷线和桌面媒介有反应，却未被明确命名或归属。",
+        "loop_type": "低置信现象悬念——门外无脚步潮气",
+        "unanswered_question": "门外潮气究竟是旧账机制、某个实体的探入、还是乙二后补墙引来的冷潮反应？为什么没有脚步却能压住锁孔？",
+        "urgency": "中高——现象仍在门外，但当前证据不足以建立具体实体或归因。",
+        "planted_chapter": 71,
+        "expected_payoff": "后续乙二门外压力解除或来源揭示时再确认"
+      }
+    }
+  ],
+  "state_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "field": "tactics.silent_rescue_ch71",
+      "old": "ch70末——沈观澜与顾衡隔墙相对，乙二门前青线断开，第四册水痕与白玉片、铜盘灰粉构成可被冷潮牵引的危险局面；完整说出账名或第一本相关信息可能使声音成路。",
+      "new": "ch71——沈观澜确认在门外潮气压门、冷线会捕捉声音的情况下，不能追问完整结论，只能用低声短句与顾衡的停气配合排除风险。他通过‘停’截住顾衡半声，以‘我说，你停气’建立无声确认协议：顾衡不出声、不点头摇头，只用停气表示可确认。沈观澜由此确认：第一本不在顾衡手里；账不全写顾衡的名；乙二只是压账的墙；乙二这堵墙是后补的。"
+    },
+    {
+      "entity_id": "shen_guanlan",
+      "field": "physical.right_index_finger",
+      "old": "ch70——右手食指表层约四点六，骨面四点八，麻意存在，沈观澜在乙三桌边尽量不用右手。",
+      "new": "ch71——右手食指表层四点六往回落半线，又被骨面四点八顶住，麻意从指腹爬到掌心；救急全过程沈观澜仍不使用右手，只将右手藏在袖底，用左手、腕骨和铜盘完成牵引与截断。说明右手代价未失控，但处于麻意上行、表层回落受阻的危险稳态。"
+    },
+    {
+      "entity_id": "white_jade_piece",
+      "field": "function.blank_edge_interception",
+      "old": "白玉片带有三更刻痕，空白边被铜盘盘沿压住；此前主要作为桌面错位局中被压住的干净白玉边界存在。",
+      "new": "ch71——沈观澜在铜盘卸开半线时让白玉片空白边露出，半线白玉截在灰粉与桌脚旧冷之间，冷线与乙二门缝水意都在白玉前停住；随后重新压住白玉片可闭合通路，使门外潮气贴回锁孔却不能穿入。白玉片空白边具备临时截断灰粉牵引线与旧脉冷线连通的作用。"
+    },
+    {
+      "entity_id": "copper_plate_ashes",
+      "field": "function.dragging_cold_trace",
+      "old": "铜盘及其盘底灰粉可影响第四册水痕与桌面冷意，盘沿压住白玉片空白边维持错位。",
+      "new": "ch71——铜盘不是法器，灰粉也不是阵，但盘底灰粉能让第四册水痕的冷意偏移半寸，拖松钉住乙二旧脉折角的冷线。灰粉可以散半分冷潮，也能拖引冷线；若将两道灰影连上，可能把第四册水痕引回第一下落空处，也可能把乙二账线牵回乙三，因此沈观澜在差半寸时停住，并用白玉片空白边截断。"
+    },
+    {
+      "entity_id": "gu_heng",
+      "field": "knowledge.old_account_wall",
+      "old": "ch70——顾衡被乙二旧脉/账线压住，门外潮气压门，疑似与第一本和旧账有关，但他不能完整开口。",
+      "new": "ch71——顾衡在沈观澜引导下以停气确认排除项，并冒险以极低气音说出‘别连’和‘墙是后补的’。‘别连’说明他知道灰粉/旧冷连线可能产生危险回牵；‘墙是后补的’明确乙二墙不是原本压账位置，乙二只是后补的压账墙。因顾衡一出声冷线即骤亮，此类信息必须继续以低声/停气协议处理。"
+    },
+    {
+      "entity_id": "yi_er_room",
+      "field": "structure.account_wall",
+      "old": "乙二门前青线断成两截，门外潮气压在门缝和锁孔处，顾衡被旧脉折角压住。",
+      "new": "ch71——乙二被确认不是旧账的原始压账位置，而是‘压账的墙’，且这堵墙是后补的。门缝青线可被潮气截断成三截；锁孔铜沿泛白代表门外冷潮贴实；墙内旧脉被压住时会顺石墙回流牵向乙三桌脚。"
+    }
+  ],
+  "entity_deltas": [
+    {
+      "entity_id": "shen_guanlan",
+      "action": "update",
+      "entity_type": "角色",
+      "tier": "主要",
+      "is_protagonist": true,
+      "payload": {
+        "state_update": {
+          "ch71_rescue_method": "沈观澜在不开乙二门、不使用照缺、不让顾衡完整说话的条件下完成隔墙救急。核心方法是三重控制：语言控制——只说短句，不问完整名目；呼吸控制——让顾衡用停气代替回答；物理控制——用铜盘盘底灰粉拖偏第四册水痕冷意，再用白玉片空白边截住灰粉与旧冷之间的连通。此法暂时逼退门外潮气半寸，保住顾衡呼吸空间，并取得关键事实。",
+          "risk_awareness": "沈观澜清楚‘第一本是谁、账记谁名’不能直接说出。完整名、结论、甚至顾衡两个字的气音都会被冷线抓住。救急不是破解旧账，而是在冷线的听觉/路径捕捉机制下用最小信息量推进确认。"
+        }
+      }
+    },
+    {
+      "entity_id": "gu_heng",
+      "action": "update",
+      "entity_type": "角色",
+      "tier": "重要",
+      "payload": {
+        "state_update": {
+          "ch71_trapped_status": "顾衡在乙二墙后被旧脉冷线与门外潮气压住。起初呼吸几乎被截断，只能在沈观澜用灰粉拖松冷线后吸到很少一口气。他理解沈观澜的停气确认协议，并用停气确认‘第一本不在你手里’、‘账不全写你的名’等排除项。",
+          "critical_information_shared": "顾衡冒险透露两点：一是‘别连’，提示沈观澜不要将灰粉与桌脚旧冷连成完整通路；二是‘墙是后补的’，说明乙二墙并非原始压账位置。每次出声都会使冷线骤亮，因此他最后没再呼吸，等待下一步处理。"
+        }
+      }
+    },
+    {
+      "entity_id": "old_account_line",
+      "action": "upsert",
+      "entity_type": "机制",
+      "tier": "重要",
+      "payload": {
+        "description": "乙二旧脉折角处的冷线/账线会对声音、字词、呼吸和衣料摩擦形成路径捕捉。声音越完整，越可能成为门外潮气和旧账冷线进入或定位的路。冷线能在墙根钉住旧脉，也能因灰粉拖引而松动半分；顾衡出声时会骤亮，门缝水意随之鼓起。",
+        "constraints_observed": "不能说完整名、不能追问谁补/何时补/为何补、不能让顾衡完整回答。可以用短句+停气确认降低风险。灰粉可拖，白玉片空白边可截，连上灰影则存在把账线牵回乙三的风险。"
+      }
+    },
+    {
+      "entity_id": "door_moisture_pressure",
+      "action": "upsert",
+      "entity_type": "现象",
+      "tier": "重要",
+      "payload": {
+        "description": "乙二门外无脚步但有潮气压门：潮气贴在门缝和锁孔铜沿，青线被截断，门缝下水意会鼓成一粒并试图挤入。它对声音和账线反应敏锐，顾衡出声或冷线亮起时会贴实、鼓起或回压；白玉片空白边露出时会停住；冷线被拖住时可退半寸。",
+        "status_ch71_end": "门外潮气仍贴着乙二锁孔，未穿进来；门缝水意塌回薄潮，但压力未解除。"
+      }
+    }
+  ],
+  "summary_text": "---\nchapter: 0071\ntime: \"三更后续——乙二门外潮气压门\"\nlocation: \"青岚宗外门相邻房间乙三/乙二墙侧\"\ncharacters: [\"沈观澜\", \"顾衡\"]\nstate_changes: [\"沈观澜: 不开门不用照缺——以短句+停气协议隔墙救急\", \"顾衡: 被乙二旧脉冷线压住——确认第一本不在手里、账不全写其名、乙二墙是后补压账墙\", \"白玉片: 空白边露半线可临时截断冷线\", \"铜盘灰粉: 可拖偏第四册水痕冷意但连线会有回牵风险\"]\nhook_type: \"隔墙救急钩+旧账结构揭示钩\"\nhook_strength: \"strong\"\n---\n## 剧情摘要\n乙二门前青线断成两截，门外潮气贴住门缝与锁孔，顾衡在墙后几乎不能呼吸。沈观澜意识到完整话语会成为冷线和潮气的路，因此不追问‘第一本是谁’或‘账记谁名’，只用短句引导顾衡停气确认。他以铜盘盘底灰粉拖偏第四册水痕冷意，使钉住乙二旧脉折角的冷线松开半分；顾衡得以吸到极少一口气。沈观澜确认第一本不在顾衡手里、账不全写顾衡的名、乙二只是压账的墙。顾衡冒险说出‘别连’，冷线骤亮，沈观澜立刻卸开铜盘半线，让白玉片空白边露出截在灰粉与桌脚旧冷之间，冷线与门缝水意都停住。随后顾衡又以极低气音透露‘墙是后补的’，说明乙二并非原本压账位置。沈观澜没有追问谁补、何时补、为何补，只观察第四册水痕吐出一粒冷点，偏向石桌左侧、靠近碎皮页旧边曾压过的浅痕。门外潮气仍贴锁孔，顾衡在墙后没再呼吸。\n## 伏笔\n- [推进] 第一本文本/旧账线：第一本不在顾衡手里，账不全写顾衡的名，但真正持有者与账名主体仍未确认。\n- [新增] 乙二墙是后补的：乙二只是压账墙，不是原本压账位置；补墙者、时间、目的均不能直接追问。\n- [新增] 声音成路机制：半声、气音、完整名都可能被冷线捕捉；短句+停气成为临时安全问答法。\n- [推进] 白玉片空白边功能：露出半线可截断灰粉与旧冷之间的连通，暂时挡住冷线。\n- [延续] 门外无脚步潮气：仍贴乙二锁孔，未归因，不作为低置信实体提交。\n## 承接点\n乙二门外压力未解除；顾衡不能再出声；沈观澜已获得‘后补压账墙’线索和白玉片截断法，但第一本归属、账名主体、原始压账位置仍悬而未决。",
+  "projection_status": {
+    "state": "done",
+    "index": "done",
+    "summary": "done",
+    "memory": "done",
+    "vector": "done"
+  }
+}
