@@ -1,0 +1,132 @@
+[
+  {
+    "event_id": "EVT_079_001",
+    "chapter": 79,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "桌边长期被遮住的旧边痕能让乙二锁孔外潮气短暂错开锁孔正中。",
+      "rule_category": "相持现象——旧边回牵错锁",
+      "limitation": "只能短暂错锁，不能确认退潮、救人、潮气来源、本体、意识、同源或完整机制。"
+    }
+  },
+  {
+    "event_id": "EVT_079_002",
+    "chapter": 79,
+    "event_type": "world_rule_revealed",
+    "subject": "desk_old_edge_mark",
+    "payload": {
+      "rule_content": "本章观察到回牵指向桌边旧边痕，而不是直接来自门外源头；潮气认到的是痕。",
+      "rule_category": "观察排除——非门外源头直牵",
+      "limitation": "这是排除一个方向，不等于确认旧边痕就是潮气来源，也不确认第一本或碎皮页。"
+    }
+  },
+  {
+    "event_id": "EVT_079_003",
+    "chapter": 79,
+    "event_type": "character_state_changed",
+    "subject": "gu_heng",
+    "payload": {
+      "content": "顾衡仍未脱险，只借潮气短暂偏离锁孔正中少被压断一息。",
+      "status": "没有吸，没有吐，只是活着；呼吸危局仍持续。"
+    }
+  },
+  {
+    "event_id": "EVT_079_004",
+    "chapter": 79,
+    "event_type": "character_state_changed",
+    "subject": "old_waterline",
+    "payload": {
+      "content": "旧水线缺口在本章未断。",
+      "status": "仍被压在将裂未裂处，第四册冷点咬得更深，风险未解除。"
+    }
+  },
+  {
+    "event_id": "EVT_079_005",
+    "chapter": 79,
+    "event_type": "character_state_changed",
+    "subject": "copper_plate_ashes",
+    "payload": {
+      "content": "最后一粒干粉仍未使用。",
+      "status": "干粉险些被带进湿白灰斑，但被沈观澜扣住并留在原处。"
+    }
+  },
+  {
+    "event_id": "EVT_079_006",
+    "chapter": 79,
+    "event_type": "world_rule_revealed",
+    "subject": "fourth_volume",
+    "payload": {
+      "rule_content": "第四册冷点会学习并记住桌边旧边影位置。",
+      "rule_category": "风险升级——冷点学习旧边",
+      "limitation": "只记录冷点变大、贴住旧水线缺口且不退的学习风险；不确认第四册本体意识或来源。"
+    }
+  },
+  {
+    "event_id": "EVT_079_007",
+    "chapter": 79,
+    "event_type": "world_rule_revealed",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "rule_content": "乙二锁孔潮气也会记住旧边回牵路线，压回时先在水膜上拖出斜白到旧边断齿处，再回锁孔正中。",
+      "rule_category": "风险升级——潮气学习旧边",
+      "limitation": "只确认本章观察到的路径记忆和偏心未消失；不确认潮气有独立意识或来源。"
+    }
+  },
+  {
+    "event_id": "EVT_079_008",
+    "chapter": 79,
+    "event_type": "open_loop_created",
+    "subject": "desk_old_edge_mark",
+    "payload": {
+      "content": "桌边旧边痕内侧有极短断齿，断齿旁有更浅横痕，像曾被极薄且长久的东西遮住。",
+      "loop_type": "物证痕迹悬念——旧边遮压物",
+      "unanswered_question": "长期遮住旧边痕的薄物究竟是什么，它为何会留下断齿旁的浅横痕？",
+      "urgency": "中高——该痕迹关系到旧边回牵为何能错开锁孔潮气。",
+      "planted_chapter": 79,
+      "expected_payoff": "后续用直接证据确认遮压物身份与旧边痕来历；当前不得坐实第一本或碎皮页。"
+    }
+  },
+  {
+    "event_id": "EVT_079_009",
+    "chapter": 79,
+    "event_type": "open_loop_created",
+    "subject": "door_moisture_pressure",
+    "payload": {
+      "content": "旧边回牵虽然能短暂错锁，却也让潮气记住桌边，章末水膜偏心未消失。",
+      "loop_type": "机制代价悬念——错锁后的记忆风险",
+      "unanswered_question": "继续利用旧边回牵会不会让潮气进一步认定桌边旧边痕，造成更难压回的偏心或新锁眼？",
+      "urgency": "高——直接影响顾衡是否能继续撑住和旧水线是否会断。",
+      "planted_chapter": 79,
+      "expected_payoff": "后续验证旧边回牵是否还能安全使用，以及潮气记住桌边的代价。"
+    }
+  },
+  {
+    "event_id": "EVT_079_010",
+    "chapter": 79,
+    "event_type": "open_loop_created",
+    "subject": "unknown_first_book",
+    "payload": {
+      "content": "旧边痕像旧书页边，也许与第一本有关，但本章明确不能定。",
+      "loop_type": "低置信物证悬念——第一本关系未定",
+      "unanswered_question": "桌边旧边痕是否与第一本有关，还是只是压住第一本痕迹的另一层东西？",
+      "urgency": "中——该线索可能影响石桌旧痕的来源判断，但当前证据不足。",
+      "planted_chapter": 79,
+      "expected_payoff": "后续出现直接证据前，不提交第一本本体、位置、作用或持有者。"
+    }
+  },
+  {
+    "event_id": "EVT_079_011",
+    "chapter": 79,
+    "event_type": "open_loop_created",
+    "subject": "fragment_skin_page",
+    "payload": {
+      "content": "断齿旁浅横痕像一片长期不动的薄皮压过，但沈观澜立刻否定定案，不能确认碎皮页。",
+      "loop_type": "低置信物证悬念——碎皮页关系未定",
+      "unanswered_question": "浅横痕所暗示的薄而久的遮压物是否与碎皮页有关，还是另一层更早旧边？",
+      "urgency": "中——该线索可后续推进，但当前不可落定。",
+      "planted_chapter": 79,
+      "expected_payoff": "后续用直接证据确认薄物身份；当前仅保留低置信悬念。"
+    }
+  }
+]
