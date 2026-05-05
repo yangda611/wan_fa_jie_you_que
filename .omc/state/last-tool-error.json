@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"git worktree list && ls -la .claude/worktrees/ 2>&1\",\"description\":\"确认 worktrees 已删除\"}",
-  "error": "Exit code 2\n\"C:/Users/Administrator/Desktop/\\345\\260\\217\\350\\257\\264/\\344\\270\\207\\346\\263\\225\\347\\232\\206\\346\\234\\211\\347\\274\\272\" afe31fb [master]\nls: cannot access '.claude/worktrees/': No such file or directory",
-  "timestamp": "2026-05-05T17:46:01.210Z",
-  "retry_count": 1
-}
