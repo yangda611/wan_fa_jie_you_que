@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1777908906932,
+  "lastScanned": 1778001337025,
   "projectRoot": "C:\\Users\\Administrator\\Desktop\\小说\\万法皆有缺",
   "techStack": {
     "languages": [],
@@ -33,7 +33,7 @@
       "path": "大纲",
       "purpose": null,
       "fileCount": 31,
-      "lastAccessed": 1777908906893,
+      "lastAccessed": 1778001336960,
       "keyFiles": [
         "总纲.md",
         "第1卷-总纲写回.json",
@@ -42,11 +42,18 @@
         "第1卷-详细大纲.md"
       ]
     },
+    "审查": {
+      "path": "审查",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1778001336960,
+      "keyFiles": []
+    },
     "审查报告": {
       "path": "审查报告",
       "purpose": null,
-      "fileCount": 88,
-      "lastAccessed": 1777908906893,
+      "fileCount": 91,
+      "lastAccessed": 1778001336961,
       "keyFiles": [
         "第0002章-审查报告.md",
         "第0003章-审查报告.md",
@@ -58,8 +65,8 @@
     "正文": {
       "path": "正文",
       "purpose": null,
-      "fileCount": 96,
-      "lastAccessed": 1777908906894,
+      "fileCount": 98,
+      "lastAccessed": 1778001336962,
       "keyFiles": [
         "第0001章-玄钟九响.md",
         "第0002章-杂役房.md",
@@ -72,7 +79,7 @@
       "path": "设定集",
       "purpose": null,
       "fileCount": 5,
-      "lastAccessed": 1777908906895,
+      "lastAccessed": 1778001336963,
       "keyFiles": [
         "世界观.md",
         "主角卡.md",

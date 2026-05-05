@@ -19,7 +19,13 @@
       "Bash(mkdir -p \"C:/Users/Administrator/Desktop/小说/万法皆有缺/.omc/handoffs\")",
       "Skill(webnovel-writer:webnovel-review)",
       "Read(//c/Users/Administrator/.claude/plugins/cache/webnovel-writer-marketplace/webnovel-writer/6.0.0/**)",
-      "Bash(PYTHONPATH=\"C:/Users/Administrator/.claude/plugins/cache/webnovel-writer-marketplace/webnovel-writer/6.0.0\" python -m dashboard.server --project-root \"C:/Users/Administrator/Desktop/小说/万法皆有缺\" --no-browser)"
+      "Bash(PYTHONPATH=\"C:/Users/Administrator/.claude/plugins/cache/webnovel-writer-marketplace/webnovel-writer/6.0.0\" python -m dashboard.server --project-root \"C:/Users/Administrator/Desktop/小说/万法皆有缺\" --no-browser)",
+      "Bash(git checkout *)",
+      "Bash(git push *)",
+      "Bash(rm -rf .git/worktrees)",
+      "Bash(rm -rf .claude/worktrees)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }

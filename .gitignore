@@ -23,5 +23,5 @@ __pycache__/
 .webnovel/*.lock
 .webnovel/*.bak
 
-.claude
-.story-system
+.claude/*
+.story-system/*
